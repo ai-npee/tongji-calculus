@@ -1,0 +1,20 @@
+% 原印310，探照灯抛物反射。M、切线、法线和各夹角在同一真实几何体系内。
+\begin{tikzpicture}[x=1.02cm,y=.99cm,>=stealth,line cap=round,line join=round,font=\small]
+\coordinate (O) at (0,0);\coordinate (M) at (.30,1.56);\coordinate (A) at (-1.587,0);
+\coordinate (P) at (.30,0);\coordinate (N) at (1.59,0);
+\draw[->] (-2.30,0)--(3.39,0) node[below left] {$x$};
+\draw[->] (0,-1.47)--(0,3.13) node[left] {$y$};
+\draw[thick,domain=0:2.77,samples=75,variable=\v] plot ({\v*\v/2.577-.6443},\v) node[right,inner sep=1pt] {$L$};
+\draw (-2.09,-.415)--(2.04,2.999) node[above,inner sep=1pt] {$T$};
+\draw (M)--(2.07,-.58);
+\draw (M)--(P) (O)--(M) (M)--(2.37,1.56) node[below left,inner sep=2pt] {$S$};
+\draw (A) ++(.34,0) arc[start angle=0,end angle=39.57,radius=.34];
+\draw (M) ++(.67,0) arc[start angle=0,end angle=39.57,radius=.67];
+\draw (M) ++(219.57:.49) arc[start angle=219.57,end angle=259.11,radius=.49];
+\node[above right,inner sep=1pt] at (-1.21,.02) {$\alpha$};
+\node[above right,inner sep=1pt] at (.94,1.69) {$\alpha$};
+\node[inner sep=.2pt] at (.018,.917) {$\alpha$};
+\node[above left,inner sep=1.4pt] at (M) {$M$};
+\foreach \c/\xx in {A/-1.587,P/.30,N/1.59}{\node[below,inner sep=2pt] at (\xx,0) {$\c$};}
+\node[below left,inner sep=1.2pt] at (O) {$O$};
+\end{tikzpicture}

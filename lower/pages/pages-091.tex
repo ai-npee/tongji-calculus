@@ -1,0 +1,70 @@
+% 原书印页 91
+  
+\[\begin{cases}F(x,y,u,v)\equiv x-x(u,v)=0,\\G(x,y,u,v)\equiv y-y(u,v)=0.\end{cases}\]
+
+  
+\par\noindent 则按假设\par
+
+  
+\[J=\frac{\partial(F,G)}{\partial(u,v)}=\frac{\partial(x,y)}{\partial(u,v)}\ne0.\]
+
+  
+\par\noindent 由\hyperref[l_th95_3]{隐函数存在定理 3}，即得所要证的结论．\par
+
+ 
+\item 将方程组\hyperref[l_e95_7]{(5-7)}所确定的反函数 $u=u(x,y),v=v(x,y)$ 代入\hyperref[l_e95_7]{(5-7)}，即得
+  
+\[\begin{cases}
+  x\equiv x[u(x,y),v(x,y)],\\
+  y\equiv y[u(x,y),v(x,y)].
+  \end{cases}\]
+
+  
+\par\noindent 将上述恒等式两边分别对 $x$ 求偏导数，得\par
+
+  
+\[\begin{cases}
+  1=\dfrac{\partial x}{\partial u}\cdot\dfrac{\partial u}{\partial x}+\dfrac{\partial x}{\partial v}\dfrac{\partial v}{\partial x},\\[.55em]
+  0=\dfrac{\partial y}{\partial u}\cdot\dfrac{\partial u}{\partial x}+\dfrac{\partial y}{\partial v}\dfrac{\partial v}{\partial x}.
+  \end{cases}\]
+
+  
+\par\noindent 由于 $J\ne0$，故可解得\par
+
+  
+\[\frac{\partial u}{\partial x}=\frac1J\frac{\partial y}{\partial v},\qquad
+  \frac{\partial v}{\partial x}=-\frac1J\frac{\partial y}{\partial u}.\]
+
+  
+\par\indent 同理，可得\par
+
+  
+\[\frac{\partial u}{\partial y}=-\frac1J\frac{\partial x}{\partial v},\qquad
+  \frac{\partial v}{\partial y}=\frac1J\frac{\partial x}{\partial u}.\]
+\end{enumerate}
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\Needspace{5\baselineskip}\subsection*{\hyperref[toc]{习题9-5}}\label{l_c9s5ex}\addcontentsline{toc}{subsection}{习题9-5}
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,leftmargin=*]
+
+
+\item\label{l_q95_1} 设 $\sin y+\mathrm e^x-xy^2=0$，求 $\dfrac{\mathrm dy}{\mathrm dx}$．
+
+
+\item\label{l_q95_2} 设 $\ln\sqrt{x^2+y^2}=\arctan\dfrac yx$，求 $\dfrac{\mathrm dy}{\mathrm dx}$．
+
+
+\item\label{l_q95_3} 设 $x+2y+z-2\sqrt{xyz}=0$，求 $\dfrac{\partial z}{\partial x}$ 及 $\dfrac{\partial z}{\partial y}$．
+
+
+\item\label{l_q95_4} 设 $\dfrac{x}{z}=\ln\dfrac{z}{y}$，求 $\dfrac{\partial z}{\partial x}$ 及 $\dfrac{\partial z}{\partial y}$．
+
+
+\item\label{l_q95_5} 设 $2\sin(x+2y-3z)=x+2y-3z$，证明 $\dfrac{\partial z}{\partial x}+\dfrac{\partial z}{\partial y}=1$．
+
+
+\item\label{l_q95_6} 设 $x=x(y,z),y=y(x,z),z=z(x,y)$ 都是由方程 $F(x,y,z)=0$ 所确定的具有连续偏导数的函数，证明
+ 
+\[\frac{\partial x}{\partial y}\cdot\frac{\partial y}{\partial z}\cdot\frac{\partial z}{\partial x}=-1.\]

@@ -1,0 +1,18 @@
+\[\begin{aligned}A&=\frac12\oint_L x\,\mathrm dy-y\,\mathrm dx=\frac12\int_0^{2\pi}(ab\cos^2\theta+ab\sin^2\theta)\,\mathrm d\theta\\
+&=\frac12ab\int_0^{2\pi}\mathrm d\theta=\pi ab.\end{aligned}\]
+\begin{example}\label{l_ex113_4}计算 $\oint_L\dfrac{x\,\mathrm dy-y\,\mathrm dx}{x^2+y^2}$，其中 $L$ 为一条无重点{\renewcommand{\thefootnote}{\ding{172}}\footnote{\label{l_n113_1}对于连续曲线 $L:x=\varphi(t),y=\psi(t),\alpha\leqslant t\leqslant\beta$，如果除了 $t=\alpha,t=\beta$ 外，当 $t_1\ne t_2$ 时，$(\varphi(t_1),\psi(t_1))$ 与 $(\varphi(t_2),\psi(t_2))$ 总是相异的，那么称 $L$ 是无重点的曲线．}}、分段光滑且不经过原点的连续闭曲线，$L$ 的方向为逆时针方向．\end{example}
+\noindent\textbf{解}\quad 令 $P=\dfrac{-y}{x^2+y^2},Q=\dfrac{x}{x^2+y^2}$．则当 $x^2+y^2\ne0$ 时，有
+\[\frac{\partial Q}{\partial x}=\frac{y^2-x^2}{(x^2+y^2)^2}=\frac{\partial P}{\partial y}.\]
+记 $L$ 所围成的闭区域为 $D$．当 $(0,0)\notin D$ 时，由公式 \eqref{l_e113_1} 便得
+\[\oint_L\frac{x\,\mathrm dy-y\,\mathrm dx}{x^2+y^2}=0;\]
+当 $(0,0)\in D$ 时，选取适当小的 $r>0$，作位于 $D$ 内的圆周 $l:x^2+y^2=r^2$．记 $L$ 和 $l$ 所围成的闭区域为 $D_1$（\hyperref[l_f11_13]{图11-13}）．对复连通区域 $D_1$ 应用格林公式，得
+\[\oint_L\frac{x\,\mathrm dy-y\,\mathrm dx}{x^2+y^2}-\oint_l\frac{x\,\mathrm dy-y\,\mathrm dx}{x^2+y^2}=0,\]
+其中 $l$ 的方向取逆时针方向．于是
+\[\begin{aligned}\oint_L\frac{x\,\mathrm dy-y\,\mathrm dx}{x^2+y^2}
+&=\oint_l\frac{x\,\mathrm dy-y\,\mathrm dx}{x^2+y^2}\\
+&=\int_0^{2\pi}\frac{r^2\cos^2\theta+r^2\sin^2\theta}{r^2}\,\mathrm d\theta=2\pi.\end{aligned}\]
+\begin{center}\begin{minipage}[t]{.38\linewidth}\vspace{0pt}\centering\captionsetup{type=figure}\adjustbox{max width=\linewidth}{\input{figures/ch11s03-fig-13.tex}}\caption{}\label{l_f11_13}\end{minipage}\end{center}
+\subsection[平面上曲线积分与路径无关的条件]{\hyperref[toc]{平面上曲线积分与路径无关的条件}}\label{l_c11s3b}
+在物理、力学中要研究所谓势场，就是要研究场力所作的功与路径无关的情形．在什么条件下场力所作的功与路径无关？这个问题在数学上就是要研究曲线积分与路径无关的条件．为了研究这个问题，先要明确什么叫做曲线积分 $\int_L P\,\mathrm dx+Q\,\mathrm dy$ 与路径无关．
+
+设 $G$ 是一个区域，$P(x,y)$ 以及 $Q(x,y)$ 在区域 $G$ 内具有一阶连续偏导数．如%

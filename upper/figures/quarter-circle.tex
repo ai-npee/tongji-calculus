@@ -1,0 +1,19 @@
+% 图 1-30；原印46，物61。单位圆、切线与两个三角形。
+\begin{tikzpicture}[x=21.1mm,y=21.1mm,semithick,inner sep=1.1pt,font=\small]
+  \coordinate (O) at (0,0);
+  \coordinate (A) at (1,0);
+  \coordinate (B) at ({cos(46)},{sin(46)});
+  \coordinate (C) at ({cos(46)},0);
+  \coordinate (D) at (1,{tan(46)});
+  \draw (O)--(0,1) arc[start angle=90,end angle=0,radius=1];
+  \draw (O)--(A)--(D)--(O) (B)--(C) (B)--(A);
+  \draw ([xshift=-1.15mm]C) -- ++(0,1.15mm) -- ++(1.15mm,0);
+  \draw (0.15,0) arc[start angle=0,end angle=46,radius=0.15];
+  \path (O) node[below left]{$O$} (A) node[below]{$A$}
+        (B) node[above,yshift=1mm,xshift=-.4mm]{$B$} (C) node[below]{$C$} (D) node[above right]{$D$};
+  \node at (0.19,0.06){$x$};
+  \node at (0.34,0.47){$1$};
+  \path (O)--(C) node[midway,below]{$\cos x$}
+        (B)--(C) node[midway,left,pos=.58]{$\sin x$}
+        (A)--(D) node[midway,right]{$\tan x$};
+\end{tikzpicture}

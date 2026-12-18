@@ -1,0 +1,49 @@
+% 原书印页 116
+ 
+\par\noindent 可见断面面积 $A=A(x,\alpha)$，这就是目标函数，下面求使这函数取得最大值的点 $(x,\alpha)$．令\par
+
+ 
+\[\begin{cases}
+ A_x=24\sin\alpha-4x\sin\alpha+2x\sin\alpha\cos\alpha=0,\\
+ A_\alpha=24x\cos\alpha-2x^2\cos\alpha+x^2(\cos^2\alpha-\sin^2\alpha)=0.
+ \end{cases}\]
+
+ 
+\par\noindent 由于 $\sin\alpha\ne0,x\ne0$，上述方程组可化为\par
+
+ 
+\[\begin{cases}
+ 12-2x+x\cos\alpha=0,\\
+ 24\cos\alpha-2x\cos\alpha+x(\cos^2\alpha-\sin^2\alpha)=0.
+ \end{cases}\]
+
+ 
+\par\noindent 解这方程组，得\par
+
+ 
+\[\alpha=\frac\pi3=60^\circ,\quad x=8.\]
+
+ 
+\par\begingroup\setlength{\emergencystretch}{3em}\indent 根据题意可知断面面积的最大值一定存在，并且在 $D=\bigl\{(x,\alpha)\mid 0<x<12,\allowbreak\ 0<\alpha\leqslant\dfrac\pi2\bigr\}$ 内取得．通过计算得知 $\alpha=\dfrac\pi2$ 时的函数值比 $\alpha=60^\circ,x=8$ 时的函数值小．又函数在 $D$ 内只有一个驻点，因此可以断定，当 $x=8,\alpha=60^\circ$ 时，就能使断面的面积最大．\par\endgroup
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\subsection[条件极值　拉格朗日乘数法]{\hyperref[toc]{条件极值　拉格朗日乘数法}}\label{l_c9s8b}
+
+
+\par\indent 上面所讨论的极值问题，对于函数的自变量，除了限制在函数的定义域内以外，并无其他条件，所以有时候称为\CJKunderwave{无条件极值}．但在实际问题中，有时会遇到对函数的自变量还有附加条件的极值问题．例如，求表面积为 $a^2$ 而体积为最大的长方体的体积问题．设长方体的三棱的长为 $x,y$ 与 $z$，则体积 $V=xyz$．又因假定表面积为 $a^2$，所以自变量 $x,y$ 与 $z$ 还必须满足附加条件 $2(xy+yz+xz)=a^2$．像这种对自变量有附加条件的极值称为\CJKunderwave{条件极值}．对于有些实际问题，可以把条件极值化为无条件极值，然后利用\hyperref[l_c9s8a]{第一目}中的方法加以解决．例如上述问题，可由条件 $2(xy+yz+xz)=a^2$，将 $z$ 表示成
+ 
+\[z=\frac{a^2-2xy}{2(x+y)}.\]
+
+ 
+\par\noindent 再把它代入 $V=xyz$ 中，于是问题就化为求\par
+
+ 
+\[V=\frac{xy}{2}\left(\frac{a^2-2xy}{x+y}\right)\]
+
+ 
+\par\noindent 的无条件极值．\hyperref[l_ex98_5]{例\,5}也是属于把条件极值化为无条件极值的例子．\par\par
+
+
+\par\indent 但在很多情形下，将条件极值化为无条件极值并不这样简单．另有一种直接寻求条件极值的方法，可以不必先把问题化到无条件极值的问题，这就是下面要介绍的\CJKunderwave{拉格朗日乘数法}．\par

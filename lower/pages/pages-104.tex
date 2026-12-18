@@ -1,0 +1,53 @@
+% 原书印页 104
+考虑函数沿坐标轴方向的变化率是不够的．例如，热空气要向冷的地方流动，气象学中就要确定大气温度、气压沿着某些方向的变化率．因此我们有必要来讨论函数沿任一指定方向的变化率问题．\par
+
+
+\par\noindent\begin{minipage}[t]{.56\linewidth}\vspace{0pt}
+%
+ 
+\par\indent 设 $l$ 是 $xOy$ 平面上以 $P_0(x_0,y_0)$ 为始点的一条射线，$\bm{e}_l=(\cos\alpha,\cos\beta)$ 是与 $l$ 同方向的单位向量（\hyperref[l_f9_9]{图\,9-9}）．射线 $l$ 的参数方程为
+  
+\[\left\{\begin{aligned}x&=x_0+t\cos\alpha,\\y&=y_0+t\cos\beta\end{aligned}\right.\quad(t\geqslant0).\]\par
+
+ 
+\par\indent 设函数 $z=f(x,y)$ 在点 $P_0(x_0,y_0)$ 的某个邻域 $U(P_0)$ 内有定义，$P(x_0+t\cos\alpha,y_0+t\cos\beta)$ 为 $l$ 上另一点，且 $P\in U(P_0)$．如果函数增量 $f(x_0+t\cos\alpha,y_0+t\cos\beta)-f(x_0,y_0)$ 与 $P$ 到 $P_0$ 的距离 $|PP_0|=t$ 的比值
+  
+\[\frac{f(x_0+t\cos\alpha,y_0+t\cos\beta)-f(x_0,y_0)}{t}\]\par
+\end{minipage}\hfill\begin{minipage}[t]{.40\linewidth}\vspace{0pt}
+\captionsetup{type=figure}\centering
+\adjustbox{max width=\linewidth}{\input{figures/ch09s07-fig-09.tex}}
+\caption{}\label{l_f9_9}
+\end{minipage}\par
+
+
+\par\noindent 当 $P$ 沿着 $l$ 趋于 $P_0$（即 $t\to0^+$）时的极限存在，那么称此极限为函数 $f(x,y)$ 在点 $P_0$ 沿方向 $l$ 的\CJKunderwave{方向导数}，记作 $\left.\dfrac{\partial f}{\partial l}\right|_{(x_0,y_0)}$，即\par
+
+\medskip
+
+\begin{equation}
+\left.\frac{\partial f}{\partial l}\right|_{(x_0,y_0)}
+ =\lim_{t\to0^+}\frac{f(x_0+t\cos\alpha,y_0+t\cos\beta)-f(x_0,y_0)}{t}.\tag{7-1}\label{l_e97_1}
+\end{equation}
+
+
+\par\indent 从方向导数的定义可知，方向导数 $\left.\frac{\partial f}{\partial l}\right|_{(x_0,\!y_0)}$ 就是函数 $f(x,\!y)$ 在点 $P_0(x_0,\!y_0)$ 处沿方向 $l$ 的变化率．若函数 $f(x,y)$ 在点 $P_0(x_0,y_0)$ 的偏导数存在，$\bm{e}_l=\bm{i}=(1,0)$，则
+ 
+\[\left.\frac{\partial f}{\partial l}\right|_{(x_0,y_0)}
+ =\lim_{t\to0^+}\frac{f(x_0+t,y_0)-f(x_0,y_0)}{t}=f_x(x_0,y_0);\]
+
+ 
+\par\noindent 又若 $\bm{e}_l=\bm{j}=(0,1)$，则\par
+
+ 
+\[\left.\frac{\partial f}{\partial l}\right|_{(x_0,y_0)}
+ =\lim_{t\to0^+}\frac{f(x_0,y_0+t)-f(x_0,y_0)}{t}=f_y(x_0,y_0).\]
+
+ 
+\par\noindent 但反之，若 $\bm{e}_l=\bm{i}$，$\left.\dfrac{\partial z}{\partial l}\right|_{(x_0,y_0)}$ 存在，则 $\left.\dfrac{\partial z}{\partial x}\right|_{(x_0,y_0)}$ 未必存在．例如，$z=\sqrt{x^2+y^2}$ 在点 $O(0,0)$ 处沿 $l=\bm{i}$ 方向的方向导数 $\left.\dfrac{\partial z}{\partial l}\right|_{(0,0)}=1$，而偏导数 $\left.\dfrac{\partial z}{\partial x}\right|_{(0,0)}$ 不存在．\par\par
+
+
+\par\indent 关于方向导数的存在及计算，我们有以下定理．\par
+
+
+\begin{theorem*}
+\label{l_th97_dir}如果函数 $f(x,y)$ 在点 $P_0(x_0,y_0)$ 可微分，那么函数在该点沿任一方向 $l$ 的方向导数存在，且有

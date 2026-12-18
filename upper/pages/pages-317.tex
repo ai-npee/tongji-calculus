@@ -1,0 +1,24 @@
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+\phantomsection\label{u_c7s4_ex02a}\textbf{（i）列方程}\quad 由电学知道，当电流变化时，$L$ 上有感应电动势 $-L\dfrac{\mathrm{d} i}{\mathrm{d} t}$．由回路电压定律得出
+\[E-L\frac{\mathrm{d} i}{\mathrm{d} t}-iR=0,\]
+即
+\[\frac{\mathrm{d} i}{\mathrm{d} t}+\frac RL i=\frac EL.\]
+把 $E=E_{\mathrm{m}}\sin\omega t$ 代入上式，得
+\begin{equation}\frac{\mathrm{d} i}{\mathrm{d} t}+\frac RL i=\frac{E_{\mathrm{m}}}{L}\sin\omega t.\tag{4-7}\label{u_c7s4_eq07}\end{equation}
+未知函数 $i(t)$ 应满足方程\eqref{u_c7s4_eq07}．此外，设开关 S 闭合的时刻为 $t=0$，这时 $i(t)$ 还应该满足初值条件
+\begin{equation}i\big|_{t=0}=0.\tag{4-8}\label{u_c7s4_eq08}\end{equation}
+
+\phantomsection\label{u_c7s4_ex02b}\textbf{（ii）解方程}\quad 方程\eqref{u_c7s4_eq07}是一个非齐次线性方程．可以先求出对应的齐次方程的通解，然后用常数变易法求非齐次方程的通解．但是，也可以直接应用通解公式\eqref{u_c7s4_eq05}来求解．这里 $P(t)=\dfrac RL$，$Q(t)=\dfrac{E_{\mathrm{m}}}{L}\sin\omega t$，代入公式\eqref{u_c7s4_eq05}，得
+\[i(t)=\mathrm{e}^{-\frac RL t}\left(\int\frac{E_{\mathrm{m}}}{L}\mathrm{e}^{\frac RL t}\sin\omega t\,\mathrm{d}t+C\right).\]
+应用分部积分法，得
+\[\int\mathrm{e}^{\frac RL t}\sin\omega t\,\mathrm{d}t=
+\frac{\mathrm{e}^{\frac RL t}}{R^2+\omega^2L^2}(RL\sin\omega t-\omega L^2\cos\omega t),\]
+将上式代入前式并化简，得方程\eqref{u_c7s4_eq07}的通解
+\[i(t)=\frac{E_{\mathrm{m}}}{R^2+\omega^2L^2}(R\sin\omega t-\omega L\cos\omega t)+C\mathrm{e}^{-\frac RL t},\]
+其中 $C$ 为任意常数．
+
+将初值条件\eqref{u_c7s4_eq08}代入上式，得
+\[C=\frac{\omega LE_{\mathrm{m}}}{R^2+\omega^2L^2},\]
+因此，所求函数 $i(t)$ 为
+\begin{equation}i(t)=\frac{\omega LE_{\mathrm{m}}}{R^2+\omega^2L^2}\mathrm{e}^{-\frac RL t}+\frac{E_{\mathrm{m}}}{R^2+\omega^2L^2}(R\sin\omega t-\omega L\cos\omega t).\tag{4-9}\label{u_c7s4_eq09}\end{equation}
+为了便于说明\eqref{u_c7s4_eq09}式所反映的物理现象，下面把 $i(t)$ 中第二项的形式稍加改变．

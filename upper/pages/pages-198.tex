@@ -1,0 +1,40 @@
+类似地可得
+\[\int\cot x\mathrm{d}x=\ln|\sin x|+C.\]
+\begin{example}\label{u_c4s2_ex14}
+求 $\displaystyle\int\cos^2x\mathrm{d}x$．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+\begin{align*}
+\int\cos^2x\mathrm{d}x&=\int\frac{1+\cos2x}{2}\mathrm{d}x=\frac12\left(\int\mathrm{d}x+\int\cos2x\mathrm{d}x\right)\\
+&=\frac12\int\mathrm{d}x+\frac14\int\cos2x\mathrm{d}(2x)=\frac x2+\frac{\sin2x}4+C.
+\end{align*}
+\end{proof}
+\begin{example}\label{u_c4s2_ex15}
+求 $\displaystyle\int\sin^2x\cos^4x\mathrm{d}x$．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+\begin{align*}
+\int\sin^2x\cos^4x\mathrm{d}x&=\frac18\int(1-\cos2x)(1+\cos2x)^2\mathrm{d}x\\
+&=\frac18\int(1+\cos2x-\cos^22x-\cos^32x)\mathrm{d}x\\
+&=\frac18\int(\cos2x-\cos^32x)\mathrm{d}x+\frac18\int(1-\cos^22x)\mathrm{d}x\\
+&=\frac18\int\sin^22x\cdot\frac12\mathrm{d}(\sin2x)+\frac18\int\frac12(1-\cos4x)\mathrm{d}x\\
+&=\frac1{48}\sin^32x+\frac{x}{16}-\frac1{64}\sin4x+C.
+\end{align*}
+\end{proof}
+一般地，对于 $\sin^{2k}x\cos^{2l}x$（$k,l\in\mathbf N$）型函数，总可利用三角恒等式：$\sin^2x=\dfrac12(1-\cos2x)$，$\cos^2x=\dfrac12(1+\cos2x)$ 化成 $\cos2x$ 的多项式，然后采用\hyperref[u_c4s2_ex15]{例 15}中所用的方法求得积分的结果．
+\begin{example}\label{u_c4s2_ex16}
+求 $\displaystyle\int\sec^6x\mathrm{d}x$．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+\begin{align*}
+\int\sec^6x\mathrm{d}x&=\int(\sec^2x)^2\sec^2x\mathrm{d}x=\int(1+\tan^2x)^2\mathrm{d}(\tan x)\\
+&=\int(1+2\tan^2x+\tan^4x)\mathrm{d}(\tan x)\\
+&=\tan x+\frac23\tan^3x+\frac15\tan^5x+C.
+\end{align*}
+\end{proof}
+\begin{example}\label{u_c4s2_ex17}
+求 $\displaystyle\int\tan^5x\sec^3x\mathrm{d}x$．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+\[\begin{aligned}
+\int\tan^5x\sec^3x\mathrm{d}x&=\int\tan^4x\sec^2x\sec x\tan x\mathrm{d}x\\

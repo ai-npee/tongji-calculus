@@ -1,0 +1,66 @@
+% Original printed folio 062; native LaTeX. No forced page break.
+% 原印62，物理77。
+
+\section{连续函数的运算与初等函数的连续性}\label{u_c1s9}
+
+
+\subsection{连续函数的和、差、积、商的连续性}\label{u_c1s9_arithmetic}
+
+
+\par 由函数在某点连续的定义和极限的四则运算法则，立即可得出下面的定理：\par
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{定理 1}]\phantomsection\label{u_c1s9_arithmetic_thm}
+\begingroup\bfseries 设函数 $f(x)$ 和 $g(x)$ 在点 $x_0$ 连续，则它们的和（差）$f\pm g$、积 $f\cdot g$ 及商 $\dfrac{f}{g}$（当 $g(x_0)\ne0$ 时）都在点 $x_0$ 连续．
+\endgroup
+\end{trivlist}
+
+\setcounter{example}{0}
+\begin{example}
+\label{u_c1s9_q_ex1}因 $\tan x=\dfrac{\sin x}{\cos x}$，$\cot x=\dfrac{\cos x}{\sin x}$，而 $\sin x$ 和 $\cos x$ 都在区间 $(-\infty,+\infty)$ 内连续（\hyperref[u_c1s8]{第八节}），故由\hyperref[u_c1s9_arithmetic_thm]{定理 1}知 $\tan x$ 和 $\cot x$ 在它们的定义域内是连续的．
+\end{example}
+
+
+\subsection{反函数与复合函数的连续性}\label{u_c1s9_inverse_composition}
+
+
+\par 反函数和复合函数的概念已经在\hyperref[u_c1s1]{第一节}中讲过，这里来讨论它们的连续性．\par
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{定理 2}]\phantomsection\label{u_c1s9_inverse_thm}
+\begingroup\bfseries 如果函数 $y=f(x)$ 在区间 $I_x$ 上单调增加（或单调减少）且连续，那么它的反函数 $x=f^{-1}(y)$ 也在对应的区间 $I_y=\{y\mid y=f(x),x\in I_x\}$ 上单调增加（或单调减少）且连续．
+\endgroup
+\end{trivlist}
+
+
+\par 证明从略．\par
+
+\setcounter{example}{1}
+\begin{example}
+\label{u_c1s9_q_ex2}由于 $y=\sin x$ 在闭区间 $\left[-\dfrac\pi2,\dfrac\pi2\right]$ 上单调增加且连续，所以它的反函数 $y=\arcsin x$ 在闭区间 $[-1,1]$ 上也是单调增加且连续的．
+\end{example}
+
+
+\par 同样，应用\hyperref[u_c1s9_inverse_thm]{定理 2}可证：$y=\arccos x$ 在闭区间 $[-1,1]$ 上单调减少且连续，$y=\arctan x$ 在区间 $(-\infty,+\infty)$ 内单调增加且连续，$y=\operatorname{arccot}x$ 在区间 $(-\infty,+\infty)$ 内单调减少且连续．\par
+
+
+\par 总之，反三角函数 $\arcsin x$，$\arccos x$，$\arctan x$，$\operatorname{arccot}x$ 在它们的定义域内都是连续的．\par
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{定理 3}]\phantomsection\label{u_c1s9_outer_thm}
+\begingroup\bfseries 设函数 $y=f[g(x)]$ 由函数 $u=g(x)$ 与函数 $y=f(u)$ 复合而成，$\mathring U(x_0)\subset D_{f\circ g}$．若 $\displaystyle\lim_{x\to x_0}g(x)=u_0$，而函数 $y=f(u)$ 在 $u=u_0$ 连续，则
+
+\begin{equation}
+\lim_{x\to x_0}f[g(x)]=\lim_{u\to u_0}f(u)=f(u_0).
+\tag{9-1}\label{u_c1s9_composed_limit}
+\end{equation}
+
+\endgroup
+\end{trivlist}
+
+
+\begin{proof}[证]
+在\hyperref[u_c1s5]{第五节}\hyperref[u_c1s5_compose]{定理 6}中，令 $A=f(u_0)$（这时 $f(u)$ 在点 $u_0$ 连续），并取消“存在 $\delta_0>0$，当 $x\in\mathring U(x_0,\delta_0)$ 时，有 $g(x)\ne u_0$”这条件，便得上面的定理．这里 $g(x)\ne u_0$

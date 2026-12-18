@@ -1,0 +1,41 @@
+% 原印199：计算法续、空间推广与例1，图11-5。
+\noindent 时，只要把 $x,y,\mathrm dx,\mathrm dy$ 依次换为 $\varphi(t),\psi(t),\varphi'(t)\,\mathrm dt,\psi'(t)\,\mathrm dt$，然后从 $L$ 的起点所对应的参数值 $\alpha$ 到 $L$ 的终点所对应的参数值 $\beta$ 作定积分就行了，这里必须注意，\textbf{下限 $\alpha$ 对应于 $L$ 的起点，上限 $\beta$ 对应于 $L$ 的终点}，$\alpha$ \textbf{不一定小于} $\beta$．
+
+如果 $L$ 由方程 $y=\psi(x)$ 或 $x=\varphi(y)$ 给出，可以看做参数方程的特殊情形，例如，当 $L$ 由 $y=\psi(x)$ 给出时，公式\eqref{l_e112_1}成为
+\begin{align*}
+&\int_L P(x,y)\,\mathrm dx+Q(x,y)\,\mathrm dy\\
+&=\int_a^b\{P[x,\psi(x)]+Q[x,\psi(x)]\psi'(x)\}\,\mathrm dx,
+\end{align*}
+这里下限 $a$ 对应 $L$ 的起点，上限 $b$ 对应 $L$ 的终点．
+
+公式\eqref{l_e112_1}可推广到空间曲线 $\Gamma$ 由参数方程
+\[x=\varphi(t),\quad y=\psi(t),\quad z=\omega(t)\]
+给出的情形，这样便得到
+\begin{align*}
+&\int_\Gamma P(x,y,z)\,\mathrm dx+Q(x,y,z)\,\mathrm dy+R(x,y,z)\,\mathrm dz\\
+&=\int_\alpha^\beta\bigl\{P[\varphi(t),\psi(t),\omega(t)]\varphi'(t)+{}\\
+&\quad Q[\varphi(t),\psi(t),\omega(t)]\psi'(t)+R[\varphi(t),\psi(t),\omega(t)]\omega'(t)\bigr\}\,\mathrm dt,
+\end{align*}
+这里下限 $\alpha$ 对应 $\Gamma$ 的起点，上限 $\beta$ 对应 $\Gamma$ 的终点．
+\begin{example}\label{l_ex112_1}
+计算 $\displaystyle\int_Lxy\,\mathrm dx$，其中 $L$ 为抛物线 $y^2=x$ 上从点 $A(1,-1)$ 到点 $B(1,1)$ 的一段弧（\hyperref[l_f11_5]{图\,11--5}）．
+\end{example}
+\noindent\begin{minipage}[t]{.64\linewidth}\vspace{0pt}
+\begin{proof}[解法一]\renewcommand{\qed}{}
+将所给积分化为对 $x$ 的定积分来计算．由于 $y=\pm\sqrt x$ 不是单值函数，所以要把 $L$ 分为 $AO$ 和 $OB$ 两部分．在 $AO$ 上，$y=-\sqrt x$，$x$ 从 1 变到 0；在 $OB$ 上，$y=\sqrt x$，$x$ 从 0 变到 1．因此
+\begin{align*}
+\int_Lxy\,\mathrm dx
+&=\int_{AO}xy\,\mathrm dx+\int_{OB}xy\,\mathrm dx\\
+&=\int_1^0 x(-\sqrt x)\,\mathrm dx+\int_0^1 x\sqrt x\,\mathrm dx\\
+&=2\int_0^1x^{\frac32}\,\mathrm dx=\frac45 .
+\end{align*}
+\end{proof}\end{minipage}\hfill
+\begin{minipage}[t]{.33\linewidth}\vspace{0pt}\captionsetup{type=figure}\centering
+\adjustbox{max width=\linewidth}{\input{figures/figure-11-05.tex}}
+\caption{}\label{l_f11_5}
+\end{minipage}
+\begin{proof}[解法二]\renewcommand{\qed}{}
+将所给积分化为对 $y$ 的定积分来计算，现在 $x=y^2$，$y$ 从 $-1$ 变到 1．因此
+\[\int_Lxy\,\mathrm dx=\int_{-1}^1y^2y(y^2)'\,\mathrm dy
+=2\int_{-1}^1y^4\,\mathrm dy=2\left[\frac{y^5}{5}\right]_{-1}^1=\frac45 .\]
+\end{proof}

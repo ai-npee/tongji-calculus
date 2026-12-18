@@ -1,0 +1,16 @@
+% 图1-42，原印68。f(a)<0<f(b)，曲线穿过 x 轴。
+\begin{tikzpicture}[x=8.4mm,y=10.8mm,>=Latex,inner sep=1.3pt,font=\small]
+  \coordinate (A) at (.42,-.63);
+  \coordinate (OZero) at (1.42,0);
+  \coordinate (B) at (3.03,1.24);
+  \draw[->] (-.58,0)--(3.70,0) node[below]{$x$};
+  \draw[->] (0,-.83)--(0,1.87) node[left]{$y$};
+  \draw[dashed] (A)--(.42,0) (B)--(3.03,0);
+  \draw[thick] (A) .. controls (.84,-.49) and (1.23,-.27) .. (OZero)
+                 .. controls (1.86,.64) and (2.41,1.10) .. (B);
+  \node[below left] at (0,0){$O$};
+  \node[above] at (.42,0){$a$};
+  \node[below right] at (1.38,0){$\xi$};
+  \node[below] at (3.03,0){$b$};
+  \node[above left] at (2.84,1.19){$y=f(x)$};
+\end{tikzpicture}

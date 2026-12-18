@@ -1,0 +1,52 @@
+% Original printed folio 013; native LaTeX. No forced page break.
+% 原印013；原PDF物理028；须按印号拼流，不单独编译。
+% pages-013: definitions promised at the end of pages-012.
+
+\par \CJKunderwave{双曲正弦} $\operatorname{sh}x=\dfrac{\mathrm e^x-\mathrm e^{-x}}2$，\par
+
+
+\par \CJKunderwave{双曲余弦} $\operatorname{ch}x=\dfrac{\mathrm e^x+\mathrm e^{-x}}2$，\par
+
+
+\par \CJKunderwave{双曲正切} $\operatorname{th}x=\dfrac{\operatorname{sh}x}{\operatorname{ch}x}=\dfrac{\mathrm e^x-\mathrm e^{-x}}{\mathrm e^x+\mathrm e^{-x}}$．\par
+
+
+\par 这三个双曲函数的简单性态如下：\par
+
+
+\par 双曲正弦的定义域为 $(-\infty,+\infty)$，它是奇函数，它的图形通过原点且关于原点对称．在区间 $(-\infty,+\infty)$ 内它是单调增加的．当 $x$ 的绝对值很大时，它的图形在第一象限内接近于曲线 $y=\dfrac12\mathrm e^x$，在第三象限内接近于曲线 $y=-\dfrac12\mathrm e^{-x}$（\hyperref[u_c1s1_hyperbolic]{图 1-15}）．\par
+
+
+\par 双曲余弦的定义域为 $(-\infty,+\infty)$，它是偶函数，它的图形通过点 $(0,1)$ 且关于 $y$ 轴对称．在区间 $(-\infty,0)$ 内它是单调减少的．在区间 $(0,+\infty)$ 内它是单调增加的．$\operatorname{ch}0=1$ 是这函数的最小值．当 $x$ 的绝对值很大时，它的图形在第一象限内接近于曲线 $y=\dfrac12\mathrm e^x$，在第二象限内接近于曲线 $y=\dfrac12\mathrm e^{-x}$（\hyperref[u_c1s1_hyperbolic]{图 1-15}）．\par
+
+
+\par 双曲正切的定义域为 $(-\infty,+\infty)$，它是奇函数，它的图形通过原点且关于原点对称．在区间 $(-\infty,+\infty)$ 内它是单调增加的．它的图形夹在水平直线 $y=1$ 及 $y=-1$ 之间，且当 $x$ 的绝对值很大时，它的图形在第一象限内接近于直线 $y=1$，而在第三象限内接近于直线 $y=-1$（\hyperref[u_c1s1_hyperbolic_tangent]{图 1-16}）．\par
+
+
+\par\noindent \begin{minipage}[t]{0.4700\linewidth}
+
+\centering
+\setcounter{figure}{14}
+\input{figures/hyperbolic.tex}
+\captionof{figure}{}\label{u_c1s1_hyperbolic}
+
+\end{minipage}\hfill\begin{minipage}[t]{0.4700\linewidth}
+
+\centering
+\setcounter{figure}{15}
+\input{figures/hyperbolic_tangent.tex}
+\captionof{figure}{}\label{u_c1s1_hyperbolic_tangent}
+
+\end{minipage}\hfill\par
+
+
+
+
+
+\par 根据双曲函数的定义，可证下列四个公式：
+%
+
+\begin{equation}
+\operatorname{sh}(x+y)=\operatorname{sh}x\operatorname{ch}y+\operatorname{ch}x\operatorname{sh}y,
+\tag{1-3}\label{u_c1s1_shadd}
+\end{equation}

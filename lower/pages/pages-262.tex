@@ -1,0 +1,23 @@
+而级数 $\sum_{n=1}^\infty\dfrac1n$ 发散，根据\hyperref[l_t122_3]{定理3}知此级数发散．
+
+用比较审敛法审敛时，需要适当地选取一个已知其收敛性的级数 $\sum_{n=1}^\infty v_n$ 作为比较的基准．最常用作基准级数的是等比级数和 $p$ 级数．
+
+将所给正项级数与等比级数比较，我们能得到在实用上很方便的比值审敛法和根值审敛法．
+\begin{theorem}[比值审敛法，达朗贝尔（d’Alembert）判别法]\label{l_t122_4}
+设 $\sum_{n=1}^\infty u_n$ 为正项级数，如果
+\[\lim_{n\to\infty}\frac{u_{n+1}}{u_n}=\rho,\]
+那么当 $\rho<1$ 时级数收敛，$\rho>1$（或 $\lim_{n\to\infty}\dfrac{u_{n+1}}{u_n}=\infty$）时级数发散，$\rho=1$ 时级数可能收敛也可能发散．\end{theorem}
+\begin{proof}\begin{enumerate}[label=(\arabic*),leftmargin=*]
+\item 当 $\rho<1$．取一个适当小的正数 $\varepsilon$，使得 $\rho+\varepsilon=r<1$，根据极限定义，存在正整数 $m$，当 $n\geqslant m$ 时有不等式
+\[\frac{u_{n+1}}{u_n}<\rho+\varepsilon=r.\]
+因此
+\[u_{m+1}<ru_m,\quad u_{m+2}<ru_{m+1}<r^2u_m,\quad\cdots,\quad u_{m+k}<r^ku_m,\quad\cdots.\]
+而级数 $\sum_{k=1}^\infty r^k u_m$ 收敛（公比 $r<1$），根据\hyperref[l_cor122]{定理2的推论}，知级数 $\sum_{n=1}^\infty u_n$ 收敛．
+\item 当 $\rho>1$．取一个适当小的正数 $\varepsilon$，使得 $\rho-\varepsilon>1$．根据极限定义，当 $n\geqslant m$ 时有不等式
+\[\frac{u_{n+1}}{u_n}>\rho-\varepsilon>1,\]
+也就是
+\[u_{n+1}>u_n.\]
+所以当 $n\geqslant m$ 时，级数的一般项 $u_n$ 是逐渐增大的，从而 $\lim_{n\to\infty}u_n\ne0$．根据级数收敛的必要条件可知级数 $\sum_{n=1}^\infty u_n$ 发散．
+
+类似地，可以证明当 $\lim_{n\to\infty}\dfrac{u_{n+1}}{u_n}=\infty$ 时，级数 $\sum_{n=1}^\infty u_n$ 发散．
+\item 当 $\rho=1$ 时级数可能收敛也可能发散．例如 $p$ 级数 \eqref{l_e122_2}，不论 $p$ 为何%

@@ -1,0 +1,39 @@
+\begin{align*}
+\cos\left(x-\frac\pi4\right)
+&=1-\frac{(x-\frac\pi4)^2}{2!}+\frac{(x-\frac\pi4)^4}{4!}
+-\cdots+\frac{(-1)^n}{(2n)!}\left(x-\frac\pi4\right)^{2n}+\cdots\\
+&\hspace{13em}(-\infty<x<+\infty),
+\end{align*}
+\begin{align*}
+\sin\left(x-\frac\pi4\right)
+&=\left(x-\frac\pi4\right)-\frac{(x-\frac\pi4)^3}{3!}+\frac{(x-\frac\pi4)^5}{5!}-\cdots\\
+&\quad+\frac{(-1)^n}{(2n+1)!}\left(x-\frac\pi4\right)^{2n+1}+\cdots\quad(-\infty<x<+\infty),
+\end{align*}
+所以
+\begin{align*}
+\sin x&=\frac1{\sqrt2}\left[1+\left(x-\frac\pi4\right)-\frac{(x-\frac\pi4)^2}{2!}
+-\frac{(x-\frac\pi4)^3}{3!}+\cdots\right.\\
+&\quad\left.{}+\frac{(-1)^n}{(2n)!}\left(x-\frac\pi4\right)^{2n}
++\frac{(-1)^n}{(2n+1)!}\left(x-\frac\pi4\right)^{2n+1}+\cdots\right]\\
+&\hspace{13em}(-\infty<x<+\infty).
+\end{align*}
+\end{proof}\end{example}
+\begin{example}\label{l_c12s4_ex05} 将函数 \(f(x)=\dfrac1{x^2+4x+3}\) 展开成 \((x-1)\) 的幂级数．
+\begin{proof}[解] 因为
+\begin{align*}
+f(x)=\frac1{x^2+4x+3}
+&=\frac1{(x+1)(x+3)}=\frac1{2(1+x)}-\frac1{2(3+x)}\\
+&=\frac1{4(1+\frac{x-1}{2})}-\frac1{8(1+\frac{x-1}{4})},
+\end{align*}
+而
+\begin{align*}
+\frac1{4(1+\frac{x-1}{2})}&=\frac14\sum_{n=0}^\infty\frac{(-1)^n}{2^n}(x-1)^n&&(-1<x<3),\\
+\frac1{8(1+\frac{x-1}{4})}&=\frac18\sum_{n=0}^\infty\frac{(-1)^n}{4^n}(x-1)^n&&(-3<x<5),
+\end{align*}
+所以
+\[f(x)=\frac1{x^2+4x+3}
+=\sum_{n=0}^\infty(-1)^n\left(\frac1{2^{n+2}}-\frac1{2^{2n+3}}\right)(x-1)^n\quad(-1<x<3).\]
+\end{proof}\end{example}
+最后，再举一个用直接法展开的例子．
+\begin{example}\label{l_c12s4_ex06} 将函数 \(f(x)=(1+x)^m\) 展开成 \(x\) 的幂级数，其中 \(m\) 为任意实数．
+\begin{proof}[解] \(f(x)\) 的各阶导数为

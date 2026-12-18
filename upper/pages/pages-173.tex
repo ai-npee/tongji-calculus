@@ -1,0 +1,36 @@
+% Original printed folio 173. Curvature circle and the grinding wheel example.
+\subsection{曲率圆与曲率半径}\label{u_c3s7_circle}
+\noindent\begin{minipage}[t]{.63\linewidth}
+\vspace{0pt}
+设曲线 \(y=f(x)\) 在点 \(M(x,y)\) 处的曲率为 \(K\ (K\ne0)\)．在点 \(M\) 处的曲线的法线上，在凹的一侧取一点 \(D\)，使 \(|DM|=\dfrac1K=\rho\)．以 \(D\) 为圆心，\(\rho\) 为半径作圆（\hyperref[u_c3s7_fig33]{图 3-33}），这个圆叫做曲线在点 \(M\) 处的\CJKunderwave{曲率圆}，曲率圆的圆心 \(D\) 叫做曲线在点 \(M\) 处的\CJKunderwave{曲率中心}，曲率圆的半径 \(\rho\) 叫做曲线在点 \(M\) 处的\CJKunderwave{曲率半径}．
+
+按上述规定可知，曲率圆与曲线在点 \(M\) 有相同的切线和曲率，且在点 \(M\) 邻近有相同的凹向．因此，在实际问题中，常常用曲率圆在点 \(M\) 邻近的一段圆弧来近似代替曲线弧，以使问题简化．
+\end{minipage}\hfill
+\begin{minipage}[t]{.34\linewidth}
+\vspace{0pt}\centering
+\input{figures/c3s7-fig33.tex}
+\captionof{figure}{}\label{u_c3s7_fig33}
+\end{minipage}\par
+按上述规定，曲线在点 \(M\) 处的曲率 \(K\ (K\ne0)\) 与曲线在点 \(M\) 处的曲率半径 \(\rho\) 有如下关系：
+\[\rho=\frac1K,\quad K=\frac1\rho.\]
+这就是说：曲线上一点处的曲率半径与曲线在该点处的曲率互为倒数．
+
+\begin{example}\label{u_c3s7_ex03}
+设工件内表面的截线为抛物线 \(y=0.4x^2\)（\hyperref[u_c3s7_fig34]{图 3-34}）．现在要用砂轮磨削其内表面．问用直径多大的砂轮才比较合适？
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+为了在磨削时不使砂轮与工件接触处附近的那部分工件磨去太多，砂轮的半径应不大于抛物线上各点处曲率半径中的最小值．
+\par\noindent\begin{minipage}[t]{.63\linewidth}
+\vspace{0pt}
+由\hyperref[u_c3s7_ex02]{本节例 2}知道，抛物线在其顶点处的曲率最大，也就是说，抛物线在其顶点处的曲率半径最小．
+\end{minipage}\hfill
+\begin{minipage}[t]{.34\linewidth}
+\vspace{0pt}\centering
+\input{figures/c3s7-fig34.tex}
+\captionof{figure}{}\label{u_c3s7_fig34}
+\end{minipage}\par
+因此，只要求出抛物线 \(y=0.4x^2\) 在顶点 \(O(0,0)\) 处的曲率半径．由
+\[y'=0.8x,\quad y''=0.8,\]
+而有
+\[y'\big|_{x=0}=0,\quad y''\big|_{x=0}=0.8.\]
+把它们代入公式\eqref{u_c3s7_eq03}，得
+\[K=0.8.\]

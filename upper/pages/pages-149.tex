@@ -1,0 +1,40 @@
+% Original printed folio 149. Inflection definition, steps, original footnote.
+\hyperref[u_c3s4_thm02]{定理 2}可知，曲线 \(y=\ln x\) 是凸的．
+\end{proof}
+\end{example}
+
+\begin{example}\label{u_c3s4_ex07}
+判定曲线 \(y=x^3\) 的凹凸性．
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+因为 \(y'=3x^2,\ y''=6x\)．当 \(x<0\) 时，\(y''<0\)，所以曲线在 \((-\infty,0]\) 内为凸弧；当 \(x>0\) 时，\(y''>0\)，所以曲线在 \([0,+\infty)\) 内为凹弧．
+\end{proof}
+\end{example}
+
+一般地，设 \(y=f(x)\) 在区间 \(I\) 上连续，\(x_0\) 是 \(I\) 内的点．如果曲线 \(y=f(x)\) 在经过点 \((x_0,f(x_0))\) 时，曲线的凹凸性改变了，那么就称点 \((x_0,f(x_0))\) 为这曲线的\CJKunderwave{拐点}\phantomsection\label{u_c3s4_inflection}．
+
+如何来寻找曲线 \(y=f(x)\) 的拐点呢？
+
+从上面的\hyperref[u_c3s4_thm02]{定理 2}知道，由 \(f''(x)\) 的符号可以判定曲线的凹凸性，因此，如果 \(f''(x)\) 在 \(x_0\) 的左、右两侧邻近异号，那么点 \((x_0,f(x_0))\) 就是曲线的一个拐点．所以，要求拐点，只要找出 \(f''(x)\) 符号发生变化的分界点即可，也就是找出 \(f'(x)\) 单调增减区间发生变化的分界点即可．因此，如果 \(f(x)\) 在区间 \((a,b)\) 内具有二阶导数，那么在这样的分界点处必然有 \(f''(x)=0\)；除此以外，\(f(x)\) 的二阶导数不存在的点，也有可能是 \(f''(x)\) 的符号发生变化的分界点．综合以上分析，我们可以按下列步骤来判定区间 \(I\) 上的连续曲线 \(y=f(x)\) 的拐点：
+
+\begin{enumerate}[label=(\arabic*),ref=\arabic*]
+\item\label{u_c3s4_step_i} 求 \(f''(x)\)；
+\item\label{u_c3s4_step_ii} 令 \(f''(x)=0\)，解出这方程在区间 \(I\) 内的实根，并求出在区间 \(I\) 内 \(f''(x)\) 不存在的点\footnote{这里假设这两种点在区间 \(I\) 内的个数均为有限个．}；
+\item\label{u_c3s4_step_iii} 对于\hyperref[u_c3s4_step_ii]{(2)}中求出的每一个实根或二阶导数不存在的点 \(x_0\)，检查 \(f''(x)\) 在 \(x_0\) 左、右两侧邻近的符号，那么当两侧的符号相反时，点 \((x_0,f(x_0))\) 是拐点，当两侧的符号相同时，点 \((x_0,f(x_0))\) 不是拐点．
+\end{enumerate}
+
+\begin{example}\label{u_c3s4_ex08}
+求曲线 \(y=2x^3+3x^2-12x+14\) 的拐点．
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+\[y'=6x^2+6x-12,\quad y''=12x+6=12\left(x+\frac12\right).\]
+解方程 \(y''=0\)，得 \(x=-\dfrac12\)．当 \(x<-\dfrac12\) 时，\(y''<0\)；当 \(x>-\dfrac12\) 时，\(y''>0\)．因此，点 \(\left(-\dfrac12,20\dfrac12\right)\) 是这曲线的拐点．
+\end{proof}
+\end{example}
+
+\begin{example}\label{u_c3s4_ex09}
+求曲线 \(y=3x^4-4x^3+1\) 的拐点及凹、凸的区间．
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+函数 \(y=3x^4-4x^3+1\) 的定义域为 \((-\infty,+\infty)\)．
+\begin{gather*}
+ y'=12x^3-12x^2,\\
+ y''=36x^2-24x=36x\left(x-\frac23\right).
+\end{gather*}

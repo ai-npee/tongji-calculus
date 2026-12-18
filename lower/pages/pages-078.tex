@@ -1,0 +1,95 @@
+% 原书印页 78
+
+\item\label{l_q93_2} 求函数 $z=\ln(1+x^2+y^2)$ 当 $x=1,y=2$ 时的全微分．
+
+
+\item\label{l_q93_3} 求函数 $z=\dfrac yx$ 当 $x=2,y=1,\Delta x=0.1,\Delta y=-0.2$ 时的全增量和全微分．
+
+
+\item\label{l_q93_4} 求函数 $z=\mathrm e^{xy}$ 当 $x=1,y=1,\Delta x=0.15,\Delta y=0.1$ 时的全微分．
+
+
+\item\label{l_q93_5} 考虑二元函数 $f(x,y)$ 的下面四条性质：
+ 
+\begin{enumerate}[label={(\arabic*)},ref=\arabic*,leftmargin=*]
+%
+ 
+\item $f(x,y)$ 在点 $(x_0,y_0)$ 连续；
+
+ 
+\item $f_x(x,y)$、$f_y(x,y)$ 在点 $(x_0,y_0)$ 连续；
+
+ 
+\item $f(x,y)$ 在点 $(x_0,y_0)$ 可微分；
+
+ 
+\item $f_x(x_0,y_0)$、$f_y(x_0,y_0)$ 存在．
+\end{enumerate}
+
+ 
+\par\indent 若用“$P\Rightarrow Q$”表示可由性质 $P$ 推出性质 $Q$，则下列四个选项中正确的是\mbox{（\quad）}．\par
+
+ 
+\begin{enumerate}[label={(\Alph*)},ref=\Alph*,leftmargin=*]
+%
+ 
+\item $(2)\Rightarrow(3)\Rightarrow(1)$
+
+ 
+\item $(3)\Rightarrow(2)\Rightarrow(1)$
+
+ 
+\item $(3)\Rightarrow(4)\Rightarrow(1)$
+
+ 
+\item $(3)\Rightarrow(1)\Rightarrow(4)$
+\end{enumerate}
+
+
+\item\label{l_q93_6} \optionalmark 计算 $\sqrt{(1.02)^3+(1.97)^3}$ 的近似值．
+
+
+\item\label{l_q93_7} \optionalmark 计算 $(1.97)^{1.05}$ 的近似值（$\ln 2=0.693$）．
+
+
+\item\label{l_q93_8} \optionalmark 已知边长为 $x=6\,\mathrm{m}$ 与 $y=8\,\mathrm{m}$ 的矩形，如果 $x$ 边增加 $5\,\mathrm{cm}$ 而 $y$ 边减少 $10\,\mathrm{cm}$，问这个矩形的对角线的近似变化怎样？
+
+
+\item\label{l_q93_9} \optionalmark 设有一无盖圆柱形容器，容器的壁与底的厚度均为 $0.1\,\mathrm{cm}$，内高为 $20\,\mathrm{cm}$，内半径为 $4\,\mathrm{cm}$．求容器外壳体积的近似值．
+
+
+\item\label{l_q93_10} \optionalmark 设有直角三角形，测得其两直角边的长分别为 $(7\pm0.1)\,\mathrm{cm}$ 和 $(24\pm0.1)\,\mathrm{cm}$．试求利用上述两值来计算斜边长度时的绝对误差．
+
+
+\item\label{l_q93_11} \optionalmark 测得一块三角形土地的两边边长分别为 $(63\pm0.1)\,\mathrm{m}$ 和 $(78\pm0.1)\,\mathrm{m}$，这两边的夹角为 $60^\circ\pm1^\circ$．试求三角形面积的近似值，并求其绝对误差和相对误差．
+
+
+\item\label{l_q93_12} \optionalmark 利用全微分证明：两数之和的绝对误差等于它们各自的绝对误差之和．
+
+
+\item\label{l_q93_13} \optionalmark 利用全微分证明：乘积的相对误差等于各因子的相对误差之和，商的相对误差等于被除数及除数的相对误差之和．
+
+
+
+\end{enumerate}
+
+\addtocontents{toc}{\protect\newpage}
+\section[多元复合函数的求导法则]{\hyperref[toc]{多元复合函数的求导法则}}\label{l_c9s4}\markright{\protect\hyperref[l_c9s4]{第四节\quad 多元复合函数的求导法则}}
+
+
+\par\indent 本节要将一元函数微分学中复合函数的求导法则推广到多元复合函数的情形．多元复合函数的求导法则在多元函数微分学中也起着重要作用．\par
+
+
+\par\indent 下面按照多元复合函数不同的复合情形，分三种情形讨论．\par
+
+
+\Needspace{4\baselineskip}\subsection*{1. 一元函数与多元函数复合的情形}\label{l_c9s4a}\pdfbookmark[2]{一元函数与多元函数复合的情形}{case.l_c9s4a}
+
+
+\begin{theorem}
+\label{l_th94_1}如果函数 $u=\varphi(t)$ 及 $v=\psi(t)$ 都在点 $t$ 可导，函数 $z=f(u,v)$ 在对应点 $(u,v)$ 具有连续偏导数，那么复合函数 $z=f[\varphi(t),\psi(t)]$ 在点 $t$ 可导，且有
+ 
+\begin{equation}
+\frac{\mathrm dz}{\mathrm dt}=\frac{\partial z}{\partial u}\frac{\mathrm du}{\mathrm dt}+\frac{\partial z}{\partial v}\frac{\mathrm dv}{\mathrm dt}.\tag{4-1}\label{l_e94_1}
+\end{equation}
+\end{theorem}

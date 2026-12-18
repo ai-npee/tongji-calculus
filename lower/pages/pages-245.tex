@@ -1,0 +1,39 @@
+% 原印245：定理2及证明，定理3与公式(7–6)，图11–31。
+内与路径无关（或沿 $G$ 内任意闭曲线的曲线积分为零）的充分必要条件是
+\begin{equation}
+ \frac{\partial P}{\partial y}=\frac{\partial Q}{\partial x},\quad
+ \frac{\partial Q}{\partial z}=\frac{\partial R}{\partial y},\quad
+ \frac{\partial R}{\partial x}=\frac{\partial P}{\partial z}
+ \tag{7-5}\label{l_e117_5}
+\end{equation}
+在 $G$ 内恒成立．
+\end{theorem}
+\begin{proof}[证]\renewcommand{\qed}{}
+如果等式\eqref{l_e117_5}在 $G$ 内恒成立，那么由斯托克斯公式\eqref{l_e117_1}立即可看出，沿闭曲线的曲线积分为零，因此条件是充分的．反之，设沿 $G$ 内任意闭曲线的曲线积分为零，若 $G$ 内有一点 $M_0$ 使\eqref{l_e117_5}式中的三个等式不完全成立，例如 $\dfrac{\partial P}{\partial y}\ne\dfrac{\partial Q}{\partial x}$．不妨假定
+\[\left(\frac{\partial Q}{\partial x}-\frac{\partial P}{\partial y}\right)_{M_0}=\eta>0.\]
+过点 $M_0(x_0,y_0,z_0)$ 作平面 $z=z_0$，并在这个平面上取一个以 $M_0$ 为圆心、半径足够小的圆形闭区域 $K$，使得在 $K$ 上恒有
+\[\frac{\partial Q}{\partial x}-\frac{\partial P}{\partial y}\geqslant\frac{\eta}{2}.\]
+设 $\gamma$ 是 $K$ 的正向边界曲线．因为 $\gamma$ 在平面 $z=z_0$ 上，所以按定义有
+\[\oint_\gamma P\,\mathrm dx+Q\,\mathrm dy+R\,\mathrm dz=\oint_\gamma P\,\mathrm dx+Q\,\mathrm dy.\]
+又由\eqref{l_e117_1}式有
+\[\oint_\gamma P\,\mathrm dx+Q\,\mathrm dy+R\,\mathrm dz
+=\iint_K\left(\frac{\partial Q}{\partial x}-\frac{\partial P}{\partial y}\right)\mathrm dx\mathrm dy\geqslant\frac{\eta}{2}\cdot\sigma,\]
+其中 $\sigma$ 是 $K$ 的面积，因为 $\eta>0,\sigma>0$，从而
+\[\oint_\gamma P\,\mathrm dx+Q\,\mathrm dy+R\,\mathrm dz>0.\]
+这结果与假设矛盾，从而\eqref{l_e117_5}式在 $G$ 内恒成立．证毕．
+\end{proof}
+
+应用\hyperref[l_t117_2]{定理2}并仿照\ifcsname r@l_t113_3\endcsname\hyperref[l_t113_3]{第三节定理3}\else 第三节定理3\fi 的证法，便可以得到
+\begin{theorem}\label{l_t117_3}
+设区域 $G$ 是空间一维单连通区域，若函数 $P(x,y,z),Q(x,y,z)$ 与 $R(x,y,z)$ 在 $G$ 内具有一阶连续偏导数，则表达式 $P\,\mathrm dx+Q\,\mathrm dy+R\,\mathrm dz$ 在 $G$ 内成为某一函数 $u(x,y,z)$ 的全微分的充分必要条件是等式\eqref{l_e117_5}在 $G$ 内恒成立；当条件\eqref{l_e117_5}满足时，这函数（不计一常数之差）可用下式求出：
+\par\noindent\begin{minipage}[t]{.67\linewidth}\vspace{0pt}%
+\begin{equation}
+u(x,y,z)=\int_{(x_0,y_0,z_0)}^{(x,y,z)}P\,\mathrm dx+Q\,\mathrm dy+R\,\mathrm dz
+\tag{7-6}\label{l_e117_6}
+\end{equation}
+\noindent 或用定积分表示为（按\hyperref[l_f11_31]{\mbox{图\,11--31}}取积分路径，且此
+\end{minipage}\hfill
+\begin{minipage}[t]{.30\linewidth}\vspace{0pt}\captionsetup{type=figure}\centering\upshape
+\adjustbox{max width=\linewidth}{\input{figures/figure-11-31.tex}}
+\caption{}\label{l_f11_31}
+\end{minipage}\par

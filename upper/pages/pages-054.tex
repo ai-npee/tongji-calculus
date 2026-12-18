@@ -1,0 +1,78 @@
+% Original printed folio 054; native LaTeX. No forced page break.
+% 原印054；原PDF物理069；须按印号拼流，不单独编译。
+% 原印 54，PDF 物理 69。
+
+\par 下面再举一个常用的等价无穷小的例子．\par
+
+\setcounter{example}{0}
+\begin{example}
+\label{u_c1s7_q_ex1}证明：当 $x\to0$ 时，$\sqrt[n]{1+x}-1\sim\dfrac1n x$．
+
+\begin{proof}[证]
+因为
+
+\[\begin{aligned}
+\lim_{x\to0}\frac{\sqrt[n]{1+x}-1}{\dfrac1n x}
+&=\lim_{x\to0}\frac{\left(\sqrt[n]{1+x}\right)^n-1}
+{\dfrac1n x\left[\sqrt[n]{(1+x)^{n-1}}+\sqrt[n]{(1+x)^{n-2}}+\cdots+1\right]}\\
+&=\lim_{x\to0}\frac{n}{\sqrt[n]{(1+x)^{n-1}}+\sqrt[n]{(1+x)^{n-2}}+\cdots+1}=1\footnotemark,
+\end{aligned}\]
+
+\footnotetext{极限 $\displaystyle\lim_{x\to0}\sqrt[n]{(1+x)^m}=1\ (m=n-1,n-2,\ldots,1)$ 用到了\hyperref[u_c1s6_q04_p04]{习题 1-6 中题 4(4)}的结果及\hyperref[u_c1s5]{第五节}中\hyperref[u_c1s5_rules]{定理 3}的\hyperref[u_c1s5_power_rule]{推论 2}．}
+
+\par\noindent 所以 $\sqrt[n]{1+x}-1\sim\dfrac1n x\quad(x\to0)$．\par
+
+\end{proof}
+
+\end{example}
+
+
+\par 关于等价无穷小，有下面两个定理．\par
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{定理 1}]\phantomsection\label{u_c1s7_equivalence}
+\begingroup\bfseries \(\beta\) 与 \(\alpha\) 是等价无穷小的充分必要条件为
+
+\[\beta=\alpha+o(\alpha).\]
+
+\endgroup
+\end{trivlist}
+
+
+\begin{proof}[证]
+\textbf{必要性}设 $\alpha\sim\beta$，则
+
+\[\lim\frac{\beta-\alpha}{\alpha}
+=\lim\left(\frac{\beta}{\alpha}-1\right)=\lim\frac{\beta}{\alpha}-1=0,\]
+
+
+\par\noindent 因此 $\beta-\alpha=o(\alpha)$，即 $\beta=\alpha+o(\alpha)$．\par
+
+
+\par \textbf{充分性}设 $\beta=\alpha+o(\alpha)$，则\par
+
+
+\[\lim\frac{\beta}{\alpha}
+=\lim\frac{\alpha+o(\alpha)}{\alpha}=\lim\left(1+\frac{o(\alpha)}{\alpha}\right)=1,\]
+
+
+\par\noindent 因此 $\alpha\sim\beta$．\par
+
+\end{proof}
+
+\setcounter{example}{1}
+\begin{example}
+\label{u_c1s7_q_ex2}因为当 $x\to0$ 时，$\sin x\sim x$，$\tan x\sim x$，$\arcsin x\sim x$，$1-\cos x\sim\dfrac12x^2$，所以当 $x\to0$ 时有
+
+\[\begin{gathered}
+\sin x=x+o(x),\qquad \tan x=x+o(x),\\
+\arcsin x=x+o(x),\qquad 1-\cos x=\frac12 x^2+o(x^2).
+\end{gathered}\]
+
+\end{example}
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{定理 2}]\phantomsection\label{u_c1s7_replacement}
+\begingroup\bfseries 设 $\alpha\sim\widetilde\alpha$，$\beta\sim\widetilde\beta$，且 $\lim\dfrac{\widetilde\beta}{\widetilde\alpha}$ 存在，则

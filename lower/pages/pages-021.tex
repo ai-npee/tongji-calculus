@@ -1,0 +1,51 @@
+% 原书印页 21
+&=\begin{vmatrix} a_y&a_z\\b_y&b_z\end{vmatrix}\bm{i}-\begin{vmatrix} a_x&a_z\\b_x&b_z\end{vmatrix}\bm{j}+\begin{vmatrix} a_x&a_y\\b_x&b_y\end{vmatrix}\bm{k},
+\end{aligned}\]
+
+
+\par\noindent 再按两向量的数量积的坐标表示式，便得\par
+
+
+\[\begin{aligned}
+\left[\bm{a}\,\bm{b}\,\bm{c}\right]&=(\bm{a}\times \bm{b})\cdot \bm{c}\\
+  &=c_x\begin{vmatrix} a_y&a_z\\b_y&b_z\end{vmatrix}-c_y\begin{vmatrix} a_x&a_z\\b_x&b_z\end{vmatrix}+c_z\begin{vmatrix} a_x&a_y\\b_x&b_y\end{vmatrix}\\
+  &=\begin{vmatrix} a_x&a_y&a_z\\b_x&b_y&b_z\\c_x&c_y&c_z\end{vmatrix}.
+\end{aligned}\]
+
+
+\par\indent 向量的混合积有下述几何意义：\par
+
+
+\par\indent 向量的混合积 $[\bm{a}\,\bm{b}\,\bm{c}]=(\bm{a}\times \bm{b})\cdot \bm{c}$ 是这样一个数，它的绝对值表示以向量 $\bm{a},\bm{b},\bm{c}$ 为棱的平行六面体的体积．如果向量 $\bm{a},\bm{b},\bm{c}$ 组成右手系（即 $\bm{c}$ 的指向按右手规则从 $\bm{a}$ 转向 $\bm{b}$ 来确定），那么混合积的符号是正的；如果 $\bm{a},\bm{b},\bm{c}$ 组成左手系（即 $\bm{c}$ 的指向按左手规则从 $\bm{a}$ 转向 $\bm{b}$ 来确定），那么混合积的符号是负的．\par
+
+
+\par\noindent\begin{minipage}[t]{.56\linewidth}\vspace{0pt}
+%
+  
+\par\indent 事实上，设 $\overrightarrow{OA}=\bm{a},\overrightarrow{OB}=\bm{b},\overrightarrow{OC}=\bm{c}$．按向量积的定义，向量积 $\bm{a}\times \bm{b}=\bm{f}$ 是一个向量，它的模在数值上等于以向量 $\bm{a}$ 和 $\bm{b}$ 为边所作平行四边形 $OADB$ 的面积，它的方向垂直于这平行四边形的平面，且当 $\bm{a},\bm{b},\bm{c}$ 组成右手系时，向量 $\bm{f}$ 与向量 $\bm{c}$ 朝着这平面的同侧（\hyperref[l_f8_26]{图\,8-26}）；当 $\bm{a},\bm{b},\bm{c}$ 组成左手系时，向量 $\bm{f}$ 与向量 $\bm{c}$ 朝着这平面的异侧．所以，如设 $\bm{f}$ 与 $\bm{c}$ 的夹角为 $\alpha$，那么当 $\bm{a},\bm{b},\bm{c}$ 组成右手系时，$\alpha$ 为锐角；当 $\bm{a},\bm{b},\bm{c}$ 组成左手系时，$\alpha$ 为钝角．由于\par
+\end{minipage}\hfill\begin{minipage}[t]{.40\linewidth}\vspace{0pt}
+\captionsetup{type=figure}\centering
+\adjustbox{max width=\linewidth}{\input{figures/ch08s02-fig-26.tex}}
+\caption{}\label{l_f8_26}
+\end{minipage}\par
+
+
+\[[\bm{a}\,\bm{b}\,\bm{c}]=(\bm{a}\times \bm{b})\cdot \bm{c}=|\bm{a}\times \bm{b}|\,|\bm{c}|\cos\alpha,\]
+
+
+\par\noindent 所以当 $\bm{a},\bm{b},\bm{c}$ 组成右手系时，$[\bm{a}\,\bm{b}\,\bm{c}]$ 为正；当 $\bm{a},\bm{b},\bm{c}$ 组成左手系时，$[\bm{a}\,\bm{b}\,\bm{c}]$ 为负．\par
+
+
+\par\indent 因为以向量 $\bm{a},\bm{b},\bm{c}$ 为棱的平行六面体的底（平行四边形 $OADB$）的面积 $S$ 在数值上等于 $|\bm{a}\times \bm{b}|$，它的高 $h$ 等于向量 $\bm{c}$ 在向量 $\bm{f}$ 上的投影的绝对值，即\par
+
+
+\[h=|\operatorname{Prj}_{\bm{f}}\bm{c}|=|\bm{c}|\,|\cos\alpha|,\]
+
+
+\par\noindent 所以平行六面体的体积\par
+
+
+\[V=Sh=|\bm{a}\times \bm{b}|\,|\bm{c}|\,|\cos\alpha|=|[\bm{a}\,\bm{b}\,\bm{c}]|.\]
+
+
+\par\indent 由上述混合积的几何意义可知，若混合积 $[\bm{a}\,\bm{b}\,\bm{c}]\ne0$，则能以 $\bm{a},\bm{b},\bm{c}$ 三向量为棱构成平行六面体，从而 $\bm{a},\bm{b},\bm{c}$ 三向量不共面；反之，若 $\bm{a},\bm{b},\bm{c}$ 三向量%

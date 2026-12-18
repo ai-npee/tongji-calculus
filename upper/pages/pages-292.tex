@@ -1,0 +1,21 @@
+% 原印292，原图6-30(a)(b)共用图题。
+\begin{example}\label{u_c6s3_ex04}
+一个横放着的圆柱形水桶，桶内盛有半桶水（\hyperlink{u_c6s3_fig30a}{图6-30(a)}）．设桶的底半径为 $R$，水的密度为 $\rho$，计算桶的一个端面上所受的压力．
+\input{figures/s63-fig30.tex}%
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+桶的一个端面是圆片，所以现在要计算的是当水平面通过圆心时，铅直放置的一个半圆片的一侧所受到的水压力．
+
+如\hyperlink{u_c6s3_fig30b}{图6-30(b)}，在这个圆片上取过圆心且铅直向下的直线为 $x$ 轴，过圆心的水平线为 $y$ 轴．对这个坐标系来讲，所讨论的半圆的方程为 $x^2+y^2=R^2$（$0\leqslant x\leqslant R$）．取 $x$ 为积分变量，它的变化区间为 $[0,R]$．设 $[x,x+\mathrm dx]$ 为 $[0,R]$ 上的任一小区间，半圆片上相应于 $[x,x+\mathrm dx]$ 的窄条上各点处的压强近似于 $\rho gx$，这窄条的面积近似于 $2\sqrt{R^2-x^2}\,\mathrm dx$．因此，这窄条一侧所受水压力的近似值，即压力元素为
+\[\mathrm dP=2\rho gx\sqrt{R^2-x^2}\,\mathrm dx.\]
+于是所求压力为
+\begin{align*}
+P&=\int_0^R 2\rho gx\sqrt{R^2-x^2}\,\mathrm dx=-\rho g\int_0^R(R^2-x^2)^{1/2}\,\mathrm d(R^2-x^2)\\
+&=-\rho g\left[\frac23(R^2-x^2)^{3/2}\right]_0^R=\frac{2\rho g}{3}R^3.
+\end{align*}
+\end{proof}\end{example}
+\subsection{引力}\label{u_c6s3_gravity}
+从物理学知道，质量分别为 $m_1,m_2$、相距为 $r$ 的两质点间的引力的大小为
+\[F=G\frac{m_1m_2}{r^2},\]
+其中 $G$ 为引力系数，引力的方向沿着两质点的连线方向．
+ 
+如要计算一根细棒对一个质点的引力，那么，由于细棒上各点与该质点的距离是变化的，且各点对该质点的引力的方向也是变化的，因此就不能用上述公式来计算．下面举例说明它的计算方法．

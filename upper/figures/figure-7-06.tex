@@ -1,0 +1,21 @@
+% 原印324，悬链线及水平张力、竖直重力、切向张力；均为矢量。
+\begin{tikzpicture}[x=1.02cm,y=1.02cm,>=stealth,line cap=round,line join=round,font=\small]
+\draw[->] (-2.13,0)--(3.05,0) node[below left] {$x$};
+\draw[->] (0,-.62)--(0,3.86) node[left] {$y$};
+\coordinate (A) at (0,1.13);
+\coordinate (M) at (1.59,2.73);
+\coordinate (W) at (.96,1.65);
+\draw[thick] (-1.53,2.08) .. controls (-1.22,1.44) and (-.80,1.13) .. (A)
+ .. controls (.41,1.13) and (.68,1.32) .. (W)
+ .. controls (1.19,1.89) and (1.43,2.38) .. (M)
+ .. controls (1.68,2.95) and (1.75,3.24) .. (1.78,3.45);
+\fill (-1.53,2.08) circle(1.6pt);\fill (W) circle(1.6pt);\fill (1.78,3.45) circle(1.6pt);
+\draw[->,thick] (A)--(-1.71,1.13) node[below right] {$H$};
+\draw[->,thick] (W)--(.96,.51) node[above right,inner sep=2pt] {$\rho gs$};
+\draw[->,thick] (M)--(2.02,3.85) node[right,inner sep=1pt] {$T$};
+\draw[dashed] (M)--(2.78,2.73);
+\draw (M) ++(.58,0) arc[start angle=0,end angle=68.99,radius=.58];
+\node at (2.21,3.17) {$\theta$};
+\node[left,inner sep=2pt] at (M) {$M$};\node[below right,inner sep=1.4pt] at (A) {$A$};
+\node[below left,inner sep=1.5pt] at (0,0) {$O$};
+\end{tikzpicture}

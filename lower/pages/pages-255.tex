@@ -1,0 +1,46 @@
+% 原印255：性质2证毕，性质3及证明，性质4起和公式(1–4)。
+\begin{align*}
+\tau_n&=(u_1\pm v_1)+(u_2\pm v_2)+\cdots+(u_n\pm v_n)\\
+&=(u_1+u_2+\cdots+u_n)\pm(v_1+v_2+\cdots+v_n)=s_n\pm\sigma_n,
+\end{align*}
+于是
+\[\lim_{n\to\infty}\tau_n=\lim_{n\to\infty}(s_n\pm\sigma_n)=s\pm\sigma.\]
+这就表明级数 $\displaystyle\sum_{n=1}^\infty(u_n\pm v_n)$ 收敛，且其和为 $s\pm\sigma$．
+\end{proof}
+\hyperref[l_p121_2]{性质2}也说成：\textbf{两个收敛级数可以逐项相加与逐项相减}．
+\begin{property}\label{l_p121_3}
+在级数中去掉、加上或改变有限项，不会改变级数的收敛性．
+\end{property}
+\begin{proof}[证]\renewcommand{\qed}{}
+我们只需证明“在级数的前面部分去掉或加上有限项，不会改变级数的收敛性”，因为其他情形（即在级数中任意去掉、加上或改变有限项的情形）都可以看成在级数的前面部分先去掉有限项，然后再加上有限项的结果．
+
+设将级数
+\[u_1+u_2+\cdots+u_k+u_{k+1}+\cdots+u_{k+n}+\cdots\]
+的前 $k$ 项去掉，则得级数
+\[u_{k+1}+u_{k+2}+\cdots+u_{k+n}+\cdots,\]
+于是新得的级数的部分和为
+\[\sigma_n=u_{k+1}+u_{k+2}+\cdots+u_{k+n}=s_{k+n}-s_k,\]
+其中 $s_{k+n}$ 是原来级数的前 $k+n$ 项的和．因为 $s_k$ 是常数，所以当 $n\to\infty$ 时，$\sigma_n$ 与 $s_{k+n}$ 或者同时具有极限，或者同时没有极限．
+
+类似地，可以证明在级数的前面加上有限项，不会改变级数的收敛性．
+\end{proof}
+\begin{property}\label{l_p121_4}
+如果级数 $\displaystyle\sum_{n=1}^\infty u_n$ 收敛，那么对这级数的项任意加括号后所成的级数
+\begin{equation}
+ (u_1+\cdots+u_{n_1})+(u_{n_1+1}+\cdots+u_{n_2})+\cdots+
+ (u_{n_{k-1}+1}+\cdots+u_{n_k})+\cdots
+ \tag{1-4}\label{l_e121_4}
+\end{equation}
+仍收敛，且其和不变．
+\end{property}
+\begin{proof}[证]\renewcommand{\qed}{}
+设级数 $\displaystyle\sum_{n=1}^\infty u_n$ 的部分和数列为 $\{s_n\}$，加括号后所成的级数\eqref{l_e121_4}的部分和数列为 $\{A_k\}$，则
+\begin{align*}
+&A_1=u_1+\cdots+u_{n_1}=s_{n_1},\\
+&A_2=(u_1+\cdots+u_{n_1})+(u_{n_1+1}+\cdots+u_{n_2})=s_{n_2},\\
+&\ldots\ldots\ldots\\
+&A_k=(u_1+\cdots+u_{n_1})+(u_{n_1+1}+\cdots+u_{n_2})+\cdots\\
+&\qquad\quad +(u_{n_{k-1}+1}+\cdots+u_{n_k})=s_{n_k},\\
+&\ldots\ldots\ldots
+\end{align*}
+可见，数列 $\{A_k\}$ 是数列 $\{s_n\}$ 的一个子数列．由数列 $\{s_n\}$ 的收敛性以及收敛数列与其子数列的关系可知，数列 $\{A_k\}$ 必定收敛，且有

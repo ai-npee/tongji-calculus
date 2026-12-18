@@ -1,0 +1,72 @@
+% Original printed folio 099; native LaTeX. No forced page break.
+% 原印99；含原书唯一脚注。
+
+\[(u\pm v)^{(n)}=u^{(n)}\pm v^{(n)}.\]
+
+
+\par\noindent 但乘积 $u(x)\cdot v(x)$ 的 $n$ 阶导数并不简单．由\par
+
+
+\[(uv)'=u'v+uv'\]
+
+
+\par\noindent 首先得出\par
+
+
+\[\begin{aligned}
+(uv)''&=u''v+2u'v'+uv'',\\
+(uv)'''&=u'''v+3u''v'+3u'v''+uv'''.
+\end{aligned}\]
+
+
+\par\noindent 用数学归纳法可以证明\par
+
+
+\[\begin{aligned}
+(uv)^{(n)}={}&u^{(n)}v+nu^{(n-1)}v'+\frac{n(n-1)}{2!}u^{(n-2)}v''+\cdots+{}\\
+&\frac{n(n-1)\cdots(n-k+1)}{k!}u^{(n-k)}v^{(k)}+\cdots+uv^{(n)}.
+\end{aligned}\]
+
+
+\par\noindent 上式称为\CJKunderwave{莱布尼茨}（Leibniz）\CJKunderwave{公式}．这公式可以这样记忆：把 $(u+v)^n$ 按二项式定理展开写成\par
+
+
+\[(u+v)^n=u^nv^0+nu^{n-1}v^1+\frac{n(n-1)}{2!}u^{n-2}v^2+\cdots+u^0v^n,\]
+
+
+\par\noindent 即\par
+
+
+\[(u+v)^n=\sum_{k=0}^n\mathrm C_n^ku^{n-k}v^k\hbox{\footnotemark},\]
+
+\footnotetext{记号 $\sum$ 表示对同一类型诸项求和．例如，$\displaystyle\sum_{k=0}^n\mathrm C_n^ku^{n-k}v^k$ 表示在 $\mathrm C_n^ku^{n-k}v^k$ 中依次令 $k=0,1,\cdots,n$，然后对这样得到的 $n+1$ 项求和．}
+
+\par\noindent 然后把 $k$ 次幂换成 $k$ 阶导数（零阶导数理解为函数本身），再把左端的 $u+v$ 换成 $uv$，这样就得到莱布尼茨公式\par
+
+
+\phantomsection\label{u_c2s3_leibniz}\[(uv)^{(n)}=\sum_{k=0}^n\mathrm C_n^ku^{(n-k)}v^{(k)}.\]
+
+\setcounter{example}{7}
+\begin{example}
+\label{u_c2s3_ex08}$y=x^2\mathrm e^{2x}$，求 $y^{(20)}$．
+
+\begin{proof}[解]
+设 $u=\mathrm e^{2x},v=x^2$，则
+
+\[\begin{gathered}
+u^{(k)}=2^k\mathrm e^{2x}\quad(k=1,2,\cdots,20),\\
+v'=2x,\qquad v''=2,\qquad v^{(k)}=0\quad(k=3,4,\cdots,20),
+\end{gathered}\]
+
+
+\par\noindent 代入\hyperref[u_c2s3_leibniz]{莱布尼茨公式}，得\par
+
+
+\[\begin{aligned}
+y^{(20)}&=(x^2\mathrm e^{2x})^{(20)}=2^{20}\mathrm e^{2x}\cdot x^2+20\cdot2^{19}\mathrm e^{2x}\cdot2x+\frac{20\cdot19}{2!}2^{18}\mathrm e^{2x}\cdot2\\
+&=2^{20}\mathrm e^{2x}(x^2+20x+95).
+\end{aligned}\]
+
+\end{proof}
+
+\end{example}

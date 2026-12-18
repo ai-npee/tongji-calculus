@@ -1,0 +1,94 @@
+% 原书印页 28
+两者中的锐角或直角，因此，$\cos\theta=|\cos(\widehat{\bm{n}_1,\bm{n}_2})|$．\par
+
+  
+\par\noindent 按两向量夹角余弦的坐标表示式，平面 $\Pi_1$ 和平面 $\Pi_2$ 的夹角 $\theta$ 可由\par
+
+  
+\begin{equation}
+\cos\theta=\frac{|A_1A_2+B_1B_2+C_1C_2|}{\sqrt{A_1^2+B_1^2+C_1^2}\sqrt{A_2^2+B_2^2+C_2^2}}\tag{3-8}\label{l_e83_8}
+\end{equation}
+
+  
+\par\noindent 来确定．\par
+
+
+\par\indent 从两向量垂直、平行的充分必要条件立即推得下列结论：\par
+
+
+\par\indent $\Pi_1,\Pi_2$ 互相垂直相当于 $A_1A_2+B_1B_2+C_1C_2=0$；\par
+
+
+\par\indent $\Pi_1,\Pi_2$ 互相平行或重合相当于 $\dfrac{A_1}{A_2}=\dfrac{B_1}{B_2}=\dfrac{C_1}{C_2}$．\par
+
+
+\begin{example}
+\label{l_ex83_5}求两平面 $x-y+2z-6=0$ 和 $2x+y+z-5=0$ 的夹角．
+\end{example}
+
+
+\begin{proof}[解]
+由公式\hyperref[l_e83_8]{(3-8)}有
+  
+\[\cos\theta=\frac{|1\times 2+(-1)\times 1+2\times 1|}{\sqrt{1^2+(-1)^2+2^2}\sqrt{2^2+1^2+1^2}}=\frac12,\]
+
+  
+\par\noindent 因此，所求夹角 $\theta=\dfrac\pi3$．\par
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\begin{example}
+\label{l_ex83_6}一平面通过两点 $M_1(1,1,1)$ 和 $M_2(0,1,-1)$ 且垂直于平面 $x+y+z=0$，求它的方程．
+\end{example}
+
+
+\begin{proof}[解]
+设所求平面的一个法线向量为
+  
+\[\bm{n}=(A,B,C).\]
+
+  
+\par\noindent 因 $\overrightarrow{M_1M_2}=(-1,0,-2)$ 在所求平面上，它必与 $\bm{n}$ 垂直，所以有\par
+
+  
+\begin{equation}
+-A-2C=0.\tag{3-9}\label{l_e83_9}
+\end{equation}
+
+  
+\par\noindent 又因所求的平面垂直于已知平面 $x+y+z=0$，所以又有\par
+
+  
+\begin{equation}
+A+B+C=0.\tag{3-10}\label{l_e83_10}
+\end{equation}
+
+  
+\par\noindent 由\hyperref[l_e83_9]{(3-9)}、\hyperref[l_e83_10]{(3-10)}得到\par
+
+  
+\[A=-2C,B=C.\]
+
+  
+\par\indent 由平面的点法式方程可知，所求平面方程为\par
+
+  
+\[A(x-1)+B(y-1)+C(z-1)=0.\]
+
+  
+\par\noindent 将 $A=-2C$ 及 $B=C$ 代入上式，并约去 $C$（$C\ne0$），便得\par
+
+  
+\[-2(x-1)+(y-1)+(z-1)=0,\]
+
+  
+\par\noindent 即\par
+
+  
+\[2x-y-z=0.\]
+
+  
+\par\noindent 这就是所求的平面方程．\par
+\renewcommand{\qedsymbol}{}
+\end{proof}

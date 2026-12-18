@@ -1,0 +1,23 @@
+\[u_1^*+u_2^*+\cdots+u_n^*+\cdots\]
+为改变项的位置后构成的级数，其部分和为 $s_n^*$．
+
+对于任何 $n$，当它固定后，取 $m$ 足够大，使 $u_1^*,u_2^*,\cdots,u_n^*$ 各项都出现在 $s_m=u_1+u_2+\cdots+u_m$ 中，于是得
+\[s_n^*\leqslant s_m\leqslant s,\]
+所以，单调增加的数列 $\{s_n^*\}$ 不超过定数 $s$，根据单调有界数列必有极限的准则（第一章第六节），可知 $\lim_{n\to\infty}s_n^*$ 存在，即级数 $\sum_{n=1}^\infty u_n^*$ 收敛，且
+\[\lim_{n\to\infty}s_n^*=s^*\leqslant s.\]
+另一方面，如果把原来级数 $\sum_{n=1}^\infty u_n$ 看成是级数 $\sum_{n=1}^\infty u_n^*$ 改变项的位置以后所成的级数，那么应用刚才证得的结论，又有
+\[s\leqslant s^*.\]
+要使得上面两个不等式同时成立，必定有
+\[s^*=s.\]
+\item 再证定理对一般的绝对收敛级数是正确的．
+
+设级数 $\sum_{n=1}^\infty |u_n|$ 收敛．在\hyperref[l_t122_8]{定理8}的证明中已得
+\[u_n=2v_n-|u_n|,\]
+而 $\sum_{n=1}^\infty v_n$ 是收敛的正项级数．故有
+\[\sum_{n=1}^\infty u_n=\sum_{n=1}^\infty(2v_n-|u_n|)=\sum_{n=1}^\infty 2v_n-\sum_{n=1}^\infty|u_n|.\]
+若级数 $\sum_{n=1}^\infty u_n$ 改变项的位置后的级数为 $\sum_{n=1}^\infty u_n^*$，\par\noindent 则相应的 $\sum_{n=1}^\infty v_n$ 改变为 $\sum_{n=1}^\infty v_n^*$，$\sum_{n=1}^\infty|u_n|$ 改变为 $\sum_{n=1}^\infty|u_n^*|$，由（1）证得的结论可知
+\[\sum_{n=1}^\infty v_n=\sum_{n=1}^\infty v_n^*,\qquad \sum_{n=1}^\infty|u_n|=\sum_{n=1}^\infty|u_n^*|.\]
+所以
+\[\sum_{n=1}^\infty u_n^*=\sum_{n=1}^\infty 2v_n^*-\sum_{n=1}^\infty|u_n^*|=\sum_{n=1}^\infty 2v_n-\sum_{n=1}^\infty|u_n|=\sum_{n=1}^\infty u_n.\]
+\end{enumerate}\renewcommand{\qedsymbol}{}证毕．\end{proof}
+在给出绝对收敛级数的另一个性质以前，我们先来讨论级数的乘法运算．

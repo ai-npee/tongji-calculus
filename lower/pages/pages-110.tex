@@ -1,0 +1,69 @@
+% 原书印页 110
+ 
+\par\noindent 即\par
+
+ 
+\[2x+4y+z=14,\]
+
+ 
+\par\noindent 曲面在 $P_0$ 处的法线方程是\par
+
+ 
+\[x=1+2t,\quad y=2+4t,\quad z=4+t\quad(t\ \text{为任意常数}).\]
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\par\indent 下面我们简单地介绍数量场与向量场的概念．\par
+
+
+\par\indent 如果对于空间区域 $G$ 内的任一点 $M$，都有一个确定的数量 $f(M)$，那么称在这空间区域 $G$ 内确定了一个\CJKunderwave{数量场}（例如温度场、密度场等）．一个数量场可用一个数量函数 $f(M)$ 来确定．如果与点 $M$ 相对应的是一个向量 $\bm{F}(M)$，那么称在这空间区域 $G$ 内确定了一个\CJKunderwave{向量场}（例如力场、速度场等）．一个向量场可用一个向量值函数 $\bm{F}(M)$ 来确定，而
+ 
+\[\bm{F}(M)=P(M)\bm{i}+Q(M)\bm{j}+R(M)\bm{k},\]
+
+ 
+\par\noindent 其中 $P(M),Q(M),R(M)$ 是点 $M$ 的数量函数．\par\par
+
+
+\par\indent 若向量场 $\bm{F}(M)$ 是某个数量函数 $f(M)$ 的梯度，则称 $f(M)$ 是向量场 $\bm{F}(M)$ 的一个\CJKunderwave{势函数}，并称向量场 $\bm{F}(M)$ 为\CJKunderwave{势场}．由此可知，由数量函数 $f(M)$ 产生的梯度场 $\operatorname{\mathbf{grad}} f(M)$ 是一个势场．但需注意，任意一个向量场并不一定都是势场，因为它不一定是某个数量函数的梯度．\par
+
+
+\begin{example}
+\label{l_ex97_7}试求数量场 $\dfrac mr$ 所产生的梯度场，其中常数 $m>0$，$r=\sqrt{x^2+y^2+z^2}$ 为原点 $O$ 与点 $M(x,y,z)$ 间的距离．
+\end{example}
+
+
+\begin{proof}[解]
+%
+ 
+\[\frac{\partial}{\partial x}\left(\frac mr\right)
+ =-\frac{m}{r^2}\frac{\partial r}{\partial x}=-\frac{mx}{r^3},\]
+
+ 
+\par\noindent 同理\par
+
+ 
+\[\frac{\partial}{\partial y}\left(\frac mr\right)=-\frac{my}{r^3},\qquad
+ \frac{\partial}{\partial z}\left(\frac mr\right)=-\frac{mz}{r^3}.\]
+
+ 
+\par\noindent 从而\par
+
+ 
+\[\operatorname{\mathbf{grad}}\frac mr
+ =-\frac m{r^2}\left(\frac xr\bm{i}+\frac yr\bm{j}+\frac zr\bm{k}\right).\]
+
+ 
+\par\indent 如果用 $\bm{e}_r$ 表示与 $\overrightarrow{OM}$ 同方向的单位向量，那么\par
+
+ 
+\[\bm{e}_r=\frac xr\bm{i}+\frac yr\bm{j}+\frac zr\bm{k},\]
+
+ 
+\par\noindent 因此\par
+
+ 
+\[\operatorname{\mathbf{grad}}\frac mr=-\frac m{r^2}\bm{e}_r.\]
+
+ 
+\par\indent 上式右端在力学上可解释为，位于原点 $O$ 而质量为 $m$ 的质点对位于点 $M$ 而质量为 $1$ 的质点的引力．这引力的大小与两质点的质量的乘积成正比，而与它们% 接原印111

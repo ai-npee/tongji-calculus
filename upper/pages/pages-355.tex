@@ -1,0 +1,35 @@
+% 上册原印355整叶：第九节标题、欧拉方程、例题首与原页注①。
+{\ctexset{section/name={\texorpdfstring{\textsuperscript{*}}{*}第,节}}
+\section[* 欧拉方程]{\hyperref[toc]{欧拉方程}}\label{u_c7s9}}
+\markright{\protect\hyperref[u_c7s9]{\textsuperscript{*}第九节\quad 欧拉方程}}
+变系数的线性微分方程，一般说来都是不容易求解的。但是有些特殊的变系数线性微分方程，则可以通过变量代换化为常系数线性微分方程，因而容易求解，欧拉方程就是其中的一种。
+
+形如
+\begin{equation}\label{u_e79_1}x^ny^{(n)}+p_1x^{n-1}y^{(n-1)}+\cdots+p_{n-1}xy'+p_ny=f(x)\tag{9-1}\end{equation}
+的方程（其中 $p_1,p_2,\cdots,p_n$ 为常数），叫做\CJKunderwave{欧拉方程}。
+
+作变换 $x=\mathrm e^t$ 或 $t=\ln x$，将自变量 $x$ 换成 $t$%
+{\renewcommand{\thefootnote}{\ding{172}}\footnote{\label{u_fn79_355}
+这里仅在 $x>0$ 范围内求解。如果要在 $x<0$ 内求解，那么可作变换 $x=-\mathrm e^t$ 或 $t=\ln(-x)$，所得结果与 $x>0$ 内的结果相类似。}}，我们有
+\[\begin{aligned}
+\frac{\mathrm dy}{\mathrm dx}&=\frac{\mathrm dy}{\mathrm dt}\cdot\frac{\mathrm dt}{\mathrm dx}
+=\frac1x\frac{\mathrm dy}{\mathrm dt},\\
+\frac{\mathrm d^2y}{\mathrm dx^2}&=\frac1{x^2}\left(\frac{\mathrm d^2y}{\mathrm dt^2}-\frac{\mathrm dy}{\mathrm dt}\right),\\
+\frac{\mathrm d^3y}{\mathrm dx^3}&=\frac1{x^3}\left(\frac{\mathrm d^3y}{\mathrm dt^3}-3\frac{\mathrm d^2y}{\mathrm dt^2}+2\frac{\mathrm dy}{\mathrm dt}\right).
+\end{aligned}\]
+如果采用记号 $\mathrm D$ 表示对 $t$ 求导的运算 $\dfrac{\mathrm d}{\mathrm dt}$，那么上述计算结果可以写成
+\[\begin{aligned}
+xy'&=\mathrm Dy,\\
+x^2y''&=\frac{\mathrm d^2y}{\mathrm dt^2}-\frac{\mathrm dy}{\mathrm dt}
+=\left(\frac{\mathrm d^2}{\mathrm dt^2}-\frac{\mathrm d}{\mathrm dt}\right)y
+=(\mathrm D^2-\mathrm D)y=\mathrm D(\mathrm D-1)y,\\
+x^3y'''&=\frac{\mathrm d^3y}{\mathrm dt^3}-3\frac{\mathrm d^2y}{\mathrm dt^2}+2\frac{\mathrm dy}{\mathrm dt}
+=(\mathrm D^3-3\mathrm D^2+2\mathrm D)y=\mathrm D(\mathrm D-1)(\mathrm D-2)y,
+\end{aligned}\]
+一般地，有
+\[x^ky^{(k)}=\mathrm D(\mathrm D-1)\cdots(\mathrm D-k+1)y.\]
+把它代入欧拉方程 \eqref{u_e79_1}，便得一个以 $t$ 为自变量的常系数线性微分方程。在求出这个方程的解后，把 $t$ 换成 $\ln x$，即得原方程的解。
+
+\begin{example*}\phantomsection\label{u_ex79}求欧拉方程 $x^3y'''+x^2y''-4xy'=3x^2$ 的通解。\end{example*}
+\noindent\textbf{解}\quad 作变换 $x=\mathrm e^t$ 或 $t=\ln x$，原方程化为
+\[\mathrm D(\mathrm D-1)(\mathrm D-2)y+\mathrm D(\mathrm D-1)y-4\mathrm Dy=3\mathrm e^{2t},\]

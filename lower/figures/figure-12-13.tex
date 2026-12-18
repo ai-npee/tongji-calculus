@@ -1,0 +1,17 @@
+\begin{tikzpicture}[x=1.04cm,y=.83cm,>=Stealth,font=\scriptsize,line cap=round]
+\draw[->] (-2.36,0)--(2.62,0) node[below] {$x$};
+\draw[->] (0,-1.88)--(0,2.38) node[left] {$y$};
+\draw[line width=.76pt,domain=0:1,samples=31,variable=\u] plot (\u,{cos(90*\u)});
+\draw[line width=.76pt] (1,0)--(2,0);
+\draw[densely dashed,line width=.68pt,domain=-1:0,samples=31,variable=\u] plot (\u,{-cos(90*\u)});
+\draw[densely dashed,line width=.68pt] (-2,0)--(-1,0);
+\foreach \a/\v in {-2/-\pi,-1/-\frac\pi2,1/\frac\pi2,2/\pi}{
+ \draw (\a,0)--(\a,.09);
+ \node[below,inner sep=2pt] at (\a,0) {$\v$};
+}
+\draw[fill=white,line width=.55pt] (0,1) circle (1.27pt) (0,-1) circle (1.27pt);
+\fill (0,0) circle (1.22pt);
+\node[left,inner sep=1.8pt] at (0,1) {$1$};
+\node[right,inner sep=1.8pt] at (0,-1) {$-1$};
+\node[below left,inner sep=1pt] at (0,0) {$O$};
+\end{tikzpicture}

@@ -1,0 +1,12 @@
+\begin{tikzpicture}[>={Stealth[length=6.7pt,width=3.45pt,inset=.7pt]},line cap=round,line join=round,inner sep=1.15pt,line width=.85pt]
+\shade[draw=black,top color=white,bottom color=black!72,shading angle=-69] (0,0) -- (.45,2.83) -- (3.15,3.36) -- (2.78,.51) -- cycle;
+\draw[rotate around={-19:(1.61,1.58)},line width=1.08pt] (1.61,1.58) ellipse [x radius=.92,y radius=1.1];
+\node at (1.76,.96) {$A$}; \node at (2.60,.75) {$S$};
+\draw[->] (1.81,1.89) -- (3.52,1.89) node[below] {$\bm{n}$};
+\draw[->] (1.81,1.89) -- (3.81,3.67) node[right] {$\bm{v}$};
+\begin{scope}[shift={(1.81,1.89)}]
+  \draw[line width=.49pt,->,>={Stealth[length=4.2pt,width=2.35pt]}] (-42:.5) arc (-42:0:.5);
+  \draw[line width=.49pt,->,>={Stealth[length=4pt,width=2.2pt]}] (96:.5) arc (96:41.6:.5);
+  \node at (21:.43) {$\theta$};
+\end{scope}
+\end{tikzpicture}

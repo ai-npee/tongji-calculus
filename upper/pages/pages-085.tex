@@ -1,0 +1,62 @@
+% Original printed folio 085; native LaTeX. No forced page break.
+% 原印85，物理100。法则三的推导跨至86，保留同一证和公式。
+
+\subsection{函数的和、差、积、商的求导法则}\label{u_c2s2_arithmetic}
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{定理 1}]\phantomsection\label{u_c2s2_arithmetic_thm}
+\begingroup\bfseries 如果函数 $u=u(x)$ 及 $v=v(x)$ 都在点 $x$ 具有导数，那么它们的和、差、积、商（除分母为零的点外）都在点 $x$ 具有导数，且
+
+\begin{enumerate}[label=(\arabic*)]
+
+
+\item\label{u_c2s2_add} $[u(x)\pm v(x)]'=u'(x)\pm v'(x)$；
+
+\item\label{u_c2s2_product} $[u(x)v(x)]'=u'(x)v(x)+u(x)v'(x)$；
+
+\item\label{u_c2s2_quotient} $\displaystyle\left[\frac{u(x)}{v(x)}\right]'=\frac{u'(x)v(x)-u(x)v'(x)}{v^2(x)}\quad(v(x)\ne0)$．
+
+\end{enumerate}
+
+\endgroup
+\end{trivlist}
+
+
+\begin{proof}[证]
+\hyperref[u_c2s2_add]{(1)}\enspace $[u(x)\pm v(x)]'$
+
+\[\begin{aligned}
+&=\lim_{\Delta x\to0}\frac{[u(x+\Delta x)\pm v(x+\Delta x)]-[u(x)\pm v(x)]}{\Delta x}\\
+&=\lim_{\Delta x\to0}\frac{u(x+\Delta x)-u(x)}{\Delta x}\pm\lim_{\Delta x\to0}\frac{v(x+\Delta x)-v(x)}{\Delta x}\\
+&=u'(x)\pm v'(x).
+\end{aligned}\]
+
+
+\par\noindent 于是法则\hyperref[u_c2s2_add]{(1)}获得证明．法则\hyperref[u_c2s2_add]{(1)}可简单地表示为\par
+
+
+\[(u\pm v)'=u'\pm v'.\]
+
+
+\par \hyperref[u_c2s2_product]{(2)}\enspace $[u(x)v(x)]'$\par
+
+
+\[\begin{aligned}
+&=\lim_{\Delta x\to0}\frac{u(x+\Delta x)v(x+\Delta x)-u(x)v(x)}{\Delta x}\\
+&=\lim_{\Delta x\to0}\left[\frac{u(x+\Delta x)-u(x)}{\Delta x}\cdot v(x+\Delta x)+u(x)\cdot\frac{v(x+\Delta x)-v(x)}{\Delta x}\right]\\
+&=\lim_{\Delta x\to0}\frac{u(x+\Delta x)-u(x)}{\Delta x}\cdot\lim_{\Delta x\to0}v(x+\Delta x)+u(x)\cdot\lim_{\Delta x\to0}\frac{v(x+\Delta x)-v(x)}{\Delta x}\\
+&=u'(x)v(x)+u(x)v'(x).
+\end{aligned}\]
+
+
+\par\noindent 其中 $\displaystyle\lim_{\Delta x\to0}v(x+\Delta x)=v(x)$ 是由于 $v'(x)$ 存在，故 $v(x)$ 在点 $x$ 连续．于是法则\hyperref[u_c2s2_product]{(2)}获得证明．法则\hyperref[u_c2s2_product]{(2)}可简单地表示为\par
+
+
+\[(uv)'=u'v+uv'.\]
+
+
+\par \hyperref[u_c2s2_quotient]{(3)}\enspace $\begin{aligned}[t]
+\left[\frac{u(x)}{v(x)}\right]'&=\lim_{\Delta x\to0}\frac{\dfrac{u(x+\Delta x)}{v(x+\Delta x)}-\dfrac{u(x)}{v(x)}}{\Delta x}\\
+&=\lim_{\Delta x\to0}\frac{u(x+\Delta x)v(x)-u(x)v(x+\Delta x)}{v(x+\Delta x)v(x)\,\Delta x}\\
+&=\lim_{\Delta x\to0}\frac{[u(x+\Delta x)-u(x)]v(x)-u(x)[v(x+\Delta x)-v(x)]}{v(x+\Delta x)v(x)\,\Delta x}\\

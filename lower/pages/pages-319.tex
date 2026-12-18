@@ -1,0 +1,32 @@
+% 原印319：例6正弦系数续，偶延拓图12–14及一般余弦系数。
+\begin{align*}
+ &{}=\frac1\pi\int_0^{\frac\pi2}[\sin(n-1)x+\sin(n+1)x]\,\mathrm dx\\
+ &{}=\frac1\pi\left[-\frac1{n-1}\cos(n-1)x-\frac1{n+1}\cos(n+1)x\right]_0^{\frac\pi2}\\
+ &{}=\frac1\pi\left(\frac1{n-1}+\frac1{n+1}-\frac1{n-1}\cos\frac{n-1}{2}\pi-\frac1{n+1}\cos\frac{n+1}{2}\pi\right)\\
+ &{}=\frac1\pi\left(\frac{2n}{n^2-1}-\frac1{n-1}\sin\frac{n\pi}2+\frac1{n+1}\sin\frac{n\pi}2\right)\\
+ &{}=\frac2{\pi(n^2-1)}\left(n-\sin\frac{n\pi}2\right).
+\end{align*}
+以上计算对 $n=1$ 不适合，$b_1$ 需另行计算：
+\[b_1=\frac2\pi\int_0^\pi f(x)\sin x\,\mathrm dx
+=\frac2\pi\int_0^{\frac\pi2}\cos x\sin x\,\mathrm dx=\frac1\pi.\]
+将求得的 $b_n$ 代入\eqref{l_e127_9}式，得 $f(x)$ 的正弦级数展开式为
+\[f(x)=\frac1\pi\left[\sin x+2\sum_{n=2}^\infty\frac1{n^2-1}\left(n-\sin\frac{n\pi}2\right)\sin nx\right]
+ \quad(0<x\leqslant\pi).\]
+在端点 $x=0$ 处级数收敛到零，它不等于 $f(0)$．
+
+再展开成余弦级数．为此对函数 $f(x)$ 作偶延拓（\hyperref[l_f12_14]{\mbox{图\,12--14}}）．
+\begin{figure}[H]\centering
+\adjustbox{max width=.72\linewidth}{\input{figures/figure-12-14.tex}}
+\caption{}\label{l_f12_14}
+\end{figure}
+按公式\eqref{l_e127_10}有
+\begin{align*}
+a_n&=\frac2\pi\int_0^\pi f(x)\cos nx\,\mathrm dx=\frac2\pi\int_0^{\frac\pi2}\cos x\cos nx\,\mathrm dx\\
+&=\frac1\pi\int_0^{\frac\pi2}[\cos(n-1)x+\cos(n+1)x]\,\mathrm dx\\
+&=\frac1\pi\left[\frac1{n-1}\sin\frac{n-1}{2}\pi+\frac1{n+1}\sin\frac{n+1}{2}\pi\right]\\
+&=\frac2{\pi(n^2-1)}\sin\frac{n-1}{2}\pi
+=\begin{cases}
+0,&n=2k-1,\\[.5ex]
+\dfrac{2(-1)^{k-1}}{\pi(4k^2-1)},&n=2k.
+\end{cases}
+\end{align*}

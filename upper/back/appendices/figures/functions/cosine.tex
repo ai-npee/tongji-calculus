@@ -1,0 +1,10 @@
+\begin{scope}[shift={(-.89,0)},x=.923cm,y=.433cm]
+ \AtlasAxes{-3.68}{5.81}{-1.53}{2.19}
+ \FnTickY{1}{1}\FnTickY{-1}{-1}
+ \draw[atlas curve] plot[domain=-3.51:5.48,samples=204] (\t,{cos(90*\t)});
+ \FnTrigTicks{4/2\pi}
+ \FnTickX[below left]{-3}{-\frac{3\pi}2}\FnTickX[above]{-2}{-\pi}
+ \FnTickX[below right]{-1}{-\frac\pi2}\FnTickX[below left]{1}{\frac\pi2}
+ \FnTickX[above]{2}{\pi}\FnTickX[below right]{3}{\frac{3\pi}2}
+ \FnTickX[below left]{5}{\frac{5\pi}2}
+\end{scope}

@@ -1,0 +1,42 @@
+\clearpage
+\thispagestyle{empty}
+\pdfbookmark[0]{封面}{lower-front-cover}\label{lower-front-cover}
+\newCJKfontfamily\TongjiLowerDisplayFace{FandolSong-Bold.otf}
+\definecolor{LowerCoverBlue}{HTML}{33B9F5}
+\definecolor{LowerCoverDeep}{HTML}{1782D7}
+\definecolor{LowerCoverLight}{HTML}{9AF7FF}
+\definecolor{LowerCoverGreen}{HTML}{026343}
+\begin{tikzpicture}[remember picture,overlay,shift={(current page.north west)},x=\paperwidth,y=-\paperheight]
+ \clip (0,0) rectangle (1,1);
+ \shade[top color=LowerCoverBlue,bottom color=LowerCoverDeep,middle color=LowerCoverLight] (0,0) rectangle (1,1);
+ \fill[white,opacity=.37] (0,0) rectangle (.207,1);
+ \fill[white,opacity=.23] (.881,0) rectangle (1,1);
+ \foreach \j in {0,...,28}{
+   \draw[LowerCoverGreen!32,opacity=.52,line width=.23bp]
+    (0,{.596+\j*.0086})--(1,{.596+\j*.0086});}
+ \foreach \k/\alpha in {.17/.095,.14/.115,.11/.165,.085/.210,.060/.265,.036/.34,.018/.38}{
+   \draw[white,opacity=\alpha,line width={\k*\paperwidth}]
+    (-.2,.012).. controls (.41,-.012) and (1.05,.092) .. (.773,.460)
+     .. controls (.647,.698) and (.96,.93) .. (-.092,.945);}
+ \foreach \m in {0,.017,.040,.080,.125}{
+   \draw[white,opacity=.8,line width=.85bp]
+    (-.15,{.094+\m})..controls ({.29+\m},.005) and ({1.12-\m},.068)..({.92-\m},{.542-\m})
+     ..controls (.8,.679) and (.4,{.872-\m})..(-.05,{.782-\m});}
+ \draw[white,opacity=.62,line width=1.8bp] (-.05,.272)..controls (.60,.17) and (.84,.286)..(.709,.509)
+   ..controls (.65,.64) and (.14,.647)..(-.05,.645);
+ \fill[LowerCoverGreen] (0,.333) rectangle (.905,.595);
+ \fill[white,opacity=.105] (0,.333) rectangle (.207,.595);
+ \node[inner sep=0pt] at (.286,.071){\includegraphics[width=.078\paperwidth]{figures/assets/planning-seal-cover.pdf}};
+ \node[anchor=east,inner sep=0pt,font=\sffamily\fontsize{10.3}{13}\selectfont] at (.838,.071)
+  {“十二五”普通高等教育本科国家级规划教材};
+ \node[anchor=east,inner sep=0pt,text=white] at (.838,.391)
+  {\TongjiLowerDisplayFace\fontsize{50}{60}\selectfont 高等数学};
+ \node[anchor=east,inner sep=0pt,text=white,font=\sffamily\fontsize{26}{34}\selectfont]
+  at (.838,.466){第七版\quad 下册};
+ \node[anchor=east,inner sep=0pt,text=white,font=\sffamily\fontsize{17.9}{23}\selectfont]
+  at (.838,.547){同济大学数学系\enspace 编};
+ \node[anchor=east,inner sep=0pt] at (.838,.923)
+  {\includegraphics[width=.20\paperwidth]{../shared/assets/publisher.pdf}};
+\end{tikzpicture}
+\null
+\par\clearpage

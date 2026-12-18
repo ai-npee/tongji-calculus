@@ -1,0 +1,36 @@
+% 上册原印350：例2解末，第二目、欧拉公式与复指数分解。
+把它代入所给方程，得
+\[-2b_0x+2b_0-b_1=x.\]
+比较等式两端同次幂的系数，得
+\[\begin{cases}
+-2b_0=1,\\
+2b_0-b_1=0.
+\end{cases}\]
+解得 $b_0=-\dfrac12,b_1=-1$．因此求得一个特解为
+\[y^*=x\left(-\frac12x-1\right)\mathrm e^{2x}.\]
+从而所求的通解为
+\[y=C_1\mathrm e^{2x}+C_2\mathrm e^{3x}-\frac12(x^2+2x)\mathrm e^{2x}.\]
+\end{proof}
+\subsection[指数乘三角多项式型]{\texorpdfstring{$f(x)=\mathrm e^{\lambda x}[P_l(x)\cos\omega x+Q_n(x)\sin\omega x]$}{f(x) = exp(λx) [Pₗ(x) cos(ωx) + Qₙ(x) sin(ωx)]} 型}\label{u_s78_2}
+
+应用欧拉公式
+\[\cos\theta=\frac12(\mathrm e^{\mathrm i\theta}+\mathrm e^{-\mathrm i\theta}),\quad
+ \sin\theta=\frac1{2\mathrm i}(\mathrm e^{\mathrm i\theta}-\mathrm e^{-\mathrm i\theta}),\]
+把 $f(x)$ 表示成复变指数函数的形式，有
+\begin{align*}
+ f(x)&=\mathrm e^{\lambda x}[P_l\cos\omega x+Q_n\sin\omega x]\\
+ &=\mathrm e^{\lambda x}\left[P_l\frac{\mathrm e^{\omega x\mathrm i}+\mathrm e^{-\omega x\mathrm i}}{2}
+ +Q_n\frac{\mathrm e^{\omega x\mathrm i}-\mathrm e^{-\omega x\mathrm i}}{2\mathrm i}\right]\\
+ &=\left(\frac{P_l}2+\frac{Q_n}{2\mathrm i}\right)\mathrm e^{(\lambda+\omega\mathrm i)x}
+ +\left(\frac{P_l}2-\frac{Q_n}{2\mathrm i}\right)\mathrm e^{(\lambda-\omega\mathrm i)x}\\
+ &=P(x)\mathrm e^{(\lambda+\omega\mathrm i)x}+\overline P(x)\mathrm e^{(\lambda-\omega\mathrm i)x},
+\end{align*}
+其中
+\[
+ P(x)=\frac{P_l}2+\frac{Q_n}{2\mathrm i}=\frac{P_l}2-\frac{Q_n}2\mathrm i,\quad
+ \overline P(x)=\frac{P_l}2-\frac{Q_n}{2\mathrm i}=\frac{P_l}2+\frac{Q_n}2\mathrm i
+\]
+是互成共轭的 $m$ 次多项式（即它们对应项的系数是共轭复数），而 $m=\max\{l,n\}$．
+
+应用\hyperref[u_s78_1]{上一目}的结果，对于 $f(x)$ 中的第一项 $P(x)\mathrm e^{(\lambda+\omega\mathrm i)x}$，可求出一个 $m$ 次多项式 $R_m(x)$，使得 $y_1^*=x^kR_m\mathrm e^{(\lambda+\omega\mathrm i)x}$ 为方程
+\[y''+py'+qy=P(x)\mathrm e^{(\lambda+\omega\mathrm i)x}\]

@@ -1,0 +1,13 @@
+\begin{tikzpicture}[x=0.91cm,y=0.91cm,>=stealth,font=\scriptsize,line join=round,line cap=round]
+\draw[->](0,0)--(4,0)node[below]{$A$};\node[below left]at(0,0){$O$};
+\foreach \r in {1.28,1.63,1.98,2.33,2.68,3.03,3.38,3.73}{\draw[thin](\r,0)arc(0:67:\r);}
+\foreach \a in {7,14,...,63}{\draw[thin](0,0)--(\a:3.74);} \draw[thin](0,0)--(67:3.74);
+\draw[thick,rotate=28](2.27,.56)ellipse(1.06 and .87);
+\draw[very thick] (35:2.33)arc(35:42:2.33)--(42:2.68)arc(42:35:2.68)--cycle;
+\node[fill=white,inner sep=.25pt] at (2.34,1.04){$D$};
+\node[fill=white,inner sep=.25pt]at(1.43,1.94){$\Delta\sigma_i$};\draw[->](1.64,1.86)--(38:2.5);
+\node[fill=white,inner sep=.25pt]at(2.57,1.7){$\Delta\rho_i$};\draw[->](2.38,1.68)--(35:2.54);
+\node[fill=white,inner sep=.25pt]at(1.30,1.37){$\Delta\theta_i$};\draw[->](1.39,1.26)--(38:1.98);
+\node[left]at(67:2.33){$\rho=\rho_i$};\node[left]at(67:2.68){$\rho=\rho_i+\Delta\rho_i$};
+\node[right]at(35:3.73){$\theta=\theta_i$};\node[right]at(42:3.73){$\theta=\theta_i+\Delta\theta_i$};
+\end{tikzpicture}

@@ -1,0 +1,21 @@
+\chapter{定积分}\label{u_c5}
+本章讨论积分学的另一个基本问题——定积分问题．我们先从几何与力学问题出发引进定积分的定义，然后讨论它的性质与计算方法．关于定积分的应用，将在第六章讨论．
+\section{定积分的概念与性质}\label{u_c5s1}
+\subsection{定积分问题举例}\label{u_c5s1_sample}
+\begingroup\ctexset{subsubsection={number=\arabic{subsubsection},name={,.}}}
+\subsubsection{曲边梯形的面积}\label{u_c5s1_area}
+设 \(y=f(x)\) 在区间 \([a,b]\) 上非负、连续．由直线 \(x=a,\ x=b,\ y=0\) 及曲线 \(y=f(x)\) 所围成的图形（如\hyperref[u_c5s1_fig01]{图 5-1}）称为\CJKunderwave{曲边梯形}，其中曲线弧称为\CJKunderwave{曲边}．
+
+\noindent\begin{minipage}[t]{.56\linewidth}\vspace{0pt}
+我们知道，矩形的高是不变的，它的面积可按公式
+\[\text{矩形面积}=\text{高}\times\text{底}\]
+来定义和计算．而曲边梯形在底边上各点处的高 \(f(x)\) 在区间 \([a,b]\) 上是变动的，故它的面积不能直接按上述公式来定义和计算．
+\end{minipage}\hfill
+\begin{minipage}[t]{.41\linewidth}\vspace{0pt}\centering
+\adjustbox{max width=.985\linewidth}{\input{figures/c5s1-fig01.tex}}\captionof{figure}{}\label{u_c5s1_fig01}
+\end{minipage}\par
+然而，由于曲边梯形的高 \(f(x)\) 在区间 \([a,b]\) 上是连续变化的，在很小一段区间上它的变化很小，近似于不变．因此，如果把区间 \([a,b]\) 划分为许多小区间，在每个小区间上用其中某一点处的高来近似代替同一个小区间上的窄曲边梯形的变高，那么，每个窄曲边梯形就可以近似地看成这样得到的窄矩形．我们就以所有这些窄矩形面积之和作为曲边梯形面积的近似值，并把区间 \([a,b]\) 无限细分下去，即使每个小区间的长度都趋于零，这时所有窄矩形面积之和的极限就可定义为\CJKunderwave{曲边梯形的面积}．这个定义同时也给出了计算曲边梯形面积的方法，现详述如下．
+
+在区间 \([a,b]\) 中任意插入若干个分点
+\[a=x_0<x_1<x_2<\cdots<x_{n-1}<x_n=b,\]
+把 \([a,b]\) 分成 \(n\) 个小区间

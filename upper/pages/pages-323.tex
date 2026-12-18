@@ -1,0 +1,29 @@
+% 原印323，例2承上至本页，小节二起；例3的初值条件续324。
+将条件 $\left.\dfrac{\mathrm dx}{\mathrm dt}\right|_{t=0}=0$ 代入 \eqref{u_c7s5_eq05} 式，得
+\[C_1=0,\]
+于是 \eqref{u_c7s5_eq05} 式成为
+\begin{equation}\frac{\mathrm dx}{\mathrm dt}=\frac{F_0}{m}\left(t-\frac{t^2}{2T}\right).\tag{5-6}\label{u_c7s5_eq06}\end{equation}
+把 \eqref{u_c7s5_eq06} 式两端积分，得
+\[x=\frac{F_0}{m}\left(\frac{t^2}{2}-\frac{t^3}{6T}\right)+C_2,\]
+将条件 $\left.x\right|_{t=0}=0$ 代入上式，得
+\[C_2=0.\]
+于是所求质点的运动规律为
+\[x=\frac{F_0}{m}\left(\frac{t^2}{2}-\frac{t^3}{6T}\right),\quad0\leqslant t\leqslant T.\]
+\end{proof}\end{example}
+\subsection{\texorpdfstring{$y''=f(x,y')$}{y″=f(x,y′)} 型的微分方程}\label{u_c7s5_type2}
+方程
+\begin{equation}y''=f(x,y')\tag{5-7}\label{u_c7s5_eq07}\end{equation}
+的右端不显含未知函数 $y$．如果我们设 $y'=p$，那么
+\[y''=\frac{\mathrm dp}{\mathrm dx}=p',\]
+而方程 \eqref{u_c7s5_eq07} 就成为
+\[p'=f(x,p).\]
+这是一个关于变量 $x,p$ 的一阶微分方程．设其通解为
+\[p=\varphi(x,C_1),\]
+但是 $p=\dfrac{\mathrm dy}{\mathrm dx}$，因此又得到一个一阶微分方程
+\[\frac{\mathrm dy}{\mathrm dx}=\varphi(x,C_1).\]
+对它进行积分，便得方程 \eqref{u_c7s5_eq07} 的通解为
+\[y=\int\varphi(x,C_1)\,\mathrm dx+C_2.\]
+\begin{example}\label{u_c7s5_ex03}
+求微分方程
+\[(1+x^2)y''=2xy'\]
+满足初值条件

@@ -1,0 +1,65 @@
+% Original printed folio 044; native LaTeX. No forced page break.
+% 原印044；原PDF物理059；须按印号拼流，不单独编译。
+% pages-044: one general formula continuing the previous page.
+
+\[\lim_{x\to\infty}\frac{a_0x^m+a_1x^{m-1}+\cdots+a_m}
+{b_0x^n+b_1x^{n-1}+\cdots+b_n}
+=\begin{cases}
+0,&\text{当 }n>m,\\[2pt]
+\dfrac{a_0}{b_0},&\text{当 }n=m,\\[2pt]
+\infty,&\text{当 }n<m.
+\end{cases}\]
+
+\par
+
+% pages-044: opens with rational_at_infinity.tex.
+\setcounter{example}{7}
+\begin{example}
+\label{u_c1s5_e08}求 $\displaystyle\lim_{x\to\infty}\frac{\sin x}{x}$．
+
+\begin{proof}[解]
+当 $x\to\infty$ 时，分子及分母的极限都不存在，故关于商的极限的运算法则不能应用．如果把 $\dfrac{\sin x}{x}$ 看作 $\sin x$ 与 $\dfrac1x$ 的乘积，由于 $\dfrac1x$ 当 $x\to\infty$ 时为无穷小，而 $\sin x$ 是有界函数，则根据本节\hyperref[u_c1s5_prod]{定理 2}，有
+
+\[\lim_{x\to\infty}\frac{\sin x}{x}=0.\]
+
+\end{proof}
+
+\end{example}
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{定理（复合函数的极限运算法则） 6}]\phantomsection\label{u_c1s5_compose}
+\begingroup\bfseries 设函数 $y=f[g(x)]$ 是由函数 $u=g(x)$ 与函数 $y=f(u)$ 复合而成，$f[g(x)]$ 在点 $x_0$ 的某去心邻域内有定义，若 $\displaystyle\lim_{x\to x_0}g(x)=u_0$，$\displaystyle\lim_{u\to u_0}f(u)=A$，且存在 $\delta_0>0$，当 $x\in\mathring U(x_0,\delta_0)$ 时，有 $g(x)\ne u_0$，则
+
+\[\lim_{x\to x_0}f[g(x)]=\lim_{u\to u_0}f(u)=A.\]
+
+\endgroup
+\end{trivlist}
+
+
+\begin{proof}[证]
+按函数极限的定义，要证：$\forall\,\varepsilon>0$，$\exists\,\delta>0$，使得当 $0<|x-x_0|<\delta$ 时，
+
+\[|f[g(x)]-A|<\varepsilon\]
+
+成立．
+
+\par 由于 $\displaystyle\lim_{u\to u_0}f(u)=A$，$\forall\,\varepsilon>0$，$\exists\,\eta>0$，当 $0<|u-u_0|<\eta$ 时，$|f(u)-A|<\varepsilon$ 成立．\par
+
+
+\par 又由于 $\displaystyle\lim_{x\to x_0}g(x)=u_0$，对于上面得到的 $\eta>0$，$\exists\,\delta_1>0$，当 $0<|x-x_0|<\delta_1$ 时，$|g(x)-u_0|<\eta$ 成立．\par
+
+
+\par 由假设，当 $x\in\mathring U(x_0,\delta_0)$ 时，$g(x)\ne u_0$．取 $\delta=\min\{\delta_0,\delta_1\}$，则当 $0<|x-x_0|<\delta$ 时，$|g(x)-u_0|<\eta$ 及 $|g(x)-u_0|\ne0$ 同时成立，即 $0<|g(x)-u_0|<\eta$ 成立，从而
+
+\[|f[g(x)]-A|=|f(u)-A|<\varepsilon\]
+
+成立．证毕．\par
+
+\end{proof}
+
+
+\par 在\hyperref[u_c1s5_compose]{定理 6}中，把 $\displaystyle\lim_{x\to x_0}g(x)=u_0$ 换成 $\displaystyle\lim_{x\to x_0}g(x)=\infty$ 或 $\displaystyle\lim_{x\to\infty}g(x)=\infty$，而把 $\displaystyle\lim_{u\to u_0}f(u)=A$ 换成 $\displaystyle\lim_{u\to\infty}f(u)=A$，可得类似的定理．\par
+
+
+\par \hyperref[u_c1s5_compose]{定理 6}表示，如果函数 $g(x)$ 和 $f(u)$ 满足该定理的条件，那么作代换 $u=g(x)$ 可把求 $\displaystyle\lim_{x\to x_0}f[g(x)]$ 化为求 $\displaystyle\lim_{u\to u_0}f(u)$，这里 $u_0=\displaystyle\lim_{x\to x_0}g(x)$．\par

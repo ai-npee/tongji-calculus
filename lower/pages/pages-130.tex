@@ -1,0 +1,47 @@
+% 原书印页 130：完成例1，起例2。
+\noindent 解此方程组，得到 $a=-0.303\,6,b=27.125$．这样便得到所求经验公式为
+\begin{equation}\label{l_e910_2}
+y=f(t)=-0.303\,6t+27.125.
+\end{equation}
+\noindent 由\eqref{l_e910_2}式算出的函数值 $f(t_i)$ 与实测的 $y_i$ 有一定的偏差．现列表比较如下：
+\begin{center}
+\small\renewcommand{\arraystretch}{1.29}\setlength{\tabcolsep}{3pt}%
+\begin{tabularx}{\linewidth}{@{}c|*{7}{>{\centering\arraybackslash}X|}>{\centering\arraybackslash}X@{}}
+\hline
+$t_i$ & 0 & 1 & 2 & 3 & 4 & 5 & 6 & 7\\ \hline
+\shortstack{实测的\\$y_i/\mathrm{mm}$} & 27.0 & 26.8 & 26.5 & 26.3 & 26.1 & 25.7 & 25.3 & 24.8\\[.55ex] \hline
+\shortstack{算得的\\$f(t_i)/\mathrm{mm}$} & 27.125 & 26.821 & 26.518 & 26.214 & 25.911 & 25.607 & 25.303 & 25.000\\[.55ex] \hline
+偏差 & $-0.125$ & $-0.021$ & $-0.018$ & 0.086 & 0.189 & 0.093 & $-0.003$ & $-0.200$\\ \hline
+\end{tabularx}
+\end{center}
+
+偏差的平方和 $M=0.108\,165$，它的算术平方根 $\sqrt{M}=0.329$．$\sqrt{M}$称为\CJKunderwave{均方误差}，它的大小在一定程度上反映了用经验公式来近似表达原来函数关系的近似程度的好坏．
+\renewcommand{\qedsymbol}{}%
+\end{proof}
+
+在\hyperref[l_ex910_1]{例\ref*{l_ex910_1}}中，按实验数据描出的图形接近于一条直线．在这种情形下，就可认为函数关系是线性函数类型的，从而问题可化为求解一个二元一次方程组，计算比较方便．还有一些实际问题，经验公式的类型不是线性函数，但可以设法把它化成线性函数的类型来讨论．举例说明于下：
+
+\begin{example}\label{l_ex910_2}
+在研究某单分子化学反应速度时，得到下列数据：
+\begin{center}
+\small\renewcommand{\arraystretch}{1.36}\setlength{\tabcolsep}{3pt}%
+\begin{tabularx}{\linewidth}{@{}*{8}{>{\centering\arraybackslash}X|}>{\centering\arraybackslash}X@{}}
+\hline
+$i$ & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8\\ \hline
+$\tau_i$ & 3 & 6 & 9 & 12 & 15 & 18 & 21 & 24\\ \hline
+$y_i$ & 57.6 & 41.9 & 31.0 & 22.7 & 16.6 & 12.2 & 8.9 & 6.5\\ \hline
+\end{tabularx}
+\end{center}
+\noindent 其中 $\tau$ 表示从实验开始算起的时间，$y$ 表示时刻 $\tau$ 反应物的量．试根据上述数据定出经验公式 $y=f(\tau)$．
+\end{example}
+
+\begin{proof}[解]
+由化学反应速度的理论知道，$y=f(\tau)$ 应是指数函数：$y=k\mathrm e^{m\tau}$，其中 $k$ 和 $m$ 是待定常数．对这批数据，先来验证这个结论．为此，在 $y=k\mathrm e^{m\tau}$ 的两边取常用对数，得
+\[
+\lg y=(m\cdot\lg\mathrm e)\tau+\lg k.
+\]
+\noindent 记 $m\cdot\lg\mathrm e$ 即 $0.434\,3m=a,\lg k=b$，则上式可写为
+\[
+\lg y=a\tau+b,
+\]
+\noindent 于是 $\lg y$ 就是 $\tau$ 的线性函数．所以，把表中各对数据 $(\tau_i,y_i)$（$i=1,2,\dots,8$）所对应的点描在半对数坐标纸上（半对数坐标纸的横轴上各点处所标明的数字与普%

@@ -1,0 +1,38 @@
+% 原印275：阿贝尔定理几何解释、推论、收敛半径和定理2开头，图12–3。
+的任何 $x$，幂级数都收敛；如果幂级数在 $x=x_0$ 处发散，那么对于闭区间 $[-|x_0|,|x_0|]$ 外的任何 $x$，幂级数都发散．
+
+设已给幂级数在数轴上既有收敛点（不仅是原点）也有发散点．现在从原点沿数轴向右方走，最初只遇到收敛点，然后就只遇到发散点．这两部分的界点可能是收敛点也可能是发散点．
+\par\noindent\begin{minipage}[t]{.53\linewidth}\vspace{0pt}
+从原点沿数轴向左方走情形也是如此．两个界点 $P$ 与 $P'$ 在原点的两侧，且由\hyperref[l_t123_1]{定理1}可以证明它们到原点的距离是一样的（\hyperref[l_f12_3]{\mbox{图\,12--3}}）．
+\end{minipage}\hfill
+\begin{minipage}[t]{.43\linewidth}\vspace{0pt}\captionsetup{type=figure}\centering
+\adjustbox{max width=\linewidth}{\input{figures/figure-12-03.tex}}
+\caption{}\label{l_f12_3}
+\end{minipage}\par
+从上面的几何说明，得到下述重要推论：
+\begin{corollary*}\phantomsection\label{l_t123_cor1}
+如果幂级数 $\displaystyle\sum_{n=0}^\infty a_nx^n$ 不是仅在 $x=0$ 一点收敛，也不是在整个数轴上都收敛，那么必有一个确定的正数 $R$ 存在，使得
+
+当 $|x|<R$ 时，幂级数绝对收敛；
+
+当 $|x|>R$ 时，幂级数发散；
+
+当 $x=R$ 与 $x=-R$ 时，幂级数可能收敛也可能发散．
+\end{corollary*}
+正数 $R$ 通常叫做幂级数\eqref{l_e123_3}的\CJKunderwave{收敛半径}．开区间 $(-R,R)$ 叫做幂级数\eqref{l_e123_3}的\CJKunderwave{收敛区间}．再由幂级数在 $x=\pm R$ 处的收敛性就可以决定它的收敛域是 $(-R,R)$、$[-R,R)$、$(-R,R]$ 或 $[-R,R]$ 这四个区间之一．
+
+如果幂级数\eqref{l_e123_3}只在 $x=0$ 处收敛，这时收敛域只有一点 $x=0$，但为了方便起见，规定这时收敛半径 $R=0$；如果幂级数\eqref{l_e123_3}对一切 $x$ 都收敛，则规定收敛半径 $R=+\infty$，这时收敛域是 $(-\infty,+\infty)$．这两种情形确实都是存在的，见下面的\hyperref[l_ex123_2]{例2}及\hyperref[l_ex123_3]{例3}．
+
+关于幂级数的收敛半径的求法，有下面的定理．
+\begin{theorem}\label{l_t123_2}
+如果
+\[\lim_{n\to\infty}\left|\frac{a_{n+1}}{a_n}\right|=\rho,\]
+其中 $a_n,a_{n+1}$ 是幂级数 $\displaystyle\sum_{n=0}^\infty a_nx^n$ 的相邻两项的系数，那么这幂级数的收敛半径
+\[R=\begin{cases}
+\dfrac1\rho,&\rho\ne0,\\[.5ex]
++\infty,&\rho=0,\\
+0,&\rho=+\infty .
+\end{cases}\]
+\end{theorem}
+\begin{proof}[证]\renewcommand{\qed}{}
+考察幂级数\eqref{l_e123_3}的各项取绝对值所成的级数

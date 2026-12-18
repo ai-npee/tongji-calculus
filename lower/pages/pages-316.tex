@@ -1,0 +1,47 @@
+% 原印316：正弦与余弦系数，式(7–8)–(7–11)；例4开头跨317。
+由于奇函数在对称区间上的积分为零，偶函数在对称区间上的积分等于半区间上积分的两倍，因此，
+
+当 $f(x)$ 为奇函数时，$f(x)\cos nx$ 是奇函数，$f(x)\sin nx$ 是偶函数，故
+\begin{equation}
+\left.\begin{aligned}
+ a_n&=0&& (n=0,1,2,\cdots),\\
+ b_n&=\frac2\pi\int_0^\pi f(x)\sin nx\,\mathrm dx&& (n=1,2,3,\cdots).
+\end{aligned}\right\}
+\tag{7-8}\label{l_e127_8}
+\end{equation}
+即知奇函数的傅里叶级数是只含有正弦项的\CJKunderwave{正弦级数}
+\begin{equation}
+ \sum_{n=1}^\infty b_n\sin nx.
+ \tag{7-9}\label{l_e127_9}
+\end{equation}
+当 $f(x)$ 为偶函数时，$f(x)\cos nx$ 是偶函数，$f(x)\sin nx$ 是奇函数，故
+\begin{equation}
+\left.\begin{aligned}
+ a_n&=\frac2\pi\int_0^\pi f(x)\cos nx\,\mathrm dx&& (n=0,1,2,\cdots),\\
+ b_n&=0&& (n=1,2,3,\cdots).
+\end{aligned}\right\}
+\tag{7-10}\label{l_e127_10}
+\end{equation}
+即知偶函数的傅里叶级数是只含常数项和余弦项的\CJKunderwave{余弦级数}
+\begin{equation}
+ \frac{a_0}2+\sum_{n=1}^\infty a_n\cos nx.
+ \tag{7-11}\label{l_e127_11}
+\end{equation}
+\begin{example}\label{l_ex127_4}
+设 $f(x)$ 是周期为 $2\pi$ 的周期函数，它在 $[-\pi,\pi)$ 上的表达式为 $f(x)=x$．将 $f(x)$ 展开成傅里叶级数，并作出级数的和函数的图形．
+\end{example}
+\begin{proof}[解]\renewcommand{\qed}{}
+首先，所给函数满足\hyperref[l_t127_dirichlet]{收敛定理}的条件，它在点
+\[x=(2k+1)\pi\quad(k=0,\pm1,\pm2,\cdots)\]
+处不连续，因此 $f(x)$ 的傅里叶级数在点 $x=(2k+1)\pi$ 处收敛于
+\[\frac{f(\pi^-)+f(-\pi^+)}{2}=\frac{\pi+(-\pi)}2=0,\]
+在连续点 $x\;(x\ne(2k+1)\pi)$ 处收敛于 $f(x)$．
+
+其次，若不计 $x=(2k+1)\pi\;(k=0,\pm1,\pm2,\cdots)$，则 $f(x)$ 是周期为 $2\pi$ 的奇函数．显然，此时\eqref{l_e127_8}式仍成立．按公式\eqref{l_e127_8}有 $a_n=0\;(n=0,1,2,\cdots)$，而
+\begin{align*}
+b_n&=\frac2\pi\int_0^\pi f(x)\sin nx\,\mathrm dx=\frac2\pi\int_0^\pi x\sin nx\,\mathrm dx\\
+&=\frac2\pi\left[-\frac{x\cos nx}n+\frac{\sin nx}{n^2}\right]_0^\pi\\
+&=-\frac2n\cos n\pi=\frac2n(-1)^{n+1}\quad(n=1,2,3,\cdots).
+\end{align*}
+将求得的 $b_n$ 代入正弦级数\eqref{l_e127_9}，得 $f(x)$ 的傅里叶级数展开式为
+\[f(x)=2\left(\sin x-\frac12\sin2x+\frac13\sin3x-\cdots+\frac{(-1)^{n+1}}n\sin nx+\cdots\right)\]

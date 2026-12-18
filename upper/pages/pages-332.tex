@@ -1,0 +1,29 @@
+\begin{proof}\renewcommand{\qedsymbol}{}
+将\eqref{u_c7s6_eq07}式代入\eqref{u_c7s6_eq06}式左端，得
+\[\begin{aligned}
+ &[C_1y_1''+C_2y_2'']+P(x)[C_1y_1'+C_2y_2']+Q(x)[C_1y_1+C_2y_2]\\
+ &=C_1[y_1''+P(x)y_1'+Q(x)y_1]+C_2[y_2''+P(x)y_2'+Q(x)y_2].
+\end{aligned}\]
+由于 $y_1$ 与 $y_2$ 是方程\eqref{u_c7s6_eq06}的解，上式右端方括号中的表达式都恒等于零，因而整个式子恒等于零，所以\eqref{u_c7s6_eq07}式是方程\eqref{u_c7s6_eq06}的解．
+\end{proof}
+解\eqref{u_c7s6_eq07}从形式上来看含有 $C_1$ 与 $C_2$ 两个任意常数，但它不一定是方程\eqref{u_c7s6_eq06}的通解．例如，设 $y_1(x)$ 是\eqref{u_c7s6_eq06}的一个解，则 $y_2(x)=2y_1(x)$ 也是\eqref{u_c7s6_eq06}的解．这时\eqref{u_c7s6_eq07}式成为 $y=C_1y_1(x)+2C_2y_1(x)$，可以把它改写成 $y=Cy_1(x)$，其中 $C=C_1+2C_2$．这显然不是\eqref{u_c7s6_eq06}的通解．那么在什么情况下\eqref{u_c7s6_eq07}式才是方程\eqref{u_c7s6_eq06}的通解呢？要解决这个问题，还得引入一个新的概念，即所谓函数组的线性相关与线性无关．
+
+设 $y_1(x),y_2(x),\ldots,y_n(x)$ 为定义在区间 $I$ 上的 $n$ 个函数，如果存在 $n$ 个不全为零的常数 $k_1,k_2,\ldots,k_n$，使得当 $x\in I$ 时有恒等式
+\[k_1y_1+k_2y_2+\cdots+k_ny_n\equiv0\]
+成立，那么称这 $n$ 个函数在区间 $I$ 上\CJKunderwave{线性相关}；否则称\CJKunderwave{线性无关}．
+
+例如，函数 $1,\cos^2x,\sin^2x$ 在整个数轴上是线性相关的．因为取 $k_1=1$，$k_2=k_3=-1$，就有恒等式
+\[1-\cos^2x-\sin^2x\equiv0.\]
+又如，函数 $1,x,x^2$ 在任何区间 $(a,b)$ 内是线性无关的．因为如果 $k_1,k_2,k_3$ 不全为零，那么在该区间内至多只有两个 $x$ 值能使二次三项式
+\[k_1+k_2x+k_3x^2\]
+为零；要使它恒等于零，必须 $k_1,k_2,k_3$ 全为零．
+
+应用上述概念可知，对于两个函数的情形，它们线性相关与否，只要看它们的比是否为常数：如果比为常数，那么它们就线性相关；否则就线性无关．
+
+有了一组函数线性相关或线性无关的概念后，我们有如下关于二阶齐次线性微分方程\eqref{u_c7s6_eq06}的通解结构的定理．
+\begin{theorem}\label{u_c7s6_thm02}\bfseries
+如果 $y_1(x)$ 与 $y_2(x)$ 是方程\eqref{u_c7s6_eq06}的两个线性无关的特解，那么
+\[y=C_1y_1(x)+C_2y_2(x)\quad(C_1,C_2\text{ 是任意常数})\]
+就是方程\eqref{u_c7s6_eq06}的通解．
+\end{theorem}
+例如，方程 $y''+y=0$ 是二阶齐次线性方程（这里 $P(x)\equiv0,Q(x)\equiv1$）．容易验证，$y_1=\cos x$ 与 $y_2=\sin x$ 是所给方程的两个解，且 $\dfrac{y_2}{y_1}=\dfrac{\sin x}{\cos x}=\tan x\ne\text{常数}$，即它们是线性无关的．因此方程 $y''+y=0$ 的通解为

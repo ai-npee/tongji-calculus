@@ -1,0 +1,34 @@
+% 原印257：调和级数发散末，带星第三目柯西审敛原理及例4。
+故
+\[s_{2n}-s_n\not\to0\quad(n\to\infty),\]
+与假设级数\eqref{l_e121_5}收敛矛盾．这矛盾说明级数\eqref{l_e121_5}必定发散．
+
+\subsection[\texorpdfstring{\textsuperscript{*}}{*}柯西审敛原理]{\texorpdfstring{\textsuperscript{*}}{*}柯西审敛原理}\label{l_c12s1c}
+怎样判定一个级数的收敛性呢？我们有下述的柯西审敛原理．
+\begin{theorem*}[柯西审敛原理]\phantomsection\label{l_t121_cauchy}
+级数 $\displaystyle\sum_{n=1}^\infty u_n$ 收敛的充分必要条件为：对于任意给定的正数 $\varepsilon$，总存在正整数 $N$，使得当 $n>N$ 时，对于任意的正整数 $p$，都有
+\[|u_{n+1}+u_{n+2}+\cdots+u_{n+p}|<\varepsilon\]
+成立．
+\end{theorem*}
+\begin{proof}[证]\renewcommand{\qed}{}
+设级数 $\displaystyle\sum_{n=1}^\infty u_n$ 的部分和为 $s_n$，因为
+\[|u_{n+1}+u_{n+2}+\cdots+u_{n+p}|=|s_{n+p}-s_n|,\]
+所以由数列的柯西极限存在准则（第一章第六节），即得本定理结论．
+\end{proof}
+\begin{example}\label{l_ex121_4}
+利用\hyperref[l_t121_cauchy]{柯西审敛原理}判定级数 $\displaystyle\sum_{n=1}^\infty\frac1{n^2}$ 的收敛性．
+\end{example}
+\begin{proof}[解]\renewcommand{\qed}{}
+因为对任何正整数 $p$，
+\begin{align*}
+&|u_{n+1}+u_{n+2}+\cdots+u_{n+p}|\\
+&=\frac1{(n+1)^2}+\frac1{(n+2)^2}+\cdots+\frac1{(n+p)^2}\\
+&<\frac1{n(n+1)}+\frac1{(n+1)(n+2)}+\cdots+\frac1{(n+p-1)(n+p)}\\
+&=\left(\frac1n-\frac1{n+1}\right)+\left(\frac1{n+1}-\frac1{n+2}\right)+\cdots
+ +\left(\frac1{n+p-1}-\frac1{n+p}\right)\\
+&=\frac1n-\frac1{n+p}<\frac1n,
+\end{align*}
+所以对于任意给定的正数 $\varepsilon$，取正整数 $N\geqslant\dfrac1\varepsilon$，则当 $n>N$ 时，对任何正整数 $p$，都有
+\[|u_{n+1}+u_{n+2}+\cdots+u_{n+p}|<\varepsilon\]
+成立．按\hyperref[l_t121_cauchy]{柯西审敛原理}，级数 $\displaystyle\sum_{n=1}^\infty\frac1{n^2}$ 收敛．
+\end{proof}

@@ -1,0 +1,39 @@
+% 原印243：斯托克斯公式向量式的行列式，例1、例2开头，图11–29。
+\[\iint_\Sigma
+\begin{vmatrix}
+ \cos\alpha&\cos\beta&\cos\gamma\\[.5ex]
+ \dfrac{\partial}{\partial x}&\dfrac{\partial}{\partial y}&\dfrac{\partial}{\partial z}\\[.5ex]
+ P&Q&R
+\end{vmatrix}\,\mathrm dS
+=\oint_\Gamma P\,\mathrm dx+Q\,\mathrm dy+R\,\mathrm dz,\]
+其中 $\bm n=(\cos\alpha,\cos\beta,\cos\gamma)$ 为有向曲面 $\Sigma$ 在点 $(x,y,z)$ 处的单位法向量．
+
+如果 $\Sigma$ 是 $xOy$ 面上的一块平面闭区域，斯托克斯公式就变成格林公式．因此，格林公式是斯托克斯公式的一种特殊情形．
+\begin{example}\label{l_ex117_1}
+利用斯托克斯公式计算曲线积分 $\displaystyle\oint_\Gamma z\,\mathrm dx+x\,\mathrm dy+y\,\mathrm dz$，其中 $\Gamma$ 为平面 $x+y+z=1$ 被三个坐标面所截成的三角形的整个边界，它的正向与这个平面三角形 $\Sigma$ 上侧的法向量之间符合右手规则（\hyperref[l_f11_29]{\mbox{图\,11--29}}）．
+\end{example}
+\noindent\begin{minipage}[t]{.67\linewidth}\vspace{0pt}
+\begin{proof}[解]\renewcommand{\qed}{}
+按斯托克斯公式，有
+\[\oint_\Gamma z\,\mathrm dx+x\,\mathrm dy+y\,\mathrm dz
+=\iint_\Sigma\mathrm dy\mathrm dz+\mathrm dz\mathrm dx+\mathrm dx\mathrm dy.\]
+而
+\begin{align*}
+\iint_\Sigma\mathrm dy\mathrm dz&=\iint_{D_{yz}}\mathrm d\sigma=\frac12,\\
+\iint_\Sigma\mathrm dz\mathrm dx&=\iint_{D_{zx}}\mathrm d\sigma=\frac12,\\
+\iint_\Sigma\mathrm dx\mathrm dy&=\iint_{D_{xy}}\mathrm d\sigma=\frac12,
+\end{align*}
+\end{proof}\end{minipage}\hfill
+\begin{minipage}[t]{.30\linewidth}\vspace{0pt}\captionsetup{type=figure}\centering
+\adjustbox{max width=\linewidth}{\input{figures/figure-11-29.tex}}
+\caption{}\label{l_f11_29}
+\end{minipage}\par
+\noindent 其中 $D_{yz},D_{zx}$ 与 $D_{xy}$ 分别为 $\Sigma$ 在 $yOz,zOx$ 与 $xOy$ 面上的投影区域，因此
+\[\oint_\Gamma z\,\mathrm dx+x\,\mathrm dy+y\,\mathrm dz=\frac32.\]
+\begin{example}\label{l_ex117_2}
+利用斯托克斯公式计算曲线积分
+\[I=\oint_\Gamma(y^2-z^2)\,\mathrm dx+(z^2-x^2)\,\mathrm dy+(x^2-y^2)\,\mathrm dz,\]
+其中 $\Gamma$ 是用平面 $x+y+z=\dfrac32$ 截立方体 $\{(x,y,z)\mid 0\leqslant x\leqslant1,0\leqslant y\leqslant1,0\leqslant z\leqslant1\}$ 的表面所得的截痕，若从 $Ox$ 轴的正向看去，取逆时针方向（\hyperref[l_f11_30a]{\mbox{图\,11--30(a)}}）．
+\end{example}
+\begin{proof}[解]\renewcommand{\qed}{}
+取 $\Sigma$ 为平面 $x+y+z=\dfrac32$ 的上侧被 $\Gamma$ 所围成的部分，$\Sigma$ 的单位法向量 $\bm n=\dfrac1{\sqrt3}(1,1,1)$，即 $\cos\alpha=\cos\beta=\cos\gamma=\dfrac1{\sqrt3}$．按斯托克斯公式，有

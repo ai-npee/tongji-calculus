@@ -1,0 +1,36 @@
+% 原印254：例3解，第二目性质1、2；性质2证明跨255。
+\noindent 的收敛性．
+\end{example}
+\begin{proof}[解]\renewcommand{\qed}{}
+由于
+\[u_n=\frac1{n(n+1)}=\frac1n-\frac1{n+1},\]
+因此
+\begin{align*}
+s_n&=\frac1{1\cdot2}+\frac1{2\cdot3}+\cdots+\frac1{n(n+1)}\\
+&=\left(1-\frac12\right)+\left(\frac12-\frac13\right)+\cdots+
+ \left(\frac1n-\frac1{n+1}\right)=1-\frac1{n+1}.
+\end{align*}
+从而
+\[\lim_{n\to\infty}s_n=\lim_{n\to\infty}\left(1-\frac1{n+1}\right)=1,\]
+所以这级数收敛，它的和是 $1$．
+\end{proof}
+
+\subsection{收敛级数的基本性质}\label{l_c12s1b}
+根据无穷级数收敛、发散以及和的概念，可以得出收敛级数的几个基本性质．
+\begin{property}\label{l_p121_1}
+如果级数 $\displaystyle\sum_{n=1}^\infty u_n$ 收敛于和 $s$，那么级数 $\displaystyle\sum_{n=1}^\infty ku_n$ 也收敛，且其和为 $ks$．
+\end{property}
+\begin{proof}[证]\renewcommand{\qed}{}
+设级数 $\displaystyle\sum_{n=1}^\infty u_n$ 与级数 $\displaystyle\sum_{n=1}^\infty ku_n$ 的部分和分别为 $s_n$ 与 $\sigma_n$，则
+\[\sigma_n=ku_1+ku_2+\cdots+ku_n=ks_n,\]
+于是
+\[\lim_{n\to\infty}\sigma_n=\lim_{n\to\infty}ks_n=k\lim_{n\to\infty}s_n=ks.\]
+这就表明级数 $\displaystyle\sum_{n=1}^\infty ku_n$ 收敛，且和为 $ks$．
+\end{proof}
+
+由关系式 $\sigma_n=ks_n$ 知道，如果 $\{s_n\}$ 没有极限且 $k\ne0$，那么 $\{\sigma_n\}$ 也不可能有极限．因此我们得到如下结论：\textbf{级数的每一项同乘一个不为零的常数后，它的收敛性不会改变}．
+\begin{property}\label{l_p121_2}
+如果级数 $\displaystyle\sum_{n=1}^\infty u_n$ 与 $\displaystyle\sum_{n=1}^\infty v_n$ 分别收敛于和 $s$ 与 $\sigma$，那么级数 $\displaystyle\sum_{n=1}^\infty (u_n\pm v_n)$ 也收敛，且其和为 $s\pm\sigma$．
+\end{property}
+\begin{proof}[证]\renewcommand{\qed}{}
+设级数 $\displaystyle\sum_{n=1}^\infty u_n$ 与 $\displaystyle\sum_{n=1}^\infty v_n$ 的部分和分别为 $s_n$ 与 $\sigma_n$，则级数 $\displaystyle\sum_{n=1}^\infty (u_n\pm v_n)$ 的部分和

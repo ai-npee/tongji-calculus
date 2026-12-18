@@ -1,0 +1,32 @@
+于是所求正劈锥体的体积为
+\[\begin{aligned}
+V&=\int_{-R}^R A(x)\,\mathrm{d}x=h\int_{-R}^R\sqrt{R^2-x^2}\,\mathrm{d}x
+ =2h\int_0^R\sqrt{R^2-x^2}\,\mathrm{d}x\\
+ &=2R^2h\int_0^{\pi/2}\sin^2\theta\,\mathrm{d}\theta=\frac{\pi R^2h}{2}.
+\end{aligned}\]
+\end{proof}
+由此可知正劈锥体的体积等于同底同高的圆柱体体积的一半．
+\subsection{平面曲线的弧长}\label{u_c6s2_length}
+我们知道，圆的周长可以利用圆的内接正多边形的周长当边数无限增多时的极限来确定．现在用类似的方法来建立平面的连续曲线弧长的概念，从而应用定积分来计算弧长．
+
+设 $A,B$ 是曲线弧的两个端点．在弧 $\overset{\frown}{AB}$ 上依次任取分点 $A=M_0,M_1,M_2,\ldots,$\newline $M_{i-1},M_i,\ldots,M_{n-1},M_n=B$，并依次连接相邻的分点得一折线（\hyperref[u_c6s2_fig16]{图 6-16}）．当分点的数目无限增加且每个小段 $\overset{\frown}{M_{i-1}M_i}$ 都缩向一点时，如果此折线的长 $\displaystyle\sum_{i=1}^n |M_{i-1}M_i|$ 的极限存在，那么称此极限为\CJKunderwave{曲线弧 $\overset{\frown}{AB}$ 的弧长}，并称此曲线弧 $\overset{\frown}{AB}$ 是\CJKunderwave{可求长}的．
+\begin{center}
+\adjustbox{max width=\linewidth,max height=.24\textheight}{\input{figures/figure-6-16.tex}}
+\captionsetup{hypcap=false,labelsep=space,font={small,bf}}\captionof{figure}{}\label{u_c6s2_fig16}
+\end{center}
+对光滑的曲线弧（参看\ifcsname r@u_c3s7_smoothnote\endcsname\hyperref[u_c3s7_smoothnote]{第170页上的脚注}\else 第170页上的脚注\fi{}），有如下结论：
+\begin{theorem*}\label{u_c6s2_thm}
+光滑曲线弧是可求长的．
+\end{theorem*}
+这个定理我们不加证明．由于光滑曲线弧是可求长的，故可应用定积分来计算弧长．下面我们利用定积分的元素法来讨论平面光滑曲线弧长的计算公式．
+
+设曲线弧由参数方程
+\[\begin{cases}x=\varphi(t),\\y=\psi(t)\end{cases}\quad(\alpha\leqslant t\leqslant\beta)\]
+给出，其中 $\varphi(t)$、$\psi(t)$ 在 $[\alpha,\beta]$ 上具有连续导数，且 $\varphi'(t)$、$\psi'(t)$ 不同时为零．现在来计算这曲线弧的长度．
+
+取参数 $t$ 为积分变量，它的变化区间为 $[\alpha,\beta]$．相应于 $[\alpha,\beta]$ 上任一小区间 $[t,t+\mathrm{d} t]$ 的小弧段的长度 $\Delta s$ 近似等于对应的弦的长度 $\sqrt{(\Delta x)^2+(\Delta y)^2}$，因为
+\[\begin{aligned}
+\Delta x&=\varphi(t+\mathrm{d} t)-\varphi(t)\approx\mathrm{d} x=\varphi'(t)\,\mathrm{d}t,\\
+\Delta y&=\psi(t+\mathrm{d} t)-\psi(t)\approx\mathrm{d} y=\psi'(t)\,\mathrm{d}t,
+\end{aligned}\]
+所以，$\Delta s$ 的近似值（弧微分）即弧长元素为

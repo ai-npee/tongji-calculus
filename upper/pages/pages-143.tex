@@ -1,0 +1,80 @@
+% 原印143。公式余项从上一叶自然继续。
+\noindent 其中
+\[
+R_n(x)=\frac{\alpha(\alpha-1)\cdots(\alpha-n+1)(\alpha-n)}{(n+1)!}
+(1+\theta x)^{\alpha-n-1}x^{n+1}\quad(0<\theta<1).
+\]
+
+由以上带有拉格朗日余项的麦克劳林公式，易得相应的带有佩亚诺余项的麦克劳林公式，读者可自行写出．
+
+\begin{example}\label{u_c3s3_ex03}
+利用带有佩亚诺余项的麦克劳林公式，求极限
+$\displaystyle\lim_{x\to0}\frac{\sin x-x\cos x}{\sin^3x}$．
+\begin{proof}[解]
+\renewcommand{\qedsymbol}{}
+由于分式的分母 $\sin^3x\sim x^3\ (x\to0)$，我们只需将分子中的 $\sin x$ 和 $x\cos x$ 分别用带有佩亚诺余项的三阶麦克劳林公式表示，即
+\[
+\sin x=x-\frac{x^3}{3!}+o(x^3),\quad
+x\cos x=x-\frac{x^3}{2!}+o(x^3).
+\]
+于是
+\[
+\sin x-x\cos x=x-\frac{x^3}{3!}+o(x^3)-x+\frac{x^3}{2!}-o(x^3)
+ =\frac13x^3+o(x^3),
+\]
+对上式作运算时，把两个比 $x^3$ 高阶的无穷小的代数和仍记作 $o(x^3)$，故
+\[
+\lim_{x\to0}\frac{\sin x-x\cos x}{\sin^3x}
+ =\lim_{x\to0}\frac{\frac13x^3+o(x^3)}{x^3}=\frac13.
+\]
+\end{proof}
+\end{example}
+
+\subsection*{习题 3-3}\phantomsection\label{u_c3s3_exercises}\addcontentsline{toc}{subsection}{习题 3-3}
+\begin{enumerate}[label=\arabic*.,ref=\arabic*]
+\item\leavevmode\phantomsection\label{u_c3s3_q01}
+按 $(x-4)$ 的幂展开多项式 $f(x)=x^4-5x^3+x^2-3x+4$．
+\item\leavevmode\phantomsection\label{u_c3s3_q02}
+应用麦克劳林公式，按 $x$ 的幂展开函数 $f(x)=(x^2-3x+1)^3$．
+\item\leavevmode\phantomsection\label{u_c3s3_q03}
+求函数 $f(x)=\sqrt{x}$ 按 $(x-4)$ 的幂展开的带有拉格朗日余项的 $3$ 阶泰勒公式．
+\item\leavevmode\phantomsection\label{u_c3s3_q04}
+求函数 $f(x)=\ln x$ 按 $(x-2)$ 的幂展开的带有佩亚诺余项的 $n$ 阶泰勒公式．
+\item\leavevmode\phantomsection\label{u_c3s3_q05}
+求函数 $f(x)=\dfrac1x$ 按 $(x+1)$ 的幂展开的带有拉格朗日余项的 $n$ 阶泰勒公式．
+\item\leavevmode\phantomsection\label{u_c3s3_q06}
+求函数 $f(x)=\tan x$ 的带有佩亚诺余项的 $3$ 阶麦克劳林公式．
+\item\leavevmode\phantomsection\label{u_c3s3_q07}
+求函数 $f(x)=x\mathrm e^x$ 的带有佩亚诺余项的 $n$ 阶麦克劳林公式．
+\item\leavevmode\phantomsection\label{u_c3s3_q08}
+验证当 $0<x\le\dfrac12$ 时，按公式 $\mathrm e^x\approx 1+x+\dfrac{x^2}2+\dfrac{x^3}6$ 计算 $\mathrm e^x$ 的近似值时，所产生的误差小于 $0.01$，并求 $\sqrt{\mathrm e}$ 的近似值，使误差小于 $0.01$．
+\item\leavevmode\phantomsection\label{u_c3s3_q09}
+应用 $3$ 阶泰勒公式求下列各数的近似值，并估计误差：
+\par\noindent
+\begin{minipage}[t]{.49\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,leftmargin=*,nosep,topsep=0pt]
+\item\leavevmode\phantomsection\label{u_c3s3_q09_p01} $\sqrt[3]{30}$；
+\end{enumerate}
+\end{minipage}\hfill
+\begin{minipage}[t]{.49\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=2,leftmargin=*,nosep,topsep=0pt]
+\item\leavevmode\phantomsection\label{u_c3s3_q09_p02} $\sin18^\circ$．
+\end{enumerate}
+\end{minipage}\par
+\renewcommand{\labelenumi}{\llap{\textsuperscript{*}\hspace{.22em}}\arabic{enumi}.}
+\item\leavevmode\phantomsection\label{u_c3s3_q10}
+利用泰勒公式求下列极限：
+\par\noindent
+\begin{minipage}[t]{.54\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,leftmargin=*,nosep,topsep=0pt]
+\item\leavevmode\phantomsection\label{u_c3s3_q10_p01}
+$\displaystyle\lim_{x\to+\infty}\left(\sqrt[3]{x^3+3x^2}-\sqrt[4]{x^4-2x^3}\right)$；
+\end{enumerate}
+\end{minipage}\hfill
+\begin{minipage}[t]{.44\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=2,leftmargin=*,nosep,topsep=0pt]
+\item\leavevmode\phantomsection\label{u_c3s3_q10_p02}
+$\displaystyle\lim_{x\to0}\frac{\cos x-\mathrm e^{-\frac{x^2}2}}{x^2[x+\ln(1-x)]}$；
+\end{enumerate}
+\end{minipage}\par
+

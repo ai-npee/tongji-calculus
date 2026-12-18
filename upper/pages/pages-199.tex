@@ -1,0 +1,34 @@
+&=\int(\sec^2x-1)^2\sec^2x\mathrm{d}(\sec x)\\
+&=\int(\sec^6x-2\sec^4x+\sec^2x)\mathrm{d}(\sec x)\\
+&=\frac17\sec^7x-\frac25\sec^5x+\frac13\sec^3x+C.
+\end{aligned}\]
+\end{proof}
+一般地，对于 $\tan^n x\sec^{2k}x$ 或 $\tan^{2k-1}x\sec^n x$（$n,k\in\mathbf N_+$）型函数的积分，可依次作变换 $u=\tan x$ 或 $u=\sec x$，求得结果．
+\begin{example}\label{u_c4s2_ex18}
+求 $\displaystyle\int\csc x\mathrm{d}x$．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+\begin{align*}
+\int\csc x\mathrm{d}x&=\int\frac{\mathrm{d}x}{\sin x}=\int\frac{\mathrm{d}x}{2\sin\frac x2\cos\frac x2}\\
+&=\int\frac{\mathrm{d}(\frac x2)}{\tan\frac x2\cos^2\frac x2}=\int\frac{\mathrm{d}(\tan\frac x2)}{\tan\frac x2}=\ln\left|\tan\frac x2\right|+C.
+\end{align*}
+因为
+\[\tan\frac x2=\frac{\sin\frac x2}{\cos\frac x2}=\frac{2\sin^2\frac x2}{\sin x}=\frac{1-\cos x}{\sin x}=\csc x-\cot x,\]
+所以上述不定积分又可表为
+\[\int\csc x\mathrm{d}x=\ln|\csc x-\cot x|+C.\]
+\end{proof}
+\begin{example}\label{u_c4s2_ex19}
+求 $\displaystyle\int\sec x\mathrm{d}x$．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{} 利用\hyperref[u_c4s2_ex18]{上例}的结果，有
+\begin{align*}
+\int\sec x\mathrm{d}x&=\int\csc\left(x+\frac\pi2\right)\mathrm{d}\left(x+\frac\pi2\right)\\
+&=\ln\left|\csc\left(x+\frac\pi2\right)-\cot\left(x+\frac\pi2\right)\right|+C\\
+&=\ln|\sec x+\tan x|+C.
+\end{align*}
+\end{proof}
+\begin{example}\label{u_c4s2_ex20}
+求 $\displaystyle\int\cos3x\cos2x\mathrm{d}x$．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{} 利用三角函数的积化和差公式
+\[\cos A\cos B=\frac12[\cos(A-B)+\cos(A+B)]\]

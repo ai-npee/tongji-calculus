@@ -1,0 +1,22 @@
+\subsection{可化为有理函数的积分举例}\label{u_c4s4_reducible}
+\begin{example}\label{u_c4s4_ex04} 求 \(\displaystyle\int\frac{1+\sin x}{\sin x\,(1+\cos x)}\,\mathrm dx\)．
+\begin{proof}[解] 由三角函数知道，\(\sin x\) 与 \(\cos x\) 都可以用 \(\tan\dfrac x2\) 的有理式表示，即
+\[\sin x=2\sin\frac x2\cos\frac x2
+=\frac{2\tan\frac x2}{\sec^2\frac x2}=\frac{2\tan\frac x2}{1+\tan^2\frac x2},\]
+\[\cos x=\cos^2\frac x2-\sin^2\frac x2
+=\frac{1-\tan^2\frac x2}{\sec^2\frac x2}=\frac{1-\tan^2\frac x2}{1+\tan^2\frac x2}.\]
+如果作变换 \(u=\tan\dfrac x2\ (-\pi<x<\pi)\)\footnote{当 \(x\in((2k-1)\pi,(2k+1)\pi)\) 时，作变换 \(u=\tan\dfrac{x-2k\pi}2=\tan\dfrac x2\)，\(x=2k\pi+2\arctan u\)，以下所得结果相同．}，那么
+\[\sin x=\frac{2u}{1+u^2},\qquad \cos x=\frac{1-u^2}{1+u^2},\]
+而 \(x=2\arctan u\)，从而
+\[\mathrm dx=\frac2{1+u^2}\,\mathrm du.\]
+于是
+\begin{align*}
+&\int\frac{1+\sin x}{\sin x\,(1+\cos x)}\,\mathrm dx\\
+&=\int\frac{\left(1+\dfrac{2u}{1+u^2}\right)\dfrac{2\,\mathrm du}{1+u^2}}
+{\dfrac{2u}{1+u^2}\left(1+\dfrac{1-u^2}{1+u^2}\right)}
+=\frac12\int\left(u+2+\frac1u\right)\,\mathrm du\\
+&=\frac12\left(\frac{u^2}2+2u+\ln|u|\right)+C\\
+&=\frac14\tan^2\frac x2+\tan\frac x2+\frac12\ln\left|\tan\frac x2\right|+C.
+\end{align*}
+本例所用的变量代换 \(u=\tan\dfrac x2\) 对三角函数有理式的积分都可以应用．
+\end{proof}\end{example}

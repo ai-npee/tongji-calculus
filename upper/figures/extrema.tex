@@ -1,0 +1,20 @@
+% 图1-40，原印67。保留原印的坐标写法：低谷标 xi_1，高峰标 xi_2。
+\begin{tikzpicture}[x=8.5mm,y=8.1mm,>=Latex,inner sep=1.2pt,font=\small]
+  \coordinate (A) at (.53,1.00);
+  \coordinate (Pmin) at (1.87,.72);
+  \coordinate (Pmax) at (2.97,2.20);
+  \coordinate (B) at (3.42,2.02);
+  \draw[->] (0,0)--(4.16,0) node[below left]{$x$};
+  \draw[->] (0,0)--(0,2.83) node[left]{$y$};
+  \draw[dashed] (A)--(.53,0) (Pmin)--(1.87,0) (Pmax)--(2.97,0) (B)--(3.42,0);
+  \draw[thick] (A) .. controls (.97,1.60) and (1.32,1.70) .. (1.62,1.14)
+      .. controls (1.73,.91) and (1.81,.71) .. (Pmin)
+      .. controls (2.32,.71) and (2.34,2.22) .. (Pmax)
+      .. controls (3.15,2.23) and (3.30,2.13) .. (B);
+  \node[below left] at (0,0){$O$};
+  \node[below] at (.53,0){$a$};
+  \node[below] at (1.87,0){$\xi_1$};
+  \node[below] at (2.97,0){$\xi_2$};
+  \node[below] at (3.42,0){$b$};
+  \node[above left] at (2.87,2.23){$y=f(x)$};
+\end{tikzpicture}

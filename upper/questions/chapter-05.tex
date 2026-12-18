@@ -1,0 +1,894 @@
+\WorkbookChapter{5}{定积分}\label{u_c5}
+
+\WorkbookSection[2]{1}{定积分的概念与性质}\label{u_c5s1}
+
+\WorkbookStart[2]
+\setcounter{example}{0}
+\begin{example}\WorkbookItemBookmark{例 1}{wb-u_c5s1_ex01}
+\label{u_c5s1_ex01} 利用定义计算定积分 \(\displaystyle\int_0^1 x^2\,\mathrm dx\)．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{1}
+\begin{example}\WorkbookItemBookmark{例 2}{wb-u_c5s1_ex02}
+\label{u_c5s1_ex02} 按梯形法公式 (1-5) 和抛物线法公式 (1-6) 计算定积分 \(\displaystyle\int_0^1\frac4{1+x^2}\,\mathrm dx\) 的近似值（取 \(n=10\)，计算时取 5 位小数）．
+\end{example}
+\WorkbookSpace
+
+\WorkbookExercises[2]{习题 5-1}\phantomsection\label{u_c5s1_exercises}
+
+\newcounter{tjUpperFiveOnePart}
+\providecommand{\TongjiFiveOnePair}[4]{\par\noindent\begin{minipage}[t]{.49\linewidth}\refstepcounter{tjUpperFiveOnePart}\label{#1}（\arabic{tjUpperFiveOnePart}）\(\displaystyle#2\)\end{minipage}\hfill\begin{minipage}[t]{.49\linewidth}\refstepcounter{tjUpperFiveOnePart}\label{#3}（\arabic{tjUpperFiveOnePart}）\(\displaystyle#4\)\end{minipage}\par\smallskip}
+\begin{enumerate}[label=\arabic*.,leftmargin=2em]
+\refstepcounter{enumi}\WorkbookStart[2]
+\item[\optionalmark\arabic{enumi}.]\WorkbookItemBookmark{练习 1}{wb-u_c5s1_q01}\leavevmode\phantomsection\label{u_c5s1_q01} 利用定积分的定义计算由抛物线 \(y=x^2+1\)、两直线 \(x=a,\ x=b\)（\(b>a\)）及 \(x\) 轴所围成的图形的面积．
+
+
+\WorkbookSpace
+\refstepcounter{enumi}\WorkbookStart[3]
+\item[\optionalmark\arabic{enumi}.]\WorkbookItemBookmark{练习 2}{wb-u_c5s1_q02}\leavevmode\phantomsection\label{u_c5s1_q02} 利用定积分的定义计算下列积分：
+\setcounter{tjUpperFiveOnePart}{0}
+\TongjiFiveOnePair{u_c5s1_q02a01}{\int_a^b x\,\mathrm dx\quad(a<b)\text{；}}{u_c5s1_q02a02}{\int_0^1 \mathrm e^x\,\mathrm dx\text{．}}
+
+
+\WorkbookSpace
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 3}{wb-u_c5s1_q03}\label{u_c5s1_q03} 利用定积分的几何意义，证明下列等式：
+\setcounter{tjUpperFiveOnePart}{0}
+\TongjiFiveOnePair{u_c5s1_q03a01}{\int_0^1 2x\,\mathrm dx=1\text{；}}{u_c5s1_q03a02}{\int_0^1\sqrt{1-x^2}\,\mathrm dx=\frac\pi4\text{；}}
+\TongjiFiveOnePair{u_c5s1_q03a03}{\int_{-\pi}^{\pi}\sin x\,\mathrm dx=0\text{；}}{u_c5s1_q03a04}{\int_{-\frac\pi2}^{\frac\pi2}\cos x\,\mathrm dx=2\int_0^{\frac\pi2}\cos x\,\mathrm dx\text{．}}
+
+
+\WorkbookSpace
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 4}{wb-u_c5s1_q04}\label{u_c5s1_q04} 利用定积分的几何意义，求下列积分：
+\setcounter{tjUpperFiveOnePart}{0}
+\TongjiFiveOnePair{u_c5s1_q04a01}{\int_0^t x\,\mathrm dx\quad(t>0)\text{；}}{u_c5s1_q04a02}{\int_{-2}^4\left(\frac x2+3\right)\mathrm dx\text{；}}
+\TongjiFiveOnePair{u_c5s1_q04a03}{\int_{-1}^2 |x|\,\mathrm dx\text{；}}{u_c5s1_q04a04}{\int_{-3}^3\sqrt{9-x^2}\,\mathrm dx\text{．}}
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 5}{wb-u_c5s1_q05}\label{u_c5s1_q05} 设 \(a<b\)，问 \(a,b\) 取什么值时，积分 \(\displaystyle\int_a^b (x-x^2)\,\mathrm dx\) 取得最大值？
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 6}{wb-u_c5s1_q06}\label{u_c5s1_q06} 已知 \(\ln2=\displaystyle\int_0^1\frac1{1+x}\,\mathrm dx\)，试用抛物线法公式 (1-6)，求出 \(\ln2\) 的近似值（取 \(n=10\)，计算时取 4 位小数）．
+
+
+\WorkbookSpace
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 7}{wb-u_c5s1_q07}\label{u_c5s1_q07} 设 \(\displaystyle\int_{-1}^1 3f(x)\,\mathrm dx=18,\quad\int_{-1}^3 f(x)\,\mathrm dx=4,\quad\int_{-1}^3g(x)\,\mathrm dx=3\)．求
+\setcounter{tjUpperFiveOnePart}{0}
+\TongjiFiveOnePair{u_c5s1_q07a01}{\int_{-1}^1 f(x)\,\mathrm dx\text{；}}{u_c5s1_q07a02}{\int_1^3 f(x)\,\mathrm dx\text{；}}
+\TongjiFiveOnePair{u_c5s1_q07a03}{\int_3^{-1}g(x)\,\mathrm dx\text{；}}{u_c5s1_q07a04}{\int_{-1}^{3}\frac15[4f(x)+3g(x)]\,\mathrm dx\text{．}}
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 8}{wb-u_c5s1_q08}\label{u_c5s1_q08} 水利工程中要计算挡水闸门所受的水压力．已知闸门上水的压强 \(p\) 与水深 \(h\) 存在函数关系，且有 \(p=9.8h\ \mathrm{kN/m^2}\)．若闸门高 \(H=3\ \mathrm m\)，宽 \(L=2\ \mathrm m\)，求水面与闸门顶相齐时闸门所受的水压力 \(P\)．
+
+
+\WorkbookSpace
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 9}{wb-u_c5s1_q09}\label{u_c5s1_q09} 证明定积分的性质：
+\begin{enumerate}[label=（\arabic*）]
+\item\label{u_c5s1_q09a01} \(\displaystyle\int_a^b kf(x)\,\mathrm dx=k\int_a^b f(x)\,\mathrm dx\)（\(k\) 是常数）；
+\item\label{u_c5s1_q09a02} \(\displaystyle\int_a^b1\cdot\mathrm dx=\int_a^b\mathrm dx=b-a\)．
+\end{enumerate}
+
+
+\WorkbookSpace
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 10}{wb-u_c5s1_q10}\label{u_c5s1_q10} 估计下列各积分的值：
+\setcounter{tjUpperFiveOnePart}{0}
+\TongjiFiveOnePair{u_c5s1_q10a01}{\int_1^4(x^2+1)\,\mathrm dx\text{；}}{u_c5s1_q10a02}{\int_{\frac\pi4}^{\frac54\pi}(1+\sin^2x)\,\mathrm dx\text{；}}
+
+\TongjiFiveOnePair{u_c5s1_q10a03}{\int_{\frac1{\sqrt3}}^{\sqrt3}x\arctan x\,\mathrm dx\text{；}}{u_c5s1_q10a04}{\int_2^0\mathrm e^{x^2-x}\,\mathrm dx\text{．}}
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 11}{wb-u_c5s1_q11}\label{u_c5s1_q11} 设 \(f(x)\) 在 \([0,1]\) 上连续，证明 \(\displaystyle\int_0^1 f^2(x)\,\mathrm dx\geq\left(\int_0^1f(x)\,\mathrm dx\right)^2\)．
+
+
+\WorkbookSpace
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 12}{wb-u_c5s1_q12}\label{u_c5s1_q12} 设 \(f(x)\) 及 \(g(x)\) 在 \([a,b]\) 上连续，证明：
+\begin{enumerate}[label=（\arabic*）]
+\item\label{u_c5s1_q12a01} 若在 \([a,b]\) 上 \(f(x)\geq0\)，且 \(f(x)\not\equiv0\)，则 \(\displaystyle\int_a^b f(x)\,\mathrm dx>0\)；
+\item\label{u_c5s1_q12a02} 若在 \([a,b]\) 上 \(f(x)\geq0\)，且 \(\displaystyle\int_a^b f(x)\,\mathrm dx=0\)，则在 \([a,b]\) 上 \(f(x)\equiv0\)；
+\item\label{u_c5s1_q12a03} 若在 \([a,b]\) 上 \(f(x)\leq g(x)\)，且 \(\displaystyle\int_a^b f(x)\,\mathrm dx=\int_a^b g(x)\,\mathrm dx\)，则在 \([a,b]\) 上 \(f(x)\equiv g(x)\)．
+\end{enumerate}
+
+
+\WorkbookSpace
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 13}{wb-u_c5s1_q13}\label{u_c5s1_q13} 根据定积分的性质及第 \hyperref[u_c5s1_q12]{12 题}的结论，说明下列各对积分中哪一个的值较大：
+\begin{enumerate}[label=（\arabic*）]
+\item\label{u_c5s1_q13a01} \(\displaystyle\int_0^1x^2\,\mathrm dx\) 还是 \(\displaystyle\int_0^1x^3\,\mathrm dx\)？
+\item\label{u_c5s1_q13a02} \(\displaystyle\int_1^2x^2\,\mathrm dx\) 还是 \(\displaystyle\int_1^2x^3\,\mathrm dx\)？
+\item\label{u_c5s1_q13a03} \(\displaystyle\int_1^2\ln x\,\mathrm dx\) 还是 \(\displaystyle\int_1^2(\ln x)^2\,\mathrm dx\)？
+\item\label{u_c5s1_q13a04} \(\displaystyle\int_0^1x\,\mathrm dx\) 还是 \(\displaystyle\int_0^1\ln(1+x)\,\mathrm dx\)？
+\item\label{u_c5s1_q13a05} \(\displaystyle\int_0^1\mathrm e^x\,\mathrm dx\) 还是 \(\displaystyle\int_0^1(1+x)\,\mathrm dx\)？
+\end{enumerate}
+
+
+\WorkbookSpace
+\end{enumerate}
+
+\WorkbookSection[2]{2}{微积分基本公式}\label{u_c5s2}
+
+\WorkbookStart[2]
+\setcounter{example}{0}
+\begin{example}\WorkbookItemBookmark{例 1}{wb-u_c5s2_ex01}
+\label{u_c5s2_ex01}
+计算\ifcsname r@u_c5s1_ex01\endcsname\hyperref[u_c5s1_ex01]{第一节中的定积分}\else 第一节中的定积分\fi $\displaystyle\int_0^1 x^2\,\mathrm dx$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{1}
+\begin{example}\WorkbookItemBookmark{例 2}{wb-u_c5s2_ex02}
+\label{u_c5s2_ex02}
+计算 $\displaystyle\int_{-1}^{\sqrt3}\frac{\mathrm dx}{1+x^2}$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{2}
+\begin{example}\WorkbookItemBookmark{例 3}{wb-u_c5s2_ex03}
+\label{u_c5s2_ex03}
+计算 $\displaystyle\int_{-2}^{-1}\frac{\mathrm dx}{x}$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[3]
+\setcounter{example}{3}
+\begin{example}\WorkbookItemBookmark{例 4}{wb-u_c5s2_ex04}
+\label{u_c5s2_ex04}
+计算正弦曲线 $y=\sin x$ 在 $[0,\pi]$ 上与 $x$ 轴所围成的平面图形（\hyperref[u_c5s2_fig07]{图5-7}）的面积．
+\setcounter{figure}{6}\input{figures/s52-fig07.tex}
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{4}
+\begin{example}\WorkbookItemBookmark{例 5}{wb-u_c5s2_ex05}
+\label{u_c5s2_ex05}
+汽车以每小时 $36\ \mathrm{km}$ 速度在直道上行驶．到某处需要减速停车，设汽车以等加速度 $a=-5\ \mathrm{m/s^2}$ 刹车．问从开始刹车到停车，汽车驶过了多少距离？
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{5}
+\begin{example}\WorkbookItemBookmark{例 6}{wb-u_c5s2_ex06}
+\label{u_c5s2_ex06}
+证明积分中值定理：若函数 $f(x)$ 在闭区间 $[a,b]$ 上连续，则在开区间 $(a,b)$ 内至少存在一点 $\xi$，使
+\[\int_a^b f(x)\,\mathrm dx=f(\xi)(b-a)\quad (a<\xi<b).\]
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[3]
+\setcounter{example}{6}
+\begin{example}\WorkbookItemBookmark{例 7}{wb-u_c5s2_ex07}
+\label{u_c5s2_ex07}
+设 $f(x)$ 在 $[0,+\infty)$ 内连续且 $f(x)>0$．证明函数
+\[F(x)=\frac{\displaystyle\int_0^x tf(t)\,\mathrm dt}{\displaystyle\int_0^x f(t)\,\mathrm dt}\]
+在 $(0,+\infty)$ 内为单调增加函数．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{7}
+\begin{example}\WorkbookItemBookmark{例 8}{wb-u_c5s2_ex08}
+\label{u_c5s2_ex08}
+求 $\displaystyle\lim_{x\to0}\frac{\displaystyle\int_{\cos x}^1\mathrm e^{-t^2}\,\mathrm dt}{x^2}$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookExercises[2]{习题 5-2}\phantomsection\label{u_c5s2_exercises}
+
+
+\begin{enumerate}[label=\arabic*.,leftmargin=2em,itemsep=.4em]
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 1}{wb-u_c5s2_q01}\label{u_c5s2_q01} 试求函数 $y=\int_0^x\sin t\,\mathrm dt$ 当 $x=0$ 及 $x=\dfrac{\pi}{4}$ 时的导数．
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 2}{wb-u_c5s2_q02}\label{u_c5s2_q02} 求由参数表达式 $x=\int_0^t\sin u\,\mathrm du$，$y=\int_0^t\cos u\,\mathrm du$ 所确定的函数对 $x$ 的导数 $\dfrac{\mathrm dy}{\mathrm dx}$．
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 3}{wb-u_c5s2_q03}\label{u_c5s2_q03} 求由 $\int_0^y\mathrm e^t\,\mathrm dt+\int_0^x\cos t\,\mathrm dt=0$ 所确定的隐函数对 $x$ 的导数 $\dfrac{\mathrm dy}{\mathrm dx}$．
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 4}{wb-u_c5s2_q04}\label{u_c5s2_q04} 当 $x$ 为何值时，函数 $I(x)=\int_0^x t\mathrm e^{-t^2}\,\mathrm dt$ 有极值？
+
+
+\WorkbookSpace
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 5}{wb-u_c5s2_q05}\label{u_c5s2_q05} 计算下列各导数：\par
+\begingroup\setcounter{enumii}{0}
+\def\TJSFiveTwoPart#1#2{\refstepcounter{enumii}\label{#1}（\arabic{enumii}）$\displaystyle #2$}
+\def\TJSFiveTwoPair#1#2{\par\noindent\begin{tabular}{@{}p{.47\linewidth}@{\hspace{.025\linewidth}}p{.48\linewidth}@{}}#1 & #2\end{tabular}\par\smallskip}
+\TJSFiveTwoPair{\TJSFiveTwoPart{u_c5s2_q05a}{\frac{\mathrm d}{\mathrm dx}\int_0^{x^2}\sqrt{1+t^2}\,\mathrm dt\,;}}{\TJSFiveTwoPart{u_c5s2_q05b}{\frac{\mathrm d}{\mathrm dx}\int_{x^2}^{x^3}\frac{\mathrm dt}{\sqrt{1+t^4}}\,;}}
+\TJSFiveTwoPart{u_c5s2_q05c}{\frac{\mathrm d}{\mathrm dx}\int_{\sin x}^{\cos x}\cos(\pi t^2)\,\mathrm dt.}
+\endgroup
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 6}{wb-u_c5s2_q06}\label{u_c5s2_q06} 证明 $f(x)=\int_{-1}^x\sqrt{1+t^3}\,\mathrm dt$ 在 $[-1,+\infty)$ 上是单调增加函数，并求 $(f^{-1})'(0)$．
+
+
+\WorkbookSpace
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 7}{wb-u_c5s2_q07}\label{u_c5s2_q07} 设 $f(x)$ 具有三阶连续导数，$y=f(x)$ 的图形如\hyperref[u_c5s2_fig08]{图5-8}所示．问下列积分中的哪一个积分值为负？
+\par\noindent\begin{minipage}[c]{.40\linewidth}
+（A）$\displaystyle\int_{-1}^3 f(x)\,\mathrm dx$\par\smallskip
+（B）$\displaystyle\int_{-1}^3 f'(x)\,\mathrm dx$\par\smallskip
+（C）$\displaystyle\int_{-1}^3 f''(x)\,\mathrm dx$\par\smallskip
+（D）$\displaystyle\int_{-1}^3 f'''(x)\,\mathrm dx$
+\end{minipage}\hfill\begin{minipage}[c]{.59\linewidth}\centering\setcounter{figure}{7}\input{figures/s52-fig08.tex}\end{minipage}\par
+
+
+\WorkbookSpace
+\WorkbookStart[6]
+\item\WorkbookItemBookmark{练习 8}{wb-u_c5s2_q08}\label{u_c5s2_q08} 计算下列各定积分：
+\begingroup\setcounter{enumii}{0}
+\def\TJSFiveTwoPart#1#2{\refstepcounter{enumii}\label{#1}（\arabic{enumii}）$\displaystyle #2$}
+\def\TJSFiveTwoPair#1#2{\par\noindent\begin{tabular}{@{}p{.47\linewidth}@{\hspace{.025\linewidth}}p{.48\linewidth}@{}}#1 & #2\end{tabular}\par\smallskip}
+\TJSFiveTwoPair{\TJSFiveTwoPart{u_c5s2_q08a}{\int_0^a(3x^2-x+1)\,\mathrm dx\,;}}{\TJSFiveTwoPart{u_c5s2_q08b}{\int_1^2(x^2+\frac1{x^4})\,\mathrm dx\,;}}
+\TJSFiveTwoPair{\TJSFiveTwoPart{u_c5s2_q08c}{\int_4^9\sqrt{x}(1+\sqrt{x})\,\mathrm dx\,;}}{\TJSFiveTwoPart{u_c5s2_q08d}{\int_{1/\sqrt3}^{\sqrt3}\frac{\mathrm dx}{1+x^2}\,;}}
+\TJSFiveTwoPair{\TJSFiveTwoPart{u_c5s2_q08e}{\int_{-\frac12}^{\frac12}\frac{\mathrm dx}{\sqrt{1-x^2}}\,;}}{\TJSFiveTwoPart{u_c5s2_q08f}{\int_0^{\sqrt3 a}\frac{\mathrm dx}{a^2+x^2}\,;}}
+\TJSFiveTwoPair{\TJSFiveTwoPart{u_c5s2_q08g}{\int_0^1\frac{\mathrm dx}{\sqrt{4-x^2}}\,;}}{\TJSFiveTwoPart{u_c5s2_q08h}{\int_{-1}^0\frac{3x^4+3x^2+1}{x^2+1}\,\mathrm dx\,;}}
+\TJSFiveTwoPair{\TJSFiveTwoPart{u_c5s2_q08i}{\int_{-\mathrm e-1}^{-2}\frac{\mathrm dx}{1+x}\,;}}{\TJSFiveTwoPart{u_c5s2_q08j}{\int_0^{\pi/4}\tan^2\theta\,\mathrm d\theta\,;}}
+\TJSFiveTwoPart{u_c5s2_q08k}{\int_0^{2\pi}|\sin x|\,\mathrm dx\,;}\par\smallskip
+\TJSFiveTwoPart{u_c5s2_q08l}{\int_0^2f(x)\,\mathrm dx}，其中 $f(x)=\begin{cases}x+1,&x\leqslant1,\\[2pt]\dfrac12x^2,&x>1.\end{cases}$
+\endgroup
+
+
+\WorkbookSpace
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 9}{wb-u_c5s2_q09}\label{u_c5s2_q09} 设 $k\in\mathbf N_*$．试证下列各题：
+\begingroup\setcounter{enumii}{0}
+\def\TJSFiveTwoPart#1#2{\refstepcounter{enumii}\label{#1}（\arabic{enumii}）$\displaystyle #2$}
+\def\TJSFiveTwoPair#1#2{\par\noindent\begin{tabular}{@{}p{.47\linewidth}@{\hspace{.025\linewidth}}p{.48\linewidth}@{}}#1 & #2\end{tabular}\par\smallskip}
+\TJSFiveTwoPair{\TJSFiveTwoPart{u_c5s2_q09a}{\int_{-\pi}^\pi\cos kx\,\mathrm dx=0\,;}}{\TJSFiveTwoPart{u_c5s2_q09b}{\int_{-\pi}^\pi\sin kx\,\mathrm dx=0\,;}}
+\TJSFiveTwoPair{\TJSFiveTwoPart{u_c5s2_q09c}{\int_{-\pi}^\pi\cos^2kx\,\mathrm dx=\pi\,;}}{\TJSFiveTwoPart{u_c5s2_q09d}{\int_{-\pi}^\pi\sin^2kx\,\mathrm dx=\pi.}}
+\endgroup
+
+
+\WorkbookSpace
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 10}{wb-u_c5s2_q10}\label{u_c5s2_q10} 设 $k,l\in\mathbf N_*$，且 $k\ne l$．证明：
+\begingroup\setcounter{enumii}{0}
+\def\TJSFiveTwoPart#1#2{\refstepcounter{enumii}\label{#1}（\arabic{enumii}）$\displaystyle #2$}
+\def\TJSFiveTwoPair#1#2{\par\noindent\begin{tabular}{@{}p{.47\linewidth}@{\hspace{.025\linewidth}}p{.48\linewidth}@{}}#1 & #2\end{tabular}\par\smallskip}
+\TJSFiveTwoPair{\TJSFiveTwoPart{u_c5s2_q10a}{\int_{-\pi}^\pi\cos kx\sin lx\,\mathrm dx=0\,;}}{\TJSFiveTwoPart{u_c5s2_q10b}{\int_{-\pi}^\pi\cos kx\cos lx\,\mathrm dx=0\,;}}
+\TJSFiveTwoPart{u_c5s2_q10c}{\int_{-\pi}^\pi\sin kx\sin lx\,\mathrm dx=0.}
+\endgroup
+
+
+\WorkbookSpace
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 11}{wb-u_c5s2_q11}\label{u_c5s2_q11} 求下列极限：
+\begingroup\setcounter{enumii}{0}
+\def\TJSFiveTwoPart#1#2{\refstepcounter{enumii}\label{#1}（\arabic{enumii}）$\displaystyle #2$}
+\def\TJSFiveTwoPair#1#2{\par\noindent\begin{tabular}{@{}p{.47\linewidth}@{\hspace{.025\linewidth}}p{.48\linewidth}@{}}#1 & #2\end{tabular}\par\smallskip}
+\TJSFiveTwoPair{\TJSFiveTwoPart{u_c5s2_q11a}{\lim_{x\to0}\frac{\displaystyle\int_0^x\cos t^2\,\mathrm dt}{x}\,;}}{\TJSFiveTwoPart{u_c5s2_q11b}{\lim_{x\to0}\frac{\left(\displaystyle\int_0^x\mathrm e^{t^2}\,\mathrm dt\right)^2}{\displaystyle\int_0^x t\mathrm e^{2t^2}\,\mathrm dt}.}}
+\endgroup
+
+
+\WorkbookSpace
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 12}{wb-u_c5s2_q12}\label{u_c5s2_q12} 设
+\[ f(x)=\begin{cases}x^2,&x\in[0,1),\\ x,&x\in[1,2].\end{cases}\]
+求 $\varPhi(x)=\int_0^x f(t)\,\mathrm dt$ 在 $[0,2]$ 上的表达式，并讨论 $\varPhi(x)$ 在 $(0,2)$ 内的连续性．
+
+
+\WorkbookSpace
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 13}{wb-u_c5s2_q13}\label{u_c5s2_q13} 设
+\[ f(x)=\begin{cases}\dfrac12\sin x,&0\leqslant x\leqslant\pi,\\[3pt]0,&x<0\text{ 或 }x>\pi.\end{cases}\]
+求 $\varPhi(x)=\int_0^xf(t)\,\mathrm dt$ 在 $(-\infty,+\infty)$ 内的表达式．
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 14}{wb-u_c5s2_q14}\label{u_c5s2_q14} 设 $f(x)$ 在 $[a,b]$ 上连续，在 $(a,b)$ 内可导且 $f'(x)\leqslant0$，
+\[ F(x)=\frac1{x-a}\int_a^x f(t)\,\mathrm dt.\]
+证明在 $(a,b)$ 内有 $F'(x)\leqslant0$．
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 15}{wb-u_c5s2_q15}\label{u_c5s2_q15} 设 $F(x)=\int_0^x\dfrac{\sin t}{t}\,\mathrm dt$，求 $F'(0)$．
+
+
+\WorkbookSpace
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 16}{wb-u_c5s2_q16}\label{u_c5s2_q16} 设 $f(x)$ 在 $[0,+\infty)$ 内连续，且 $\lim_{x\to+\infty} f(x)=1$．证明函数
+\[y=\mathrm e^{-x}\int_0^x\mathrm e^t f(t)\,\mathrm dt\]
+满足方程 $\dfrac{\mathrm dy}{\mathrm dx}+y=f(x)$，并求 $\lim_{x\to+\infty}y(x)$．
+
+
+\WorkbookSpace
+\end{enumerate}
+
+\WorkbookSection[2]{3}{定积分的换元法和分部积分法}\label{u_c5s3}
+
+\WorkbookStart[2]
+\setcounter{example}{0}
+\begin{example}\WorkbookItemBookmark{例 1}{wb-u_c5s3_ex01}
+\label{u_c5s3_ex01}
+计算 $\displaystyle\int_0^a\sqrt{a^2-x^2}\,\mathrm{d}x\quad(a>0)$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{1}
+\begin{example}\WorkbookItemBookmark{例 2}{wb-u_c5s3_ex02}
+\label{u_c5s3_ex02}
+计算 $\displaystyle\int_0^{\pi/2}\cos^5 x\sin x\,\mathrm{d}x$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{2}
+\begin{example}\WorkbookItemBookmark{例 3}{wb-u_c5s3_ex03}
+\label{u_c5s3_ex03}
+计算 $\displaystyle\int_0^\pi\sqrt{\sin^3x-\sin^5x}\,\mathrm{d}x$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{3}
+\begin{example}\WorkbookItemBookmark{例 4}{wb-u_c5s3_ex04}
+\label{u_c5s3_ex04}
+计算 $\displaystyle\int_0^4\frac{x+2}{\sqrt{2x+1}}\,\mathrm{d}x$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[3]
+\setcounter{example}{4}
+\begin{example}\WorkbookItemBookmark{例 5}{wb-u_c5s3_ex05}
+\label{u_c5s3_ex05}
+证明：
+
+（1）若 $f(x)$ 在 $[-a,a]$ 上连续且为偶函数，则
+\[\int_{-a}^a f(x)\,\mathrm{d}x=2\int_0^a f(x)\,\mathrm{d}x;\]
+（2）若 $f(x)$ 在 $[-a,a]$ 上连续且为奇函数，则
+\[\int_{-a}^a f(x)\,\mathrm{d}x=0.\]
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[3]
+\setcounter{example}{5}
+\begin{example}\WorkbookItemBookmark{例 6}{wb-u_c5s3_ex06}
+\label{u_c5s3_ex06}
+设 $f(x)$ 在 $[0,1]$ 上连续，证明：
+
+\phantomsection\label{u_c5s3_ex06a}（1）$\displaystyle\int_0^{\pi/2} f(\sin x)\,\mathrm{d}x=\int_0^{\pi/2} f(\cos x)\,\mathrm{d}x$；
+
+\phantomsection\label{u_c5s3_ex06b}（2）$\displaystyle\int_0^\pi x f(\sin x)\,\mathrm{d}x=\frac\pi2\int_0^\pi f(\sin x)\,\mathrm{d}x$，由此计算
+
+\[\int_0^\pi\frac{x\sin x}{1+\cos^2x}\,\mathrm{d}x.\]
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[3]
+\setcounter{example}{6}
+\begin{example}\WorkbookItemBookmark{例 7}{wb-u_c5s3_ex07}
+\label{u_c5s3_ex07}
+设 $f(x)$ 是连续的周期函数，周期为 $T$，证明：
+
+\phantomsection\label{u_c5s3_ex07a}（1）$\displaystyle\int_a^{a+T} f(x)\,\mathrm{d}x=\int_0^T f(x)\,\mathrm{d}x$；
+
+\phantomsection\label{u_c5s3_ex07b}（2）$\displaystyle\int_a^{a+nT} f(x)\,\mathrm{d}x=n\int_0^T f(x)\,\mathrm{d}x\ (n\in\mathbf{N})$，由此计算
+
+\[\int_0^{n\pi}\sqrt{1+\sin2x}\,\mathrm{d}x.\]
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{7}
+\begin{example}\WorkbookItemBookmark{例 8}{wb-u_c5s3_ex08}
+\label{u_c5s3_ex08}
+计算 $\displaystyle\int_0^3\frac{x^2}{(x^2-3x+3)^2}\,\mathrm{d}x$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[3]
+\setcounter{example}{8}
+\begin{example}\WorkbookItemBookmark{例 9}{wb-u_c5s3_ex09}
+\label{u_c5s3_ex09}
+设函数
+\[f(x)=\begin{cases}
+\dfrac{1}{1+\cos x},&-\pi<x<0,\\[.45em]
+x\mathrm{e}^{-x^2},&x\geqslant0,
+\end{cases}\]
+计算 $\displaystyle\int_1^4 f(x-2)\,\mathrm{d}x$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{9}
+\begin{example}\WorkbookItemBookmark{例 10}{wb-u_c5s3_ex10}
+\label{u_c5s3_ex10}
+计算 $\displaystyle\int_0^{1/2}\arcsin x\,\mathrm{d}x$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{10}
+\begin{example}\WorkbookItemBookmark{例 11}{wb-u_c5s3_ex11}
+\label{u_c5s3_ex11}
+计算 $\displaystyle\int_0^1\mathrm{e}^{\sqrt{x}}\,\mathrm{d}x$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[3]
+\setcounter{example}{11}
+\begin{example}\WorkbookItemBookmark{例 12}{wb-u_c5s3_ex12}
+\label{u_c5s3_ex12}
+证明定积分公式（见附录 \textrm{IV} 积分表公式 147）：
+\[\begin{aligned}
+I_n&=\int_0^{\pi/2}\sin^n x\,\mathrm{d}x\left(=\int_0^{\pi/2}\cos^n x\,\mathrm{d}x\right)\\
+&=\begin{cases}
+\dfrac{n-1}{n}\cdot\dfrac{n-3}{n-2}\cdot\,\cdots\,\cdot\dfrac34\cdot\dfrac12\cdot\dfrac\pi2,&n\text{ 为正偶数},\\[.6em]
+\dfrac{n-1}{n}\cdot\dfrac{n-3}{n-2}\cdot\,\cdots\,\cdot\dfrac45\cdot\dfrac23,&n\text{ 为大于 }1\text{ 的正奇数}.
+\end{cases}
+\end{aligned}\]
+\end{example}
+\WorkbookSpace
+
+\WorkbookExercises[6]{习题 5-3}\phantomsection\label{u_c5s3_exercises}
+
+\begin{enumerate}[label=\arabic*.,ref=\arabic*]
+\WorkbookStart[6]
+\item\WorkbookItemBookmark{练习 1}{wb-u_c5s3_q01}\label{u_c5s3_q01} 计算下列定积分：
+\setcounter{enumii}{0}
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q01_p01}(\arabic{enumii})\enspace $\displaystyle \int_{\pi/3}^{\pi}\sin\left(x+\frac\pi3\right)\,\mathrm{d}x;$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q01_p02}(\arabic{enumii})\enspace $\displaystyle \int_{-2}^1\frac{\mathrm{d} x}{(11+5x)^3};$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q01_p03}(\arabic{enumii})\enspace $\displaystyle \int_0^{\pi/2}\sin\varphi\cos^3\varphi\,\mathrm{d}\varphi;$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q01_p04}(\arabic{enumii})\enspace $\displaystyle \int_0^\pi(1-\sin^3\theta)\,\mathrm{d}\theta;$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q01_p05}(\arabic{enumii})\enspace $\displaystyle \int_{\pi/6}^{\pi/2}\cos^2u\,\mathrm{d}u;$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q01_p06}(\arabic{enumii})\enspace $\displaystyle \int_0^{\sqrt2}\sqrt{2-x^2}\,\mathrm{d}x;$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q01_p07}(\arabic{enumii})\enspace $\displaystyle \int_{-\sqrt2}^{\sqrt2}\sqrt{8-2y^2}\,\mathrm{d} y;$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q01_p08}(\arabic{enumii})\enspace $\displaystyle \int_{1/\sqrt2}^1\frac{\sqrt{1-x^2}}{x^2}\,\mathrm{d}x;$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q01_p09}(\arabic{enumii})\enspace $\displaystyle \int_0^a x^2\sqrt{a^2-x^2}\,\mathrm{d}x\ (a>0);$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q01_p10}(\arabic{enumii})\enspace $\displaystyle \int_1^{\sqrt3}\frac{\mathrm{d} x}{x^2\sqrt{1+x^2}};$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q01_p11}(\arabic{enumii})\enspace $\displaystyle \int_{-1}^1\frac{x\mathrm{d} x}{\sqrt{5-4x}};$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q01_p12}(\arabic{enumii})\enspace $\displaystyle \int_1^4\frac{\mathrm{d} x}{1+\sqrt x};$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q01_p13}(\arabic{enumii})\enspace $\displaystyle \int_{3/4}^1\frac{\mathrm{d} x}{\sqrt{1-x}-1};$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q01_p14}(\arabic{enumii})\enspace $\displaystyle \int_0^{\sqrt{2}a}\frac{x\mathrm{d} x}{\sqrt{3a^2-x^2}}\ (a>0);$\end{minipage}\par\smallskip
+
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q01_p15}(\arabic{enumii})\enspace $\displaystyle \int_0^1 t\mathrm{e}^{-\frac{t^2}{2}}\,\mathrm{d}t;$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q01_p16}(\arabic{enumii})\enspace $\displaystyle \int_1^{\mathrm{e}^2}\frac{\mathrm{d} x}{x\sqrt{1+\ln x}};$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q01_p17}(\arabic{enumii})\enspace $\displaystyle \int_{-2}^0\frac{(x+2)\mathrm{d} x}{x^2+2x+2};$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q01_p18}(\arabic{enumii})\enspace $\displaystyle \int_0^2\frac{x\mathrm{d} x}{(x^2-2x+2)^2};$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q01_p19}(\arabic{enumii})\enspace $\displaystyle \int_{-\pi}^\pi x^4\sin x\,\mathrm{d}x;$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q01_p20}(\arabic{enumii})\enspace $\displaystyle \int_{-\pi/2}^{\pi/2}4\cos^4\theta\,\mathrm{d}\theta;$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q01_p21}(\arabic{enumii})\enspace $\displaystyle \int_{-1/2}^{1/2}\frac{(\arcsin x)^2}{\sqrt{1-x^2}}\,\mathrm{d}x;$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q01_p22}(\arabic{enumii})\enspace $\displaystyle \int_{-5}^5\frac{x^3\sin^2x}{x^4+2x^2+1}\,\mathrm{d}x;$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q01_p23}(\arabic{enumii})\enspace $\displaystyle \int_{-\pi/2}^{\pi/2}\cos x\cos2x\,\mathrm{d}x;$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q01_p24}(\arabic{enumii})\enspace $\displaystyle \int_{-\pi/2}^{\pi/2}\sqrt{\cos x-\cos^3x}\,\mathrm{d}x;$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q01_p25}(\arabic{enumii})\enspace $\displaystyle \int_0^\pi\sqrt{1+\cos2x}\,\mathrm{d}x;$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q01_p26}(\arabic{enumii})\enspace $\displaystyle \int_0^{2\pi}|\sin(x+1)|\,\mathrm{d}x.$\end{minipage}\par\smallskip
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 2}{wb-u_c5s3_q02}\label{u_c5s3_q02} 设 $f(x)$ 在 $[a,b]$ 上连续，证明：
+\[\int_a^b f(x)\,\mathrm{d}x=\int_a^b f(a+b-x)\,\mathrm{d}x.\]
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 3}{wb-u_c5s3_q03}\label{u_c5s3_q03} 证明：$\displaystyle\int_x^1\frac{\mathrm{d} t}{1+t^2}=\int_1^{1/x}\frac{\mathrm{d} t}{1+t^2}\quad (x>0)$．
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 4}{wb-u_c5s3_q04}\label{u_c5s3_q04} 证明：$\displaystyle\int_0^1x^m(1-x)^n\,\mathrm{d}x=\int_0^1x^n(1-x)^m\,\mathrm{d}x\quad(m,n\in\mathbf{N})$．
+
+
+\WorkbookSpace
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 5}{wb-u_c5s3_q05}\label{u_c5s3_q05} 设 $f(x)$ 在 $[0,1]$ 上连续，$n\in\mathbf{Z}$，证明：
+\[\int_{\frac n2\pi}^{\frac{n+1}{2}\pi} f(|\sin x|)\,\mathrm{d}x=
+\int_{\frac n2\pi}^{\frac{n+1}{2}\pi}f(|\cos x|)\,\mathrm{d}x=
+\int_0^{\pi/2} f(\sin x)\,\mathrm{d}x.\]
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 6}{wb-u_c5s3_q06}\label{u_c5s3_q06} 若 $f(t)$ 是连续的奇函数，证明 $\displaystyle\int_0^x f(t)\,\mathrm{d}t$ 是偶函数；若 $f(t)$ 是连续的偶函数，证明 $\displaystyle\int_0^x f(t)\,\mathrm{d}t$ 是奇函数．
+
+
+\WorkbookSpace
+\WorkbookStart[6]
+\item\WorkbookItemBookmark{练习 7}{wb-u_c5s3_q07}\label{u_c5s3_q07} 计算下列定积分：
+\setcounter{enumii}{0}
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q07_p01}(\arabic{enumii})\enspace $\displaystyle \int_0^1 x\mathrm{e}^{-x}\,\mathrm{d}x;$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q07_p02}(\arabic{enumii})\enspace $\displaystyle \int_1^{\mathrm{e}} x\ln x\,\mathrm{d}x;$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q07_p03}(\arabic{enumii})\enspace $\displaystyle \int_0^{2\pi/\omega}t\sin\omega t\,\mathrm{d}t\ (\omega\text{ 为常数});$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q07_p04}(\arabic{enumii})\enspace $\displaystyle \int_{\pi/4}^{\pi/3}\frac{x}{\sin^2x}\,\mathrm{d}x;$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q07_p05}(\arabic{enumii})\enspace $\displaystyle \int_1^4\frac{\ln x}{\sqrt x}\,\mathrm{d}x;$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q07_p06}(\arabic{enumii})\enspace $\displaystyle \int_0^1 x\arctan x\,\mathrm{d}x;$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q07_p07}(\arabic{enumii})\enspace $\displaystyle \int_0^{\pi/2}\mathrm{e}^{2x}\cos x\,\mathrm{d}x;$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q07_p08}(\arabic{enumii})\enspace $\displaystyle \int_1^2x\log_2 x\,\mathrm{d}x;$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q07_p09}(\arabic{enumii})\enspace $\displaystyle \int_0^\pi(x\sin x)^2\,\mathrm{d}x;$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q07_p10}(\arabic{enumii})\enspace $\displaystyle \int_1^{\mathrm{e}}\sin(\ln x)\,\mathrm{d}x;$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q07_p11}(\arabic{enumii})\enspace $\displaystyle \int_{1/\mathrm{e}}^{\mathrm{e}}|\ln x|\,\mathrm{d}x;$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q07_p12}(\arabic{enumii})\enspace $\displaystyle \int_0^1(1-x^2)^{\frac m2}\,\mathrm{d}x\ (m\in\mathbf N_{+});$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q07_p13}(\arabic{enumii})\enspace $\displaystyle J_m=\int_0^\pi x\sin^m x\,\mathrm{d}x\ (m\in\mathbf N_{+}).$\end{minipage}\par\smallskip
+
+
+\WorkbookSpace
+\end{enumerate}
+
+\WorkbookSection[2]{4}{反常积分}\label{u_c5s4}
+
+\WorkbookStart[2]
+\setcounter{example}{0}
+\begin{example}\WorkbookItemBookmark{例 1}{wb-u_c5s4_ex01}
+\label{u_c5s4_ex01}
+计算反常积分 $\displaystyle\int_{-\infty}^{+\infty}\frac{\mathrm{d} x}{1+x^2}$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{1}
+\begin{example}\WorkbookItemBookmark{例 2}{wb-u_c5s4_ex02}
+\label{u_c5s4_ex02}
+计算反常积分 $\displaystyle\int_0^{+\infty}t\mathrm{e}^{-pt}\,\mathrm{d}t$，其中 $p$ 是常数，且 $p>0$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{2}
+\begin{example}\WorkbookItemBookmark{例 3}{wb-u_c5s4_ex03}
+\label{u_c5s4_ex03}
+证明反常积分 $\displaystyle\int_a^{+\infty}\frac{\mathrm{d} x}{x^p}$ $(a>0)$ 当 $p>1$ 时收敛，当 $p\leqslant1$ 时发散．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{3}
+\begin{example}\WorkbookItemBookmark{例 4}{wb-u_c5s4_ex04}
+\label{u_c5s4_ex04}
+计算反常积分
+\[\int_0^a\frac{\mathrm{d} x}{\sqrt{a^2-x^2}}\quad(a>0).\]
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{4}
+\begin{example}\WorkbookItemBookmark{例 5}{wb-u_c5s4_ex05}
+\label{u_c5s4_ex05}
+讨论反常积分 $\displaystyle\int_{-1}^1\frac{\mathrm{d} x}{x^2}$ 的收敛性．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{5}
+\begin{example}\WorkbookItemBookmark{例 6}{wb-u_c5s4_ex06}
+\label{u_c5s4_ex06}
+证明反常积分 $\displaystyle\int_a^b\frac{\mathrm{d} x}{(x-a)^q}$ 当 $0<q<1$ 时收敛，当 $q\geqslant1$ 时发散．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{6}
+\begin{example}\WorkbookItemBookmark{例 7}{wb-u_c5s4_ex07}
+\label{u_c5s4_ex07}
+求反常积分 $\displaystyle\int_0^{+\infty}\frac{\mathrm{d} x}{\sqrt{x(x+1)^3}}$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookExercises[6]{习题 5-4}\phantomsection\label{u_c5s4_exercises}
+
+\begin{enumerate}[label=\arabic*.,ref=\arabic*]
+\WorkbookStart[6]
+\item\WorkbookItemBookmark{练习 1}{wb-u_c5s4_q01}\label{u_c5s4_q01} 判定下列各反常积分的收敛性，如果收敛，计算反常积分的值：
+\setcounter{enumii}{0}
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s4_q01_p01}(\arabic{enumii})\enspace $\displaystyle \int_1^{+\infty}\frac{\mathrm{d} x}{x^4};$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s4_q01_p02}(\arabic{enumii})\enspace $\displaystyle \int_1^{+\infty}\frac{\mathrm{d} x}{\sqrt x};$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s4_q01_p03}(\arabic{enumii})\enspace $\displaystyle \int_0^{+\infty}\mathrm{e}^{-ax}\,\mathrm{d}x\ (a>0);$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s4_q01_p04}(\arabic{enumii})\enspace $\displaystyle \int_0^{+\infty}\frac{\mathrm{d} x}{(1+x)(1+x^2)};$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s4_q01_p05}(\arabic{enumii})\enspace $\displaystyle \int_0^{+\infty}\mathrm{e}^{-pt}\sin\omega t\,\mathrm{d}t\ (p>0,\omega>0);$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s4_q01_p06}(\arabic{enumii})\enspace $\displaystyle \int_{-\infty}^{+\infty}\frac{\mathrm{d} x}{x^2+2x+2};$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s4_q01_p07}(\arabic{enumii})\enspace $\displaystyle \int_0^1\frac{x\mathrm{d} x}{\sqrt{1-x^2}};$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s4_q01_p08}(\arabic{enumii})\enspace $\displaystyle \int_0^2\frac{\mathrm{d} x}{(1-x)^2};$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s4_q01_p09}(\arabic{enumii})\enspace $\displaystyle \int_1^2\frac{x\mathrm{d} x}{\sqrt{x-1}};$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s4_q01_p10}(\arabic{enumii})\enspace $\displaystyle \int_1^{\mathrm e}\frac{\mathrm{d} x}{x\sqrt{1-(\ln x)^2}}.$\end{minipage}\par\smallskip
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 2}{wb-u_c5s4_q02}\label{u_c5s4_q02} 当 $k$ 为何值时，反常积分 $\displaystyle\int_2^{+\infty}\frac{\mathrm{d} x}{x(\ln x)^k}$ 收敛？当 $k$ 为何值时，这反常积分发散？又当 $k$ 为何值时，这反常积分取得最小值？
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 3}{wb-u_c5s4_q03}\label{u_c5s4_q03} 利用递推公式计算反常积分 $I_n=\displaystyle\int_0^{+\infty}x^n\mathrm{e}^{-x}\,\mathrm{d}x\ (n\in\mathbf{N})$．
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 4}{wb-u_c5s4_q04}\label{u_c5s4_q04} 计算反常积分 $\displaystyle\int_0^1\ln x\,\mathrm{d}x$．
+
+
+\WorkbookSpace
+\end{enumerate}
+
+\WorkbookSection[2]{5}{\optionalmark 反常积分的审敛法\quad\texorpdfstring{\(\Gamma\)}{Γ}函数}\label{u_c5s5}
+
+\WorkbookStart[2]
+\setcounter{example}{0}
+\begin{example}\WorkbookItemBookmark{例 1}{wb-u_c5s5_ex01}
+\label{u_c5s5_ex01} 判定反常积分 \(\displaystyle\int_1^{+\infty}\frac{\mathrm dx}{\sqrt[3]{x^4+1}}\) 的收敛性．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{1}
+\begin{example}\WorkbookItemBookmark{例 2}{wb-u_c5s5_ex02}
+\label{u_c5s5_ex02} 判定反常积分 \(\displaystyle\int_1^{+\infty}\frac{\mathrm dx}{x\sqrt{1+x^2}}\) 的收敛性．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{2}
+\begin{example}\WorkbookItemBookmark{例 3}{wb-u_c5s5_ex03}
+\label{u_c5s5_ex03} 判定反常积分 \(\displaystyle\int_1^{+\infty}\frac{x^{3/2}}{1+x^2}\,\mathrm dx\) 的收敛性．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{3}
+\begin{example}\WorkbookItemBookmark{例 4}{wb-u_c5s5_ex04}
+\label{u_c5s5_ex04} 判定反常积分 \(\displaystyle\int_1^{+\infty}\frac{\arctan x}{x}\,\mathrm dx\) 的收敛性．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{4}
+\begin{example}\WorkbookItemBookmark{例 5}{wb-u_c5s5_ex05}
+\label{u_c5s5_ex05} 判定反常积分 \(\displaystyle\int_0^{+\infty}\mathrm e^{-ax}\sin bx\,\mathrm dx\)（\(a,b\) 都是常数，且 \(a>0\)）的收敛性．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{5}
+\begin{example}\WorkbookItemBookmark{例 6}{wb-u_c5s5_ex06}
+\label{u_c5s5_ex06} 判定反常积分 \(\displaystyle\int_1^3\frac{\mathrm dx}{\ln x}\) 的收敛性．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{6}
+\begin{example}\WorkbookItemBookmark{例 7}{wb-u_c5s5_ex07}
+\label{u_c5s5_ex07} 判定椭圆积分
+\[\int_0^1\frac{\mathrm dx}{\sqrt{(1-x^2)(1-k^2x^2)}}\quad(k^2<1)\]
+的收敛性．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{7}
+\begin{example}\WorkbookItemBookmark{例 8}{wb-u_c5s5_ex08}
+\label{u_c5s5_ex08} 判定反常积分 \(\displaystyle\int_0^1\frac1{\sqrt{x}}\sin\frac1x\,\mathrm dx\) 的收敛性．
+\end{example}
+\WorkbookSpace
+
+\WorkbookExercises[6]{\texorpdfstring{\textsuperscript{*}}{*}习题 5-5}\phantomsection\label{u_c5s5_exercises}
+
+\newcounter{tjUpperFiveFivePart}
+\providecommand{\TongjiFiveFivePair}[4]{\par\noindent\begin{minipage}[t]{.49\linewidth}\refstepcounter{tjUpperFiveFivePart}\label{#1}（\arabic{tjUpperFiveFivePart}）\(\displaystyle#2\)\end{minipage}\hfill\begin{minipage}[t]{.49\linewidth}\refstepcounter{tjUpperFiveFivePart}\label{#3}（\arabic{tjUpperFiveFivePart}）\(\displaystyle#4\)\end{minipage}\par\smallskip}
+\providecommand{\TongjiFiveFiveOne}[2]{\par\noindent\refstepcounter{tjUpperFiveFivePart}\label{#1}（\arabic{tjUpperFiveFivePart}）#2\par\smallskip}
+\begin{enumerate}[label=\arabic*.,leftmargin=2em]
+\WorkbookStart[6]
+\item\WorkbookItemBookmark{练习 1}{wb-u_c5s5_q01}\label{u_c5s5_q01} 判定下列反常积分的收敛性：
+\setcounter{tjUpperFiveFivePart}{0}
+\TongjiFiveFivePair{u_c5s5_q01a01}{\int_0^{+\infty}\frac{x^2}{x^4+x^2+1}\,\mathrm dx\text{；}}{u_c5s5_q01a02}{\int_1^{+\infty}\frac{\mathrm dx}{x\sqrt[3]{x^2+1}}\text{；}}
+\TongjiFiveFivePair{u_c5s5_q01a03}{\int_1^{+\infty}\sin\frac1{x^2}\,\mathrm dx\text{；}}{u_c5s5_q01a04}{\int_0^{+\infty}\frac{\mathrm dx}{1+x|\sin x|}\text{；}}
+\TongjiFiveFivePair{u_c5s5_q01a05}{\int_1^{+\infty}\frac{x\arctan x}{1+x^3}\,\mathrm dx\text{；}}{u_c5s5_q01a06}{\int_1^2\frac{\mathrm dx}{(\ln x)^3}\text{；}}
+\TongjiFiveFivePair{u_c5s5_q01a07}{\int_0^1\frac{x^4}{\sqrt{1-x^4}}\,\mathrm dx\text{；}}{u_c5s5_q01a08}{\int_1^2\frac{\mathrm dx}{\sqrt[3]{x^2-3x+2}}\text{．}}
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 2}{wb-u_c5s5_q02}\label{u_c5s5_q02} 设反常积分 \(\displaystyle\int_1^{+\infty}f^2(x)\,\mathrm dx\) 收敛，证明反常积分 \(\displaystyle\int_1^{+\infty}\frac{f(x)}x\,\mathrm dx\) 绝对收敛．
+
+
+\WorkbookSpace
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 3}{wb-u_c5s5_q03}\label{u_c5s5_q03} 用 \(\Gamma\) 函数表示下列积分，并指出这些积分的收敛范围：
+\setcounter{tjUpperFiveFivePart}{0}
+\TongjiFiveFivePair{u_c5s5_q03a01}{\int_0^{+\infty}\mathrm e^{-x^n}\,\mathrm dx\ (n>0)\text{；}}{u_c5s5_q03a02}{\int_0^1\left(\ln\frac1x\right)^p\,\mathrm dx\text{；}}
+\TongjiFiveFiveOne{u_c5s5_q03a03}{\(\displaystyle\int_0^{+\infty}x^m\mathrm e^{-x^n}\,\mathrm dx\ (n\ne0)\)．}
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 4}{wb-u_c5s5_q04}\label{u_c5s5_q04} 证明 \(\displaystyle\Gamma\left(\frac{2k+1}2\right)=\frac{1\cdot3\cdot5\cdots(2k-1)\sqrt{\pi}}{2^k}\)，其中 \(k\in\mathbb N_+\)．
+
+
+\WorkbookSpace
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 5}{wb-u_c5s5_q05}\label{u_c5s5_q05} 证明以下各式（其中 \(n\in\mathbb N_+\)）：
+\setcounter{tjUpperFiveFivePart}{0}
+\TongjiFiveFivePair{u_c5s5_q05a01}{2\cdot4\cdot6\cdots2n=2^n\Gamma(n+1)\text{；}}{u_c5s5_q05a02}{1\cdot3\cdot5\cdots(2n-1)=\frac{\Gamma(2n)}{2^{n-1}\Gamma(n)}\text{；}}
+\TongjiFiveFiveOne{u_c5s5_q05a03}{\(\displaystyle\sqrt{\pi}\,\Gamma(2n)=2^{2n-1}\Gamma(n)\Gamma\left(n+\frac12\right)\)（勒让德（Legendre）倍量公式）．}
+
+
+\WorkbookSpace
+\end{enumerate}
+
+\WorkbookExercises[6]{总习题五}\phantomsection\label{u_c5ex}
+
+\begin{enumerate}[label=\arabic*.,ref=\arabic*]
+\WorkbookStart[6]
+\item\WorkbookItemBookmark{练习 1}{wb-u_c5ex_q01}\label{u_c5ex_q01} 填空：
+\begin{enumerate}[label=(\arabic*),ref=\arabic*]
+\item\label{u_c5ex_q01a} 函数 $f(x)$ 在 $[a,b]$ 上有界是 $f(x)$ 在 $[a,b]$ 上可积的\answerblank[4em]条件，而 $f(x)$ 在 $[a,b]$ 上连续是 $f(x)$ 在 $[a,b]$ 上可积的\answerblank[4em]条件；
+\item\label{u_c5ex_q01b} 对 $[a,+\infty)$ 上非负、连续的函数 $f(x)$，它的变上限积分 $\int_a^x f(t)\,\mathrm dt$ 在 $[a,+\infty)$ 上有界是反常积分 $\int_a^{+\infty} f(x)\,\mathrm dx$ 收敛的\answerblank[4em]条件；
+\let\TJSFiveReviewPlainSub\labelenumii
+\def\labelenumii{\textsuperscript{*}(\arabic{enumii})}
+\item\label{u_c5ex_q01c} 绝对收敛的反常积分 $\int_a^{+\infty}f(x)\,\mathrm dx$ 一定\answerblank[4em]；
+\let\labelenumii\TJSFiveReviewPlainSub
+\item\label{u_c5ex_q01d} 函数 $f(x)$ 在 $[a,b]$ 上有定义且 $|f(x)|$ 在 $[a,b]$ 上可积，此时积分 $\int_a^bf(x)\,\mathrm dx$ \answerblank[4em]存在．
+\item\label{u_c5ex_q01e} 设函数 $f(x)$ 连续，则 $\dfrac{\mathrm d}{\mathrm dx}\int_0^x tf(t^2-x^2)\,\mathrm dt={}$\answerblank[5em]．
+\end{enumerate}
+
+
+\WorkbookSpace
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 2}{wb-u_c5ex_q02}\label{u_c5ex_q02} 以下两题中给出了四个结论，从中选出一个正确的结论：
+\begin{enumerate}[label=(\arabic*),ref=\arabic*]
+\item\label{u_c5ex_q02a} 设 $I=\int_0^1\dfrac{x^4}{\sqrt{1+x}}\,\mathrm dx$，则估计 $I$ 值的大致范围为（\hspace{1.5em}）；
+\par\noindent\begin{tabularx}{\linewidth}{@{}XX@{}}
+（A）$0\leqslant I\leqslant\dfrac{\sqrt2}{10}$ & （B）$\dfrac{\sqrt2}{10}\leqslant I\leqslant\dfrac15$\\[.4em]
+（C）$\dfrac15<I<1$ & （D）$I\geqslant1$
+\end{tabularx}
+\item\label{u_c5ex_q02b} 设 $F(x)$ 是连续函数 $f(x)$ 的一个原函数，则必有（\hspace{1.5em}）．
+\par（A）$F(x)$ 是偶函数 $\Leftrightarrow f(x)$ 是奇函数
+\par（B）$F(x)$ 是奇函数 $\Leftrightarrow f(x)$ 是偶函数
+\par（C）$F(x)$ 是周期函数 $\Leftrightarrow f(x)$ 是周期函数
+\par（D）$F(x)$ 是单调函数 $\Leftrightarrow f(x)$ 是单调函数
+\end{enumerate}
+
+
+\WorkbookSpace
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 3}{wb-u_c5ex_q03}\label{u_c5ex_q03} 回答下列问题：
+\begin{enumerate}[label=(\arabic*),ref=\arabic*]
+\item\label{u_c5ex_q03a} 设函数 $f(x)$ 及 $g(x)$ 在区间 $[a,b]$ 上连续，且 $f(x)\geqslant g(x)$，则 $\int_a^b[f(x)-g(x)]\,\mathrm dx$ 在几何上表示什么？
+\item\label{u_c5ex_q03b} 设函数 $f(x)$ 在区间 $[a,b]$ 上连续，且 $f(x)\geqslant0$，则 $\int_a^b\pi f^2(x)\,\mathrm dx$ 在几何上表示什么？
+\item\label{u_c5ex_q03c} 如果在时刻 $t$ 以 $\varphi(t)$ 的流量（单位时间内流过的流体的体积或质量）向一水池注水，那么 $\int_{t_1}^{t_2}\varphi(t)\,\mathrm dt$ 表示什么？
+\item\label{u_c5ex_q03d} 如果某国人口增长的速率为 $u(t)$，那么 $\int_{T_1}^{T_2}u(t)\,\mathrm dt$ 表示什么？
+\item\label{u_c5ex_q03e} 如果一公司经营某种产品的边际利润函数为 $P'(x)$，那么 $\int_{1000}^{2000}P'(x)\,\mathrm dx$ 表示什么？
+\end{enumerate}
+\let\TJSFiveReviewPlainMain\labelenumi
+\def\labelenumi{\textsuperscript{*}\arabic{enumi}.}
+
+
+\WorkbookSpace
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 4}{wb-u_c5ex_q04}\label{u_c5ex_q04} 利用定积分的定义计算下列极限：
+\let\labelenumi\TJSFiveReviewPlainMain
+\begin{enumerate}[label=(\arabic*),ref=\arabic*]
+\item\label{u_c5ex_q04a} $\displaystyle\lim_{n\to\infty}\frac1n\sum_{i=1}^n\sqrt{1+\frac{i}{n}}$；
+\item\label{u_c5ex_q04b} $\displaystyle\lim_{n\to\infty}\frac{1^p+2^p+\cdots+n^p}{n^{p+1}}\quad(p>0)$．
+\end{enumerate}
+
+
+\WorkbookSpace
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 5}{wb-u_c5ex_q05}\label{u_c5ex_q05} 求下列极限：
+\begin{enumerate}[label=(\arabic*),ref=\arabic*]
+\item\label{u_c5ex_q05a} $\displaystyle\lim_{x\to a}\frac{x}{x-a}\int_a^x f(t)\,\mathrm dt$，其中 $f(x)$ 连续；
+\item\label{u_c5ex_q05b} $\displaystyle\lim_{x\to+\infty}\frac{\int_0^x(\arctan t)^2\,\mathrm dt}{\sqrt{x^2+1}}$．
+\end{enumerate}
+
+
+\WorkbookSpace
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 6}{wb-u_c5ex_q06}\label{u_c5ex_q06} 下列计算是否正确，试说明理由：
+\begin{enumerate}[label=(\arabic*),ref=\arabic*]
+\item\label{u_c5ex_q06a} $\displaystyle\int_{-1}^1\frac{\mathrm dx}{1+x^2}=-\int_{-1}^1\frac{\mathrm d\!\left(\dfrac1x\right)}{1+\left(\dfrac1x\right)^2}=\left[-\arctan\frac1x\right]_{-1}^{1}=-\frac{\pi}{2}$；
+\item\label{u_c5ex_q06b} 因为 $\displaystyle\int_{-1}^1\frac{\mathrm dx}{x^2+x+1}\overset{x=1/t}{=}-\int_{-1}^1\frac{\mathrm dt}{t^2+t+1}$，所以
+\[\int_{-1}^1\frac{\mathrm dx}{x^2+x+1}=0\,;\]
+\item\label{u_c5ex_q06c} $\displaystyle\int_{-\infty}^{+\infty}\frac{x}{1+x^2}\,\mathrm dx=\lim_{A\to+\infty}\int_{-A}^A\frac{x}{1+x^2}\,\mathrm dx=0$．
+\end{enumerate}
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 7}{wb-u_c5ex_q07}\label{u_c5ex_q07} 设 $x>0$，证明：
+\[\int_0^x\frac1{1+t^2}\,\mathrm dt+\int_0^{1/x}\frac1{1+t^2}\,\mathrm dt=\frac{\pi}{2}.\]
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 8}{wb-u_c5ex_q08}\label{u_c5ex_q08} 设 $p>0$，证明：
+\[\frac{p}{p+1}<\int_0^1\frac{\mathrm dx}{1+x^p}<1.\]
+
+
+\WorkbookSpace
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 9}{wb-u_c5ex_q09}\label{u_c5ex_q09} 设 $f(x)$、$g(x)$ 在区间 $[a,b]$ 上均连续，证明：
+\begin{enumerate}[label=(\arabic*),ref=\arabic*]
+\item\label{u_c5ex_q09a} $\displaystyle\left(\int_a^bf(x)g(x)\,\mathrm dx\right)^2\leqslant\int_a^bf^2(x)\,\mathrm dx\cdot\int_a^bg^2(x)\,\mathrm dx$（柯西–施瓦茨不等式）；
+\item\label{u_c5ex_q09b} $\displaystyle\left(\int_a^b[f(x)+g(x)]^2\,\mathrm dx\right)^{\frac12}
+\leqslant\left(\int_a^b f^2(x)\,\mathrm dx\right)^{\frac12}
++\left(\int_a^b g^2(x)\,\mathrm dx\right)^{\frac12}$（闵可夫斯基不等式）．
+\end{enumerate}
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 10}{wb-u_c5ex_q10}\label{u_c5ex_q10} 设 $f(x)$ 在区间 $[a,b]$ 上连续，且 $f(x)>0$．证明：
+\[\int_a^b f(x)\,\mathrm dx\cdot\int_a^b\frac{\mathrm dx}{f(x)}\geqslant(b-a)^2.\]
+
+
+\WorkbookSpace
+\WorkbookStart[6]
+\item\WorkbookItemBookmark{练习 11}{wb-u_c5ex_q11}\label{u_c5ex_q11} 计算下列积分：
+\begingroup\setcounter{enumii}{0}\renewcommand{\theenumii}{\arabic{enumii}}
+\def\TJSReviewFivePart#1#2{\refstepcounter{enumii}\label{#1}(\arabic{enumii})\enspace$\displaystyle #2$}
+\def\TJSReviewFiveRow#1#2{\par\noindent\begin{tabular}{@{}p{.49\linewidth}@{\hspace{.01\linewidth}}p{.49\linewidth}@{}}#1&#2\end{tabular}\par\smallskip}
+\TJSReviewFiveRow{\TJSReviewFivePart{u_c5ex_q11a}{\int_0^{\pi/2}\frac{x+\sin x}{1+\cos x}\,\mathrm dx\,;}}{\TJSReviewFivePart{u_c5ex_q11b}{\int_0^{\pi/4}\ln(1+\tan x)\,\mathrm dx\,;}}
+\TJSReviewFiveRow{\TJSReviewFivePart{u_c5ex_q11c}{\int_0^a\frac{\mathrm dx}{x+\sqrt{a^2-x^2}}\ (a>0)\,;}}{\TJSReviewFivePart{u_c5ex_q11d}{\int_0^{\pi/2}\sqrt{1-\sin2x}\,\mathrm dx\,;}}
+\TJSReviewFiveRow{\TJSReviewFivePart{u_c5ex_q11e}{\int_0^{\pi/2}\frac{\mathrm dx}{1+\cos^2x}\,;}}{\TJSReviewFivePart{u_c5ex_q11f}{\int_0^\pi x\sqrt{\cos^2x-\cos^4x}\,\mathrm dx\,;}}
+\TJSReviewFiveRow{\TJSReviewFivePart{u_c5ex_q11g}{\int_0^\pi x^2|\cos x|\,\mathrm dx\,;}}{\TJSReviewFivePart{u_c5ex_q11h}{\int_0^{+\infty}\frac{\mathrm dx}{\mathrm e^{x+1}+\mathrm e^{3-x}}\,;}}
+\TJSReviewFiveRow{\TJSReviewFivePart{u_c5ex_q11i}{\int_{1/2}^{3/2}\frac{\mathrm dx}{\sqrt{|x^2-x|}}\,;}}{\TJSReviewFivePart{u_c5ex_q11j}{\int_0^x\max\{t^3,t^2,1\}\,\mathrm dt.}}
+\endgroup
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 12}{wb-u_c5ex_q12}\label{u_c5ex_q12} 设 $f(x)$ 为连续函数，证明：
+\[\int_0^xf(t)(x-t)\,\mathrm dt=\int_0^x\left(\int_0^tf(u)\,\mathrm du\right)\,\mathrm dt.\]
+
+
+\WorkbookSpace
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 13}{wb-u_c5ex_q13}\label{u_c5ex_q13} 设 $f(x)$ 在区间 $[a,b]$ 上连续，且 $f(x)>0$，
+\[ F(x)=\int_a^x f(t)\,\mathrm dt+\int_b^x\frac{\mathrm dt}{f(t)},\quad x\in[a,b].\]
+证明：
+\begin{enumerate}[label=(\arabic*),ref=\arabic*]
+\item\label{u_c5ex_q13a} $F'(x)\geqslant2$；
+\item\label{u_c5ex_q13b} 方程 $F(x)=0$ 在区间 $(a,b)$ 内有且仅有一个根．
+\end{enumerate}
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 14}{wb-u_c5ex_q14}\label{u_c5ex_q14} 求 $\displaystyle\int_0^2 f(x-1)\,\mathrm dx$，其中
+\[ f(x)=\begin{cases}\dfrac1{1+\mathrm e^x},&x<0,\\[4pt]\dfrac1{1+x},&x\geqslant0.\end{cases}\]
+
+
+\WorkbookSpace
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 15}{wb-u_c5ex_q15}\label{u_c5ex_q15} 设 $f(x)$ 在区间 $[a,b]$ 上连续，$g(x)$ 在区间 $[a,b]$ 上连续且不变号．证明至少存在一点 $\xi\in[a,b]$，使下式成立
+\[\int_a^b f(x)g(x)\,\mathrm dx=f(\xi)\int_a^b g(x)\,\mathrm dx\quad \text{（积分第一中值定理）}.\]
+\def\labelenumi{\textsuperscript{*}\arabic{enumi}.}
+
+
+\WorkbookSpace
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 16}{wb-u_c5ex_q16}\label{u_c5ex_q16} 证明：$\displaystyle\int_0^{+\infty}x^n\mathrm e^{-x^2}\,\mathrm dx
+=\frac{n-1}{2}\int_0^{+\infty}x^{n-2}\mathrm e^{-x^2}\,\mathrm dx\ (n>1)$，并用它证明：
+\[\int_0^{+\infty}x^{2n+1}\mathrm e^{-x^2}\,\mathrm dx=\frac12\Gamma(n+1)\quad(n\in\mathbf N).\]
+
+
+\WorkbookSpace
+\WorkbookStart[6]
+\item\WorkbookItemBookmark{练习 17}{wb-u_c5ex_q17}\label{u_c5ex_q17} 判定下列反常积分的收敛性：
+\begingroup\setcounter{enumii}{0}\renewcommand{\theenumii}{\arabic{enumii}}
+\def\TJSReviewFivePart#1#2{\refstepcounter{enumii}\label{#1}(\arabic{enumii})\enspace$\displaystyle #2$}
+\def\TJSReviewFiveRow#1#2{\par\noindent\begin{tabular}{@{}p{.49\linewidth}@{\hspace{.01\linewidth}}p{.49\linewidth}@{}}#1&#2\end{tabular}\par\smallskip}
+\TJSReviewFiveRow{\TJSReviewFivePart{u_c5ex_q17a}{\int_0^{+\infty}\frac{\sin x}{\sqrt{x^3}}\,\mathrm dx\,;}}{\TJSReviewFivePart{u_c5ex_q17b}{\int_2^{+\infty}\frac{\mathrm dx}{x\cdot\sqrt[3]{x^2-3x+2}}\,;}}
+\TJSReviewFiveRow{\TJSReviewFivePart{u_c5ex_q17c}{\int_2^{+\infty}\frac{\cos x}{\ln x}\,\mathrm dx\,;}}{\TJSReviewFivePart{u_c5ex_q17d}{\int_0^{+\infty}\frac{\mathrm dx}{\sqrt[3]{x^2(x-1)(x-2)}}.}}
+\endgroup
+
+
+\WorkbookSpace
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 18}{wb-u_c5ex_q18}\label{u_c5ex_q18} 计算下列反常积分：
+\begingroup\setcounter{enumii}{0}\renewcommand{\theenumii}{\arabic{enumii}}
+\def\TJSReviewFivePart#1#2{\refstepcounter{enumii}\label{#1}(\arabic{enumii})\enspace$\displaystyle #2$}
+\def\TJSReviewFiveRow#1#2{\par\noindent\begin{tabular}{@{}p{.49\linewidth}@{\hspace{.01\linewidth}}p{.49\linewidth}@{}}#1&#2\end{tabular}\par\smallskip}
+\TJSReviewFiveRow{\TJSReviewFivePart{u_c5ex_q18a}{\int_0^{\pi/2}\ln\sin x\,\mathrm dx\,;}}{\TJSReviewFivePart{u_c5ex_q18b}{\int_0^{+\infty}\frac{\mathrm dx}{(1+x^2)(1+x^\alpha)}\ (\alpha\geqslant0).}}
+\endgroup
+
+
+\WorkbookSpace
+\end{enumerate}

@@ -1,0 +1,9 @@
+\begin{scope}[x=.922cm,y=.399cm]
+ \AtlasAxes{-4.71}{4.84}{-1.83}{2.04}
+ \FnTickY{1}{1}\FnTickY{-1}{-1}
+ \draw[atlas curve] plot[domain=-4.49:4.51,samples=204] (\t,{sin(90*\t)});
+ \FnTrigTicks{-3/-\frac{3\pi}2,1/\frac\pi2}
+ \FnTickX[below right]{-4}{-2\pi}\FnTickX[below left]{-2}{-\pi}
+ \FnTickX[above]{-1}{-\frac\pi2}\FnTickX[below left]{2}{\pi}
+ \FnTickX[above]{3}{\frac{3\pi}2}\FnTickX[below right]{4}{2\pi}
+\end{scope}

@@ -1,0 +1,12 @@
+\begin{tikzpicture}[>={Stealth[length=6.7pt,width=3.45pt,inset=.7pt]},line cap=round,line join=round,inner sep=1.15pt,line width=.85pt]
+% 斜柱面的前轮廓、后半底面与顶面分开画；用 PDF 矢量渐变代替网点．
+\begin{scope}[rotate=-41]
+  \shade[top color=black!69,bottom color=black!76,middle color=white,shading angle=49]
+       (-.94,2.9) -- (-.94,0) arc (180:360:.94 and 1.30) -- (.94,2.9) -- cycle;
+  \draw[line width=1pt] (-.94,2.9) -- (-.94,0) arc (180:360:.94 and 1.30) -- (.94,2.9);
+  \draw[line width=.61pt,dash pattern=on 4pt off 2.7pt] (-.94,0) arc (180:0:.94 and 1.30);
+  \shade[draw=black,line width=1pt,bottom color=black!85,top color=white,shading angle=20]
+      (0,2.9) ellipse [x radius=.94,y radius=1.30];
+  \node at (-.16,-.12) {$A$};
+\end{scope}
+\end{tikzpicture}

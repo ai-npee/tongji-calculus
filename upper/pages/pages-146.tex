@@ -1,0 +1,39 @@
+% Original printed folio 146. Example 5 proof continues onto folio 147.
+我们注意到，在\hyperref[u_c3s4_ex02]{例 2}中，\(x=0\) 是函数 \(y=\mathrm e^x-x-1\) 的单调减少区间 \((-\infty,0]\) 与单调增加区间 \([0,+\infty)\) 的分界点，而在该点处 \(y'=0\)．在\hyperref[u_c3s4_ex03]{例 3}中，\(x=0\) 是函数 \(y=\sqrt[3]{x^2}\) 的单调减少区间 \((-\infty,0]\) 与单调增加区间 \([0,+\infty)\) 的分界点，而在该点处导数不存在．
+
+从\hyperref[u_c3s4_ex02]{例 2}中看出，有些函数在它的定义区间上不是单调的，但是当我们用函数的驻点来划分函数的定义区间以后，就可以使函数在各个部分区间上单调．从\hyperref[u_c3s4_ex03]{例 3}中可看出，如果函数在某些点处不可导，则划分函数的定义区间的分点，还应包括这些导数不存在的点．一般地，我们有如下结论：
+
+\textbf{如果函数 \(f(x)\) 在定义区间上连续，除去有限个导数不存在的点外导数存在且在区间内只有有限个驻点，那么只要用函数的驻点及导数不存在的点来划分函数 \(f(x)\) 的定义区间，就能保证 \(f'(x)\) 在各个部分区间内保持固定符号，因而函数 \(f(x)\) 在每个部分区间上单调．}
+
+\begin{example}\label{u_c3s4_ex04}
+确定函数 \(f(x)=2x^3-9x^2+12x-3\) 的单调区间．
+
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+这函数的定义域为 \((-\infty,+\infty)\)．求这函数的导数
+\[f'(x)=6x^2-18x+12=6(x-1)(x-2).\]
+解方程 \(f'(x)=0\)，即解
+\[6(x-1)(x-2)=0,\]
+得出它在函数定义域 \((-\infty,+\infty)\) 内的两个根 \(x_1=1,x_2=2\)．这两个根把 \((-\infty,+\infty)\) 分成三个部分区间 \((-\infty,1]\)、\([1,2]\) 及 \([2,+\infty)\)．
+
+\noindent\begin{minipage}[t]{.65\linewidth}
+\vspace{0pt}
+在区间 \((-\infty,1)\) 内，\(x-1<0\) 且 \(x-2<0\)，所以 \(f'(x)>0\)．因此，函数 \(f(x)\) 在 \((-\infty,1]\) 内单调增加．在区间 \((1,2)\) 内，\(x-1>0\) 且 \(x-2<0\)，所以 \(f'(x)<0\)．因此，函数 \(f(x)\) 在 \([1,2]\) 上单调减少．在区间 \((2,+\infty)\) 内，\(x-1>0\) 且 \(x-2>0\)，所以 \(f'(x)>0\)．因此，函数 \(f(x)\) 在 \([2,+\infty)\) 上单调增加．
+
+函数 \(y=f(x)\) 的图形如\hyperref[u_c3s4_fig06]{图 3-6}所示．
+\end{minipage}\hfill
+\begin{minipage}[t]{.32\linewidth}
+\vspace{0pt}\centering
+\input{figures/c3s4-fig06.tex}
+\captionof{figure}{}\label{u_c3s4_fig06}
+\end{minipage}\par
+\end{proof}
+\end{example}
+
+下面我们举一个利用函数的单调性证明不等式的例子．
+
+\begin{example}\label{u_c3s4_ex05}
+证明：当 \(x>1\) 时，\(2\sqrt{x}>3-\dfrac1x\)．
+\begin{proof}[证]\renewcommand{\qedsymbol}{}
+令 \(f(x)=2\sqrt{x}-\left(3-\dfrac1x\right)\)，则
+\[f'(x)=\frac1{\sqrt{x}}-\frac1{x^2}=\frac1{x^2}(x\sqrt{x}-1).\]
+\(f(x)\) 在 \([1,+\infty)\) 上连续，在 \((1,+\infty)\) 内 \(f'(x)>0\)，因此在 \([1,+\infty)\) 上 \(f(x)\) 单调%

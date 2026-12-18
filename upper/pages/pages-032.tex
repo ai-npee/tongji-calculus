@@ -1,0 +1,83 @@
+% Original printed folio 032; native LaTeX. No forced page break.
+% 原印032；原PDF物理047；须按印号拼流，不单独编译。
+% pages-032: final line of the proof of example 7.
+
+\[\lim_{x\to\infty}\frac1x=0.\]
+
+\par
+
+\end{proof}
+
+\end{example}
+
+% pages-032: opens with reciprocal_limit.tex.
+
+\par 直线 $y=0$ 是函数 $y=\dfrac1x$ 的图形的水平渐近线．\par
+
+
+\subsection{函数极限的性质}\label{u_c1s3_properties}
+
+
+\par 与收敛数列的性质相比较，可得函数极限的一些相应的性质．它们都可以根据函数极限的定义，运用类似于证明收敛数列性质的方法加以证明．由于函数极限的定义按自变量的变化过程不同有各种形式，下面仅以“$\displaystyle\lim_{x\to x_0}f(x)$”这种形式为代表给出关于函数极限性质的一些定理，并就其中的几个给出证明．至于其他形式的极限的性质及其证明，只要相应地做一些修改即可得出．\par
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{定理（函数极限的唯一性） 1}]\phantomsection\label{u_c1s3_unique}
+\begingroup\bfseries 如果 $\displaystyle\lim_{x\to x_0}f(x)$ 存在，那么这极限唯一．
+\endgroup
+\end{trivlist}
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{定理（函数极限的局部有界性） 2}]\phantomsection\label{u_c1s3_bound}
+\begingroup\bfseries 如果 $\displaystyle\lim_{x\to x_0}f(x)=A$，那么存在常数 $M>0$ 和 $\delta>0$，使得当 $0<|x-x_0|<\delta$ 时，有 $|f(x)|\leqslant M$．
+\endgroup
+\end{trivlist}
+
+
+\begin{proof}[证]
+因为 $\displaystyle\lim_{x\to x_0}f(x)=A$，所以取 $\varepsilon=1$，则 $\exists\,\delta>0$，当 $0<|x-x_0|<\delta$ 时，有
+
+\[|f(x)-A|<1\Rightarrow |f(x)|\leqslant|f(x)-A|+|A|<|A|+1,\]
+
+记 $M=|A|+1$，则\hyperref[u_c1s3_bound]{定理 2}就获得证明．
+\end{proof}
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{定理（函数极限的局部保号性） 3}]\phantomsection\label{u_c1s3_sign}
+\begingroup\bfseries 如果 $\displaystyle\lim_{x\to x_0}f(x)=A$，且 $A>0$（或 $A<0$），那么存在常数 $\delta>0$，使得当 $0<|x-x_0|<\delta$ 时，有 $f(x)>0$（或 $f(x)<0$）．
+\endgroup
+\end{trivlist}
+
+
+\begin{proof}[证]
+就 $A>0$ 的情形证明．
+
+\par 因为 $\displaystyle\lim_{x\to x_0}f(x)=A>0$，所以，取 $\varepsilon=\dfrac A2>0$，则 $\exists\,\delta>0$，当 $0<|x-x_0|<\delta$ 时，有
+
+\[|f(x)-A|<\frac A2\Rightarrow f(x)>A-\frac A2=\frac A2>0.\]
+\par
+
+
+\par 类似地可以证明 $A<0$ 的情形．\par
+
+\end{proof}
+
+
+\par 从\hyperref[u_c1s3_sign]{定理 3}的证明中可知，在\hyperref[u_c1s3_sign]{定理 3}的条件下，可得下面更强的结论：\par
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{定理}]\phantomsection\label{u_c1s3_sign_prime}
+\begingroup\bfseries 如果 $\displaystyle\lim_{x\to x_0}f(x)=A$（$A\ne0$），那么就存在着 $x_0$ 的某一去心邻域 $\mathring U(x_0)$，当 $x\in\mathring U(x_0)$ 时，就有 $|f(x)|>\dfrac{|A|}{2}$．
+\endgroup
+\end{trivlist}
+
+
+\par 由\hyperref[u_c1s3_sign]{定理 3}，易得以下推论：\par
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{推论}]\phantomsection\label{u_c1s3_sign_cor}
+\begingroup\bfseries 如果在 $x_0$ 的某去心邻域内 $f(x)\geqslant0$（或 $f(x)\leqslant0$），而且 $\displaystyle\lim_{x\to x_0}f(x)=A$，那%

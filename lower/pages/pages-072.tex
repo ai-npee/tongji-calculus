@@ -1,0 +1,60 @@
+% 原书印页 72
+
+
+\end{enumerate}
+
+\section[全微分]{\hyperref[toc]{全微分}}\label{l_c9s3}\markright{\protect\hyperref[l_c9s3]{第三节\quad 全微分}}
+
+
+\subsection[全微分的定义]{\hyperref[toc]{全微分的定义}}\label{l_c9s3a}
+
+
+\par\indent 由偏导数的定义知道，二元函数对某个自变量的偏导数表示当另一个自变量固定时，因变量相对于该自变量的变化率．根据一元函数微分学中增量与微分的关系，可得
+ 
+\[\begin{aligned}
+ f(x+\Delta x,y)-f(x,y)&\approx f_x(x,y)\Delta x,\\
+ f(x,y+\Delta y)-f(x,y)&\approx f_y(x,y)\Delta y.
+ \end{aligned}\]
+
+ 
+\par\noindent 上面两式的左端分别叫做二元函数对 $x$ 和对 $y$ 的\CJKunderwave{偏增量}，而右端分别叫做二元函数对 $x$ 和对 $y$ 的\CJKunderwave{偏微分}．\par\par
+
+
+\par\indent 在实际问题中，有时需要研究多元函数中各个自变量都取得增量时因变量所获得的增量，即所谓全增量的问题．下面以二元函数为例进行讨论．\par
+
+
+\par\indent 设函数 $z=f(x,y)$ 在点 $P(x,y)$ 的某邻域内有定义，$P'(x+\Delta x,y+\Delta y)$ 为这邻域内的任意一点，则称这两点的函数值之差 $f(x+\Delta x,y+\Delta y)-f(x,y)$ 为函数在点 $P$ 对应于自变量增量 $\Delta x$ 和 $\Delta y$ 的\CJKunderwave{全增量}，记作 $\Delta z$，即
+ 
+\begin{equation}
+\Delta z=f(x+\Delta x,y+\Delta y)-f(x,y).\tag{3-1}\label{l_e93_1}
+\end{equation}\par
+
+
+\par\indent 一般说来，计算全增量 $\Delta z$ 比较复杂．与一元函数的情形一样，我们希望用自变量的增量 $\Delta x,\Delta y$ 的线性函数来近似地代替函数的全增量 $\Delta z$，从而引入如下定义．\par
+
+
+\begin{definition*}
+\label{l_def93_diff}设函数 $z=f(x,y)$ 在点 $(x,y)$ 的某邻域内有定义，如果函数在点 $(x,y)$ 的全增量
+ 
+\[\Delta z=f(x+\Delta x,y+\Delta y)-f(x,y)\]
+
+ 
+\par\noindent 可表示为\par
+
+ 
+\begin{equation}
+\Delta z=A\Delta x+B\Delta y+o(\rho),\tag{3-2}\label{l_e93_2}
+\end{equation}
+
+ 
+\par\noindent 其中 $A$ 和 $B$ 不依赖于 $\Delta x$ 和 $\Delta y$ 而仅与 $x$ 和 $y$ 有关，$\rho=\sqrt{(\Delta x)^2+(\Delta y)^2}$，那么称函数 $z=f(x,y)$ 在点 $(x,y)$ \CJKunderwave{可微分}，而 $A\Delta x+B\Delta y$ 称为函数 $z=f(x,y)$ 在点 $(x,y)$ 的\CJKunderwave{全微分}，记作 $\mathrm dz$，即\par
+
+ 
+\[\mathrm dz=A\Delta x+B\Delta y.\]
+\end{definition*}
+
+
+\par\indent 如果函数在区域 $D$ 内各点处都可微分，那么称这函数\CJKunderwave{在 $D$ 内可微分}．\par
+
+
+\par\indent 在\hyperref[l_c9s2]{第二节}中曾指出，多元函数在某点的偏导数存在，并不能保证函数在该点连续．但是，由上述定义可知，如果函数 $z=f(x,y)$ 在点 $(x,y)$ 可微分，那么这函数% 原印72至73，自然接同一段

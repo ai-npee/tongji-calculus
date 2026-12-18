@@ -1,0 +1,10 @@
+\begin{tikzpicture}[x=0.86cm,y=0.86cm,>=stealth,font=\scriptsize,line join=round,line cap=round]
+\draw[->](0,0)--(4.65,0)node[below]{$x$};\draw[->](0,0)--(0,3.95)node[left]{$y$};\node[below left]at(0,0){$O$};
+\begin{scope}\clip[rotate around={-32:(2.62,2.29)}] (2.62,2.29)ellipse(1.66 and .97);
+\foreach \x in {.82,1.38,...,4.35}{\draw[thin](\x,.65)..controls({\x-.28},1.4)and({\x-.42},2.4)..({\x-.32},3.67);}
+\foreach \y in {.20,.72,...,3.58}{\draw[thin](.65,\y)..controls(1.46,{\y+.70})and(2.80,{\y+1.18})..(4.63,{\y+1.47});}
+\filldraw[fill=gray!42] (2.23,1.94)..controls(2.46,2.02)and(2.59,2.09)..(2.76,2.16)--(2.68,2.70)..controls(2.49,2.65)and(2.29,2.56)..(2.12,2.48)--cycle;\end{scope}
+\draw[thick,rotate around={-32:(2.62,2.29)}] (2.62,2.29)ellipse(1.66 and .97);
+\node[below]at(2.23,1.94){$M_1$};\node[right]at(2.76,2.16){$M_2$};\node[right]at(2.68,2.70){$M_3$};\node[left]at(2.12,2.48){$M_4$};
+\draw[<-](2.46,2.3)--(3.45,3.56)node[above]{$\Delta\sigma$};
+\end{tikzpicture}

@@ -1,0 +1,23 @@
+\section{定积分的换元法和分部积分法}\label{u_c5s3}
+由\ifcsname r@u_c5s2\endcsname\hyperref[u_c5s2]{上节}\else 上节\fi{}结果知道，计算定积分 $\displaystyle\int_a^b f(x)\,\mathrm{d}x$ 的简便方法是把它转化为求 $f(x)$ 的原函数的增量．在第四章中，我们知道用换元积分法和分部积分法可以求出一些函数的原函数．因此，在一定条件下，可以用换元积分法和分部积分法来计算定积分．下面就来讨论定积分的这两种计算方法．
+\subsection{定积分的换元法}\label{u_c5s3_subst}
+为了说明如何用换元法来计算定积分，先证明下面的定理：
+\begin{theorem*}\phantomsection\label{u_c5s3_thm}
+假设函数 $f(x)$ 在区间 $[a,b]$ 上连续，函数 $x=\varphi(t)$ 满足条件：
+
+（1）$\varphi(\alpha)=a,\ \varphi(\beta)=b$；
+
+（2）$\varphi(t)$ 在 $[\alpha,\beta]$（或 $[\beta,\alpha]$）上具有连续导数，且其值域 $R_\varphi=[a,b]$\footnote{当 $\varphi(t)$ 的值域 $R_\varphi$ 超出 $[a,b]$，但 $\varphi(t)$ 满足其余条件时，只要 $f(x)$ 在 $R_\varphi$ 上连续，则定理的结论仍成立．}，
+
+则有
+\begin{equation}\int_a^b f(x)\,\mathrm{d}x=\int_\alpha^\beta f[\varphi(t)]\varphi'(t)\,\mathrm{d}t.\tag{3-1}\label{u_c5s3_eq01}\end{equation}
+\end{theorem*}
+公式\eqref{u_c5s3_eq01}叫做定积分的\CJKunderwave{换元公式}．
+\begin{proof}\renewcommand{\qedsymbol}{}
+由假设可以知道，上式两边的被积函数都是连续的，因此不仅上式两边的定积分都存在，而且由\ifcsname r@u_c5s2_thm02\endcsname\hyperref[u_c5s2_thm02]{上节的定理 2}\else 上节的定理 2\fi{}知道，被积函数的原函数也都存在．所以，\eqref{u_c5s3_eq01}式两边的定积分都可应用\ifcsname r@u_c5s2_thm03\endcsname\hyperref[u_c5s2_thm03]{牛顿--莱布尼茨公式}\else 牛顿--莱布尼茨公式\fi{}．假设 $F(x)$ 是 $f(x)$ 的一个原函数，则
+\[\int_a^b f(x)\,\mathrm{d}x=F(b)-F(a).\]
+另一方面，记 $\Phi(t)=F[\varphi(t)]$，它是由 $F(x)$ 与 $x=\varphi(t)$ 复合而成的函数．由复合函数求导法则，得
+\[\Phi'(t)=\frac{\mathrm{d} F}{\mathrm{d} x}\cdot\frac{\mathrm{d} x}{\mathrm{d} t}=f(x)\varphi'(t)=f[\varphi(t)]\varphi'(t).\]
+这表明 $\Phi(t)$ 是 $f[\varphi(t)]\varphi'(t)$ 的一个原函数．因此有
+\[\int_\alpha^\beta f[\varphi(t)]\varphi'(t)\,\mathrm{d}t=\Phi(\beta)-\Phi(\alpha).\]
+又由 $\Phi(t)=F[\varphi(t)]$ 及 $\varphi(\alpha)=a,\varphi(\beta)=b$ 可知

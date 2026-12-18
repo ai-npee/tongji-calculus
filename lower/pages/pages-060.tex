@@ -1,0 +1,68 @@
+% 原书印页 60
+% 原印60（源物67）。
+
+\subsection[多元函数的极限]{\hyperref[toc]{多元函数的极限}}\label{l_c9s1c}
+
+
+\par\indent 先讨论二元函数 $z=f(x,y)$ 当 $(x,y)\to(x_0,y_0)$，即 $P(x,y)\to P_0(x_0,y_0)$ 时的极限．\par
+
+
+\par\noindent\begin{minipage}[t]{.56\linewidth}\vspace{0pt}
+%
+ 
+\par\indent 这里 $P\to P_0$ 表示点 $P$ 以任何方式趋于点 $P_0$，也就是点 $P$ 与点 $P_0$ 间的距离趋于零，即\par
+
+ 
+\[|PP_0|=\sqrt{(x-x_0)^2+(y-y_0)^2}\to0.\]
+
+ 
+\par\indent 与一元函数的极限概念类似，如果在 $P(x,y)\to P_0(x_0,y_0)$ 的过程中，对应的函数值 $f(x,y)$ 无限接近于一个确定的常数 $A$，那么就说 $A$ 是函数 $f(x,y)$ 当 $(x,y)\to(x_0,y_0)$ 时的极限．下面用“$\epsilon$-$\delta$”语言描述这个极限概念．\par
+\end{minipage}\hfill\begin{minipage}[t]{.40\linewidth}\vspace{0pt}
+\captionsetup{type=figure}\centering
+\adjustbox{max width=\linewidth}{\input{figures/ch09s01-fig-04.tex}}
+\caption{}\label{l_f9_4}
+\end{minipage}\par
+
+
+\begin{definition}
+\label{l_def91_2}设二元函数 $f(P)=f(x,y)$ 的定义域为 $D$，$P_0(x_0,y_0)$ 是 $D$ 的聚点．如果存在常数 $A$，对于任意给定的正数 $\epsilon$，总存在正数 $\delta$，使得当点 $P(x,y)\in D\cap\mathring U(P_0,\delta)$ 时，都有
+ 
+\[|f(P)-A|=|f(x,y)-A|<\epsilon\]
+
+ 
+\par\noindent 成立，那么就称常数 $A$ 为函数 $f(x,y)$ 当 $(x,y)\to(x_0,y_0)$ 时的极限，记作\par
+
+ 
+\[\lim_{(x,y)\to(x_0,y_0)} f(x,y)=A\quad\text{或}\quad f(x,y)\to A\quad ((x,y)\to(x_0,y_0)),\]
+
+ 
+\par\noindent 也记作\par
+
+ 
+\[\lim_{P\to P_0}f(P)=A\quad\text{或}\quad f(P)\to A\quad (P\to P_0).\]
+\end{definition}
+
+
+\par\indent 为了区别于一元函数的极限，我们把二元函数的极限叫做\CJKunderwave{二重极限}．\par
+
+
+\begin{example}
+\label{l_ex91_4}设 $f(x,y)=(x^2+y^2)\sin\dfrac1{x^2+y^2}$，求证：
+ 
+\[\lim_{(x,y)\to(0,0)}f(x,y)=0.\]
+\end{example}
+
+
+\begin{proof}[证]
+这里函数 $f(x,y)$ 的定义域为 $D=\mathbf R^2\setminus\{(0,0)\}$，点 $O(0,0)$ 为 $D$ 的聚点．因为
+ 
+\[|f(x,y)-0|=\left|(x^2+y^2)\sin\frac1{x^2+y^2}-0\right|\leqslant x^2+y^2,\]
+
+ 
+\par\noindent 可见，$\forall\epsilon>0$，取 $\delta=\sqrt{\epsilon}$，则当\par
+
+ 
+\[0<\sqrt{(x-0)^2+(y-0)^2}<\delta,\]
+
+ 
+\par\noindent 即 $P(x,y)\in D\cap\mathring U(O,\delta)$ 时，总有\par

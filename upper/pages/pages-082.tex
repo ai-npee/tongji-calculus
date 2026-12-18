@@ -1,0 +1,71 @@
+% Original printed folio 082; native LaTeX. No forced page break.
+% 原印82，物理97；首段延续印81例9。
+化简，即得所求切线方程为\par
+
+
+\[3x-y-4=0.\]
+
+\end{proof}
+
+\end{example}
+
+
+\subsection{函数可导性与连续性的关系}\label{u_c2s1_vs_continuity}
+
+
+\par 设函数 $y=f(x)$ 在点 $x$ 处可导，即\par
+
+
+\[\lim_{\Delta x\to0}\frac{\Delta y}{\Delta x}=f'(x)\]
+
+
+\par\noindent 存在．由具有极限的函数与无穷小的关系知道，\par
+
+
+\[\frac{\Delta y}{\Delta x}=f'(x)+\alpha,\]
+
+
+\par\noindent 其中 $\alpha$ 为当 $\Delta x\to0$ 时的无穷小．上式两边同乘 $\Delta x$，得\par
+
+
+\[\Delta y=f'(x)\Delta x+\alpha\Delta x.\]
+
+
+\par\noindent 由此可见，当 $\Delta x\to0$ 时，$\Delta y\to0$．这就是说，函数 $y=f(x)$ 在点 $x$ 处是连续的．所以，如果函数 $y=f(x)$ 在点 $x$ 处可导，那么函数在该点必连续．\par
+
+
+\par 另一方面，一个函数在某点连续却不一定在该点可导．举例说明如下：\par
+
+\setcounter{example}{9}
+\begin{example}
+\label{u_c2s1_q_ex10}函数 $y=f(x)=\sqrt[3]x$ 在区间 $(-\infty,+\infty)$ 内连续，但在点 $x=0$ 处不可导．这是因为在点 $x=0$ 处有
+
+\[\frac{f(0+h)-f(0)}h=\frac{\sqrt[3]h-0}h=\frac1{h^{2/3}},\]
+
+
+\par\noindent 因而，$\displaystyle\lim_{h\to0}\frac{f(0+h)-f(0)}h=\lim_{h\to0}\frac1{h^{2/3}}=+\infty$，即导数为无穷大（注意，导数不存在）．这事实在图形中表现为曲线 $y=\sqrt[3]x$ 在原点 $O$ 具有垂直于 $x$ 轴的切线 $x=0$（\hyperref[u_c2s1_cube_root_curve]{图 2-4}）．\par
+
+\end{example}
+
+\setcounter{example}{10}
+\begin{example}
+\label{u_c2s1_q_ex11}函数 $y=\sqrt{x^2}$（即 $y=|x|$）在 $(-\infty,+\infty)$ 内连续，但在\hyperref[u_c2s1_q_ex7]{例 7}中已经看到，这函数在 $x=0$ 处不可导．曲线 $y=\sqrt{x^2}$ 在原点 $O$ 没有切线（\hyperref[u_c2s1_absolute_curve]{图 2-5}）．
+\end{example}
+
+
+\par\noindent \begin{minipage}[t]{0.4700\linewidth}
+
+\centering
+\setcounter{figure}{3}
+\input{figures/cube-root.tex}
+\captionof{figure}{}\label{u_c2s1_cube_root_curve}
+
+\end{minipage}\hfill\begin{minipage}[t]{0.4700\linewidth}
+
+\centering
+\setcounter{figure}{4}
+\input{figures/b7a66a12b3-absolute.tex}
+\captionof{figure}{}\label{u_c2s1_absolute_curve}
+
+\end{minipage}\hfill\par
+%

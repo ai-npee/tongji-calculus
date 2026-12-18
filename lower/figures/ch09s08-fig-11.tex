@@ -1,0 +1,30 @@
+% 图9-11：24cm 铁板展开及其折成的等腰梯形断面水槽。阴影为PDF矢量渐变。
+\begin{tikzpicture}[x=.0123cm,y=-.0123cm,>=latex,line cap=round,line join=round,
+ every node/.style={font=\small,inner sep=1pt}]
+ % Unfolded rectangular sheet and the actual two fold axes.
+ \draw[line width=.68pt] (26,208)--(175,65)--(390,65)--(243,208)--cycle;
+ \draw[dashed,line width=.45pt] (76,208)--(225,65) (191,208)--(340,65);
+ \draw[line width=.40pt] (26,208)--(26,252) (243,208)--(243,252);
+ \draw[<->,line width=.48pt] (26,237)--(243,237);
+ \node[fill=white,inner sep=1.5pt] at (134,237) {$24$};
+ % A continuous flat bottom with raised side panels.
+ \shade[left color=black!4,right color=black!79,shading angle=35]
+   (389,208)--(535,67)--(649,67)--(508,208)--cycle;
+ \shade[top color=black!7,bottom color=black!67,shading angle=30]
+   (365,167)--(511,25)--(535,67)--(389,208)--cycle;
+ \shade[top color=black!5,bottom color=black!83,shading angle=40]
+   (508,208)--(649,67)--(674,24)--(530,167)--cycle;
+ \draw[line width=.68pt] (365,167)--(511,25)--(535,67)--(649,67)--(674,24)
+    --(530,167)--(508,208)--(389,208)--cycle;
+ \draw[line width=.59pt] (389,208)--(535,67) (508,208)--(649,67);
+ % Dimensions and angle marks are independent of the shading.
+ \draw[line width=.42pt] (337,208)--(389,208) (508,208)--(560,208);
+ \draw[line width=.42pt] (389,208)--(389,254) (508,208)--(508,254);
+ \draw[<->,line width=.48pt] (389,237)--(508,237);
+ \node[fill=white,inner sep=1pt] at (449,222) {$24-2x$};
+ \draw[->,line width=.53pt] (355,208) .. controls (355,194) and (361,182) .. (369,174);
+ \draw[->,line width=.53pt] (542,208) .. controls (541,195) and (537,184) .. (528,177);
+ \node[left] at (357,184) {$\alpha$};
+ \node[right] at (542,188) {$\alpha$};
+ \node[left] at (518,184) {$x$};
+\end{tikzpicture}

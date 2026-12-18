@@ -1,0 +1,44 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{tongji-lower-rear-geometry}[2026/12/18 Lower scanned rear - native folio geometry]
+% The lower exercise answer leaves have original folio boundaries.  This file
+% adjusts only answer-page leading, inter-paragraph gap and explicit first-line top clearance.
+% It never rescales text, changes a mathematical token, or moves a link away from its typeset item.
+\makeatletter
+\newlength{\TJRearExtraPar}
+\newcommand\TJRearLeafGeometry[1]{\@nameuse{TJRearGeom@#1}}
+\newcommand\TJRearDefineLeaf[7]{%
+  \@namedef{TJRearGeom@#1}{%
+    \setlength{\parskip}{#3bp}\setlength{\baselineskip}{#4bp}%
+    \setlength{\lineskip}{#5bp}\setlength{\lineskiplimit}{1bp}%
+    \renewcommand{\arraystretch}{#6}\setlength{\TJRearExtraPar}{#7bp}%
+    \vspace*{#2bp}}}
+\renewcommand\TJRRearPageSpacing[1]{\par\setlength{\parskip}{#1}\addtolength{\parskip}{\TJRearExtraPar}}
+\makeatother
+\TJRearDefineLeaf{331}{-7}{5.9}{14}{2.2}{1.02}{0}
+\TJRearDefineLeaf{332}{-12}{5.6}{15}{2.5}{1.03}{0}
+\TJRearDefineLeaf{333}{-3}{5.6}{14}{3.5}{1.08}{0}
+\TJRearDefineLeaf{334}{-10}{6.5}{15}{3.1}{1.06}{0}
+\TJRearDefineLeaf{335}{-7}{7.7}{15}{4}{1.09}{0}
+\TJRearDefineLeaf{336}{-10}{8}{15}{3.2}{1.06}{0}
+\TJRearDefineLeaf{337}{-12}{6.4}{15}{2}{1.1}{0}
+\TJRearDefineLeaf{338}{-5}{7.7}{16}{3}{1.08}{0}
+\TJRearDefineLeaf{339}{-4}{10}{16.2}{5.1}{1.12}{0}
+\TJRearDefineLeaf{340}{-16}{7.15}{16.2}{4.2}{1.1}{0}
+\TJRearDefineLeaf{341}{-4}{9}{16}{4.7}{1.09}{0}
+\TJRearDefineLeaf{342}{-15}{10}{16.2}{5.3}{1.14}{0}
+\TJRearDefineLeaf{343}{-3}{7.05}{15}{4.1}{1.07}{0}
+\TJRearDefineLeaf{344}{-6}{6.65}{16.1}{4.3}{1.08}{0}
+\TJRearDefineLeaf{345}{-2}{7.4}{16}{4}{1.09}{0}
+\TJRearDefineLeaf{346}{-13}{8.4}{16.5}{4}{1.05}{0}
+\TJRearDefineLeaf{347}{-11}{8}{16}{4.3}{1.08}{0}
+\TJRearDefineLeaf{348}{-11}{6.85}{15.5}{4}{1.07}{0}
+\TJRearDefineLeaf{349}{-3}{7}{14.3}{3}{1}{2.95}
+\TJRearDefineLeaf{350}{-5}{3}{12}{1}{1}{1.3}
+\TJRearDefineLeaf{351}{-1}{2.2}{12.4}{1.5}{1}{2.5}
+\TJRearDefineLeaf{352}{-4}{2.2}{13.2}{1}{1}{1.4}
+\TJRearDefineLeaf{353}{-2}{2.2}{13}{1}{1}{1.2}
+\TJRearDefineLeaf{354}{-6}{2.2}{12}{1}{1}{0}
+\TJRearDefineLeaf{355}{1}{2.2}{12}{1}{1}{0.45}
+\TJRearDefineLeaf{356}{-9}{2.2}{12}{1}{1}{0.3}
+\TJRearDefineLeaf{357}{-6}{2.2}{12}{1}{1}{1}
+\TJRearDefineLeaf{358}{-11}{2.2}{12}{1}{1}{0}

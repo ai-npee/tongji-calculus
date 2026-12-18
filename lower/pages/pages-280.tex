@@ -1,0 +1,31 @@
+% 原印280：逐项求导式(3–6)，例6及解，跨281。
+\begin{equation}
+s'(x)=\left(\sum_{n=0}^\infty a_nx^n\right)'=\sum_{n=0}^\infty(a_nx^n)'=\sum_{n=1}^\infty na_nx^{n-1}\quad(|x|<R),
+\tag{3-6}\label{l_e123_6}
+\end{equation}
+逐项求导后所得到的幂级数和原级数有相同的收敛半径．
+\end{property}
+
+反复应用上述结论可得：幂级数 $\displaystyle\sum_{n=0}^\infty a_nx^n$ 的和函数 $s(x)$ 在其收敛区间 $(-R,R)$ 内具有任意阶导数．
+
+\begin{example}\label{l_ex123_6}
+求幂级数 $\displaystyle\sum_{n=0}^\infty\frac{x^n}{n+1}$ 的和函数．
+\end{example}
+\begin{proof}[解]\renewcommand{\qed}{}
+先求收敛域．由
+\[\lim_{n\to\infty}\left|\frac{a_{n+1}}{a_n}\right|=\lim_{n\to\infty}\frac{n+1}{n+2}=1,\]
+得收敛半径 $R=1$．
+
+在端点 $x=-1$ 处，幂级数成为 $\displaystyle\sum_{n=0}^\infty\frac{(-1)^n}{n+1}$，是收敛的交错级数；在端点 $x=1$ 处，幂级数成为 $\displaystyle\sum_{n=0}^\infty\frac1{n+1}$，是发散的．因此收敛域为 $I=[-1,1)$．
+
+设和函数为 $s(x)$，即
+\[s(x)=\sum_{n=0}^\infty\frac{x^n}{n+1},\quad x\in[-1,1).\]
+于是
+\[xs(x)=\sum_{n=0}^\infty\frac{x^{n+1}}{n+1}.\]
+利用\hyperref[l_p123_diff]{性质3}，逐项求导，并由
+\[\frac1{1-x}=1+x+x^2+\cdots+x^n+\cdots\quad(-1<x<1),\]
+得
+\[[xs(x)]'=\sum_{n=0}^\infty\left(\frac{x^{n+1}}{n+1}\right)'=\sum_{n=0}^\infty x^n=\frac1{1-x}\quad(|x|<1).\]
+对上式从 $0$ 到 $x$ 积分，得
+\[xs(x)=\int_0^x\frac1{1-t}\,\mathrm dt=-\ln(1-x)\quad(-1\leqslant x<1).\]
+于是，当 $x\ne0$ 时，有 $s(x)=-\dfrac1x\ln(1-x)$．而 $s(0)$ 可由 $s(0)=a_0=1$ 得出，也可由和函数的连续性得到

@@ -1,0 +1,14 @@
+\begin{tikzpicture}[x=1.08cm,y=1.08cm,>=Stealth,inner sep=.8pt,every node/.style={font=\scriptsize},line join=round,line cap=round]
+\draw[->](0,0)--(3.06,0) node[below]{$y$};\draw[->](0,0)--(0,3.45) node[left]{$z$};
+\draw[->](0,0)--(-1.24,-1.77) node[below]{$x$};\node[above left]at(0,0){$O$};
+\coordinate(LB)at(.86,.47);\coordinate(RB)at(2.38,.54);\coordinate(LT)at(.86,2.18);\coordinate(RT)at(2.38,3.08);
+\shade[left color=black!60,middle color=white,right color=black!65,draw] (LB)--(LT) .. controls(1.05,1.66)and(2.53,2.52)..(RT)--(RB) .. controls(2.24,-.12)and(.94,-.18)..cycle;
+\shade[top color=white,bottom color=black!58,draw] (LT)..controls(.93,2.75)and(2.25,3.72)..(RT)..controls(2.53,2.52)and(1.05,1.66)..cycle;
+\draw[dashed] (LB)..controls(.93,.85)and(2.29,.87)..(RB);
+\draw[dashed](LB)--(.86,-1.03) (RB)--(2.38,-.98);
+\draw (.86,-1.03)..controls(.86,-.58)and(2.38,-.52)..(2.38,-.98)..controls(2.30,-1.41)and(.90,-1.45)..cycle;
+\draw[->](2.76,3.24)node[right]{$\Sigma_2:z=z_2(x,y)$}--(2.22,3.13);
+\draw[->](2.81,.32)node[right]{$\Sigma_1:z=z_1(x,y)$}--(2.32,.45);
+\draw[->](2.80,1.56)node[right]{$\Sigma_3$}--(2.32,1.44);
+\node at(1.58,1.36){$\Omega$};\node at(1.58,-1.02){$D_{xy}$};
+\end{tikzpicture}

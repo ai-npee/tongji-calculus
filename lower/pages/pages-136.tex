@@ -1,0 +1,51 @@
+% 原书印页 136
+\noindent 分别以这些小闭区域的边界曲线为准线，作母线平行于 $z$ 轴的柱面，这些柱面把原来的曲顶柱体分为 $n$ 个细曲顶柱体．当这些小闭区域的直径{\renewcommand{\thefootnote}{\ding{172}}\footnote{\label{l_n101_2}一个闭区域的直径是指区域上任意两点间距离的最大者．}}很小时，由于 $f(x,y)$ 连续，对同一个小闭区域来说，$f(x,y)$ 变化很小，这时细曲顶柱体可近似看做平顶柱体．
+
+\noindent\begin{minipage}[t]{.69\linewidth}
+\vspace{0pt}\setlength{\parindent}{2em}
+\noindent 我们在每个 $\Delta\sigma_i$（这个小闭区域的面积也记作 $\Delta\sigma_i$）中任取一点 $(\xi_i,\eta_i)$，以 $f(\xi_i,\eta_i)$ 为高而底为 $\Delta\sigma_i$ 的平顶柱体（\hyperref[l_f10_2]{图10-2}）的体积为
+\[
+ f(\xi_i,\eta_i)\Delta\sigma_i\quad(i=1,2,\ldots,n).
+\]
+\noindent 这 $n$ 个平顶柱体体积之和
+\[
+ \sum_{i=1}^n f(\xi_i,\eta_i)\Delta\sigma_i
+\]
+\noindent 可以认为是整个曲顶柱体体积的近似值．令 $n$ 个小闭区域的直径中的最大值（记作 $\lambda$）趋于零，取上述和的极限，所得的极限便自然地定义为所论曲顶柱体的体积 $V$，即
+\end{minipage}\hfill
+\begin{minipage}[t]{.27\linewidth}
+\vspace{0pt}\captionsetup{type=figure}\centering
+\adjustbox{max width=\linewidth}{\input{figures/ch10s01-fig-02.tex}}
+\caption{}\label{l_f10_2}
+\end{minipage}\par
+\[
+ V=\lim_{\lambda\to0}\sum_{i=1}^n f(\xi_i,\eta_i)\Delta\sigma_i.
+\]
+
+{\renewcommand{\thesubsubsection}{\arabic{subsubsection}.}%
+\subsubsection{平面薄片的质量}\label{l_c10s1a2}}
+
+设有一平面薄片占有 $xOy$ 面上的闭区域 $D$，它在点 $(x,y)$ 处的面密度为 $\mu(x,y)$，这里 $\mu(x,y)>0$ 且在 $D$ 上连续．现在要计算该薄片的质量 $m$．
+
+我们知道，如果薄片是均匀的，即面密度是常数，那么薄片的质量可以用公式
+\[
+ \text{质量}=\text{面密度}\times\text{面积}
+\]
+\noindent 来计算．现在面密度 $\mu(x,y)$ 是变量，薄片的质量就不能直接用上式来计算．但是上面用来处理曲顶柱体体积问题的方法完全适用于本问题．
+
+\noindent\begin{minipage}[t]{.69\linewidth}
+\vspace{0pt}\setlength{\parindent}{2em}
+\indent 由于 $\mu(x,y)$ 连续，把薄片分成许多小块后，只要小块所占的小闭区域 $\Delta\sigma_i$ 的直径很小，这些小块就可以近似地看做均匀薄片．在 $\Delta\sigma_i$ 上任取一点 $(\xi_i,\eta_i)$，则
+\[
+ \mu(\xi_i,\eta_i)\Delta\sigma_i\quad(i=1,2,\ldots,n)
+\]
+\noindent 可看做第 $i$ 个小块的质量的近似值（\hyperref[l_f10_3]{图10-3}）．通过求和、取极限，便得出
+\end{minipage}\hfill
+\begin{minipage}[t]{.27\linewidth}
+\vspace{0pt}\captionsetup{type=figure}\centering
+\adjustbox{max width=\linewidth}{\input{figures/ch10s01-fig-03.tex}}
+\caption{}\label{l_f10_3}
+\end{minipage}\par
+\[
+ m=\lim_{\lambda\to0}\sum_{i=1}^n \mu(\xi_i,\eta_i)\Delta\sigma_i.
+\]

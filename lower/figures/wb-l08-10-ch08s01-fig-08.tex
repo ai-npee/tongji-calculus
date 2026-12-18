@@ -1,0 +1,11 @@
+\begin{tikzpicture}[>={Stealth[length=6.5pt,width=3.3pt,inset=.8pt]},line cap=round,line join=round,inner sep=1.3pt,line width=.86pt]
+\coordinate (A) at (0,0); \coordinate (B) at (3.35,0);
+\coordinate (C) at (4.57,2.07); \coordinate (D) at (1.22,2.07);
+\coordinate (M) at (2.285,1.035);
+\draw[line width=.55pt] (B) -- (C) node[above] {$C$} -- (D);
+\draw[->] (A) node[below] {$A$} -- node[below] {$\bm{a}$} (B) node[below] {$B$};
+\draw[->] (A) -- node[left] {$\bm{b}$} (D) node[above] {$D$};
+\draw[<->,line width=.55pt] (A) -- (C);
+\draw[<->,line width=.55pt] (B) -- (D);
+\node[above,inner sep=2pt,yshift=1.3pt,xshift=1.5pt] at (M) {$M$};
+\end{tikzpicture}

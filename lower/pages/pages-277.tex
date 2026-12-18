@@ -1,0 +1,38 @@
+% 原印277：例1末，例2、3、4，例5开头跨越278。
+\[1-\frac12+\frac13-\cdots+(-1)^{n-1}\frac1n+\cdots,\]
+此级数收敛．因此，收敛域是 $(-1,1]$．
+\end{proof}
+\begin{example}\label{l_ex123_2}
+求幂级数
+\[1+x+\frac1{2!}x^2+\cdots+\frac1{n!}x^n+\cdots\]
+的收敛域．
+\end{example}
+\begin{proof}[解]\renewcommand{\qed}{}
+因为
+\[\rho=\lim_{n\to\infty}\left|\frac{a_{n+1}}{a_n}\right|
+=\lim_{n\to\infty}\frac{\dfrac1{(n+1)!}}{\dfrac1{n!}}=\lim_{n\to\infty}\frac1{n+1}=0,\]
+所以收敛半径 $R=+\infty$，从而收敛域是 $(-\infty,+\infty)$．
+\end{proof}
+\begin{example}\label{l_ex123_3}
+求幂级数 $\displaystyle\sum_{n=0}^\infty n!\,x^n$ 的收敛半径（规定 $0!=1$）．
+\end{example}
+\begin{proof}[解]\renewcommand{\qed}{}
+因为
+\[\rho=\lim_{n\to\infty}\left|\frac{a_{n+1}}{a_n}\right|=\lim_{n\to\infty}\frac{(n+1)!}{n!}=+\infty,\]
+所以收敛半径 $R=0$，即级数仅在点 $x=0$ 处收敛．
+\end{proof}
+\begin{example}\label{l_ex123_4}
+求幂级数 $\displaystyle\sum_{n=0}^\infty \frac{(2n)!}{(n!)^2}x^{2n}$ 的收敛半径．
+\end{example}
+\begin{proof}[解]\renewcommand{\qed}{}
+级数缺少奇次幂的项，\hyperref[l_t123_2]{定理2}不能直接应用．我们根据\ifcsname r@l_t122_4\endcsname\hyperref[l_t122_4]{比值审敛法}\else 比值审敛法\fi 来求收敛半径：
+\[\lim_{n\to\infty}\left|\frac{\dfrac{[2(n+1)]!}{[(n+1)!]^2}\,x^{2(n+1)}}{\dfrac{(2n)!}{(n!)^2}\,x^{2n}}\right|=4|x|^2.\]
+当 $4|x|^2<1$ 即 $|x|<\dfrac12$ 时，级数收敛；当 $4|x|^2>1$ 即 $|x|>\dfrac12$ 时，级数发散．所以收敛半径 $R=\dfrac12$．
+\end{proof}
+\begin{example}\label{l_ex123_5}
+求幂级数 $\displaystyle\sum_{n=1}^\infty\frac{(x-1)^n}{2^n\cdot n}$ 的收敛域．
+\end{example}
+\begin{proof}[解]\renewcommand{\qed}{}
+令 $t=x-1$，上述级数变为
+\[\sum_{n=1}^\infty\frac{t^n}{2^n\cdot n}.\]
+因为

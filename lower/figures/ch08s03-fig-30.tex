@@ -1,0 +1,13 @@
+\begin{tikzpicture}[>={Stealth[length=6.7pt,width=3.45pt,inset=.7pt]},line cap=round,line join=round,inner sep=1.15pt,line width=.85pt,x=.92cm,y=.92cm]
+\coordinate (O) at (0,0);
+\draw[->,line width=.59pt] (O) node[below right] {$O$} -- (-1.05,-1.07) node[right] {$x$};
+\draw[->,line width=.59pt] (O) -- (2.79,0) node[below] {$y$};
+\draw[line width=.59pt] (O) -- (0,1.20);
+\shade[draw=black,top color=white,bottom color=black!87,shading angle=112]
+  (-.83,1.50) -- (.53,2.42) -- (2.61,1.61) -- (1.45,.60) -- cycle;
+\draw[dashed,line width=.59pt] (0,1.20) -- (0,2.06);
+\draw[->,line width=.59pt] (0,2.06) -- (0,2.83) node[left] {$z$};
+\node at (-.39,1.55) {$\Pi$};
+\draw[->] (.44,1.60) node[above left] {$M_0$} -- (1.43,1.10) node[below left] {$M$};
+\draw[->] (1.58,1.43) -- (2.04,2.51) node[right] {$\bm{n}$};
+\end{tikzpicture}

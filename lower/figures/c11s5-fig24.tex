@@ -1,0 +1,19 @@
+\begin{tikzpicture}[x=8mm,y=8mm,>=Stealth,font=\small]
+\shade[draw,thick,top color=black!3,bottom color=black!66]
+(0,1.89)..controls(-1.00,1.48)and(-1.79,.21)..(-1.80,-1.29)
+..controls(-.40,-1.39)and(1.25,-.66)..(2.23,0)
+..controls(1.98,1.21)and(.99,1.89)..(0,1.89)--cycle;
+\shade[draw,thick,top color=black!68,bottom color=black!34]
+(-1.80,-1.29)..controls(-.40,-1.39)and(1.25,-.66)..(2.23,0)
+..controls(1.84,-1.26)and(1.03,-1.71)..(.22,-1.71)
+..controls(-.58,-1.78)and(-1.40,-1.54)..(-1.80,-1.29)--cycle;
+\draw[dashed](0,-1.69)--(0,1.89) (0,0)--(2.23,0) (0,0)--(-1.80,-1.29);
+\draw[->](0,1.89)--(0,2.58) node[left]{$z$};
+\draw[->](2.23,0)--(3.13,0)node[below]{$y$};
+\draw[->](-1.8,-1.29)--(-2.35,-1.86)node[below]{$x$};
+\draw[->,thick](1.14,.97)--(2.03,2.23);
+\draw[->,thick](1.10,-1.39)--(1.81,-2.19);
+\node[above left]at(0,0){$O$};\node[left]at(0,1.89){$1$};\node[below left]at(0,-1.69){$-1$};
+\node[below right]at(2.15,0){$1$};\node[left]at(-1.78,-1.21){$1$};
+\node at(1.26,1.00){$\Sigma_2$};\node at(1.13,-1.25){$\Sigma_1$};\node at(.62,-.37){$D_{xy}$};
+\end{tikzpicture}

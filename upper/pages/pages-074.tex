@@ -1,0 +1,59 @@
+% Original printed folio 074; native LaTeX. No forced page break.
+% 原印74，物理89；首续上页比值。
+
+\par\noindent 可认为是质点在上述时间间隔内的\CJKunderwave{平均速度}．如果时间间隔选得较短，这个比值\hyperref[u_c2s1_average_speed]{(1-2)}在实践中也可用来说明质点在时刻 $t_0$ 的速度．但对于质点在时刻 $t_0$ 的速度的精确概念来说，这样做是不够的，而更确切地应当这样：令 $t\to t_0$，取\hyperref[u_c2s1_average_speed]{(1-2)}式的极限，如果这个极限存在，设为 $v$，即\par
+
+
+\[v=\lim_{t\to t_0}\frac{f(t)-f(t_0)}{t-t_0},\]
+
+
+\par\noindent 这时就把这个极限值 $v$ 称为质点在时刻 $t_0$ 的（\CJKunderwave{瞬时}）\CJKunderwave{速度}．\par
+
+
+\subsubsection{切线问题}\label{u_c2s1_tangent_intro}
+
+
+\par \CJKunderwave{圆的切线}可定义为“与曲线只有一个交点的直线”．但是对于其他曲线，用“与曲线只有一个交点的直线”作为切线的定义就不一定合适．例如，对于抛物线 $y=x^2$，在原点 $O$ 处两个坐标轴都符合上述定义，但实际上只有 $x$ 轴是该抛物线在点 $O$ 处的切线．下面给出切线的定义．\par
+
+
+\par 设有曲线 $C$ 及 $C$ 上的一点 $M$（\hyperref[u_c2s1_secant_curve]{图 2-1}），在点 $M$ 外另取 $C$ 上一点 $N$，作割线 $MN$．当点 $N$ 沿曲线 $C$ 趋于点 $M$ 时，如果割线 $MN$ 绕点 $M$ 旋转而趋于极限位置 $MT$，直线 $MT$ 就称为曲线 $C$ 在点 $M$ 处的\CJKunderwave{切线}．这里极限位置的含义是：只要弦长 $|MN|$ 趋于零，$\angle NMT$ 也趋于零．\par
+
+
+\par 现在就曲线 $C$ 为函数 $y=f(x)$ 的图形的情形来讨论切线问题．设 $M(x_0,y_0)$ 是曲线 $C$ 上的一个点（\hyperref[u_c2s1_secant_axes]{图 2-2}），则 $y_0=f(x_0)$．根据上述定义要定出曲线 $C$ 在点 $M$ 处的切线，只要定出切线的斜率就行了．为此，在点 $M$ 外另取 $C$ 上的一点 $N(x,y)$，于是割线 $MN$ 的斜率为\par
+
+
+\[\tan\varphi=\frac{y-y_0}{x-x_0}=\frac{f(x)-f(x_0)}{x-x_0},\]
+
+
+\par\noindent \begin{minipage}[t]{0.4700\linewidth}
+
+\centering
+\setcounter{figure}{0}
+
+\begin{adjustbox}{max width=\linewidth}
+\input{figures/secant-curve.tex}
+\end{adjustbox}
+
+\captionof{figure}{}\label{u_c2s1_secant_curve}
+
+\end{minipage}\hfill\begin{minipage}[t]{0.4700\linewidth}
+
+\centering
+\setcounter{figure}{1}
+
+\begin{adjustbox}{max width=\linewidth}
+\input{figures/secant-axes.tex}
+\end{adjustbox}
+
+\captionof{figure}{}\label{u_c2s1_secant_axes}
+
+\end{minipage}\hfill\par
+%
+
+
+
+
+\par\noindent 其中 $\varphi$ 为割线 $MN$ 的倾角．当点 $N$ 沿曲线 $C$ 趋于点 $M$ 时，$x\to x_0$．如果当 $x\to x_0$ 时，上式的极限存在，设为 $k$，即\par
+
+
+\[k=\lim_{x\to x_0}\frac{f(x)-f(x_0)}{x-x_0}\]

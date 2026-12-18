@@ -1,0 +1,16 @@
+\begin{tikzpicture}[>={Stealth[length=6.7pt,width=3.45pt,inset=.7pt]},line cap=round,line join=round,inner sep=1.15pt,line width=.85pt,x=.835cm,y=.835cm]
+\coordinate (O) at (0,0); \coordinate (C) at (1.35,.40);
+\draw[->,line width=.56pt] (O) node[left] {$O$} -- (0,2.86) node[left] {$z$};
+\draw[->,line width=.56pt] (O) -- (-1.77,-1.05) node[below right] {$x$};
+\draw[->,line width=.56pt] (O) -- (2.16,-1.47) node[below] {$y$};
+\shade[ball color=black!43,draw=black,line width=.84pt] (C) circle [radius=1.35];
+\begin{scope}
+ \clip (C) circle [radius=1.33];
+ \draw[dashed,line width=.55pt] (1.35,-1.19) -- (1.35,1.95) (-.43,1.32) -- (3.09,-.62);
+ \draw[rotate around={-28:(C)},dashed,line width=.55pt] (C) ellipse [x radius=1.34,y radius=.68];
+ \draw[rotate around={13:(C)}] (C) ellipse [x radius=.64,y radius=1.34];
+ \draw[line width=.57pt] (0,.40) .. controls (.40,-.18) and (2.06,-1.08) .. (2.70,.40);
+\end{scope}
+\fill (C) circle (1pt) node[below left] {$M_0$};
+\draw[->] (C) -- (2.53,.96) node[right] {$M$} node[midway,above] {$R$};
+\end{tikzpicture}

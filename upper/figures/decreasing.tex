@@ -1,0 +1,14 @@
+\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth,font=\footnotesize,inner sep=1pt]
+\draw[->](0,0)--(4.2,0) node[below left,xshift=-1pt,yshift=-1.7pt]{$x$};
+\draw[->](0,0)--(0,3.88) node[left,xshift=-1.7pt,yshift=-4pt]{$y$};
+\node[below left] at (0,0){$O$};
+\draw[dash pattern=on 4pt off 2pt](.52,0)--(.52,3.09) (1.52,0) node[below=1pt]{$x_1$}--(1.52,2.12)
+ (2.68,0) node[below=1pt]{$x_2$}--(2.68,1.57) (3.59,0)--(3.59,1.32);
+\draw[line width=.85pt](.52,3.09)..controls (.84,2.67) and (1.14,2.37)..(1.52,2.12)
+ ..controls (1.9,1.87) and (2.29,1.7)..(2.68,1.57)
+ ..controls (2.98,1.47) and (3.31,1.38)..(3.59,1.32);
+\node at (2.28,2.34){$y=f(x)$};
+\node at (1.96,.95){$f(x_1)$};
+\node at (3.12,.72){$f(x_2)$};
+\draw[decorate,decoration={brace,amplitude=2.6pt}](3.59,-.38)--(.52,-.38) node[midway,below=3pt]{$I$};
+\end{tikzpicture}%

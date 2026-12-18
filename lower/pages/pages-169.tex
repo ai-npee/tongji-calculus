@@ -1,0 +1,23 @@
+\newsavebox{\TongjiLowerProjectionNote}
+{\renewcommand{\thefootnote}{\ding{172}}%
+\sbox{\TongjiLowerProjectionNote}{\footnotemark}%
+\begin{equation*}\mathrm dA=\frac{\mathrm d\sigma}{\cos\gamma}\text{\usebox{\TongjiLowerProjectionNote}}.\end{equation*}
+\footnotetext{\label{l_n104_1}设两平面 $\Pi_1,\Pi_2$ 的夹角为 $\theta$（取锐角），$\Pi_1$ 上的闭区域 $D$ 在 $\Pi_2$ 上的投影区域为 $D_0$，则 $D$ 的面积 $A$ 与 $D_0$ 的面积 $\sigma$ 之间有下列关系：
+\[A=\frac{\sigma}{\cos\theta}.\]
+事实上，先假定 $D$ 是矩形闭区域，且其一边平行于平面 $\Pi_1,\Pi_2$ 的交线 $l$，边长为 $a$，另一边长为 $b$（\hyperref[l_f10_39]{图10-39}），则 $D_0$ 也是矩形闭区域，且边长分别为 $a$ 及 $b\cos\theta$，从而
+\[\sigma=ab\cos\theta=A\cos\theta,\qquad\text{即}\qquad A=\frac{\sigma}{\cos\theta}.\]
+\noindent\begin{minipage}[t]{.60\linewidth}\vspace{0pt}%
+在一般情况下，可把 $D$ 分成上述类型的 $m$ 个小矩形闭区域（不计含边界点的不规则部分），则小矩形闭区域的面积 $A_k$ 及其投影区域的面积 $\sigma_k$ 之间符合 $A_k=\frac{\sigma_k}{\cos\theta}$（$k=1,2,\cdots,m$），从而 $\sum_{k=1}^m A_k=\frac{\sum_{k=1}^m\sigma_k}{\cos\theta}$．使各小闭区域的直径中的最大者趋于零，取极限便得 $A=\frac{\sigma}{\cos\theta}$．
+\end{minipage}\hfill\begin{minipage}[t]{.36\linewidth}\vspace{0pt}\centering\captionsetup{type=figure}\adjustbox{max width=\linewidth}{\input{figures/ch10s04-fig-39.tex}}\caption{}\label{l_f10_39}\end{minipage}
+}}
+因为
+\[\cos\gamma=\frac{1}{\sqrt{1+f_x^2(x,y)+f_y^2(x,y)}},\]
+所以
+\[\mathrm dA=\sqrt{1+f_x^2(x,y)+f_y^2(x,y)}\,\mathrm d\sigma.\]
+这就是\CJKunderwave{曲面 $S$ 的面积元素}，以它为被积表达式在闭区域 $D$ 上积分，得
+\[A=\iint_D\sqrt{1+f_x^2(x,y)+f_y^2(x,y)}\,\mathrm d\sigma.\]
+上式也可写成
+\[A=\iint_D\sqrt{1+\left(\frac{\partial z}{\partial x}\right)^2+\left(\frac{\partial z}{\partial y}\right)^2}\,\mathrm dx\mathrm dy.\]
+这就是计算曲面面积的公式．
+
+设曲面的方程为 $x=g(y,z)$ 或 $y=h(z,x)$，可分别把曲面投影到 $yOz$ 面上（投影区域记作 $D_{yz}$）或 $zOx$ 面上（投影区域记作 $D_{zx}$），类似地可得

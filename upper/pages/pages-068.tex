@@ -1,0 +1,104 @@
+% Original printed folio 068; native LaTeX. No forced page break.
+% 原印68，物理83。
+
+\subsection{零点定理与介值定理}\label{u_c1s10_zero_intermediate}
+
+
+\par 如果 $x_0$ 使 $f(x_0)=0$，那么 $x_0$ 称为函数 $f(x)$ 的\CJKunderwave{零点}．\par
+
+
+\par\noindent \begin{minipage}[c]{.53\linewidth}
+%
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{定理（零点定理） 2}]\phantomsection\label{u_c1s10_zero_thm}
+\begingroup\bfseries 设函数 $f(x)$ 在闭区间 $[a,b]$ 上连续，且 $f(a)$ 与 $f(b)$ 异号（即 $f(a)\cdot f(b)<0$），则在开区间 $(a,b)$ 内至少有一点 $\xi$，使
+
+\[f(\xi)=0.\]
+
+\endgroup
+\end{trivlist}
+
+
+\par 这里不予证明．\par
+
+
+\par 从几何上看，\hyperref[u_c1s10_zero_thm]{定理 2}表示：如果连续曲线弧 $y=f(x)$ 的两个端点位于 $x$ 轴的不同侧，那么这段曲线弧与 $x$ 轴至少有一个交点（\hyperref[u_c1s10_zero_curve]{图 1-42}）．\par
+
+
+\end{minipage}\hfill\begin{minipage}[c]{.44\linewidth}
+
+\centering
+\setcounter{figure}{41}
+\input{figures/zero.tex}
+\captionof{figure}{}\label{u_c1s10_zero_curve}
+
+\end{minipage}\par
+
+
+\par 由\hyperref[u_c1s10_zero_thm]{定理 2}立即可推得下列较一般性的定理．\par
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{定理（介值定理） 3}]\phantomsection\label{u_c1s10_intermediate_thm}
+\begingroup\bfseries 设函数 $f(x)$ 在闭区间 $[a,b]$ 上连续，且在这区间的端点取不同的函数值
+
+\[f(a)=A\qquad\text{及}\qquad f(b)=B,\]
+
+
+\par\noindent 则对于 $A$ 与 $B$ 之间的任意一个数 $C$，在开区间 $(a,b)$ 内至少有一点 $\xi$，使得\par
+
+
+\[f(\xi)=C\quad(a<\xi<b).\]
+
+\endgroup
+\end{trivlist}
+
+
+\begin{proof}[证]
+设 $\varphi(x)=f(x)-C$，则 $\varphi(x)$ 在闭区间 $[a,b]$ 上连续，且 $\varphi(a)=A-C$ 与 $\varphi(b)=B-C$ 异号．根据\hyperref[u_c1s10_zero_thm]{零点定理}，开区间 $(a,b)$ 内至少有一点 $\xi$ 使得
+
+\[\varphi(\xi)=0\quad(a<\xi<b).\]
+
+
+\par\noindent 又 $\varphi(\xi)=f(\xi)-C$，因此由上式即得\par
+
+
+\[f(\xi)=C\quad(a<\xi<b).\]
+
+\end{proof}
+
+
+\par 这定理的几何意义是：连续曲线弧 $y=f(x)$ 与水平直线 $y=C$ 至少相交于一点（\hyperref[u_c1s10_intermediate_curve]{图 1-43}）．\par
+
+
+\par\noindent \begin{minipage}[c]{.53\linewidth}
+%
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{推论}]\phantomsection\label{u_c1s10_range_corollary}
+\begingroup\bfseries 在闭区间 $[a,b]$ 上连续的函数 $f(x)$ 的值域为闭区间 $[m,M]$，其中 $m$ 与 $M$ 依次为 $f(x)$ 在 $[a,b]$ 上的最小值与最大值．
+\endgroup
+\end{trivlist}
+
+
+\par 设 $m=f(x_1)$，$M=f(x_2)$，而 $m\ne M$，在闭区间 $[x_1,x_2]$（或 $[x_2,x_1]$）上应用\hyperref[u_c1s10_intermediate_thm]{介值定理}，知 $f(x)$ 可取区间 $(m,M)$ 内的一切值，结合 $f(x_1)=m$，$f(x_2)=M$，便得上述推论．\par
+
+
+\end{minipage}\hfill\begin{minipage}[c]{.44\linewidth}
+
+\centering
+\setcounter{figure}{42}
+\input{figures/intermediate.tex}
+\captionof{figure}{}\label{u_c1s10_intermediate_curve}
+
+\end{minipage}\par
+
+\setcounter{example}{0}
+\begin{example}
+\label{u_c1s10_q_ex1}证明方程 $x^3-4x^2+1=0$ 在区间 $(0,1)$ 内至少有一个根．
+
+\begin{proof}[证]
+函数 $f(x)=x^3-4x^2+1$ 在闭区间 $[0,1]$ 上连续，又

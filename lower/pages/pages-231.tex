@@ -1,0 +1,36 @@
+\begin{example}\label{l_c11s5_ex03} 计算曲面积分 \(\displaystyle\iint_\Sigma (z^2+x)\,\mathrm dy\,\mathrm dz-z\,\mathrm dx\,\mathrm dy\)，其中 \(\Sigma\) 是旋转抛物面 \(z=\dfrac12(x^2+y^2)\) 介于平面 \(z=0\) 及 \(z=2\) 之间的部分的下侧．
+\begin{proof}[解] 由两类曲面积分之间的联系 \eqref{l_c11s5_eq09}，可得
+\begin{align*}
+\iint_\Sigma(z^2+x)\,\mathrm dy\,\mathrm dz
+&=\iint_\Sigma(z^2+x)\cos\alpha\,\mathrm dS\\
+&=\iint_\Sigma(z^2+x)\frac{\cos\alpha}{\cos\gamma}\,\mathrm dx\,\mathrm dy.
+\end{align*}
+在曲面 \(\Sigma\) 上，有
+\[\cos\alpha=\frac{x}{\sqrt{1+x^2+y^2}},\quad\cos\gamma=\frac{-1}{\sqrt{1+x^2+y^2}},\]
+故
+\[\iint_\Sigma(z^2+x)\,\mathrm dy\,\mathrm dz-z\,\mathrm dx\,\mathrm dy
+=\iint_\Sigma[(z^2+x)(-x)-z]\,\mathrm dx\,\mathrm dy.\]
+再按对坐标的曲面积分的计算法，便得
+\begin{align*}
+&\iint_\Sigma(z^2+x)\,\mathrm dy\,\mathrm dz-z\,\mathrm dx\,\mathrm dy\\
+&\qquad=-\iint_{D_{xy}}\left\{\left[\frac14(x^2+y^2)^2+x\right]\cdot(-x)-\frac12(x^2+y^2)\right\}\mathrm dx\,\mathrm dy.
+\end{align*}
+注意到 \(\displaystyle\iint_{D_{xy}}\frac14x(x^2+y^2)^2\,\mathrm dx\,\mathrm dy=0\)，故
+\begin{align*}
+\iint_\Sigma(z^2+x)\,\mathrm dy\,\mathrm dz-z\,\mathrm dx\,\mathrm dy
+&=\iint_{D_{xy}}\left[x^2+\frac12(x^2+y^2)\right]\mathrm dx\,\mathrm dy\\
+&=\int_0^{2\pi}\mathrm d\theta\int_0^2\left(\rho^2\cos^2\theta+\frac12\rho^2\right)\rho\,\mathrm d\rho=8\pi.
+\end{align*}
+\end{proof}\end{example}
+
+\subsection*{习题 11-5}\phantomsection\label{l_c11s5_exercises}\addcontentsline{toc}{subsection}{习题 11-5}
+\begin{enumerate}[label=\arabic*.,leftmargin=2em]
+\item\label{l_c11s5_q01} 按对坐标的曲面积分的定义证明公式
+\begin{align*}
+&\iint_\Sigma [P_1(x,y,z)\pm P_2(x,y,z)]\,\mathrm dy\,\mathrm dz\\
+&\qquad=\iint_\Sigma P_1(x,y,z)\,\mathrm dy\,\mathrm dz\pm\iint_\Sigma P_2(x,y,z)\,\mathrm dy\,\mathrm dz.
+\end{align*}
+\item\label{l_c11s5_q02} 当 \(\Sigma\) 为 \(xOy\) 面内的一个闭区域时，曲面积分 \(\displaystyle\iint_\Sigma R(x,y,z)\,\mathrm dx\,\mathrm dy\) 与二重积分有什么关系？
+\item\label{l_c11s5_q03} 计算下列对坐标的曲面积分：
+\begin{enumerate}[label=（\arabic*）]
+\item\label{l_c11s5_q03a01} \(\displaystyle\iint_\Sigma x^2y^2z\,\mathrm dx\,\mathrm dy\)，其中 \(\Sigma\) 是球面 \(x^2+y^2+z^2=R^2\) 的下半部分的下侧；

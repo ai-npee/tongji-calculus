@@ -1,0 +1,9 @@
+\begin{tikzpicture}[>={Stealth[length=6.5pt,width=3.3pt,inset=.8pt]},line cap=round,line join=round,inner sep=1.3pt,line width=.86pt]
+\coordinate (O) at (0,0); \coordinate (A) at (2.72,.03);
+\coordinate (B) at (2.08,1.93); \coordinate (D) at (-.64,1.9);
+\draw[dashed,line width=.5pt] (A) -- (B);
+\draw[->] (O) -- node[below] {$\bm{a}$} (A);
+\draw[->] (O) -- node[below right] {$\bm{b}$} (B);
+\draw[->] (B) -- node[below=1pt] {$-\bm{a}$} (D);
+\draw[->] (O) -- node[pos=.56,right=3pt] {$\bm{b}-\bm{a}$} (D);
+\end{tikzpicture}

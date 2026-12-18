@@ -1,0 +1,10 @@
+\begin{scope}[shift={(-.04,-1.08)},x=.72cm,y=.62cm]
+ \AtlasAxes{-2.99}{3.41}{-.13}{3.93}
+ \draw[atlas detail] (0,1)--++(-2bp,0);
+ \node[left] at (-.18,1) {$1$};
+ \FnTickX{1}{1}
+ \draw[atlas curve] plot[domain=-2.7:1.42,samples=155] (\t,{pow(2.6,\t)});
+ \draw[atlas curve] plot[domain=-1.42:2.7,samples=155] (\t,{pow(2.6,-\t)});
+ \node at (-1.81,1.48) {$0<a<1$};
+ \node at (1.52,1.55) {$a>1$};
+\end{scope}

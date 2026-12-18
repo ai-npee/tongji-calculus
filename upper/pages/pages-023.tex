@@ -1,0 +1,73 @@
+% Original printed folio 023; native LaTeX. No forced page break.
+% 原印023；原PDF物理038；须按印号拼流，不单独编译。
+% pages-023: conclusion of Attention from pages-022.
+存在．在\hyperref[u_c1s2_q_ex2]{例 2}中，若设 $\varepsilon<1$，就可取 $N=\left[\dfrac1{\sqrt\varepsilon}\right]$．在以后的证明中，多采取这种找出一个符合定义要求的正整数 $N$ 的方法．%
+
+\endgroup
+\end{trivlist}
+
+% pages-023: opening notice continuation is in choosing_n.tex.
+\setcounter{example}{2}
+\begin{example}
+\label{u_c1s2_q_ex3}设 $|q|<1$，证明等比数列
+
+\[1,q,q^2,\ldots,q^{n-1},\ldots\]
+
+的极限是 $0$．
+
+\begin{proof}[证]
+$\forall\,\varepsilon>0$（设 $\varepsilon<1$），因为
+
+\[|x_n-0|=|q^{n-1}-0|=|q|^{n-1},\]
+
+要使 $|x_n-0|<\varepsilon$，只要
+
+\[|q|^{n-1}<\varepsilon.\]
+
+取自然对数，得 $(n-1)\ln|q|<\ln\varepsilon$．因 $|q|<1$，$\ln|q|<0$，故
+
+\[n>1+\frac{\ln\varepsilon}{\ln|q|}.\]
+
+取 $N=\left[1+\dfrac{\ln\varepsilon}{\ln|q|}\right]$，则当 $n>N$ 时，就有
+
+\[|q^{n-1}-0|<\varepsilon,\]
+
+即
+
+\[\lim_{n\to\infty}q^{n-1}=0.\]
+
+\end{proof}
+
+\end{example}
+
+
+\subsection{收敛数列的性质}\label{u_c1s2_properties}
+
+
+\par 下面四个定理都是有关收敛数列的性质．\par
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{定理（极限的唯一性） 1}]\phantomsection\label{u_c1s2_unique}
+\begingroup\bfseries 如果数列 $\{x_n\}$ 收敛，那么它的极限唯一．
+\endgroup
+\end{trivlist}
+
+
+\begin{proof}[证]
+用反证法．假设同时有 $x_n\to a$ 及 $x_n\to b$，且 $a<b$．取 $\varepsilon=\dfrac{b-a}2$．因为 $\displaystyle\lim_{n\to\infty}x_n=a$，故 $\exists$ 正整数 $N_1$，当 $n>N_1$ 时，不等式
+
+\begin{equation}
+|x_n-a|<\frac{b-a}2
+\tag{2-2}\label{u_c1s2_unique_a}
+\end{equation}
+
+都成立．同理，因为 $\displaystyle\lim_{n\to\infty}x_n=b$，故 $\exists$ 正整数 $N_2$，当 $n>N_2$ 时，不等式
+
+\begin{equation}
+|x_n-b|<\frac{b-a}2
+\tag{2-3}\label{u_c1s2_unique_b}
+\end{equation}
+
+都成立．取 $N=\max\{N_1,N_2\}$（这式子表示 $N$ 是 $N_1$ 和 $N_2$ 中较大的那个数），则当 $n>N$ 时，\hyperref[u_c1s2_unique_a]{(2-2)}式及\hyperref[u_c1s2_unique_b]{(2-3)}式会同时成立，但由\hyperref[u_c1s2_unique_a]{(2-2)}式有 $x_n<\dfrac{a+b}2$，由\hyperref[u_c1s2_unique_b]{(2-3)}式有 $x_n>\dfrac{a+b}2$，这是不可能的．这矛盾证明了本定理的断言．
+\end{proof}

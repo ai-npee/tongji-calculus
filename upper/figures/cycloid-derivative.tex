@@ -1,0 +1,15 @@
+% 原印107图2-9：摆线一拱及邻段、滚圆、辅助坐标。
+\begin{tikzpicture}[x=7.7mm,y=7.7mm,>=latex,line cap=round,line join=round,font=\scriptsize]
+\draw[->,thin] (-.44,0)--(7.15,0) node[below right=-2pt] {$x$};
+\draw[->,thin] (0,-.10)--(0,3.00) node[left] {$y$};
+\draw[thin,dashed] (0,2)--(6.85,2);
+\draw[thin,dash dot] (-.65,1)--(6.80,1);
+\draw[thin] (1,0)--(1,2.35) (3.14159,0)--(3.14159,2.35);
+\draw[thin] (1,1) circle[radius=1];
+\draw[semithick] plot[domain=0:7.64,samples=80] ({\x-sin(\x r)},{1-cos(\x r)});
+\draw[thin] (1,1)--(.1585,.4597);
+\fill (.1585,.4597) circle[radius=.29mm] node[left=1pt] {$M(x,y)$};
+\draw[thin] (.15,0)--(.15,.46) (-.08,.46)--(.15,.46);
+\draw[thin] (0,2)--(1,1) node[pos=.42,below left] {$a$};
+\node[below left] at (0,0) {$O$};\node[below] at (3.14159,0) {$\pi a$};\node[below] at (6.28318,0) {$2\pi a$};
+\end{tikzpicture}

@@ -1,0 +1,21 @@
+% 原印127图3-2。弦AB与C处的切线斜率完全相同；NM表示竖向差。
+\begin{tikzpicture}[x=8mm,y=8.0mm,>=latex,font=\scriptsize,line cap=round]
+\draw[thin,->] (-.18,0)--(5.75,0) node[below left] {$x$};
+\draw[thin,->] (0,-.15)--(0,3.91) node[left] {$y$};
+\node[below left] at (0,0) {$O$};
+\draw[thin,densely dashed] (.66,0) node[below] {$a$}--(.66,.91)
+ (1.71,0) node[below] {$\xi$}--(1.71,2.43)
+ (4.57,0) node[below] {$b$}--(4.57,2.70)
+ (2.46,0) node[below] {$x$}--(2.46,{.91+1.80*(2.70-.91)/(4.57-.66)});
+\draw[semithick] (.66,.91).. controls(.93,1.82) and (1.35,2.2652)..(1.71,2.43)
+ .. controls (1.96,2.54445) and (2.22,2.532) .. (2.46,2.484)
+ .. controls (3.18,2.34) and (3.92,1.22) .. (4.57,2.70);
+\draw[thin] (.66,.91)--(4.57,2.70);
+\draw[thin] (.88,{2.43-.83*(2.70-.91)/(4.57-.66)})--(2.57,{2.43+.86*(2.70-.91)/(4.57-.66)});
+\draw[thin] (2.46,{.91+1.80*(2.70-.91)/(4.57-.66)})--(2.46,2.484);
+\node[above right,inner sep=1pt] at (2.46,2.484) {$M$};
+\node[below right,inner sep=1pt] at (2.46,{.91+1.80*(2.70-.91)/(4.57-.66)}) {$N$};
+\fill (.66,.91) circle[radius=.47mm] node[left] {$A$};
+\fill (4.57,2.70) circle[radius=.47mm] node[right] {$B$};
+\fill (1.71,2.43) circle[radius=.47mm] node[above,inner sep=.6pt] {$C$};
+\end{tikzpicture}

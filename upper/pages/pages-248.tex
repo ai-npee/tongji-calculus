@@ -1,0 +1,35 @@
+于是
+\[\int_0^{\pi/2}\cos^5x\sin x\,\mathrm{d}x=-\int_1^0 t^5\,\mathrm{d}t=\int_0^1 t^5\,\mathrm{d}t=\left[\frac{t^6}{6}\right]_0^1=\frac16.\]
+\end{proof}
+在\hyperref[u_c5s3_ex02]{例 2}中，如果我们不明显地写出新变量 $t$，那么定积分的上、下限就不要变更．现在用这种记法写出计算过程如下：
+\[\begin{aligned}
+\int_0^{\pi/2}\cos^5x\sin x\,\mathrm{d}x&=-\int_0^{\pi/2}\cos^5x\,\mathrm{d}(\cos x)\\
+&=-\left[\frac{\cos^6 x}{6}\right]_0^{\pi/2}=-\left(0-\frac16\right)=\frac16.
+\end{aligned}\]
+\begin{example}\label{u_c5s3_ex03}
+计算 $\displaystyle\int_0^\pi\sqrt{\sin^3x-\sin^5x}\,\mathrm{d}x$．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+由于 $\sqrt{\sin^3x-\sin^5x}=\sqrt{\sin^3x(1-\sin^2x)}=\sin^{\frac32}x\cdot|\cos x|$，在 $\left[0,\dfrac\pi2\right]$ 上，$|\cos x|=\cos x$；在 $\left[\dfrac\pi2,\pi\right]$ 上，$|\cos x|=-\cos x$，所以
+\[\begin{aligned}
+\int_0^\pi\sqrt{\sin^3x-\sin^5x}\,\mathrm{d}x
+&=\int_0^{\pi/2}\sin^{\frac32}x\cos x\,\mathrm{d}x+
+\int_{\pi/2}^\pi\sin^{\frac32}x(-\cos x)\,\mathrm{d}x\\
+&=\int_0^{\pi/2}\sin^{\frac32}x\,\mathrm{d}(\sin x)-\int_{\pi/2}^\pi\sin^{\frac32}x\,\mathrm{d}(\sin x)\\
+&=\left[\frac25\sin^{\frac52}x\right]_0^{\pi/2}-\left[\frac25\sin^{\frac52}x\right]_{\pi/2}^\pi\\
+&=\frac25-\left(-\frac25\right)=\frac45.
+\end{aligned}\]
+\end{proof}
+\textbf{注意}\quad 如果忽略 $\cos x$ 在 $\left[\dfrac\pi2,\pi\right]$ 上非正，而按
+\[\sqrt{\sin^3x-\sin^5x}=\sin^{\frac32}x\cos x\]
+计算，将导致错误．
+\begin{example}\label{u_c5s3_ex04}
+计算 $\displaystyle\int_0^4\frac{x+2}{\sqrt{2x+1}}\,\mathrm{d}x$．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+设 $\sqrt{2x+1}=t$，则 $x=\dfrac{t^2-1}{2}$，$\mathrm{d} x=t\,\mathrm{d}t$，且
+\[\text{当 }x=0\text{ 时，}t=1;\ \text{当 }x=4\text{ 时，}t=3.\]
+于是
+\[\begin{aligned}
+\int_0^4\frac{x+2}{\sqrt{2x+1}}\,\mathrm{d}x&=\int_1^3\frac{\frac{t^2-1}{2}+2}{t}t\,\mathrm{d}t
+=\frac12\int_1^3(t^2+3)\,\mathrm{d}t\\

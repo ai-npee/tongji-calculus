@@ -1,0 +1,35 @@
+% 原印315：例3续（图12–11）、第三目正弦级数和余弦级数开始。
+数时，它在每一点 $x$ 处都连续（\hyperref[l_f12_11]{\mbox{图\,12--11}}），因此拓广的周期函数的傅里叶级数在 $[-\pi,\pi]$ 上收敛于 $u(t)$．
+\par\noindent\begin{minipage}[t]{.56\linewidth}\vspace{0pt}\setlength{\parindent}{2em}\indent
+计算傅里叶系数如下：
+\begin{align*}
+ a_n&=\frac1\pi\int_{-\pi}^{\pi}u(t)\cos nt\,\mathrm dt\\
+ &=\frac E\pi\int_{-\pi}^\pi\left|\sin\frac t2\right|\cos nt\,\mathrm dt,
+\end{align*}
+\end{minipage}\hfill
+\begin{minipage}[t]{.42\linewidth}\vspace{0pt}\captionsetup{type=figure}\centering
+\adjustbox{max width=\linewidth}{\input{figures/figure-12-11.tex}}
+\caption{}\label{l_f12_11}
+\end{minipage}\par
+\noindent 因为上列积分中被积函数为偶函数，所以
+\begin{align*}
+ a_n&=\frac{2E}\pi\int_0^\pi\sin\frac t2\cos nt\,\mathrm dt\\
+ &=\frac E\pi\int_0^\pi\left[\sin\left(n+\frac12\right)t-\sin\left(n-\frac12\right)t\right]\mathrm dt\\
+ &=\frac E\pi\left[-\frac{\cos\left(n+\frac12\right)t}{n+\frac12}+
+ \frac{\cos\left(n-\frac12\right)t}{n-\frac12}\right]_0^\pi\\
+ &=\frac E\pi\left(\frac1{n+\frac12}-\frac1{n-\frac12}\right)
+ =-\frac{4E}{(4n^2-1)\pi}\quad(n=0,1,2,\cdots).
+\end{align*}
+\[b_n=\frac E\pi\int_{-\pi}^\pi\left|\sin\frac t2\right|\sin nt\,\mathrm dt=0\quad(n=1,2,3,\cdots).\]
+上式等于零是因为被积函数是奇函数．
+
+将求得的系数代入\eqref{l_e127_7}式，得 $u(t)$ 的傅里叶级数展开式为
+\[u(t)=\frac{4E}{\pi}\left(\frac12-\sum_{n=1}^\infty\frac1{4n^2-1}\cos nt\right)\quad(-\pi\leqslant t\leqslant\pi).\]
+\end{proof}
+\subsection{正弦级数和余弦级数}\label{l_c12s7c}
+
+一般说来，一个函数的傅里叶级数既含有正弦项，又含有余弦项（见\hyperref[l_ex127_2]{例2}），但是，也有一些函数的傅里叶级数只含有正弦项（见\hyperref[l_ex127_1]{例1}）或者只含有常数项和余弦项（见\hyperref[l_ex127_3]{例3}）．这是什么原因呢？实际上，这些情况是与所给函数 $f(x)$ 的奇偶性有密切关系的．对于周期为 $2\pi$ 的函数 $f(x)$，它的傅里叶系数计算公式为
+\begin{align*}
+a_n&=\frac1\pi\int_{-\pi}^\pi f(x)\cos nx\,\mathrm dx\quad(n=0,1,2,3,\cdots),\\
+b_n&=\frac1\pi\int_{-\pi}^\pi f(x)\sin nx\,\mathrm dx\quad(n=1,2,3,\cdots).
+\end{align*}

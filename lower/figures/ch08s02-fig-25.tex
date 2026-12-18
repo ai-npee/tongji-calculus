@@ -1,0 +1,13 @@
+\begin{tikzpicture}[>={Stealth[length=6.7pt,width=3.45pt,inset=.7pt]},line cap=round,line join=round,inner sep=1.15pt,line width=.85pt]
+\draw[line width=.55pt] (0,-.77) node[right] {$l$} -- (0,2.83);
+\draw[line width=.55pt,dashed] (0,2.83) -- (0,3.15);
+\draw[->] (0,3.15) -- (0,4.77) node[right] {$\bm{\omega}$};
+\draw (0,3.15) ellipse [x radius=1.25,y radius=.57];
+\draw[->,line width=.59pt] (1.14,3.16) arc (0:54:1.14 and .47);
+\coordinate (M) at (.704,2.679);
+\draw[line width=.55pt] (0,3.15) -- (M) node[midway,above] {$a$};
+\draw[->] (0,0) node[below left] {$O$} -- (M) node[midway,right] {$\bm{r}$} node[below right] {$M$};
+\draw[->] (M) -- (2.12,3.12) node[below] {$\bm{v}$};
+\draw[line width=.55pt] (0,.74) arc (90:75.28:.74);
+\node at (.124,1.04) {$\theta$};
+\end{tikzpicture}

@@ -1,0 +1,16 @@
+% 图3-18，原印161，成本曲线、收入曲线、两水平切距与坐标。
+\begin{tikzpicture}[x=7.4mm,y=.46mm,>=Stealth,font=\scriptsize,line cap=round]
+\draw[thin,->] (-.10,0)--(6.02,0) node[below left] {$x$};
+\draw[thin,->] (0,-2.25)--(0,104) node[left] {$y$};
+\node[below left] at (0,0) {$O$};
+\foreach \val in {30,60,90}{\draw[thin] (-.05,\val) node[left] {$\val$}--(.07,\val);}
+\draw[thin] (2,0) node[below] {$2$}--(2,2.5);
+\draw[thin,densely dashed] (.586,0) node[below] {$2-\sqrt2$}--(.586,6.93)
+ (3.414,0) node[below] {$2+\sqrt2$}--(3.414,21.07);
+\draw[thin] (0,0)--(5.85,52.65);
+\node[above left,inner sep=1pt] at (3.90,36) {$r(x)=9x$};
+\draw[semithick,domain=0:5.90,samples=65,variable=\t] plot (\t,{\t^3-6*\t^2+15*\t});
+\fill (.586,6.93) circle[radius=.39mm] (3.414,21.07) circle[radius=.39mm];
+\draw[thin] (.14,2.92)--(1.04,11.02) (2.72,14.82)--(4.15,27.69);
+\node at (3.48,83.0) {$C(x)=x^3-6x^2+15x$};
+\end{tikzpicture}

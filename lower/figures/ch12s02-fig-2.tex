@@ -1,0 +1,22 @@
+\begin{tikzpicture}[x=.92cm,y=.60cm,>=Stealth,every node/.style={font=\small,inner sep=1pt},line width=.51pt]
+\begin{scope}
+\node[font=\small\bfseries] at(2,.74){对角线法};
+\foreach \i in {1,...,4}{
+ \foreach \j in {1,...,4}{\node (u\i\j) at(\j-1,1-\i){$u_{\i}v_{\j}$};}
+ \node at(4,1-\i){$\cdots$};
+}
+\foreach \i in {1,...,3}{\foreach \j [evaluate=\j as \k using int(\j-1),evaluate=\i as \h using int(\i+1)] in {2,...,4}{\draw[->](u\i\j.south west)--(u\h\k.north east);}}
+\foreach \i in {1,...,3}{\draw[->](3.86,.82-\i)--(3.19,.18-\i);}
+\foreach \j in {1,...,4}{\draw[->](\j-.70,-3.25)--(\j-1.22,-3.77);}
+\draw[densely dotted](-.57,-3.87)--(4.29,-3.87);
+\end{scope}
+\begin{scope}[xshift=5.8cm]
+\node[font=\small\bfseries] at(1.67,.74){正方形法};
+\foreach \i in {1,...,3}{
+ \foreach \j in {1,...,3}{\node at(1.26*\j-1.26,1.22-1.22*\i){$u_{\i}v_{\j}$};}
+ \node at(3.74,1.22-1.22*\i){$\cdots$};
+}
+\foreach \j in {0,...,2}{\draw (-.38,-.59-1.22*\j)--(.74+1.26*\j,-.59-1.22*\j)--(.74+1.26*\j,.42);}
+\draw[densely dotted](-.59,-3.87)--(3.98,-3.87);
+\end{scope}
+\end{tikzpicture}

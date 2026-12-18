@@ -1,0 +1,12 @@
+% 图2-1（原印74）无轴示意：穿过M、N的割线与M的切线。
+\begin{tikzpicture}[x=10.2mm,y=10.2mm,inner sep=1.3pt,font=\small]
+  \coordinate (M) at (0,0);
+  \coordinate (N) at (2.63,{.1*2.63+.15*2.63^2+.025*2.63^3});
+  \draw[thick,domain=-1.22:3.17,samples=90,variable=\u] plot (\u,{.1*\u+.15*\u^2+.025*\u^3});
+  \draw (-1.55,-.155)--(4.25,.425) node[right]{$T$};
+  \pgfmathsetmacro{\secantslope}{.1+.15*2.63+.025*2.63^2}
+  \draw (-1.42,{-1.42*\secantslope})--(3.96,{3.96*\secantslope});
+  \fill (M) circle[radius=.64mm] node[below right]{$M$};
+  \node[above left] at (N){$N$};
+  \node[above] at (3.17,2.62){$C$};
+\end{tikzpicture}

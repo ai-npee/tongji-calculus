@@ -1,0 +1,10 @@
+\begin{tikzpicture}[x=1.1cm,y=.98cm,>=Stealth,font=\footnotesize,inner sep=1.3pt]
+\draw[->](-2,0)--(2.25,0) node[below left,xshift=-1pt,yshift=-1pt]{$x$};
+\draw[->](0,-1.73)--(0,2.02) node[left,yshift=-4pt]{$y$};
+\node[below right] at (0,0){$O$};
+\draw[dash pattern=on 4pt off 2pt](-1.74,1)--(1.91,1) (-1.74,-1)--(1.91,-1);
+\node[above left] at (0,1){$1$};
+\node[below left] at (0,-1){$-1$};
+\draw[line width=.83pt]plot[domain=-1.82:1.75,samples=101](\x,{(exp(1.44*\x)-1)/(exp(1.44*\x)+1)});
+\node at (1.33,.44){$y=\operatorname{th}x$};
+\end{tikzpicture}%

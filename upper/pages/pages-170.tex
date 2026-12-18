@@ -1,0 +1,28 @@
+% Original printed folio 170. Mean curvature and ordinary signed tangent angles.
+但是，切线转过的角度的大小还不能完全反映曲线弯曲的程度．例如，从\hyperref[u_c3s7_fig29]{图 3-29}中可以看出，两段曲线弧 \(\overset{\frown}{M_1M_2}\) 及 \(\overset{\frown}{N_1N_2}\) 尽管切线转过的角度都是 \(\varphi\)，然而弯曲程度并不相同，短弧段比长弧段弯曲得厉害些．由此可见，曲线弧的弯曲程度还与弧段的长度有关．
+
+按上面的分析，我们引入描述曲线弯曲程度的曲率概念如下：
+
+设曲线 \(C\) 是光滑的{\renewcommand{\thefootnote}{\ding{172}}\footnote{\label{u_c3s7_smoothnote}当曲线上每一点处都具有切线，且切线随切点的移动而连续转动，这样的曲线称为\CJKunderwave{光滑曲线}．}}，在曲线 \(C\) 上选定一点 \(M_0\) 作为度量弧 \(s\) 的基点．设曲线上点 \(M\) 对应于弧 \(s\)，在点 \(M\) 处切线的倾角为 \(\alpha\)（这里假定曲线 \(C\) 所在的平面上已建立了 \(xOy\) 坐标系）．
+\par\noindent\begin{minipage}[t]{.64\linewidth}
+\vspace{0pt}
+曲线上另外一点 \(M'\) 对应于弧 \(s+\Delta s\)，在点 \(M'\) 处切线的倾角为 \(\alpha+\Delta\alpha\)（\hyperref[u_c3s7_fig30]{图 3-30}），则弧段 \(\overset{\frown}{MM'}\) 的长度为 \(|\Delta s|\)，当动点从 \(M\) 移动到 \(M'\) 时切线转过的角度为 \(|\Delta\alpha|\)．
+
+我们用比值 \(\dfrac{|\Delta\alpha|}{|\Delta s|}\)，即单位弧段上切线转过的角度的大小来表达弧段 \(\overset{\frown}{MM'}\) 的平均弯曲程度，
+\end{minipage}\hfill
+\begin{minipage}[t]{.33\linewidth}
+\vspace{0pt}\centering
+\input{figures/c3s7-fig30.tex}
+\captionof{figure}{}\label{u_c3s7_fig30}
+\end{minipage}\par
+把这比值叫做弧段 \(\overset{\frown}{MM'}\) 的\CJKunderwave{平均曲率}，并记作 \(\overline K\)，即
+\[\overline K=\left|\frac{\Delta\alpha}{\Delta s}\right|.\]
+类似于从平均速度引进瞬时速度的方法，当 \(\Delta s\to0\) 时（即 \(M'\to M\) 时），上述平均曲率的极限叫做曲线 \(C\) 在点 \(M\) 处的\CJKunderwave{曲率}，记作 \(K\)，即
+\[K=\lim_{\Delta s\to0}\left|\frac{\Delta\alpha}{\Delta s}\right|.\]
+在 \(\displaystyle\lim_{\Delta s\to0}\frac{\Delta\alpha}{\Delta s}=\frac{\mathrm d\alpha}{\mathrm ds}\) 存在的条件下，\(K\) 也可以表示为
+\begin{equation}
+K=\left|\frac{\mathrm d\alpha}{\mathrm ds}\right|. \tag{7-2}\label{u_c3s7_eq02}
+\end{equation}
+对于直线来说，切线与直线本身重合，当点沿直线移动时，切线的倾角 \(\alpha\) 不变（\hyperref[u_c3s7_fig31]{图 3-31}），\(\Delta\alpha=0,\ \dfrac{\Delta\alpha}{\Delta s}=0\)，从而 \(K=\left|\dfrac{\mathrm d\alpha}{\mathrm ds}\right|=0\)．这就是说，直线上任意点 \(M\) 处的曲率都等于零，这与我们直觉认识到的“直线不弯曲”一致．
+
+设圆的半径为 \(a\)，由\hyperref[u_c3s7_fig32]{图 3-32}可见圆在点 \(M,M'\) 处的切线所夹的角 \(\Delta\alpha\) 等于圆心角 \(\angle MDM'\)．但 \(\angle MDM'=\dfrac{\Delta s}{a}\)，于是

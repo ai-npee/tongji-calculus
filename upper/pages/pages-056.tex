@@ -1,0 +1,106 @@
+% Original printed folio 056; native LaTeX. No forced page break.
+% 原印056；原PDF物理071；须按印号拼流，不单独编译。
+% 原印 56 首四小题；承原印 55 习题 1-7 第 5 题。
+
+
+\par\noindent \begin{minipage}[t]{.49\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=1,leftmargin=*,nosep,topsep=0pt]
+
+\item $\displaystyle\lim_{x\to0}\frac{\tan3x}{2x}$；
+\end{enumerate}
+\end{minipage}\unskip\hfill\begin{minipage}[t]{.49\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=2,leftmargin=*,nosep,topsep=0pt]
+
+\item $\displaystyle\lim_{x\to0}\frac{\sin(x^n)}{(\sin x)^m}$（$n,m$ 为正整数）；
+\end{enumerate}
+\end{minipage}\par
+
+\par\noindent \begin{minipage}[t]{.395\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=3,leftmargin=*,nosep,topsep=0pt]
+
+\item $\displaystyle\lim_{x\to0}\frac{\tan x-\sin x}{\sin^3x}$；
+\end{enumerate}
+\end{minipage}\unskip\hfill\begin{minipage}[t]{.585\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=4,leftmargin=*,nosep,topsep=0pt]
+
+\item $\displaystyle\lim_{x\to0}\frac{\sin x-\tan x}{\bigl(\sqrt[3]{1+x^2}-1\bigr)\bigl(\sqrt{1+\sin x}-1\bigr)}$．
+\end{enumerate}
+\end{minipage}\par
+
+
+
+\end{enumerate}
+
+% 原印 56 上段，PDF 物理 71；开头四小题在 q05_parts.tex。第八节留下一批。
+
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,start=6]
+\ifcsname r@answer:u_c1s7_q06\endcsname\item[{\hyperref[answer:u_c1s7_q06]{6.}}]\refstepcounter{enumi}\leavevmode\phantomsection\label{u_c1s7_q06}\else\item\leavevmode\phantomsection\label{u_c1s7_q06}\fi{} 证明无穷小的等价关系具有下列性质：
+
+
+\par\noindent \begin{minipage}[t]{.49\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=1,leftmargin=*,nosep,topsep=0pt]
+
+\item $\alpha\sim\alpha$（自反性）；
+\end{enumerate}
+\end{minipage}\unskip\hfill\begin{minipage}[t]{.49\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=2,leftmargin=*,nosep,topsep=0pt]
+
+\item 若 $\alpha\sim\beta$，则 $\beta\sim\alpha$（对称性）；
+\end{enumerate}
+\end{minipage}\par
+
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=3,leftmargin=*,nosep,topsep=0pt]
+
+\item 若 $\alpha\sim\beta$，$\beta\sim\gamma$，则 $\alpha\sim\gamma$（传递性）．
+\end{enumerate}
+
+
+\end{enumerate}
+
+% 原印56下，物理71。此页从第八节开始，不重复上批的第七节末题。
+
+\section{函数的连续性与间断点}\label{u_c1s8}
+
+
+\subsection{函数的连续性}\label{u_c1s8_continuity}
+
+
+\par 自然界中有许多现象，如气温的变化、河水的流动、植物的生长等都是连续地变化着的．这种现象在函数关系上的反映，就是\CJKunderwave{函数的连续性}．例如就气温的变化来看，当时间变动很微小时，气温的变化也很微小，这种特点就是所谓连续性．下面我们先引入增量的概念，然后来描述连续性，并引出函数的连续性的定义．\par
+
+
+\par 设变量 $u$ 从它的一个初值 $u_1$ 变到终值 $u_2$，终值与初值的差 $u_2-u_1$ 就叫做变量 $u$ 的\CJKunderwave{增量}，记作 $\Delta u$，即\par
+
+
+\[\Delta u=u_2-u_1.\]
+
+
+\par 增量 $\Delta u$ 可以是正的，也可以是负的．在 $\Delta u$ 为正的情形，变量 $u$ 从 $u_1$ 变到 $u_2=u_1+\Delta u$ 时是增大的；当 $\Delta u$ 为负时，变量 $u$ 是减小的．\par
+
+
+\par 应该注意到：记号 $\Delta u$ 并不表示某个量 $\Delta$ 与变量 $u$ 的乘积，而是一个整体不可分割的记号．\par
+
+
+\par\noindent \begin{minipage}[c]{.53\linewidth}
+%
+
+
+\par 现在假定函数 $y=f(x)$ 在点 $x_0$ 的某一个邻域内是有定义的．当自变量 $x$ 在这邻域内从 $x_0$ 变到 $x_0+\Delta x$ 时，函数值或因变量 $f(x)$ 相应地从 $f(x_0)$ 变到 $f(x_0+\Delta x)$，因此函数值或因变量 $f(x)$ 的对应增量为\par
+
+
+\[\Delta y=f(x_0+\Delta x)-f(x_0).\]
+
+
+\par\noindent 习惯上也称 $\Delta y$ 为函数的增量，函数增量的几何解释如\hyperref[u_c1s8_increments]{图 1-33}所示．\par
+
+
+\end{minipage}\hfill\begin{minipage}[c]{.44\linewidth}
+
+\centering
+\setcounter{figure}{32}
+\input{figures/increments.tex}
+\captionof{figure}{}\label{u_c1s8_increments}
+
+\end{minipage}\par
+
+
+\par 假如保持 $x_0$ 不变而让自变量的增量 $\Delta x$ 变动，一般说来，函数的增量 $\Delta y$ 也要随着变动．现在我们对连续性的概念可以%

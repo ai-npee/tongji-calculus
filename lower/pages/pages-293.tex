@@ -1,0 +1,32 @@
+% 原印293：例4续、例5首。
+的近似值，要求误差不超过 $0.000\,1$（取 $\dfrac1{\sqrt\pi}\approx0.564\,19$）。\end{example}
+\noindent\textbf{解}\quad 
+将 $\mathrm e^x$ 的幂级数展开式 \TongjiPowerSeriesApplicationEqRef{l_c12s4_eq07}{4-7} 中的 $x$ 换成 $-x^2$，就得到被积函数的幂级数展开式
+\[\begin{aligned}
+\mathrm e^{-x^2}&=1+\frac{(-x^2)}{1!}+\frac{(-x^2)^2}{2!}+\frac{(-x^2)^3}{3!}+\cdots+\frac{(-x^2)^n}{n!}+\cdots\\
+&=\sum_{n=0}^\infty(-1)^n\frac{x^{2n}}{n!}\quad(-\infty<x<+\infty).
+\end{aligned}\]
+于是，根据幂级数在收敛区间内逐项可积，得
+\[\begin{aligned}
+&\frac2{\sqrt\pi}\int_0^{1/2}\mathrm e^{-x^2}\,\mathrm dx\\
+={}&\frac2{\sqrt\pi}\int_0^{1/2}\left[\sum_{n=0}^\infty\frac{(-1)^n}{n!}x^{2n}\right]\mathrm dx
+=\frac2{\sqrt\pi}\sum_{n=0}^\infty\frac{(-1)^n}{n!}\int_0^{1/2}x^{2n}\,\mathrm dx\\
+={}&\frac1{\sqrt\pi}\left(1-\frac1{2^2\cdot3}+\frac1{2^4\cdot5\cdot2!}-\frac1{2^6\cdot7\cdot3!}+\cdots+(-1)^n\frac1{2^{2n}\cdot(2n+1)\cdot n!}+\cdots\right).
+\end{aligned}\]
+取前四项的和作为近似值，其误差为
+\[|r_4|\leqslant\frac1{\sqrt\pi}\frac1{2^8\cdot9\cdot4!}<\frac1{90\,000},\]
+所以
+\[\frac2{\sqrt\pi}\int_0^{1/2}\mathrm e^{-x^2}\,\mathrm dx
+\approx\frac1{\sqrt\pi}\left(1-\frac1{2^2\cdot3}+\frac1{2^4\cdot5\cdot2!}-\frac1{2^6\cdot7\cdot3!}\right),\]
+算得
+\[\frac2{\sqrt\pi}\int_0^{1/2}\mathrm e^{-x^2}\,\mathrm dx\approx0.520\,5.\]
+\par
+
+\begin{example}\label{l_ex125_5}计算积分
+\[\int_0^1\frac{\sin x}x\,\mathrm dx\]
+的近似值，要求误差不超过 $0.000\,1$。\end{example}
+\noindent\textbf{解}\quad 
+由于 $\lim\limits_{x\to0}\dfrac{\sin x}x=1$，因此所给积分不是反常积分。若定义被积函数在 $x=0$ 处的值为1，则它在积分区间 $[0,1]$ 上连续。
+
+展开被积函数，有
+\[\frac{\sin x}x=1-\frac{x^2}{3!}+\frac{x^4}{5!}-\frac{x^6}{7!}+\cdots+(-1)^n\frac{x^{2n}}{(2n+1)!}+\cdots\quad(-\infty<x<+\infty).\]

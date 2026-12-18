@@ -1,0 +1,25 @@
+\begin{align*}
+\int\frac1x\sqrt{\frac{1+x}{x}}\,\mathrm dx
+&=\int(u^2-1)u\cdot\frac{-2u}{(u^2-1)^2}\,\mathrm du=-2\int\frac{u^2}{u^2-1}\,\mathrm du\\
+&=-2\int\left(1+\frac1{u^2-1}\right)\,\mathrm du=-2u-\ln\left|\frac{u-1}{u+1}\right|+C\\
+&=-2u+2\ln(u+1)-\ln|u^2-1|+C\\
+&=-2\sqrt{\frac{1+x}{x}}+2\ln\left(\sqrt{\frac{1+x}{x}}+1\right)+\ln|x|+C.
+\end{align*}
+\end{proof}\end{example}
+以上四个例子表明，如果被积函数中含有简单根式 \(\sqrt[n]{ax+b}\) 或 \(\sqrt[n]{\dfrac{ax+b}{cx+d}}\)，可以令这个简单根式为 \(u\)．由于这样的变换具有反函数，且反函数是 \(u\) 的有理函数，因此原积分即可化为有理函数的积分．
+
+\subsection*{习题 4-4}\phantomsection\label{u_c4s4_exercises}\addcontentsline{toc}{subsection}{习题 4-4}
+求下列不定积分：
+\newcounter{tjUpperFourFourQuestion}
+\providecommand{\TongjiFourFourPair}[4]{\par\noindent\begin{minipage}[t]{.49\linewidth}\refstepcounter{tjUpperFourFourQuestion}\label{#1}\arabic{tjUpperFourFourQuestion}.\enspace\(\displaystyle#2\)．\end{minipage}\hfill\begin{minipage}[t]{.49\linewidth}\refstepcounter{tjUpperFourFourQuestion}\label{#3}\arabic{tjUpperFourFourQuestion}.\enspace\(\displaystyle#4\)．\end{minipage}\par\medskip}
+\TongjiFourFourPair{u_c4s4_q01}{\int \frac{x^3}{x+3}\,\mathrm dx}{u_c4s4_q02}{\int\frac{2x+3}{x^2+3x-10}\,\mathrm dx}
+\TongjiFourFourPair{u_c4s4_q03}{\int\frac{x+1}{x^2-2x+5}\,\mathrm dx}{u_c4s4_q04}{\int\frac{\mathrm dx}{x(x^2+1)}}
+\TongjiFourFourPair{u_c4s4_q05}{\int\frac3{x^3+1}\,\mathrm dx}{u_c4s4_q06}{\int\frac{x^2+1}{(x+1)^2(x-1)}\,\mathrm dx}
+\TongjiFourFourPair{u_c4s4_q07}{\int\frac{x\,\mathrm dx}{(x+1)(x+2)(x+3)}}{u_c4s4_q08}{\int\frac{x^5+x^4-8}{x^3-x}\,\mathrm dx}
+\TongjiFourFourPair{u_c4s4_q09}{\int\frac{\mathrm dx}{(x^2+1)(x^2+x)}}{u_c4s4_q10}{\int\frac1{x^4-1}\,\mathrm dx}
+\TongjiFourFourPair{u_c4s4_q11}{\int\frac{\mathrm dx}{(x^2+1)(x^2+x+1)}}{u_c4s4_q12}{\int\frac{(x+1)^2}{(x^2+1)^2}\,\mathrm dx}
+\TongjiFourFourPair{u_c4s4_q13}{\int\frac{-x^2-2}{(x^2+x+1)^2}\,\mathrm dx}{u_c4s4_q14}{\int\frac{\mathrm dx}{3+\sin^2x}}
+\TongjiFourFourPair{u_c4s4_q15}{\int\frac{\mathrm dx}{3+\cos x}}{u_c4s4_q16}{\int\frac{\mathrm dx}{2+\sin x}}
+\TongjiFourFourPair{u_c4s4_q17}{\int\frac{\mathrm dx}{1+\sin x+\cos x}}{u_c4s4_q18}{\int\frac{\mathrm dx}{2\sin x-\cos x+5}}
+\TongjiFourFourPair{u_c4s4_q19}{\int\frac{\mathrm dx}{1+\sqrt[3]{x+1}}}{u_c4s4_q20}{\int\frac{(\sqrt{x})^3-1}{\sqrt x+1}\,\mathrm dx}
+\TongjiFourFourPair{u_c4s4_q21}{\int\frac{\sqrt{x+1}-1}{\sqrt{x+1}+1}\,\mathrm dx}{u_c4s4_q22}{\int\frac{\mathrm dx}{\sqrt{x}+\sqrt[4]{x}}}

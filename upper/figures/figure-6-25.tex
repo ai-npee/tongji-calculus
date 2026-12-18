@@ -1,0 +1,9 @@
+\begin{tikzpicture}[x=1.24cm,y=1.24cm,>=Latex,font=\small]
+\draw[->] (-1.36,0)--(1.48,0) node[below]{$x$};
+\draw[->] (0,-1.22)--(0,1.42) node[left]{$y$};
+\draw[thick] plot[domain=0:360,variable=\t,samples=115] ({cos(\t)^3},{sin(\t)^3});
+\node[below left,inner sep=1pt] at (0,0){$O$};\node[above left,inner sep=1pt] at (0,1){$a$};
+\node[below left,inner sep=1pt] at (0,-1){$-a$};
+\node[below,inner sep=1pt] at (1,0){$a$};\node[below,inner sep=1pt] at (-1,0){$-a$};
+\node[right] at (.56,.64){$\begin{cases}x=a\cos^3t\\y=a\sin^3t\end{cases}$};
+\end{tikzpicture}

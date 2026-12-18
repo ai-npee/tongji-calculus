@@ -1,0 +1,15 @@
+% 原书图10-29，可编辑几何图，不载入扫描位图。
+\begin{tikzpicture}[x=.88cm,y=.88cm,>=Stealth,line cap=round,line join=round,inner sep=.6pt,every node/.style={font=\scriptsize}]
+\draw[->] (0,0)--(3.1,0) node[right]{$y$}; \draw[->] (0,0)--(-.85,-1.45) node[below]{$x$}; \draw[->] (0,0)--(0,3.2) node[above]{$z$};\node[left] at (0,0){$O$};
+\path[fill=black!15,draw] (.45,-1.05)..controls(.6,-.65)and(1.04,-.46)..(1.23,-.35)--(2.51,-.35)..controls(2.5,-.65)and(2.27,-.96)..(2.02,-1.05)--cycle;
+\path[fill=black!18,draw] (.45,.65)--(.45,2)..controls(1,2.14)and(1.69,2.55)..(2.02,2.1)--(2.02,.51)..controls(1.43,.43)and(.81,.48)..cycle;
+\path[fill=black!38,draw] (2.02,.51)--(2.02,2.1)..controls(2.13,2.34)and(2.27,2.53)..(2.51,2.60)--(2.51,1.14)..controls(2.31,1.15)and(2.12,.86)..cycle;
+\path[fill=black!6,draw] (.45,2)..controls(.62,2.64)and(1.05,2.93)..(1.23,2.91)..controls(1.64,2.98)and(2.3,2.80)..(2.51,2.60)..controls(2.2,2.46)and(2.05,2.19)..(2.02,2.1)..controls(1.69,2.55)and(1,2.14)..cycle;
+\draw[dashed] (.45,-1.05)--(.45,.65) (2.02,-1.05)--(2.02,.51) (2.51,-.35)--(2.51,1.14) (1.18,-.35)--(1.18,2.90) (-.2,-.35)--(1.23,-.35) (-.62,-1.05)--(.45,-1.05);
+\draw (1.6,-.73)--(1.6,2.49); \foreach \y in {-.73,.57,2.49}{\fill (1.6,\y)circle(1.4pt);}
+\node[right] at (1.6,-.73){$(x,y)$};\node[left] at (1.59,2.47){$z_2$};\node[left] at (1.59,.6){$z_1$};
+\node at (1.18,1.38){$\Omega$};\node at (2.02,2.52){$S_2$};\node at (1.84,.79){$S_1$};
+\node at (.97,-.75){$D_{xy}$};\node[above] at (1.86,2.9){$z=z_2(x,y)$};\node[below] at (1.74,.47){$z=z_1(x,y)$};
+\node[below] at (.85,-1.04){$y=y_1(x)$};\node[right] at (2.46,-.58){$y=y_2(x)$};
+\node[left] at (-.2,-.35){$a$};\node[left] at (-.62,-1.05){$b$};
+\end{tikzpicture}

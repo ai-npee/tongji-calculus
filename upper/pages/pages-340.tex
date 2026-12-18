@@ -1,0 +1,28 @@
+% 原印340，重根和共轭复根构造。
+为了得出微分方程 \eqref{u_c7s7_eq02} 的通解，还需求出另一个解 $y_2$，并且要求 $\dfrac{y_2}{y_1}$ 不是常数．设 $\dfrac{y_2}{y_1}=u(x)$，即 $y_2=\mathrm e^{r_1x}u(x)$．下面来求 $u(x)$．将 $y_2$ 求导，得
+\[y'_2=\mathrm e^{r_1x}(u'+r_1u),\qquad y''_2=\mathrm e^{r_1x}(u''+2r_1u'+r_1^2u),\]
+将 $y_2,y'_2$ 和 $y''_2$ 代入微分方程 \eqref{u_c7s7_eq02}，得
+\[\mathrm e^{r_1x}[(u''+2r_1u'+r_1^2u)+p(u'+r_1u)+qu]=0,\]
+约去 $\mathrm e^{r_1x}$，并合并同类项，得
+\[u''+(2r_1+p)u'+(r_1^2+pr_1+q)u=0.\]
+由于 $r_1$ 是特征方程 \eqref{u_c7s7_eq03} 的二重根．因此 $r_1^2+pr_1+q=0$，且 $2r_1+p=0$，于是得
+\[u''=0.\]
+因为这里只要得到一个不为常数的解，所以不妨选取 $u=x$，由此得到微分方程 \eqref{u_c7s7_eq02} 的另一个解
+\[y_2=x\mathrm e^{r_1x}.\]
+从而微分方程 \eqref{u_c7s7_eq02} 的通解为
+\[y=C_1\mathrm e^{r_1x}+C_2x\mathrm e^{r_1x},\]
+即
+\[y=(C_1+C_2x)\mathrm e^{r_1x}.\]
+\item\label{u_c7s7_case03} 特征方程有一对共轭复根：$r_1=\alpha+\beta\mathrm i,r_2=\alpha-\beta\mathrm i$（$\beta\ne0$）．
+
+这时，$y_1=\mathrm e^{(\alpha+\beta\mathrm i)x},y_2=\mathrm e^{(\alpha-\beta\mathrm i)x}$ 是微分方程 \eqref{u_c7s7_eq02} 的两个解，但它们是复值函数形式．为了得出实值函数形式的解，先利用欧拉公式 $\mathrm e^{\mathrm i\theta}=\cos\theta+\mathrm i\sin\theta$ 把 $y_1,y_2$ 改写为
+\begin{align*}
+y_1&=\mathrm e^{(\alpha+\beta\mathrm i)x}=\mathrm e^{\alpha x}\cdot\mathrm e^{\beta x\mathrm i}=\mathrm e^{\alpha x}(\cos\beta x+\mathrm i\sin\beta x),\\
+y_2&=\mathrm e^{(\alpha-\beta\mathrm i)x}=\mathrm e^{\alpha x}\cdot\mathrm e^{-\beta x\mathrm i}=\mathrm e^{\alpha x}(\cos\beta x-\mathrm i\sin\beta x).
+\end{align*}
+由于复值函数 $y_1$ 与 $y_2$ 之间成共轭关系，因此，取它们的和除以 $2$ 就得到它们的实部，取它们的差除以 $2\mathrm i$ 就得到它们的虚部．由于方程 \eqref{u_c7s7_eq02} 的解符合叠加原理，所以实值函数
+\begin{align*}
+\tilde y_1&=\frac12(y_1+y_2)=\mathrm e^{\alpha x}\cos\beta x,\\
+\tilde y_2&=\frac1{2\mathrm i}(y_1-y_2)=\mathrm e^{\alpha x}\sin\beta x
+\end{align*}
+还是微分方程 \eqref{u_c7s7_eq02} 的解，且 $\dfrac{\tilde y_1}{\tilde y_2}=\dfrac{\mathrm e^{\alpha x}\cos\beta x}{\mathrm e^{\alpha x}\sin\beta x}=\cot\beta x$ 不是常数，所以微分方程

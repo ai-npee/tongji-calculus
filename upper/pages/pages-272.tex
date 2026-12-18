@@ -1,0 +1,32 @@
+% 原印272。题6给的是待判断的算法，保留其原貌。
+\begin{enumerate}[label=(\arabic*),ref=\arabic*]
+\item\label{u_c5ex_q06a} $\displaystyle\int_{-1}^1\frac{\mathrm dx}{1+x^2}=-\int_{-1}^1\frac{\mathrm d\!\left(\dfrac1x\right)}{1+\left(\dfrac1x\right)^2}=\left[-\arctan\frac1x\right]_{-1}^{1}=-\frac{\pi}{2}$；
+\item\label{u_c5ex_q06b} 因为 $\displaystyle\int_{-1}^1\frac{\mathrm dx}{x^2+x+1}\overset{x=1/t}{=}-\int_{-1}^1\frac{\mathrm dt}{t^2+t+1}$，所以
+\[\int_{-1}^1\frac{\mathrm dx}{x^2+x+1}=0\,;\]
+\item\label{u_c5ex_q06c} $\displaystyle\int_{-\infty}^{+\infty}\frac{x}{1+x^2}\,\mathrm dx=\lim_{A\to+\infty}\int_{-A}^A\frac{x}{1+x^2}\,\mathrm dx=0$．
+\end{enumerate}
+\item\label{u_c5ex_q07} 设 $x>0$，证明：
+\[\int_0^x\frac1{1+t^2}\,\mathrm dt+\int_0^{1/x}\frac1{1+t^2}\,\mathrm dt=\frac{\pi}{2}.\]
+\item\label{u_c5ex_q08} 设 $p>0$，证明：
+\[\frac{p}{p+1}<\int_0^1\frac{\mathrm dx}{1+x^p}<1.\]
+\item\label{u_c5ex_q09} 设 $f(x)$、$g(x)$ 在区间 $[a,b]$ 上均连续，证明：
+\begin{enumerate}[label=(\arabic*),ref=\arabic*]
+\item\label{u_c5ex_q09a} $\displaystyle\left(\int_a^bf(x)g(x)\,\mathrm dx\right)^2\leqslant\int_a^bf^2(x)\,\mathrm dx\cdot\int_a^bg^2(x)\,\mathrm dx$（柯西–施瓦茨不等式）；
+\item\label{u_c5ex_q09b} $\displaystyle\left(\int_a^b[f(x)+g(x)]^2\,\mathrm dx\right)^{\frac12}
+\leqslant\left(\int_a^b f^2(x)\,\mathrm dx\right)^{\frac12}
++\left(\int_a^b g^2(x)\,\mathrm dx\right)^{\frac12}$（闵可夫斯基不等式）．
+\end{enumerate}
+\item\label{u_c5ex_q10} 设 $f(x)$ 在区间 $[a,b]$ 上连续，且 $f(x)>0$．证明：
+\[\int_a^b f(x)\,\mathrm dx\cdot\int_a^b\frac{\mathrm dx}{f(x)}\geqslant(b-a)^2.\]
+\item\label{u_c5ex_q11} 计算下列积分：
+\begingroup\setcounter{enumii}{0}\renewcommand{\theenumii}{\arabic{enumii}}
+\def\TJSReviewFivePart#1#2{\refstepcounter{enumii}\label{#1}(\arabic{enumii})\enspace$\displaystyle #2$}
+\def\TJSReviewFiveRow#1#2{\par\noindent\begin{tabular}{@{}p{.49\linewidth}@{\hspace{.01\linewidth}}p{.49\linewidth}@{}}#1&#2\end{tabular}\par\smallskip}
+\TJSReviewFiveRow{\TJSReviewFivePart{u_c5ex_q11a}{\int_0^{\pi/2}\frac{x+\sin x}{1+\cos x}\,\mathrm dx\,;}}{\TJSReviewFivePart{u_c5ex_q11b}{\int_0^{\pi/4}\ln(1+\tan x)\,\mathrm dx\,;}}
+\TJSReviewFiveRow{\TJSReviewFivePart{u_c5ex_q11c}{\int_0^a\frac{\mathrm dx}{x+\sqrt{a^2-x^2}}\ (a>0)\,;}}{\TJSReviewFivePart{u_c5ex_q11d}{\int_0^{\pi/2}\sqrt{1-\sin2x}\,\mathrm dx\,;}}
+\TJSReviewFiveRow{\TJSReviewFivePart{u_c5ex_q11e}{\int_0^{\pi/2}\frac{\mathrm dx}{1+\cos^2x}\,;}}{\TJSReviewFivePart{u_c5ex_q11f}{\int_0^\pi x\sqrt{\cos^2x-\cos^4x}\,\mathrm dx\,;}}
+\TJSReviewFiveRow{\TJSReviewFivePart{u_c5ex_q11g}{\int_0^\pi x^2|\cos x|\,\mathrm dx\,;}}{\TJSReviewFivePart{u_c5ex_q11h}{\int_0^{+\infty}\frac{\mathrm dx}{\mathrm e^{x+1}+\mathrm e^{3-x}}\,;}}
+\TJSReviewFiveRow{\TJSReviewFivePart{u_c5ex_q11i}{\int_{1/2}^{3/2}\frac{\mathrm dx}{\sqrt{|x^2-x|}}\,;}}{\TJSReviewFivePart{u_c5ex_q11j}{\int_0^x\max\{t^3,t^2,1\}\,\mathrm dt.}}
+\endgroup
+\item\label{u_c5ex_q12} 设 $f(x)$ 为连续函数，证明：
+\[\int_0^xf(t)(x-t)\,\mathrm dt=\int_0^x\left(\int_0^tf(u)\,\mathrm du\right)\,\mathrm dt.\]

@@ -1,0 +1,973 @@
+\WorkbookChapter{4}{不定积分}\label{u_c4}
+
+\WorkbookSection[2]{1}{不定积分的概念与性质}\label{u_c4s1}
+
+\WorkbookStart[2]
+\setcounter{example}{0}
+\begin{example}\WorkbookItemBookmark{例 1}{wb-u_c4s1_ex01}
+\label{u_c4s1_ex01} 求 \(\displaystyle\int x^2\,\mathrm dx\)．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{1}
+\begin{example}\WorkbookItemBookmark{例 2}{wb-u_c4s1_ex02}
+\label{u_c4s1_ex02} 求 \(\displaystyle\int \frac1x\,\mathrm dx\)．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{2}
+\begin{example}\WorkbookItemBookmark{例 3}{wb-u_c4s1_ex03}
+\label{u_c4s1_ex03} 设曲线通过点 \((1,2)\)，且其上任一点处的切线斜率等于这点横坐标的两倍，求此曲线的方程．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{3}
+\begin{example}\WorkbookItemBookmark{例 4}{wb-u_c4s1_ex04}
+\label{u_c4s1_ex04} 质点以初速度 \(v_0\) 铅直上抛，不计阻力，求它的运动规律．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{4}
+\begin{example}\WorkbookItemBookmark{例 5}{wb-u_c4s1_ex05}
+\label{u_c4s1_ex05} 求 \(\displaystyle\int\frac{\mathrm dx}{x^3}\)．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{5}
+\begin{example}\WorkbookItemBookmark{例 6}{wb-u_c4s1_ex06}
+\label{u_c4s1_ex06} 求 \(\displaystyle\int x^2\sqrt{x}\,\mathrm dx\)．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{6}
+\begin{example}\WorkbookItemBookmark{例 7}{wb-u_c4s1_ex07}
+\label{u_c4s1_ex07} 求 \(\displaystyle\int\frac{\mathrm dx}{x\sqrt[3]{x}}\)．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{7}
+\begin{example}\WorkbookItemBookmark{例 8}{wb-u_c4s1_ex08}
+\label{u_c4s1_ex08} 求 \(\displaystyle\int\sqrt{x}\,(x^2-5)\,\mathrm dx\)．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{8}
+\begin{example}\WorkbookItemBookmark{例 9}{wb-u_c4s1_ex09}
+\label{u_c4s1_ex09} 求 \(\displaystyle\int\frac{(x-1)^3}{x^2}\,\mathrm dx\)．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{9}
+\begin{example}\WorkbookItemBookmark{例 10}{wb-u_c4s1_ex10}
+\label{u_c4s1_ex10} 求 \(\displaystyle\int(\mathrm e^x-3\cos x)\,\mathrm dx\)．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{10}
+\begin{example}\WorkbookItemBookmark{例 11}{wb-u_c4s1_ex11}
+\label{u_c4s1_ex11} 求 \(\displaystyle\int2^x\mathrm e^x\,\mathrm dx\)．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{11}
+\begin{example}\WorkbookItemBookmark{例 12}{wb-u_c4s1_ex12}
+\label{u_c4s1_ex12} 求 \(\displaystyle\int\tan^2x\,\mathrm dx\)．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{12}
+\begin{example}\WorkbookItemBookmark{例 13}{wb-u_c4s1_ex13}
+\label{u_c4s1_ex13} 求 \(\displaystyle\int\sin^2\frac x2\,\mathrm dx\)．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{13}
+\begin{example}\WorkbookItemBookmark{例 14}{wb-u_c4s1_ex14}
+\label{u_c4s1_ex14} 求 \(\displaystyle\int\frac1{\sin^2\frac x2\cos^2\frac x2}\,\mathrm dx\)．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{14}
+\begin{example}\WorkbookItemBookmark{例 15}{wb-u_c4s1_ex15}
+\label{u_c4s1_ex15} 求 \(\displaystyle\int\frac{2x^4+x^2+3}{x^2+1}\,\mathrm dx\)．
+\end{example}
+\WorkbookSpace
+
+\WorkbookExercises[3]{习题 4-1}\phantomsection\label{u_c4s1_exercises}
+
+\begin{enumerate}[label=\arabic*.,leftmargin=2em]
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 1}{wb-u_c4s1_q01}\label{u_c4s1_q01} 利用求导运算验证下列等式：
+\begin{enumerate}[label=（\arabic*）,leftmargin=2.8em]
+\item\label{u_c4s1_q01a01}\(\displaystyle\int\frac1{\sqrt{x^2+1}}\,\mathrm dx=\ln\bigl(x+\sqrt{x^2+1}\bigr)+C\)；
+\item\label{u_c4s1_q01a02}\(\displaystyle\int\frac1{x^2\sqrt{x^2-1}}\,\mathrm dx=\frac{\sqrt{x^2-1}}x+C\)；
+\item\label{u_c4s1_q01a03}\(\displaystyle\int\frac{2x}{(x^2+1)(x+1)^2}\,\mathrm dx=\arctan x+\frac1{x+1}+C\)；
+\item\label{u_c4s1_q01a04}\(\displaystyle\int\sec x\,\mathrm dx=\ln|\tan x+\sec x|+C\)；
+\item\label{u_c4s1_q01a05}\(\displaystyle\int x\cos x\,\mathrm dx=x\sin x+\cos x+C\)；
+\item\label{u_c4s1_q01a06}\(\displaystyle\int\mathrm e^x\sin x\,\mathrm dx=\frac12\mathrm e^x(\sin x-\cos x)+C\)．
+\end{enumerate}
+
+
+\WorkbookSpace
+\WorkbookStart[6]
+\item\WorkbookItemBookmark{练习 2}{wb-u_c4s1_q02}\label{u_c4s1_q02} 求下列不定积分：
+\newcounter{tjUpperFourOneSubq}
+\providecommand{\TongjiFourOnePair}[4]{\par\noindent\begin{minipage}[t]{.49\linewidth}\refstepcounter{tjUpperFourOneSubq}\label{#1}（\arabic{tjUpperFourOneSubq}）\(\displaystyle#2\)\end{minipage}\hfill\begin{minipage}[t]{.49\linewidth}\refstepcounter{tjUpperFourOneSubq}\label{#3}（\arabic{tjUpperFourOneSubq}）\(\displaystyle#4\)\end{minipage}\par\smallskip}
+\TongjiFourOnePair{u_c4s1_q02a01}{\int\frac{\mathrm dx}{x^2};}{u_c4s1_q02a02}{\int x\sqrt{x}\,\mathrm dx;}
+\TongjiFourOnePair{u_c4s1_q02a03}{\int\frac{\mathrm dx}{\sqrt{x}};}{u_c4s1_q02a04}{\int x^2\sqrt[3]{x}\,\mathrm dx;}
+\TongjiFourOnePair{u_c4s1_q02a05}{\int\frac{\mathrm dx}{x^2\sqrt{x}};}{u_c4s1_q02a06}{\int\sqrt[m]{x^n}\,\mathrm dx;}
+\TongjiFourOnePair{u_c4s1_q02a07}{\int5x^3\,\mathrm dx;}{u_c4s1_q02a08}{\int(x^2-3x+2)\,\mathrm dx;}
+\TongjiFourOnePair{u_c4s1_q02a09}{\int\frac{\mathrm dh}{\sqrt{2gh}}\;(g\text{ 是常数});}{u_c4s1_q02a10}{\int(x^2+1)^2\,\mathrm dx;}
+\TongjiFourOnePair{u_c4s1_q02a11}{\int(\sqrt{x}+1)(\sqrt{x^3}-1)\,\mathrm dx;}{u_c4s1_q02a12}{\int\frac{(1-x)^2}{\sqrt{x}}\,\mathrm dx;}
+\TongjiFourOnePair{u_c4s1_q02a13}{\int\left(2\mathrm e^x+\frac3x\right)\mathrm dx;}{u_c4s1_q02a14}{\int\left(\frac3{1+x^2}-\frac2{\sqrt{1-x^2}}\right)\mathrm dx;}
+\TongjiFourOnePair{u_c4s1_q02a15}{\int\mathrm e^x\left(1-\frac{\mathrm e^{-x}}{\sqrt{x}}\right)\mathrm dx;}{u_c4s1_q02a16}{\int3^x\mathrm e^x\,\mathrm dx;}
+
+\TongjiFourOnePair{u_c4s1_q02a17}{\int\frac{2\cdot3^x-5\cdot2^x}{3^x}\,\mathrm dx;}{u_c4s1_q02a18}{\int\sec x\,(\sec x-\tan x)\,\mathrm dx;}
+\TongjiFourOnePair{u_c4s1_q02a19}{\int\cos^2\frac x2\,\mathrm dx;}{u_c4s1_q02a20}{\int\frac{\mathrm dx}{1+\cos2x};}
+\TongjiFourOnePair{u_c4s1_q02a21}{\int\frac{\cos2x}{\cos x-\sin x}\,\mathrm dx;}{u_c4s1_q02a22}{\int\frac{\cos2x}{\cos^2x\sin^2x}\,\mathrm dx;}
+\TongjiFourOnePair{u_c4s1_q02a23}{\int\cot^2x\,\mathrm dx;}{u_c4s1_q02a24}{\int\cos\theta\,(\tan\theta+\sec\theta)\,\mathrm d\theta;}
+\TongjiFourOnePair{u_c4s1_q02a25}{\int\frac{x^2}{x^2+1}\,\mathrm dx;}{u_c4s1_q02a26}{\int\frac{3x^4+2x^2}{x^2+1}\,\mathrm dx.}
+
+
+\WorkbookSpace
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 3}{wb-u_c4s1_q03}\label{u_c4s1_q03} 含有未知函数的导数的方程称为\CJKunderwave{微分方程}，例如方程 \(\dfrac{\mathrm dy}{\mathrm dx}=f(x)\)，其中 \(\dfrac{\mathrm dy}{\mathrm dx}\) 为未知函数的导数，\(f(x)\) 为已知函数．如果将函数 \(y=\varphi(x)\) 代入微分方程，使微分方程成为恒等式，那么函数 \(y=\varphi(x)\) 就称为该微分方程的\CJKunderwave{解}．求下列微分方程满足所给条件的解：
+\begin{enumerate}[label=（\arabic*）,leftmargin=2.8em]
+\item\label{u_c4s1_q03a01} \(\displaystyle\frac{\mathrm dy}{\mathrm dx}=(x-2)^2,\quad y\big|_{x=2}=0\)；
+\item\label{u_c4s1_q03a02} \(\displaystyle\frac{\mathrm d^2x}{\mathrm dt^2}=\frac2{t^3},\quad\left.\frac{\mathrm dx}{\mathrm dt}\right|_{t=1}=1,\ x\big|_{t=1}=1\)．
+\end{enumerate}
+
+
+\WorkbookSpace
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 4}{wb-u_c4s1_q04}\label{u_c4s1_q04} 汽车以 \(20\ \mathrm{m/s}\) 的速度在直道上行驶，刹车后匀减速行驶了 \(50\ \mathrm m\) 停住，求刹车加速度．可执行下列步骤：
+\begin{enumerate}[label=（\arabic*）,leftmargin=2.8em]
+\item\label{u_c4s1_q04a01} 求微分方程 \(\dfrac{\mathrm d^2s}{\mathrm dt^2}=-k\) 满足条件 \(\left.\dfrac{\mathrm ds}{\mathrm dt}\right|_{t=0}=20\) 及 \(s\big|_{t=0}=0\) 的解；
+\item\label{u_c4s1_q04a02} 求使 \(\dfrac{\mathrm ds}{\mathrm dt}=0\) 的 \(t\) 值及相应的 \(s\) 值；
+\item\label{u_c4s1_q04a03} 求使 \(s=50\) 的 \(k\) 值．
+\end{enumerate}
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 5}{wb-u_c4s1_q05}\label{u_c4s1_q05} 一曲线通过点 \((\mathrm e^2,3)\)，且在任一点处的切线的斜率等于该点横坐标的倒数，求该曲线的方程．
+
+
+\WorkbookSpace
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 6}{wb-u_c4s1_q06}\label{u_c4s1_q06} 一物体由静止开始运动，经 \(t\ \mathrm s\) 后的速度是 \(3t^2\ \mathrm{m/s}\)，问
+\begin{enumerate}[label=（\arabic*）,leftmargin=2.8em]
+\item\label{u_c4s1_q06a01} 在 \(3\ \mathrm s\) 后物体离开出发点的距离是多少？
+\item\label{u_c4s1_q06a02} 物体走完 \(360\ \mathrm m\) 需要多少时间？
+\end{enumerate}
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 7}{wb-u_c4s1_q07}\label{u_c4s1_q07} 证明函数 \(\arcsin(2x-1)\)，\(\arccos(1-2x)\) 和 \(2\arctan\sqrt{\dfrac{x}{1-x}}\) 都是 \(\dfrac1{\sqrt{x-x^2}}\) 的原函数．
+
+
+\WorkbookSpace
+\end{enumerate}
+
+\WorkbookSection[2]{2}{换元积分法}\label{u_c4s2}
+
+\WorkbookStart[2]
+\setcounter{example}{0}
+\begin{example}\WorkbookItemBookmark{例 1}{wb-u_c4s2_ex01}
+\label{u_c4s2_ex01}
+求 $\displaystyle\int 2\cos2x\mathrm{d}x$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{1}
+\begin{example}\WorkbookItemBookmark{例 2}{wb-u_c4s2_ex02}
+\label{u_c4s2_ex02}
+求 $\displaystyle\int\frac1{3+2x}\mathrm{d}x$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{2}
+\begin{example}\WorkbookItemBookmark{例 3}{wb-u_c4s2_ex03}
+\label{u_c4s2_ex03}
+求 $\displaystyle\int\frac{x^2}{(x+2)^3}\mathrm{d}x$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{3}
+\begin{example}\WorkbookItemBookmark{例 4}{wb-u_c4s2_ex04}
+\label{u_c4s2_ex04}
+求 $\displaystyle\int2xe^{x^2}\mathrm{d}x$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{4}
+\begin{example}\WorkbookItemBookmark{例 5}{wb-u_c4s2_ex05}
+\label{u_c4s2_ex05}
+求 $\displaystyle\int x\sqrt{1-x^2}\mathrm{d}x$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{5}
+\begin{example}\WorkbookItemBookmark{例 6}{wb-u_c4s2_ex06}
+\label{u_c4s2_ex06}
+求 $\displaystyle\int\frac1{a^2+x^2}\mathrm{d}x$（$a\ne0$）．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{6}
+\begin{example}\WorkbookItemBookmark{例 7}{wb-u_c4s2_ex07}
+\label{u_c4s2_ex07}
+求 $\displaystyle\int\frac{\mathrm{d}x}{\sqrt{a^2-x^2}}$（$a>0$）．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{7}
+\begin{example}\WorkbookItemBookmark{例 8}{wb-u_c4s2_ex08}
+\label{u_c4s2_ex08}
+求 $\displaystyle\int\frac{1}{x^2-a^2}\mathrm{d}x$（$a\ne0$）．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{8}
+\begin{example}\WorkbookItemBookmark{例 9}{wb-u_c4s2_ex09}
+\label{u_c4s2_ex09}
+求 $\displaystyle\int\frac{\mathrm{d}x}{x(1+2\ln x)}$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{9}
+\begin{example}\WorkbookItemBookmark{例 10}{wb-u_c4s2_ex10}
+\label{u_c4s2_ex10}
+求 $\displaystyle\int\frac{e^{3\sqrt{x}}}{\sqrt{x}}\mathrm{d}x$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{10}
+\begin{example}\WorkbookItemBookmark{例 11}{wb-u_c4s2_ex11}
+\label{u_c4s2_ex11}
+求 $\displaystyle\int\sin^3 x\mathrm{d}x$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{11}
+\begin{example}\WorkbookItemBookmark{例 12}{wb-u_c4s2_ex12}
+\label{u_c4s2_ex12}
+求 $\displaystyle\int\sin^2x\cos^5x\mathrm{d}x$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{12}
+\begin{example}\WorkbookItemBookmark{例 13}{wb-u_c4s2_ex13}
+\label{u_c4s2_ex13}
+求 $\displaystyle\int\tan x\mathrm{d}x$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{13}
+\begin{example}\WorkbookItemBookmark{例 14}{wb-u_c4s2_ex14}
+\label{u_c4s2_ex14}
+求 $\displaystyle\int\cos^2x\mathrm{d}x$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{14}
+\begin{example}\WorkbookItemBookmark{例 15}{wb-u_c4s2_ex15}
+\label{u_c4s2_ex15}
+求 $\displaystyle\int\sin^2x\cos^4x\mathrm{d}x$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{15}
+\begin{example}\WorkbookItemBookmark{例 16}{wb-u_c4s2_ex16}
+\label{u_c4s2_ex16}
+求 $\displaystyle\int\sec^6x\mathrm{d}x$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{16}
+\begin{example}\WorkbookItemBookmark{例 17}{wb-u_c4s2_ex17}
+\label{u_c4s2_ex17}
+求 $\displaystyle\int\tan^5x\sec^3x\mathrm{d}x$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{17}
+\begin{example}\WorkbookItemBookmark{例 18}{wb-u_c4s2_ex18}
+\label{u_c4s2_ex18}
+求 $\displaystyle\int\csc x\mathrm{d}x$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{18}
+\begin{example}\WorkbookItemBookmark{例 19}{wb-u_c4s2_ex19}
+\label{u_c4s2_ex19}
+求 $\displaystyle\int\sec x\mathrm{d}x$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{19}
+\begin{example}\WorkbookItemBookmark{例 20}{wb-u_c4s2_ex20}
+\label{u_c4s2_ex20}
+求 $\displaystyle\int\cos3x\cos2x\mathrm{d}x$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{20}
+\begin{example}\WorkbookItemBookmark{例 21}{wb-u_c4s2_ex21}
+\label{u_c4s2_ex21}
+求 $\displaystyle\int\sqrt{a^2-x^2}\mathrm{d}x$（$a>0$）．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{21}
+\begin{example}\WorkbookItemBookmark{例 22}{wb-u_c4s2_ex22}
+\label{u_c4s2_ex22}
+求 $\displaystyle\int\frac{\mathrm{d}x}{\sqrt{x^2+a^2}}$（$a>0$）．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{22}
+\begin{example}\WorkbookItemBookmark{例 23}{wb-u_c4s2_ex23}
+\label{u_c4s2_ex23}
+求 $\displaystyle\int\frac{\mathrm{d}x}{\sqrt{x^2-a^2}}$（$a>0$）．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{23}
+\begin{example}\WorkbookItemBookmark{例 24}{wb-u_c4s2_ex24}
+\label{u_c4s2_ex24}
+求 $\displaystyle\int\frac{\sqrt{a^2-x^2}}{x^4}\mathrm{d}x$（$a\ne0$）．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{24}
+\begin{example}\WorkbookItemBookmark{例 25}{wb-u_c4s2_ex25}
+\label{u_c4s2_ex25}
+求 $\displaystyle\int\frac{\mathrm{d}x}{\sqrt{4x^2+9}}$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{25}
+\begin{example}\WorkbookItemBookmark{例 26}{wb-u_c4s2_ex26}
+\label{u_c4s2_ex26}
+求 $\displaystyle\int\frac{\mathrm{d}x}{\sqrt{1+x-x^2}}$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{26}
+\begin{example}\WorkbookItemBookmark{例 27}{wb-u_c4s2_ex27}
+\label{u_c4s2_ex27}
+求 $\displaystyle\int\frac{x^3}{(x^2-2x+2)^2}\mathrm{d}x$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookExercises[6]{习题 4-2}\phantomsection\label{u_c4s2_exercises}
+
+\begin{enumerate}[label=\arabic*.,ref=\arabic*]
+\WorkbookStart[6]
+\item\WorkbookItemBookmark{练习 1}{wb-u_c4s2_q01}\leavevmode\phantomsection\label{u_c4s2_q01} 在下列各式等号右端的横线处填入适当的系数，使等式成立（例如：$\mathrm{d}x=\frac14\mathrm{d}(4x+7)$）：
+\setcounter{enumii}{0}
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q01_p01}(\arabic{enumii})\enspace $\displaystyle \mathrm{d}x=\answerblank[1em]\mathrm{d}\left(ax\right);$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q01_p02}(\arabic{enumii})\enspace $\displaystyle \mathrm{d}x=\answerblank[1em]\mathrm{d}\left(7x-3\right);$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q01_p03}(\arabic{enumii})\enspace $\displaystyle x\mathrm{d}x=\answerblank[1em]\mathrm{d}\left(x^2\right);$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q01_p04}(\arabic{enumii})\enspace $\displaystyle x\mathrm{d}x=\answerblank[1em]\mathrm{d}\left(5x^2\right);$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q01_p05}(\arabic{enumii})\enspace $\displaystyle x\mathrm{d}x=\answerblank[1em]\mathrm{d}\left(1-x^2\right);$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q01_p06}(\arabic{enumii})\enspace $\displaystyle x^3\mathrm{d}x=\answerblank[1em]\mathrm{d}\left(3x^4-2\right);$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q01_p07}(\arabic{enumii})\enspace $\displaystyle e^{2x}\mathrm{d}x=\answerblank[1em]\mathrm{d}\left(e^{2x}\right);$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q01_p08}(\arabic{enumii})\enspace $\displaystyle e^{-\frac x2}\mathrm{d}x=\answerblank[1em]\mathrm{d}\left(1+e^{-\frac x2}\right);$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q01_p09}(\arabic{enumii})\enspace $\displaystyle \sin\frac32x\mathrm{d}x=\answerblank[1em]\mathrm{d}\left(\cos\frac32x\right);$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q01_p10}(\arabic{enumii})\enspace $\displaystyle \frac{\mathrm{d}x}x=\answerblank[1em]\mathrm{d}\left(5\ln|x|\right);$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q01_p11}(\arabic{enumii})\enspace $\displaystyle \frac{\mathrm{d}x}x=\answerblank[1em]\mathrm{d}\left(3-5\ln|x|\right);$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q01_p12}(\arabic{enumii})\enspace $\displaystyle \frac{\mathrm{d}x}{1+9x^2}=\answerblank[1em]\mathrm{d}\left(\arctan3x\right);$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q01_p13}(\arabic{enumii})\enspace $\displaystyle \frac{\mathrm{d}x}{\sqrt{1-x^2}}=\answerblank[1em]\mathrm{d}\left(1-\arcsin x\right);$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q01_p14}(\arabic{enumii})\enspace $\displaystyle \frac{x\mathrm{d}x}{\sqrt{1-x^2}}=\answerblank[1em]\mathrm{d}\left(\sqrt{1-x^2}\right).$\end{minipage}\par\smallskip
+
+
+\WorkbookSpace
+\WorkbookStart[6]
+\item\WorkbookItemBookmark{练习 2}{wb-u_c4s2_q02}\leavevmode\phantomsection\label{u_c4s2_q02} 求下列不定积分（其中 $a,b,\omega,\varphi$ 均为常数）：
+\setcounter{enumii}{0}
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q02_p01}(\arabic{enumii})\enspace $\displaystyle \int e^{5t}\mathrm{d}t;$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q02_p02}(\arabic{enumii})\enspace $\displaystyle \int (3-2x)^3\mathrm{d}x;$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q02_p03}(\arabic{enumii})\enspace $\displaystyle \int \frac{\mathrm{d}x}{1-2x};$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q02_p04}(\arabic{enumii})\enspace $\displaystyle \int \frac{\mathrm{d}x}{\sqrt[3]{2-3x}};$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q02_p05}(\arabic{enumii})\enspace $\displaystyle \int (\sin ax-e^{\frac xb})\mathrm{d}x;$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q02_p06}(\arabic{enumii})\enspace $\displaystyle \int \frac{\sin\sqrt t}{\sqrt t}\mathrm{d}t;$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q02_p07}(\arabic{enumii})\enspace $\displaystyle \int xe^{-x^2}\mathrm{d}x;$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q02_p08}(\arabic{enumii})\enspace $\displaystyle \int x\cos(x^2)\mathrm{d}x;$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q02_p09}(\arabic{enumii})\enspace $\displaystyle \int \frac{x}{\sqrt{2-3x^2}}\mathrm{d}x;$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q02_p10}(\arabic{enumii})\enspace $\displaystyle \int \frac{3x^3}{1-x^4}\mathrm{d}x;$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q02_p11}(\arabic{enumii})\enspace $\displaystyle \int \frac{x+1}{x^2+2x+5}\mathrm{d}x;$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q02_p12}(\arabic{enumii})\enspace $\displaystyle \int \cos^2(\omega t+\varphi)\sin(\omega t+\varphi)\mathrm{d}t;$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q02_p13}(\arabic{enumii})\enspace $\displaystyle \int \frac{\sin x}{\cos^3x}\mathrm{d}x;$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q02_p14}(\arabic{enumii})\enspace $\displaystyle \int \frac{\sin x+\cos x}{\sqrt[3]{\sin x-\cos x}}\mathrm{d}x;$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q02_p15}(\arabic{enumii})\enspace $\displaystyle \int \tan^{10}x\cdot\sec^2x\mathrm{d}x;$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q02_p16}(\arabic{enumii})\enspace $\displaystyle \int \frac{\mathrm{d}x}{x\ln x\ln\ln x};$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q02_p17}(\arabic{enumii})\enspace $\displaystyle \int \frac{\mathrm{d}x}{(\arcsin x)^2\sqrt{1-x^2}};$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q02_p18}(\arabic{enumii})\enspace $\displaystyle \int \frac{10^{2\arccos x}}{\sqrt{1-x^2}}\mathrm{d}x;$\end{minipage}\par\smallskip
+
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q02_p19}(\arabic{enumii})\enspace $\displaystyle \int \tan\sqrt{1+x^2}\cdot\frac{x\mathrm{d}x}{\sqrt{1+x^2}};$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q02_p20}(\arabic{enumii})\enspace $\displaystyle \int \frac{\arctan\sqrt x}{\sqrt x(1+x)}\mathrm{d}x;$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q02_p21}(\arabic{enumii})\enspace $\displaystyle \int \frac{1+\ln x}{(x\ln x)^2}\mathrm{d}x;$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q02_p22}(\arabic{enumii})\enspace $\displaystyle \int \frac{\mathrm{d}x}{\sin x\cos x};$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q02_p23}(\arabic{enumii})\enspace $\displaystyle \int \frac{\ln\tan x}{\cos x\sin x}\mathrm{d}x;$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q02_p24}(\arabic{enumii})\enspace $\displaystyle \int \cos^3x\mathrm{d}x;$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q02_p25}(\arabic{enumii})\enspace $\displaystyle \int \cos^2(\omega t+\varphi)\mathrm{d}t;$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q02_p26}(\arabic{enumii})\enspace $\displaystyle \int \sin2x\cos3x\mathrm{d}x;$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q02_p27}(\arabic{enumii})\enspace $\displaystyle \int \cos x\cos\frac x2\mathrm{d}x;$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q02_p28}(\arabic{enumii})\enspace $\displaystyle \int \sin5x\sin7x\mathrm{d}x;$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q02_p29}(\arabic{enumii})\enspace $\displaystyle \int \tan^3x\sec x\mathrm{d}x;$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q02_p30}(\arabic{enumii})\enspace $\displaystyle \int \frac{\mathrm{d}x}{e^x+e^{-x}};$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q02_p31}(\arabic{enumii})\enspace $\displaystyle \int \frac{1-x}{\sqrt{9-4x^2}}\mathrm{d}x;$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q02_p32}(\arabic{enumii})\enspace $\displaystyle \int \frac{x^3}{9+x^2}\mathrm{d}x;$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q02_p33}(\arabic{enumii})\enspace $\displaystyle \int \frac{\mathrm{d}x}{2x^2-1};$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q02_p34}(\arabic{enumii})\enspace $\displaystyle \int \frac{\mathrm{d}x}{(x+1)(x-2)};$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q02_p35}(\arabic{enumii})\enspace $\displaystyle \int \frac{x}{x^2-x-2}\mathrm{d}x;$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q02_p36}(\arabic{enumii})\enspace $\displaystyle \int \frac{x^2\mathrm{d}x}{\sqrt{a^2-x^2}}\quad(a>0);$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q02_p37}(\arabic{enumii})\enspace $\displaystyle \int \frac{\mathrm{d}x}{x\sqrt{x^2-1}};$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q02_p38}(\arabic{enumii})\enspace $\displaystyle \int \frac{\mathrm{d}x}{\sqrt{(x^2+1)^3}};$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q02_p39}(\arabic{enumii})\enspace $\displaystyle \int \frac{\sqrt{x^2-9}}x\mathrm{d}x;$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q02_p40}(\arabic{enumii})\enspace $\displaystyle \int \frac{\mathrm{d}x}{1+\sqrt{2x}};$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q02_p41}(\arabic{enumii})\enspace $\displaystyle \int \frac{\mathrm{d}x}{1+\sqrt{1-x^2}};$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q02_p42}(\arabic{enumii})\enspace $\displaystyle \int \frac{\mathrm{d}x}{x+\sqrt{1-x^2}};$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q02_p43}(\arabic{enumii})\enspace $\displaystyle \int \frac{x-1}{x^2+2x+3}\mathrm{d}x;$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c4s2_q02_p44}(\arabic{enumii})\enspace $\displaystyle \int \frac{x^3+1}{(x^2+1)^2}\mathrm{d}x.$\end{minipage}\par\smallskip
+
+
+\WorkbookSpace
+\end{enumerate}
+
+\WorkbookSection[2]{3}{分部积分法}\label{u_c4s3}
+
+\WorkbookStart[2]
+\setcounter{example}{0}
+\begin{example}\WorkbookItemBookmark{例 1}{wb-u_c4s3_ex01}
+\label{u_c4s3_ex01}
+求 $\displaystyle\int x\cos x\,\mathrm dx$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{1}
+\begin{example}\WorkbookItemBookmark{例 2}{wb-u_c4s3_ex02}
+\label{u_c4s3_ex02}
+求 $\displaystyle\int x\mathrm e^x\,\mathrm dx$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{2}
+\begin{example}\WorkbookItemBookmark{例 3}{wb-u_c4s3_ex03}
+\label{u_c4s3_ex03}
+求 $\displaystyle\int x^2\mathrm e^x\,\mathrm dx$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{3}
+\begin{example}\WorkbookItemBookmark{例 4}{wb-u_c4s3_ex04}
+\label{u_c4s3_ex04}
+求 $\displaystyle\int x\ln x\,\mathrm dx$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{4}
+\begin{example}\WorkbookItemBookmark{例 5}{wb-u_c4s3_ex05}
+\label{u_c4s3_ex05}
+求 $\displaystyle\int\arccos x\,\mathrm dx$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{5}
+\begin{example}\WorkbookItemBookmark{例 6}{wb-u_c4s3_ex06}
+\label{u_c4s3_ex06}
+求 $\displaystyle\int x\arctan x\,\mathrm dx$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{6}
+\begin{example}\WorkbookItemBookmark{例 7}{wb-u_c4s3_ex07}
+\label{u_c4s3_ex07}
+求 $\displaystyle\int\mathrm e^x\sin x\,\mathrm dx$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{7}
+\begin{example}\WorkbookItemBookmark{例 8}{wb-u_c4s3_ex08}
+\label{u_c4s3_ex08}
+求 $\displaystyle\int\sec^3x\,\mathrm dx$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{8}
+\begin{example}\WorkbookItemBookmark{例 9}{wb-u_c4s3_ex09}
+\label{u_c4s3_ex09}
+求 $\displaystyle\int\mathrm e^{\sqrt{x}}\,\mathrm dx$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookExercises[2]{习题 4-3}\phantomsection\label{u_c4s3_exercises}
+求下列不定积分：
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s3_q01}\WorkbookItemBookmark{练习 1}{wb-u_c4s3_q01}1.\enspace \(\displaystyle \int x\sin x\,\mathrm dx\)
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s3_q02}\WorkbookItemBookmark{练习 2}{wb-u_c4s3_q02}2.\enspace \(\displaystyle \int \ln x\,\mathrm dx\)
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s3_q03}\WorkbookItemBookmark{练习 3}{wb-u_c4s3_q03}3.\enspace \(\displaystyle \int \arcsin x\,\mathrm dx\)
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s3_q04}\WorkbookItemBookmark{练习 4}{wb-u_c4s3_q04}4.\enspace \(\displaystyle \int x\mathrm e^{-x}\,\mathrm dx\)
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s3_q05}\WorkbookItemBookmark{练习 5}{wb-u_c4s3_q05}5.\enspace \(\displaystyle \int x^2\ln x\,\mathrm dx\)
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s3_q06}\WorkbookItemBookmark{练习 6}{wb-u_c4s3_q06}6.\enspace \(\displaystyle \int \mathrm e^{-x}\cos x\,\mathrm dx\)
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s3_q07}\WorkbookItemBookmark{练习 7}{wb-u_c4s3_q07}7.\enspace \(\displaystyle \int \mathrm e^{-2x}\sin\dfrac{x}{2}\,\mathrm dx\)
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s3_q08}\WorkbookItemBookmark{练习 8}{wb-u_c4s3_q08}8.\enspace \(\displaystyle \int x\cos\dfrac{x}{2}\,\mathrm dx\)
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s3_q09}\WorkbookItemBookmark{练习 9}{wb-u_c4s3_q09}9.\enspace \(\displaystyle \int x^2\arctan x\,\mathrm dx\)
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s3_q10}\WorkbookItemBookmark{练习 10}{wb-u_c4s3_q10}10.\enspace \(\displaystyle \int x\tan^2x\,\mathrm dx\)
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s3_q11}\WorkbookItemBookmark{练习 11}{wb-u_c4s3_q11}11.\enspace \(\displaystyle \int x^2\cos x\,\mathrm dx\)
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s3_q12}\WorkbookItemBookmark{练习 12}{wb-u_c4s3_q12}12.\enspace \(\displaystyle \int t\mathrm e^{-2t}\,\mathrm dt\)
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s3_q13}\WorkbookItemBookmark{练习 13}{wb-u_c4s3_q13}13.\enspace \(\displaystyle \int \ln^2x\,\mathrm dx\)
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s3_q14}\WorkbookItemBookmark{练习 14}{wb-u_c4s3_q14}14.\enspace \(\displaystyle \int x\sin x\cos x\,\mathrm dx\)
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s3_q15}\WorkbookItemBookmark{练习 15}{wb-u_c4s3_q15}15.\enspace \(\displaystyle \int x^2\cos^2\dfrac{x}{2}\,\mathrm dx\)
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s3_q16}\WorkbookItemBookmark{练习 16}{wb-u_c4s3_q16}16.\enspace \(\displaystyle \int x\ln(x-1)\,\mathrm dx\)
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s3_q17}\WorkbookItemBookmark{练习 17}{wb-u_c4s3_q17}17.\enspace \(\displaystyle \int (x^2-1)\sin2x\,\mathrm dx\)
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s3_q18}\WorkbookItemBookmark{练习 18}{wb-u_c4s3_q18}18.\enspace \(\displaystyle \int \dfrac{\ln^3x}{x^2}\,\mathrm dx\)
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s3_q19}\WorkbookItemBookmark{练习 19}{wb-u_c4s3_q19}19.\enspace \(\displaystyle \int \mathrm e^{\sqrt[3]{x}}\,\mathrm dx\)
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s3_q20}\WorkbookItemBookmark{练习 20}{wb-u_c4s3_q20}20.\enspace \(\displaystyle \int \cos\ln x\,\mathrm dx\)
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s3_q21}\WorkbookItemBookmark{练习 21}{wb-u_c4s3_q21}21.\enspace \(\displaystyle \int (\arcsin x)^2\,\mathrm dx\)
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s3_q22}\WorkbookItemBookmark{练习 22}{wb-u_c4s3_q22}22.\enspace \(\displaystyle \int \mathrm e^x\sin^2x\,\mathrm dx\)
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s3_q23}\WorkbookItemBookmark{练习 23}{wb-u_c4s3_q23}23.\enspace \(\displaystyle \int x\ln^2x\,\mathrm dx\)
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s3_q24}\WorkbookItemBookmark{练习 24}{wb-u_c4s3_q24}24.\enspace \(\displaystyle \int \mathrm e^{\sqrt{3x+9}}\,\mathrm dx\)
+\WorkbookSpace
+
+\WorkbookSection[2]{4}{有理函数的积分}\label{u_c4s4}
+
+\WorkbookStart[2]
+\setcounter{example}{0}
+\begin{example}\WorkbookItemBookmark{例 1}{wb-u_c4s4_ex01}
+\label{u_c4s4_ex01} 求 \(\displaystyle\int\frac{x+1}{x^2-5x+6}\,\mathrm dx\)．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{1}
+\begin{example}\WorkbookItemBookmark{例 2}{wb-u_c4s4_ex02}
+\label{u_c4s4_ex02} 求 \(\displaystyle\int\frac{x+2}{(2x+1)(x^2+x+1)}\,\mathrm dx\)．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{2}
+\begin{example}\WorkbookItemBookmark{例 3}{wb-u_c4s4_ex03}
+\label{u_c4s4_ex03} 求 \(\displaystyle\int\frac{x-3}{(x-1)(x^2-1)}\,\mathrm dx\)．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{3}
+\begin{example}\WorkbookItemBookmark{例 4}{wb-u_c4s4_ex04}
+\label{u_c4s4_ex04} 求 \(\displaystyle\int\frac{1+\sin x}{\sin x\,(1+\cos x)}\,\mathrm dx\)．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{4}
+\begin{example}\WorkbookItemBookmark{例 5}{wb-u_c4s4_ex05}
+\label{u_c4s4_ex05} 求 \(\displaystyle\int\frac{\sqrt{x-1}}x\,\mathrm dx\)．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{5}
+\begin{example}\WorkbookItemBookmark{例 6}{wb-u_c4s4_ex06}
+\label{u_c4s4_ex06} 求 \(\displaystyle\int\frac{\mathrm dx}{1+\sqrt[3]{x+2}}\)．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{6}
+\begin{example}\WorkbookItemBookmark{例 7}{wb-u_c4s4_ex07}
+\label{u_c4s4_ex07} 求 \(\displaystyle\int\frac{\mathrm dx}{(1+\sqrt[3]{x})\sqrt x}\)．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{7}
+\begin{example}\WorkbookItemBookmark{例 8}{wb-u_c4s4_ex08}
+\label{u_c4s4_ex08} 求 \(\displaystyle\int\frac1x\sqrt{\frac{1+x}{x}}\,\mathrm dx\)．
+\end{example}
+\WorkbookSpace
+
+\WorkbookExercises[2]{习题 4-4}\phantomsection\label{u_c4s4_exercises}
+求下列不定积分：
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s4_q01}\WorkbookItemBookmark{练习 1}{wb-u_c4s4_q01}1.\enspace \(\displaystyle \int \frac{x^3}{x+3}\,\mathrm dx\)
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s4_q02}\WorkbookItemBookmark{练习 2}{wb-u_c4s4_q02}2.\enspace \(\displaystyle \int\frac{2x+3}{x^2+3x-10}\,\mathrm dx\)
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s4_q03}\WorkbookItemBookmark{练习 3}{wb-u_c4s4_q03}3.\enspace \(\displaystyle \int\frac{x+1}{x^2-2x+5}\,\mathrm dx\)
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s4_q04}\WorkbookItemBookmark{练习 4}{wb-u_c4s4_q04}4.\enspace \(\displaystyle \int\frac{\mathrm dx}{x(x^2+1)}\)
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s4_q05}\WorkbookItemBookmark{练习 5}{wb-u_c4s4_q05}5.\enspace \(\displaystyle \int\frac3{x^3+1}\,\mathrm dx\)
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s4_q06}\WorkbookItemBookmark{练习 6}{wb-u_c4s4_q06}6.\enspace \(\displaystyle \int\frac{x^2+1}{(x+1)^2(x-1)}\,\mathrm dx\)
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s4_q07}\WorkbookItemBookmark{练习 7}{wb-u_c4s4_q07}7.\enspace \(\displaystyle \int\frac{x\,\mathrm dx}{(x+1)(x+2)(x+3)}\)
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s4_q08}\WorkbookItemBookmark{练习 8}{wb-u_c4s4_q08}8.\enspace \(\displaystyle \int\frac{x^5+x^4-8}{x^3-x}\,\mathrm dx\)
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s4_q09}\WorkbookItemBookmark{练习 9}{wb-u_c4s4_q09}9.\enspace \(\displaystyle \int\frac{\mathrm dx}{(x^2+1)(x^2+x)}\)
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s4_q10}\WorkbookItemBookmark{练习 10}{wb-u_c4s4_q10}10.\enspace \(\displaystyle \int\frac1{x^4-1}\,\mathrm dx\)
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s4_q11}\WorkbookItemBookmark{练习 11}{wb-u_c4s4_q11}11.\enspace \(\displaystyle \int\frac{\mathrm dx}{(x^2+1)(x^2+x+1)}\)
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s4_q12}\WorkbookItemBookmark{练习 12}{wb-u_c4s4_q12}12.\enspace \(\displaystyle \int\frac{(x+1)^2}{(x^2+1)^2}\,\mathrm dx\)
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s4_q13}\WorkbookItemBookmark{练习 13}{wb-u_c4s4_q13}13.\enspace \(\displaystyle \int\frac{-x^2-2}{(x^2+x+1)^2}\,\mathrm dx\)
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s4_q14}\WorkbookItemBookmark{练习 14}{wb-u_c4s4_q14}14.\enspace \(\displaystyle \int\frac{\mathrm dx}{3+\sin^2x}\)
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s4_q15}\WorkbookItemBookmark{练习 15}{wb-u_c4s4_q15}15.\enspace \(\displaystyle \int\frac{\mathrm dx}{3+\cos x}\)
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s4_q16}\WorkbookItemBookmark{练习 16}{wb-u_c4s4_q16}16.\enspace \(\displaystyle \int\frac{\mathrm dx}{2+\sin x}\)
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s4_q17}\WorkbookItemBookmark{练习 17}{wb-u_c4s4_q17}17.\enspace \(\displaystyle \int\frac{\mathrm dx}{1+\sin x+\cos x}\)
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s4_q18}\WorkbookItemBookmark{练习 18}{wb-u_c4s4_q18}18.\enspace \(\displaystyle \int\frac{\mathrm dx}{2\sin x-\cos x+5}\)
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s4_q19}\WorkbookItemBookmark{练习 19}{wb-u_c4s4_q19}19.\enspace \(\displaystyle \int\frac{\mathrm dx}{1+\sqrt[3]{x+1}}\)
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s4_q20}\WorkbookItemBookmark{练习 20}{wb-u_c4s4_q20}20.\enspace \(\displaystyle \int\frac{(\sqrt{x})^3-1}{\sqrt x+1}\,\mathrm dx\)
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s4_q21}\WorkbookItemBookmark{练习 21}{wb-u_c4s4_q21}21.\enspace \(\displaystyle \int\frac{\sqrt{x+1}-1}{\sqrt{x+1}+1}\,\mathrm dx\)
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s4_q22}\WorkbookItemBookmark{练习 22}{wb-u_c4s4_q22}22.\enspace \(\displaystyle \int\frac{\mathrm dx}{\sqrt{x}+\sqrt[4]{x}}\)
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s4_q23}\WorkbookItemBookmark{练习 23}{wb-u_c4s4_q23}23.\enspace \(\displaystyle \int\sqrt{\frac{1-x}{1+x}}\,\frac{\mathrm dx}{x}\)
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s4_q24}\WorkbookItemBookmark{练习 24}{wb-u_c4s4_q24}24.\enspace \(\displaystyle \int\frac{\mathrm dx}{\sqrt[3]{(x+1)^2(x-1)^4}}\)
+\WorkbookSpace
+
+\WorkbookSection[2]{5}{积分表的使用}\label{u_c4s5}
+
+\WorkbookStart[2]
+\setcounter{example}{0}
+\begin{example}\WorkbookItemBookmark{例 1}{wb-u_c4s5_ex01}
+\label{u_c4s5_ex01}
+求 $\displaystyle\int\frac{x}{(3x+4)^2}\mathrm{d}x$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{1}
+\begin{example}\WorkbookItemBookmark{例 2}{wb-u_c4s5_ex02}
+\label{u_c4s5_ex02}
+求 $\displaystyle\int\frac{\mathrm{d}x}{5-4\cos x}$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{2}
+\begin{example}\WorkbookItemBookmark{例 3}{wb-u_c4s5_ex03}
+\label{u_c4s5_ex03}
+求 $\displaystyle\int\frac{\mathrm{d}x}{x\sqrt{4x^2+9}}$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{3}
+\begin{example}\WorkbookItemBookmark{例 4}{wb-u_c4s5_ex04}
+\label{u_c4s5_ex04}
+求 $\displaystyle\int\sin^4 x\mathrm{d}x$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookExercises[2]{习题 4-5}\phantomsection\label{u_c4s5_exercises}
+利用积分表求下列不定积分：
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s5_q01}\WorkbookItemBookmark{练习 1}{wb-u_c4s5_q01}1.\enspace $\displaystyle\int \frac{\mathrm{d}x}{\sqrt{4x^2-9}}.$
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s5_q02}\WorkbookItemBookmark{练习 2}{wb-u_c4s5_q02}2.\enspace $\displaystyle\int \frac{1}{x^2+2x+5}\mathrm{d}x.$
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s5_q03}\WorkbookItemBookmark{练习 3}{wb-u_c4s5_q03}3.\enspace $\displaystyle\int \frac{\mathrm{d}x}{\sqrt{5-4x+x^2}}.$
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s5_q04}\WorkbookItemBookmark{练习 4}{wb-u_c4s5_q04}4.\enspace $\displaystyle\int \sqrt{2x^2+9}\,\mathrm{d}x.$
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s5_q05}\WorkbookItemBookmark{练习 5}{wb-u_c4s5_q05}5.\enspace $\displaystyle\int \sqrt{3x^2-2}\,\mathrm{d}x.$
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s5_q06}\WorkbookItemBookmark{练习 6}{wb-u_c4s5_q06}6.\enspace $\displaystyle\int \mathrm{e}^{2x}\cos x\mathrm{d}x.$
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s5_q07}\WorkbookItemBookmark{练习 7}{wb-u_c4s5_q07}7.\enspace $\displaystyle\int x\arcsin\frac{x}{2}\mathrm{d}x.$
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s5_q08}\WorkbookItemBookmark{练习 8}{wb-u_c4s5_q08}8.\enspace $\displaystyle\int \frac{\mathrm{d}x}{(x^2+9)^2}.$
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s5_q09}\WorkbookItemBookmark{练习 9}{wb-u_c4s5_q09}9.\enspace $\displaystyle\int \frac{\mathrm{d}x}{\sin^3 x}.$
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s5_q10}\WorkbookItemBookmark{练习 10}{wb-u_c4s5_q10}10.\enspace $\displaystyle\int \mathrm{e}^{-2x}\sin3x\mathrm{d}x.$
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s5_q11}\WorkbookItemBookmark{练习 11}{wb-u_c4s5_q11}11.\enspace $\displaystyle\int \sin3x\sin5x\mathrm{d}x.$
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s5_q12}\WorkbookItemBookmark{练习 12}{wb-u_c4s5_q12}12.\enspace $\displaystyle\int \ln^3 x\mathrm{d}x.$
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s5_q13}\WorkbookItemBookmark{练习 13}{wb-u_c4s5_q13}13.\enspace $\displaystyle\int \frac{1}{x^2(1-x)}\mathrm{d}x.$
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s5_q14}\WorkbookItemBookmark{练习 14}{wb-u_c4s5_q14}14.\enspace $\displaystyle\int \frac{\sqrt{x-1}}{x}\mathrm{d}x.$
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s5_q15}\WorkbookItemBookmark{练习 15}{wb-u_c4s5_q15}15.\enspace $\displaystyle\int \frac{1}{(1+x^2)^2}\mathrm{d}x.$
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s5_q16}\WorkbookItemBookmark{练习 16}{wb-u_c4s5_q16}16.\enspace $\displaystyle\int \frac{1}{x\sqrt{x^2-1}}\mathrm{d}x.$
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s5_q17}\WorkbookItemBookmark{练习 17}{wb-u_c4s5_q17}17.\enspace $\displaystyle\int \frac{x}{(2+3x)^2}\mathrm{d}x.$
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s5_q18}\WorkbookItemBookmark{练习 18}{wb-u_c4s5_q18}18.\enspace $\displaystyle\int \cos^6 x\mathrm{d}x.$
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s5_q19}\WorkbookItemBookmark{练习 19}{wb-u_c4s5_q19}19.\enspace $\displaystyle\int x^2\sqrt{x^2-2}\,\mathrm{d}x.$
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s5_q20}\WorkbookItemBookmark{练习 20}{wb-u_c4s5_q20}20.\enspace $\displaystyle\int \frac{1}{2+5\cos x}\mathrm{d}x.$
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s5_q21}\WorkbookItemBookmark{练习 21}{wb-u_c4s5_q21}21.\enspace $\displaystyle\int \frac{\mathrm{d}x}{x^2\sqrt{2x-1}}.$
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s5_q22}\WorkbookItemBookmark{练习 22}{wb-u_c4s5_q22}22.\enspace $\displaystyle\int \sqrt{\frac{1-x}{1+x}}\,\mathrm{d}x.$
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s5_q23}\WorkbookItemBookmark{练习 23}{wb-u_c4s5_q23}23.\enspace $\displaystyle\int \frac{x+5}{x^2-2x-1}\mathrm{d}x.$
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s5_q24}\WorkbookItemBookmark{练习 24}{wb-u_c4s5_q24}24.\enspace $\displaystyle\int \frac{x\mathrm{d}x}{\sqrt{1+x-x^2}}.$
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_c4s5_q25}\WorkbookItemBookmark{练习 25}{wb-u_c4s5_q25}25.\enspace $\displaystyle\int \frac{x^4}{25+4x^2}\mathrm{d}x.$
+\WorkbookSpace
+
+\WorkbookExercises[3]{总习题四}\phantomsection\label{u_c4ex}
+
+\begin{enumerate}[label=\arabic*.,ref=\arabic*]
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 1}{wb-u_c4ex_q01}\label{u_c4ex_q01} 填空：
+\begin{enumerate}[label=(\arabic*),ref=\arabic*]
+\item\label{u_c4ex_q01a} $\displaystyle\int x^3\mathrm e^x\,\mathrm dx={}$\answerblank[9em]．
+\item\label{u_c4ex_q01b} $\displaystyle\int\dfrac{x+5}{x^2-6x+13}\,\mathrm dx={}$\answerblank[10em]．
+\end{enumerate}
+
+
+\WorkbookSpace
+\WorkbookStart[6]
+\item\WorkbookItemBookmark{练习 2}{wb-u_c4ex_q02}\label{u_c4ex_q02} 以下两题中给出了四个结论，从中选出一个正确的结论：
+\begin{enumerate}[label=(\arabic*),ref=\arabic*]
+\item\label{u_c4ex_q02a} 已知 $f'(x)=\dfrac{1}{x(1+2\ln x)}$，且 $f(1)=1$，则 $f(x)$ 等于（\hspace{1.5em}）；
+\par\begingroup\setcounter{enumiii}{0}\def\choice{\stepcounter{enumiii}(\Alph{enumiii})\,}\noindent\begin{tabularx}{\linewidth}{@{}XX@{}}
+\choice $\ln(1+2\ln x)+1$ & \choice $\dfrac12\ln(1+2\ln x)+1$\\[.45em]
+\choice $\dfrac12\ln(1+2\ln x)+\dfrac12$ & \choice $2\ln(1+2\ln x)+1$
+\end{tabularx}\par\endgroup
+\item\label{u_c4ex_q02b} 在下列等式中，正确的结果是（\hspace{1.5em}）．
+\par\begingroup\setcounter{enumiii}{0}\def\choice{\stepcounter{enumiii}(\Alph{enumiii})\,}\noindent\begin{tabularx}{\linewidth}{@{}XX@{}}
+\choice $\displaystyle\int f'(x)\,\mathrm dx=f(x)$ &
+\choice $\displaystyle\int\mathrm df(x)=f(x)$\\[.45em]
+\choice $\displaystyle\dfrac{\mathrm d}{\mathrm dx}\int f(x)\,\mathrm dx=f(x)$ &
+\choice $\displaystyle\mathrm d\int f(x)=f(x)$
+\end{tabularx}\par\endgroup
+\end{enumerate}
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 3}{wb-u_c4ex_q03}\label{u_c4ex_q03} 已知 $\dfrac{\sin x}{x}$ 是 $f(x)$ 的一个原函数，求 $\displaystyle\int x^3 f'(x)\,\mathrm dx$．
+
+
+\WorkbookSpace
+\WorkbookStart[6]
+\item\WorkbookItemBookmark{练习 4}{wb-u_c4ex_q04}\label{u_c4ex_q04} 求下列不定积分（其中 $a,b$ 为常数）：
+\begingroup
+\setcounter{enumii}{0}\renewcommand{\theenumii}{\arabic{enumii}}
+\makeatletter\def\p@enumii{}\makeatother
+\def\TongjiLocalIntegralSub#1#2{\refstepcounter{enumii}\label{#1}\makebox[2.1em][r]{(\arabic{enumii})\ }$\displaystyle\int #2$}
+\par\noindent\begin{tabular}{@{}p{.46\linewidth}p{.47\linewidth}@{}}
+\TongjiLocalIntegralSub{u_c4ex_q04p01}{\dfrac{\mathrm dx}{\mathrm e^x-\mathrm e^{-x}}}； &
+\TongjiLocalIntegralSub{u_c4ex_q04p02}{\dfrac{x}{(1-x)^3}\,\mathrm dx}；
+\end{tabular}\par\smallskip
+\par\noindent\begin{tabular}{@{}p{.46\linewidth}p{.47\linewidth}@{}}
+\TongjiLocalIntegralSub{u_c4ex_q04p03}{\dfrac{x^2}{a^6-x^6}\,\mathrm dx\quad(a>0)}； &
+\TongjiLocalIntegralSub{u_c4ex_q04p04}{\dfrac{1+\cos x}{x+\sin x}\,\mathrm dx}；
+\end{tabular}\par\smallskip
+\par\noindent\begin{tabular}{@{}p{.46\linewidth}p{.47\linewidth}@{}}
+\TongjiLocalIntegralSub{u_c4ex_q04p05}{\dfrac{\ln\ln x}{x}\,\mathrm dx}； &
+\TongjiLocalIntegralSub{u_c4ex_q04p06}{\dfrac{\sin x\cos x}{1+\sin^4 x}\,\mathrm dx}；
+\end{tabular}\par\smallskip
+\par\noindent\begin{tabular}{@{}p{.46\linewidth}p{.47\linewidth}@{}}
+\TongjiLocalIntegralSub{u_c4ex_q04p07}{\tan^4x\,\mathrm dx}； &
+\TongjiLocalIntegralSub{u_c4ex_q04p08}{\sin x\sin2x\sin3x\,\mathrm dx}；
+\end{tabular}\par\smallskip
+\par\noindent\begin{tabular}{@{}p{.46\linewidth}p{.47\linewidth}@{}}
+\TongjiLocalIntegralSub{u_c4ex_q04p09}{\dfrac{\mathrm dx}{x(x^6+4)}}； &
+\TongjiLocalIntegralSub{u_c4ex_q04p10}{\sqrt{\dfrac{a+x}{a-x}}\,\mathrm dx\quad(a>0)}；
+\end{tabular}\par\smallskip
+
+\par\noindent\begin{tabular}{@{}p{.46\linewidth}p{.47\linewidth}@{}}
+\TongjiLocalIntegralSub{u_c4ex_q04p11}{\dfrac{\mathrm dx}{\sqrt{x(1+x)}}}； &
+\TongjiLocalIntegralSub{u_c4ex_q04p12}{x\cos^2x\,\mathrm dx}；
+\end{tabular}\par\smallskip
+\par\noindent\begin{tabular}{@{}p{.46\linewidth}p{.47\linewidth}@{}}
+\TongjiLocalIntegralSub{u_c4ex_q04p13}{\mathrm e^{ax}\cos bx\,\mathrm dx}； &
+\TongjiLocalIntegralSub{u_c4ex_q04p14}{\dfrac{\mathrm dx}{\sqrt{1+\mathrm e^x}}}；
+\end{tabular}\par\smallskip
+\par\noindent\begin{tabular}{@{}p{.46\linewidth}p{.47\linewidth}@{}}
+\TongjiLocalIntegralSub{u_c4ex_q04p15}{\dfrac{\mathrm dx}{x^2\sqrt{x^2-1}}}； &
+\TongjiLocalIntegralSub{u_c4ex_q04p16}{\dfrac{\mathrm dx}{(a^2-x^2)^{5/2}}}；
+\end{tabular}\par\smallskip
+\par\noindent\begin{tabular}{@{}p{.46\linewidth}p{.47\linewidth}@{}}
+\TongjiLocalIntegralSub{u_c4ex_q04p17}{\dfrac{\mathrm dx}{x^4\sqrt{1+x^2}}}； &
+\TongjiLocalIntegralSub{u_c4ex_q04p18}{\sqrt{x}\sin\sqrt{x}\,\mathrm dx}；
+\end{tabular}\par\smallskip
+\par\noindent\begin{tabular}{@{}p{.46\linewidth}p{.47\linewidth}@{}}
+\TongjiLocalIntegralSub{u_c4ex_q04p19}{\ln(1+x^2)\,\mathrm dx}； &
+\TongjiLocalIntegralSub{u_c4ex_q04p20}{\dfrac{\sin^2x}{\cos^3x}\,\mathrm dx}；
+\end{tabular}\par\smallskip
+\par\noindent\begin{tabular}{@{}p{.46\linewidth}p{.47\linewidth}@{}}
+\TongjiLocalIntegralSub{u_c4ex_q04p21}{\arctan\sqrt{x}\,\mathrm dx}； &
+\TongjiLocalIntegralSub{u_c4ex_q04p22}{\dfrac{\sqrt{1+\cos x}}{\sin x}\,\mathrm dx}；
+\end{tabular}\par\smallskip
+\par\noindent\begin{tabular}{@{}p{.46\linewidth}p{.47\linewidth}@{}}
+\TongjiLocalIntegralSub{u_c4ex_q04p23}{\dfrac{x^3}{(1+x^8)^2}\,\mathrm dx}； &
+\TongjiLocalIntegralSub{u_c4ex_q04p24}{\dfrac{x^{11}}{x^8+3x^4+2}\,\mathrm dx}；
+\end{tabular}\par\smallskip
+\par\noindent\begin{tabular}{@{}p{.46\linewidth}p{.47\linewidth}@{}}
+\TongjiLocalIntegralSub{u_c4ex_q04p25}{\dfrac{\mathrm dx}{16-x^4}}； &
+\TongjiLocalIntegralSub{u_c4ex_q04p26}{\dfrac{\sin x}{1+\sin x}\,\mathrm dx}；
+\end{tabular}\par\smallskip
+\par\noindent\begin{tabular}{@{}p{.46\linewidth}p{.47\linewidth}@{}}
+\TongjiLocalIntegralSub{u_c4ex_q04p27}{\dfrac{x+\sin x}{1+\cos x}\,\mathrm dx}； &
+\TongjiLocalIntegralSub{u_c4ex_q04p28}{\mathrm e^{\sin x}\dfrac{x\cos^3x-\sin x}{\cos^2x}\,\mathrm dx}；
+\end{tabular}\par\smallskip
+\par\noindent\begin{tabular}{@{}p{.46\linewidth}p{.47\linewidth}@{}}
+\TongjiLocalIntegralSub{u_c4ex_q04p29}{\dfrac{\sqrt[3]{x}}{x(\sqrt{x}+\sqrt[3]{x})}\,\mathrm dx}； &
+\TongjiLocalIntegralSub{u_c4ex_q04p30}{\dfrac{\mathrm dx}{(1+\mathrm e^x)^2}}；
+\end{tabular}\par\smallskip
+\par\noindent\begin{tabular}{@{}p{.46\linewidth}p{.47\linewidth}@{}}
+\TongjiLocalIntegralSub{u_c4ex_q04p31}{\dfrac{\mathrm e^{3x}+\mathrm e^x}{\mathrm e^{4x}-\mathrm e^{2x}+1}\,\mathrm dx}； &
+\TongjiLocalIntegralSub{u_c4ex_q04p32}{\dfrac{x\mathrm e^x}{(\mathrm e^x+1)^2}\,\mathrm dx}；
+\end{tabular}\par\smallskip
+\par\noindent\begin{tabular}{@{}p{.46\linewidth}p{.47\linewidth}@{}}
+\TongjiLocalIntegralSub{u_c4ex_q04p33}{\ln^2\!\left(x+\sqrt{1+x^2}\right)\mathrm dx}； &
+\TongjiLocalIntegralSub{u_c4ex_q04p34}{\dfrac{\ln x}{(1+x^2)^{\frac32}}\,\mathrm dx}；
+\end{tabular}\par\smallskip
+\par\noindent\begin{tabular}{@{}p{.46\linewidth}p{.47\linewidth}@{}}
+\TongjiLocalIntegralSub{u_c4ex_q04p35}{\sqrt{1-x^2}\arcsin x\,\mathrm dx}； &
+\TongjiLocalIntegralSub{u_c4ex_q04p36}{\dfrac{x^3\arccos x}{\sqrt{1-x^2}}\,\mathrm dx}；
+\end{tabular}\par\smallskip
+\par\noindent\begin{tabular}{@{}p{.46\linewidth}p{.47\linewidth}@{}}
+\TongjiLocalIntegralSub{u_c4ex_q04p37}{\dfrac{\cot x}{1+\sin x}\,\mathrm dx}； &
+\TongjiLocalIntegralSub{u_c4ex_q04p38}{\dfrac{\mathrm dx}{\sin^3x\cos x}}；
+\end{tabular}\par\smallskip
+\par\noindent\begin{tabular}{@{}p{.46\linewidth}p{.47\linewidth}@{}}
+\TongjiLocalIntegralSub{u_c4ex_q04p39}{\dfrac{\mathrm dx}{(2+\cos x)\sin x}}； &
+\TongjiLocalIntegralSub{u_c4ex_q04p40}{\dfrac{\sin x\cos x}{\sin x+\cos x}\,\mathrm dx}．
+\end{tabular}\par\smallskip
+\endgroup
+
+
+\WorkbookSpace
+\end{enumerate}

@@ -1,0 +1,30 @@
+$[a,b]$ 为根的一个隔离区间．此时，$y=f(x)$ 在 $[a,b]$ 上的图形 $\overset{\frown}{AB}$ 只有如\hyperref[u_c3s8_fig38]{图 3-38}所示的四种不同情形．
+\begin{figure}[H]\centering
+\setcounter{figure}{37}
+\captionsetup[subfigure]{hypcap=true,justification=centering}
+\begin{subfigure}[t]{.45\linewidth}\centering\resizebox{.84\linewidth}{!}{\input{figures/sec38-fig-3-38a.tex}}
+\phantomsubcaption\label{u_c3s8_fig38a}\caption*{(\thesubfigure) $f(a)<0,f(b)>0$\\$f'(x)>0,f''(x)>0$}\end{subfigure}\quad
+\begin{subfigure}[t]{.45\linewidth}\centering\resizebox{.84\linewidth}{!}{\input{figures/sec38-fig-3-38b.tex}}
+\phantomsubcaption\label{u_c3s8_fig38b}\caption*{(\thesubfigure) $f(a)>0,f(b)<0$\\$f'(x)<0,f''(x)>0$}\end{subfigure}\\[.7em]
+\begin{subfigure}[t]{.45\linewidth}\centering\resizebox{.84\linewidth}{!}{\input{figures/sec38-fig-3-38c.tex}}
+\phantomsubcaption\label{u_c3s8_fig38c}\caption*{(\thesubfigure) $f(a)<0,f(b)>0$\\$f'(x)>0,f''(x)<0$}\end{subfigure}\quad
+\begin{subfigure}[t]{.45\linewidth}\centering\resizebox{.84\linewidth}{!}{\input{figures/sec38-fig-3-38d.tex}}
+\phantomsubcaption\label{u_c3s8_fig38d}\caption*{(\thesubfigure) $f(a)>0,f(b)<0$\\$f'(x)<0,f''(x)<0$}\end{subfigure}
+\caption{}\label{u_c3s8_fig38}
+\end{figure}
+考虑用曲线弧一端的切线来代替曲线弧，从而求出方程实根的近似值．这种方法叫做\CJKunderwave{切线法}．从\hyperref[u_c3s8_fig38]{图 3-38}中看出，如果在纵坐标与 $f''(x)$ 同号的那个端点（此端点记作 $(x_0,f(x_0))$）处作切线，这切线与 $x$ 轴的交点的横坐标 $x_1$ 就比 $x_0$ 更接近方程的根 $\xi$．
+
+\noindent\begin{minipage}[t]{.65\linewidth}\vspace{0pt}\parindent=2em
+下面以\hyperref[u_c3s8_fig38a]{图 3-38(a)}：$f(a)<0,f(b)>0,f'(x)>0,f''(x)>0$ 的情形为例进行讨论．此时，因为 $f(b)$ 与 $f''(x)$ 同号，所以令 $x_0=b$，在端点 $(x_0,f(x_0))$ 处作切线（\hyperref[u_c3s8_fig39]{图 3-39}），这切线的方程为
+\[
+y-f(x_0)=f'(x_0)(x-x_0).
+\]
+\end{minipage}\hfill\begin{minipage}[t]{.33\linewidth}\vspace{0pt}\centering
+\resizebox{\linewidth}{!}{\input{figures/sec38-fig-3-39.tex}}
+\captionof{figure}{}\label{u_c3s8_fig39}
+\end{minipage}
+
+令 $y=0$，从上式中解出 $x$，就得到切线与 $x$ 轴交点的横坐标为
+\[
+x_1=x_0-\frac{f(x_0)}{f'(x_0)},
+\]

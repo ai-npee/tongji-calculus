@@ -1,0 +1,55 @@
+% Original printed folio 175. Evolute and cycloid example.
+当点 \((x,f(x))\) 沿曲线 \(C\) 移动时，相应的曲率中心 \(D\) 的轨迹曲线 \(G\) 称为曲线 \(C\) 的\CJKunderwave{渐屈线}，而曲线 \(C\) 称为曲线 \(G\) 的\CJKunderwave{渐伸线}（\hyperref[u_c3s7_fig35]{图 3-35}）．所以曲线 \(y=f(x)\) 的渐屈线的参数方程为
+\begin{equation}
+\begin{cases}
+ \displaystyle\alpha=x-\frac{y'(1+y'^2)}{y''},\\[.3em]
+ \displaystyle\beta=y+\frac{1+y'^2}{y''}.
+\end{cases} \tag{7-8}\label{u_c3s7_eq08}
+\end{equation}
+其中 \(y=f(x),y'=f'(x),y''=f''(x)\)，\(x\) 为参数，直角坐标系 \(\alpha O\beta\) 与 \(xOy\) 坐标系重合．
+\begin{example}\label{u_c3s7_ex04}
+求摆线
+\[\begin{cases}x=a(t-\sin t),\\y=a(1-\cos t)\end{cases}\]
+的渐屈线方程．
+
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+\(\dfrac{\mathrm dx}{\mathrm dt}=a(1-\cos t),\ \dfrac{\mathrm dy}{\mathrm dt}=a\sin t\)，所以
+\par\noindent\begin{minipage}[t]{.63\linewidth}
+\vspace{0pt}
+
+\[\frac{\mathrm dy}{\mathrm dx}=\frac{\sin t}{1-\cos t},\]
+\begin{align*}
+\frac{\mathrm d^2y}{\mathrm dx^2}
+&=\frac{\dfrac{\mathrm d}{\mathrm dt}\left(\dfrac{\mathrm dy}{\mathrm dx}\right)}
+        {\dfrac{\mathrm dx}{\mathrm dt}}
+ =\frac{\dfrac{\cos t-1}{(1-\cos t)^2}}{a(1-\cos t)}\\
+&=-\frac1{a(1-\cos t)^2}.
+\end{align*}
+\end{minipage}\hfill
+\begin{minipage}[t]{.34\linewidth}
+\vspace{0pt}\centering
+\input{figures/c3s7-fig35.tex}
+\captionof{figure}{}\label{u_c3s7_fig35}
+\end{minipage}\par
+将这些结果代入\eqref{u_c3s7_eq08}式并化简，便得摆线的渐屈线的参数方程
+\begin{equation}
+\begin{cases}
+ \alpha=a(t+\sin t),\\
+ \beta=a(\cos t-1),
+\end{cases} \tag{7-9}\label{u_c3s7_eq09}
+\end{equation}
+其中 \(t\) 为参数，直角坐标系 \(\alpha O\beta\) 与 \(xOy\) 坐标系重合．为了作出渐屈线\eqref{u_c3s7_eq09}，令 \(t=\pi+\tau\)，代入\eqref{u_c3s7_eq09}式得
+\[\begin{cases}
+ \alpha-\pi a=a(\tau-\sin\tau),\\
+ \beta+2a=a(1-\cos\tau),
+\end{cases}\]
+再令 \(\alpha-\pi a=\xi,\ \beta+2a=\eta\)，则得
+\begin{equation}
+\begin{cases}
+ \xi=a(\tau-\sin\tau),\\
+ \eta=a(1-\cos\tau).
+\end{cases} \tag{7-10}\label{u_c3s7_eq10}
+\end{equation}
+在新坐标系 \(\xi O_1\eta\) 中，曲线\eqref{u_c3s7_eq10}为一摆线，其中新坐标系 \(\xi O_1\eta\) 由旧坐标系 \(xOy\) 平移到新原点 \(O_1(\pi a,-2a)\) 得到．由此可知摆线的渐屈线仍为一摆线，如\hyperref[u_c3s7_fig36]{图 3-36}所示．
+\end{proof}
+\end{example}

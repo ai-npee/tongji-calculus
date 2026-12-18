@@ -1,0 +1,26 @@
+把这三个等式相加，注意到相加时沿辅助曲线来回的曲线积分相互抵消，便得
+\[\iint_D\left(\frac{\partial Q}{\partial x}-\frac{\partial P}{\partial y}\right)\,\mathrm dx\mathrm dy=\oint_LP\,\mathrm dx+Q\,\mathrm dy,\]
+其中 $L$ 的方向对 $D$ 来说为正方向．一般地，公式 \eqref{l_e113_1} 对于由分段光滑曲线围成的闭区域都成立．\renewcommand{\qedsymbol}{}证毕．\end{proof}
+注意，对于复连通区域 $D$，格林公式 \eqref{l_e113_1} 右端应包括沿区域 $D$ 的全部边界的曲线积分，且边界的方向对区域 $D$ 来说都是正向．
+
+下面说明格林公式的一个简单应用．
+
+在公式 \eqref{l_e113_1} 中取 $P=-y,Q=x$，即得
+\[2\iint_D\mathrm dx\mathrm dy=\oint_L x\,\mathrm dy-y\,\mathrm dx.\]
+上式左端是闭区域 $D$ 的面积 $A$ 的两倍，因此有
+\begin{equation}\label{l_e113_4}A=\frac12\oint_L x\,\mathrm dy-y\,\mathrm dx.\tag{3-4}\end{equation}
+\begin{example}\label{l_ex113_1}计算 $\oint_L x^2y\,\mathrm dx-xy^2\,\mathrm dy$，其中 $L$ 为正向圆周 $x^2+y^2=a^2$．\end{example}
+\noindent\textbf{解}\quad 令 $P=x^2y,Q=-xy^2$，则
+\[\frac{\partial Q}{\partial x}-\frac{\partial P}{\partial y}=-y^2-x^2.\]
+因此，由公式 \eqref{l_e113_1} 有
+\[\oint_L x^2y\,\mathrm dx-xy^2\,\mathrm dy=-\iint_D(x^2+y^2)\,\mathrm dx\mathrm dy=-\int_0^{2\pi}\mathrm d\theta\int_0^a\rho^3\,\mathrm d\rho=-\frac\pi2a^4.\]
+\begin{example}\label{l_ex113_2}计算 $\iint_D e^{-y^2}\,\mathrm dx\mathrm dy$，其中 $D$ 是以 $O(0,0),A(1,1),B(0,1)$ 为顶点的三角形闭区域（\hyperref[l_f11_12]{图11-12}）．\end{example}
+\noindent\textbf{解}\quad 令 $P=0,Q=xe^{-y^2}$，则
+\[\frac{\partial Q}{\partial x}-\frac{\partial P}{\partial y}=e^{-y^2}.\]
+因此，由公式 \eqref{l_e113_1} 有
+\[\begin{aligned}\iint_D e^{-y^2}\,\mathrm dx\mathrm dy
+&=\int_{OA+AB+BO} xe^{-y^2}\,\mathrm dy=\int_{OA}xe^{-y^2}\,\mathrm dy\\
+&=\int_0^1xe^{-x^2}\,\mathrm dx=\frac12(1-e^{-1}).\end{aligned}\]
+\begin{center}\begin{minipage}[t]{.38\linewidth}\vspace{0pt}\centering\captionsetup{type=figure}\adjustbox{max width=\linewidth}{\input{figures/ch11s03-fig-12.tex}}\caption{}\label{l_f11_12}\end{minipage}\end{center}
+\begin{example}\label{l_ex113_3}求椭圆 $x=a\cos\theta,y=b\sin\theta$ 所围成图形的面积 $A$．\end{example}
+\noindent\textbf{解}\quad 根据公式 \eqref{l_e113_4} 有

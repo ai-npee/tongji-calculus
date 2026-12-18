@@ -1,0 +1,35 @@
+\[I_{n-2}=\frac{n-3}{n-2}I_{n-4}.\]
+同样地依次进行下去，直到 $I_n$ 的下标递减到 0 或 1 为止．于是，
+\[\begin{aligned}
+I_{2m}&=\frac{2m-1}{2m}\cdot\frac{2m-3}{2m-2}\cdot\,\cdots\,\cdot\frac56\cdot\frac34\cdot\frac12 I_0,\\
+I_{2m+1}&=\frac{2m}{2m+1}\cdot\frac{2m-2}{2m-1}\cdot\,\cdots\,\cdot\frac67\cdot\frac45\cdot\frac23 I_1
+\quad(m=1,2,\ldots),
+\end{aligned}\]
+而
+\[I_0=\int_0^{\pi/2}\mathrm{d} x=\frac\pi2,\quad I_1=\int_0^{\pi/2}\sin x\,\mathrm{d}x=1,\]
+因此
+\[\begin{aligned}
+I_{2m}&=\frac{2m-1}{2m}\cdot\frac{2m-3}{2m-2}\cdot\,\cdots\,\cdot\frac56\cdot\frac34\cdot\frac12\cdot\frac\pi2,\\
+I_{2m+1}&=\frac{2m}{2m+1}\cdot\frac{2m-2}{2m-1}\cdot\,\cdots\,\cdot\frac67\cdot\frac45\cdot\frac23
+\quad(m=1,2,\ldots).
+\end{aligned}\]
+至于定积分 $\displaystyle\int_0^{\pi/2}\cos^n x\,\mathrm{d}x$ 与 $\displaystyle\int_0^{\pi/2}\sin^n x\,\mathrm{d}x$ 相等，由本节\hyperref[u_c5s3_ex06a]{例 6（1）}即可知道，证毕．
+\end{proof}
+\subsection*{习题 5-3}\phantomsection\label{u_c5s3_exercises}\addcontentsline{toc}{subsection}{习题 5-3}
+\begin{enumerate}[label=\arabic*.,ref=\arabic*]
+\item\label{u_c5s3_q01} 计算下列定积分：
+\setcounter{enumii}{0}
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q01_p01}(\arabic{enumii})\enspace $\displaystyle \int_{\pi/3}^{\pi}\sin\left(x+\frac\pi3\right)\,\mathrm{d}x;$\end{minipage}%
+\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q01_p02}(\arabic{enumii})\enspace $\displaystyle \int_{-2}^1\frac{\mathrm{d} x}{(11+5x)^3};$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q01_p03}(\arabic{enumii})\enspace $\displaystyle \int_0^{\pi/2}\sin\varphi\cos^3\varphi\,\mathrm{d}\varphi;$\end{minipage}%
+\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q01_p04}(\arabic{enumii})\enspace $\displaystyle \int_0^\pi(1-\sin^3\theta)\,\mathrm{d}\theta;$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q01_p05}(\arabic{enumii})\enspace $\displaystyle \int_{\pi/6}^{\pi/2}\cos^2u\,\mathrm{d}u;$\end{minipage}%
+\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q01_p06}(\arabic{enumii})\enspace $\displaystyle \int_0^{\sqrt2}\sqrt{2-x^2}\,\mathrm{d}x;$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q01_p07}(\arabic{enumii})\enspace $\displaystyle \int_{-\sqrt2}^{\sqrt2}\sqrt{8-2y^2}\,\mathrm{d} y;$\end{minipage}%
+\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q01_p08}(\arabic{enumii})\enspace $\displaystyle \int_{1/\sqrt2}^1\frac{\sqrt{1-x^2}}{x^2}\,\mathrm{d}x;$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q01_p09}(\arabic{enumii})\enspace $\displaystyle \int_0^a x^2\sqrt{a^2-x^2}\,\mathrm{d}x\ (a>0);$\end{minipage}%
+\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q01_p10}(\arabic{enumii})\enspace $\displaystyle \int_1^{\sqrt3}\frac{\mathrm{d} x}{x^2\sqrt{1+x^2}};$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q01_p11}(\arabic{enumii})\enspace $\displaystyle \int_{-1}^1\frac{x\mathrm{d} x}{\sqrt{5-4x}};$\end{minipage}%
+\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q01_p12}(\arabic{enumii})\enspace $\displaystyle \int_1^4\frac{\mathrm{d} x}{1+\sqrt x};$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q01_p13}(\arabic{enumii})\enspace $\displaystyle \int_{3/4}^1\frac{\mathrm{d} x}{\sqrt{1-x}-1};$\end{minipage}%
+\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c5s3_q01_p14}(\arabic{enumii})\enspace $\displaystyle \int_0^{\sqrt{2}a}\frac{x\mathrm{d} x}{\sqrt{3a^2-x^2}}\ (a>0);$\end{minipage}\par\smallskip

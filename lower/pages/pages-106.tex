@@ -1,0 +1,67 @@
+% 原书印页 106
+ &\qquad f_z(x_0,y_0,z_0)\cos\gamma.
+ \end{aligned}\tag{7-4}\label{l_e97_4}
+\end{equation}\par
+
+
+\begin{example}
+\label{l_ex97_2}求 $f(x,y,z)=xy+yz+zx$ 在点 $(1,1,2)$ 沿方向 $l$ 的方向导数，其中 $l$ 的方向角分别为 $60^\circ,45^\circ,60^\circ$．
+\end{example}
+
+
+\begin{proof}[解]
+与 $l$ 同向的单位向量
+ 
+\[\bm{e}_l=(\cos60^\circ,\cos45^\circ,\cos60^\circ)=\left(\frac12,\frac{\sqrt2}2,\frac12\right).\]
+
+ 
+\par\indent 因为函数可微分，且\par
+
+ 
+\[\begin{aligned}
+ f_x(1,1,2)&=\left.(y+z)\right|_{(1,1,2)}=3,\\
+ f_y(1,1,2)&=\left.(x+z)\right|_{(1,1,2)}=3,\\
+ f_z(1,1,2)&=\left.(y+x)\right|_{(1,1,2)}=2.
+ \end{aligned}\]
+
+ 
+\par\noindent 由公式\hyperref[l_e97_4]{(7-4)}，得\par
+
+ 
+\[\left.\frac{\partial f}{\partial l}\right|_{(1,1,2)}
+ =3\cdot\frac12+3\cdot\frac{\sqrt2}2+2\cdot\frac12=\frac12(5+3\sqrt2).\]
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\subsection[梯度]{\hyperref[toc]{梯度}}\label{l_c9s7b}
+
+
+\par\indent 与方向导数有关联的一个概念是函数的梯度．在二元函数的情形，设函数 $f(x,y)$ 在平面区域 $D$ 内具有一阶连续偏导数，则对于每一点 $P_0(x_0,y_0)\in D$，都可定出一个向量
+ 
+\[f_x(x_0,y_0)\bm{i}+f_y(x_0,y_0)\bm{j},\]
+
+ 
+\par\noindent 这向量称为函数 $f(x,y)$ 在点 $P_0(x_0,y_0)$ 的\CJKunderwave{梯度}，记作 $\operatorname{\mathbf{grad}} f(x_0,\!y_0)$ 或 $\nabla f(x_0,\!y_0)$，即\par
+
+ 
+\[\operatorname{\mathbf{grad}} f(x_0,y_0)=\nabla f(x_0,y_0)
+ =f_x(x_0,y_0)\bm{i}+f_y(x_0,y_0)\bm{j}.\]
+
+ 
+\par\noindent 其中 $\nabla=\dfrac{\partial}{\partial x}\bm{i}+\dfrac{\partial}{\partial y}\bm{j}$ 称为（二维的）\CJKunderwave{向量微分算子}或\CJKunderwave{Nabla算子}，$\nabla f=\dfrac{\partial f}{\partial x}\bm{i}+\dfrac{\partial f}{\partial y}\bm{j}$．\par\par
+
+
+\par\indent 如果函数 $f(x,y)$ 在点 $P_0(x_0,y_0)$ 可微分，$\bm{e}_l=(\cos\alpha,\cos\beta)$ 是与方向 $l$ 同向的单位向量，那么
+ 
+\[\begin{aligned}
+ \left.\frac{\partial f}{\partial l}\right|_{(x_0,y_0)}
+ &=f_x(x_0,y_0)\cos\alpha+f_y(x_0,y_0)\cos\beta\\
+ &=\operatorname{\mathbf{grad}} f(x_0,y_0)\cdot\bm{e}_l=|\operatorname{\mathbf{grad}} f(x_0,y_0)|\cos\theta,
+ \end{aligned}\]
+
+ 
+\par\noindent 其中 $\theta=(\operatorname{\mathbf{grad}} f(x_0,y_0)\overset{\wedge}{,}\bm{e}_l)$．\par\par
+
+
+\par\indent 这一关系式表明了函数在一点的梯度与函数在这点的方向导数间的关% 接原印107

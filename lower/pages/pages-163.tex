@@ -1,0 +1,25 @@
+设空间闭区域
+\[\Omega=\{(x,y,z)\mid (x,y)\in D_z,c_1\leqslant z\leqslant c_2\},\]
+其中 $D_z$ 是竖坐标为 $z$ 的平面截闭区域 $\Omega$ 所得到的一个平面闭区域（\hyperref[l_f10_31]{图10-31}），则有
+\begin{equation}\label{l_e103_3}\iiint_\Omega f(x,y,z)\,\mathrm dv=\int_{c_1}^{c_2}\mathrm dz\iint_{D_z}f(x,y,z)\,\mathrm dx\mathrm dy.\tag{3-3}\end{equation}
+\begin{center}\begin{minipage}{.49\linewidth}\centering\captionsetup{type=figure}\adjustbox{max width=\linewidth}{\input{figures/ch10s03-fig-31.tex}}\caption{}\label{l_f10_31}\end{minipage}\end{center}
+\begin{example}\label{l_ex103_2}计算三重积分 $\iiint_\Omega z^2\,\mathrm dx\mathrm dy\mathrm dz$，其中 $\Omega$ 是由椭球面 $\frac{x^2}{a^2}+\frac{y^2}{b^2}+\frac{z^2}{c^2}=1$ 所围成的空间闭区域．\end{example}
+\noindent\textbf{解}\quad 空间闭区域 $\Omega$ 可表示为
+\[\left\{(x,y,z)\,\middle|\,\frac{x^2}{a^2}+\frac{y^2}{b^2}\leqslant1-\frac{z^2}{c^2},\ -c\leqslant z\leqslant c\right\},\]
+如\hyperref[l_f10_32]{图10-32}所示．由公式 \eqref{l_e103_3} 得
+\[\begin{aligned}\iiint_\Omega z^2\,\mathrm dx\mathrm dy\mathrm dz &=\int_{-c}^{c}z^2\,\mathrm dz\iint_{D_z}\mathrm dx\mathrm dy\\ &=\pi ab\int_{-c}^{c}\left(1-\frac{z^2}{c^2}\right)z^2\,\mathrm dz=\frac4{15}\pi abc^3.\end{aligned}\]
+\begin{center}\begin{minipage}{.49\linewidth}\centering\captionsetup{type=figure}\adjustbox{max width=\linewidth}{\input{figures/ch10s03-fig-32.tex}}\caption{}\label{l_f10_32}\end{minipage}\end{center}
+{\renewcommand{\thesubsubsection}{\arabic{subsubsection}.}\subsubsection{利用柱面坐标计算三重积分}\label{l_c10s3b2}}
+设 $M(x,y,z)$ 为空间内一点，并设点 $M$ 在 $xOy$ 面上的投影 $P$ 的极坐标为 $\rho,\theta$，则这样的三个数 $\rho,\theta,z$ 就叫做点 $M$ 的\CJKunderwave{柱面坐标}（\hyperref[l_f10_33]{图10-33}），这里规定 $\rho,\theta,z$ 的变化范围为
+\[0\leqslant\rho<+\infty,\qquad 0\leqslant\theta\leqslant2\pi,\qquad -\infty<z<+\infty.\]
+三组坐标面分别为
+
+$\rho=$常数，即以 $z$ 轴为轴的圆柱面；
+
+$\theta=$常数，即过 $z$ 轴的半平面；
+
+$z=$常数，即与 $xOy$ 面平行的平面．
+
+显然，点 $M$ 的直角坐标与柱面坐标的关系为
+\begin{equation}\label{l_e103_4}\begin{cases}x=\rho\cos\theta,\\y=\rho\sin\theta,\\z=z.\end{cases}\tag{3-4}\end{equation}
+\begin{center}\begin{minipage}{.49\linewidth}\centering\captionsetup{type=figure}\adjustbox{max width=\linewidth}{\input{figures/ch10s03-fig-33.tex}}\caption{}\label{l_f10_33}\end{minipage}\end{center}

@@ -1,0 +1,33 @@
+% 原印241，接上叶末的术语。
+\CJKunderwave{本公式}．这个公式进一步揭示了定积分与被积函数的原函数或不定积分之间的联系．它表明：一个连续函数在区间 $[a,b]$ 上的定积分等于它的任一个原函数在区间 $[a,b]$ 上的增量．这就给定积分提供了一个有效而简便的计算方法，大大简化了定积分的计算手续．
+
+下面我们举几个应用公式 \eqref{u_c5s2_eq04} 来计算定积分的简单例子．
+\begin{example}\label{u_c5s2_ex01}
+计算\ifcsname r@u_c5s1_ex01\endcsname\hyperref[u_c5s1_ex01]{第一节中的定积分}\else 第一节中的定积分\fi $\displaystyle\int_0^1 x^2\,\mathrm dx$．
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+由于 $\dfrac{x^3}{3}$ 是 $x^2$ 的一个原函数，所以按牛顿–莱布尼茨公式，有
+\[\int_0^1 x^2\,\mathrm dx=\left[\frac{x^3}{3}\right]_0^1=\frac{1^3}{3}-\frac{0^3}{3}=\frac13-0=\frac13.\]
+\end{proof}\end{example}
+\begin{example}\label{u_c5s2_ex02}
+计算 $\displaystyle\int_{-1}^{\sqrt3}\frac{\mathrm dx}{1+x^2}$．
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+由于 $\arctan x$ 是 $\dfrac{1}{1+x^2}$ 的一个原函数，所以
+\begin{align*}
+\int_{-1}^{\sqrt3}\frac{\mathrm dx}{1+x^2}&=[\arctan x]_{-1}^{\sqrt3}=\arctan\sqrt3-\arctan(-1)\\
+&=\frac{\pi}{3}-\left(-\frac{\pi}{4}\right)=\frac{7}{12}\pi.
+\end{align*}
+\end{proof}\end{example}
+\begin{example}\label{u_c5s2_ex03}
+计算 $\displaystyle\int_{-2}^{-1}\frac{\mathrm dx}{x}$．
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+当 $x<0$ 时，$\dfrac1x$ 的一个原函数是 $\ln|x|$，现在积分区间是 $[-2,-1]$，所以按牛顿–莱布尼茨公式，有
+\[\int_{-2}^{-1}\frac{\mathrm dx}{x}=[\ln|x|]_{-2}^{-1}=\ln1-\ln2=-\ln2.\]
+\end{proof}\end{example}
+通过\hyperref[u_c5s2_ex03]{例3}，我们应该特别注意：公式 \eqref{u_c5s2_eq04} 中的函数 $F(x)$ 必须是 $f(x)$ 在该积分区间 $[a,b]$ 上的原函数．
+\begin{example}\label{u_c5s2_ex04}
+计算正弦曲线 $y=\sin x$ 在 $[0,\pi]$ 上与 $x$ 轴所围成的平面图形（\hyperref[u_c5s2_fig07]{图5-7}）的面积．
+\input{figures/s52-fig07.tex}%
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+这图形是曲边梯形的一个特例．它的面积
+\[A=\int_0^\pi \sin x\,\mathrm dx.\]
+由于 $-\cos x$ 是 $\sin x$ 的一个原函数，所以

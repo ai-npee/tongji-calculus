@@ -1,0 +1,13 @@
+% 原印166 图3-25，标准正态密度对称曲线。
+\begin{tikzpicture}[x=11.3mm,y=11.3mm,>=latex,line cap=round,font=\footnotesize]
+ \draw[->,thin](-2.56,0)--(2.84,0) node[below left] {$x$};
+ \draw[->,thin](0,0)--(0,1.01) node[left] {$y$};
+ \node[below,inner sep=1.5pt]at(0,0){$O$};
+ \draw[thin](1,0)--(1,.05) node[below=.45mm]{$1$};
+ \draw[thin](2,0)--(2,.05) node[below=.45mm]{$2$};
+ \draw[semithick] plot[domain=-2.46:2.56,samples=111] (\x,{exp(-0.5*(\x)*(\x))/sqrt(2*pi)});
+ \foreach \a/\n in {0/1,1/2,2/3}{
+   \fill(\a,{exp(-0.5*(\a)*(\a))/sqrt(2*pi)}) circle[radius=.43mm]
+     node[above right=-.4mm and -.45mm,inner sep=1pt]{$M_{\n}$};}
+ \node[anchor=south west,inner sep=0pt] at(-1.97,.40){$y=\dfrac1{\sqrt{2\pi}}\mathrm e^{-\frac{x^2}{2}}$};
+\end{tikzpicture}

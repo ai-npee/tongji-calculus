@@ -1,0 +1,11 @@
+\begin{tikzpicture}[x=1.18cm,y=.38cm,>=Latex,font=\small]
+\fill[black!31] (0,0)--plot[domain=0:1.14,samples=45] (\x,{2*\x*\x})--(1.14,0)--cycle;
+\fill[black!61] (1.14,0)--(1.14,{2*1.14*1.14})--plot[domain=1.14:2,samples=45] (\x,{2*\x*\x})--(2,0)--cycle;
+\draw[->] (-.26,0)--(2.84,0) node[below]{$x$};\draw[->] (0,-.31)--(0,8.84) node[left]{$y$};
+\draw[thick] plot[domain=0:2,samples=53] (\x,{2*\x*\x});
+\draw (1.14,0)--(1.14,{2*1.14*1.14}) (2,0)--(2,8);
+\node[below left,inner sep=1pt] at (0,0){$O$};
+\node[below,inner sep=2pt] at (1.14,0){$a$};\node[below,inner sep=2pt] at (2,0){$2$};
+\node at (1.56,1.61){$D_1$};\node at (.84,.53){$D_2$};
+\node[anchor=east,inner sep=.5pt] at (1.57,6.08){$y=2x^2$};
+\end{tikzpicture}

@@ -1,0 +1,35 @@
+的点在一段直线上，这段直线平行于 $y$ 轴，该线段上点的纵坐标从 $\varphi_1(x)$ 变到 $\varphi_2(x)$，这就是公式\eqref{l_e102_1}中先把 $x$ 看做常量而对 $y$ 积分时的下限和上限．因为上面的 $x$ 值是在 $[a,b]$ 上任意取定的，所以再把 $x$ 看做变量而对 $x$ 积分时，积分区间就是 $[a,b]$．
+\begin{figure}[H]
+\centering
+\begin{minipage}[b]{.60\linewidth}\centering\adjustbox{max width=\linewidth}{\input{figures/figure-10-09.tex}}\caption{}\label{l_f10_9}\end{minipage}
+\end{figure}
+\begin{example}\label{l_ex102_1}
+计算 $\iint\limits_D xy\,\mathrm d\sigma$，其中 $D$ 是由直线 $y=1$、$x=2$ 及 $y=x$ 所围成的闭区域．
+\end{example}
+\begin{proof}[解法一]
+首先画出积分区域 $D$（\hyperref[l_f10_10]{图\,10--10}）．$D$ 是 $X$ 型的，$D$ 上的点的横坐标的变动范围是区间 $[1,2]$．在区间 $[1,2]$ 上任意取定一个 $x$ 值，则 $D$ 上以这个 $x$ 值为横坐标的点在一段直线上，这段直线平行于 $y$ 轴，该线段上点的纵坐标从 $y=1$ 变到 $y=x$．利用公式\eqref{l_e102_1}得
+\begin{align*}
+\iint\limits_D xy\,\mathrm d\sigma
+&=\int_1^2\left[\int_1^x xy\,\mathrm dy\right]\mathrm dx
+=\int_1^2\left[x\cdot\frac{y^2}{2}\right]_1^x\mathrm dx\\
+&=\int_1^2\left(\frac{x^3}{2}-\frac{x}{2}\right)\mathrm dx
+=\left[\frac{x^4}{8}-\frac{x^2}{4}\right]_1^2=\frac98 .
+\end{align*}
+\end{proof}
+\begin{figure}[H]
+\centering
+\begin{minipage}[b]{.46\linewidth}\centering\adjustbox{max width=\linewidth}{\input{figures/figure-10-10.tex}}\caption{}\label{l_f10_10}\end{minipage}\hfill
+\begin{minipage}[b]{.46\linewidth}\centering\adjustbox{max width=\linewidth}{\input{figures/figure-10-11.tex}}\caption{}\label{l_f10_11}\end{minipage}
+\end{figure}
+\begin{proof}[解法二]
+如\hyperref[l_f10_11]{图\,10--11}，积分区域 $D$ 是 $Y$ 型的，$D$ 上的点的纵坐标的变动范围是区间 $[1,2]$．在区间 $[1,2]$ 上任意取定一个 $y$ 值，则 $D$ 上以这个 $y$ 值为纵坐标的点在一段直线上，这段直线平行于 $x$ 轴，该线段上点的横坐标从 $x=y$ 变到 $x=2$．于是，利用公式\eqref{l_e102_2}得
+\begin{align*}
+\iint\limits_D xy\,\mathrm d\sigma
+&=\int_1^2\left[\int_y^2 xy\,\mathrm dx\right]\mathrm dy
+=\int_1^2\left[y\cdot\frac{x^2}{2}\right]_y^2\mathrm dy\\
+&=\int_1^2\left(2y-\frac{y^3}{2}\right)\mathrm dy
+=\left[y^2-\frac{y^4}{8}\right]_1^2=\frac98 .
+\end{align*}
+\end{proof}
+\begin{example}\label{l_ex102_2}
+计算 $\iint\limits_D y\sqrt{1+x^2-y^2}\,\mathrm d\sigma$，其中 $D$ 是由直线 $y=x$，$x=-1$ 和 $y=1$ 所围%

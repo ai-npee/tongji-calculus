@@ -1,0 +1,60 @@
+% Original printed folio 019; native LaTeX. No forced page break.
+% 原印019；原PDF物理034；须按印号拼流，不单独编译。
+% pages-019: continuation of the polygon-area limit.
+ $A_n$ 作为圆面积的近似值也越精确．但是无论 $n$ 取得如何大，只要 $n$ 取定了，$A_n$ 终究只是多边形的面积，而还不是圆的面积．因此，设想 $n$ 无限增大（记为 $n\to\infty$，读作 $n$ 趋于无穷大），即内接正多边形的边数无限增加．在这个过程中，内接正多边形无限接近于圆，同时 $A_n$ 也无限接近于某一确定的数值，这个确定的数值就理解为圆的面积．这个确定的数值在数学上称为上面这列有次序的数（所谓\CJKunderwave{数列}）$A_1,A_2,A_3,\ldots,A_n,\ldots$ 当 $n\to\infty$ 时的\CJKunderwave{极限}．在圆面积问题中我们看到，正是这个数列的极限才精确地表达了圆的面积．%
+\par
+
+% pages-019: first paragraph continuation in polygon_limit.tex.
+
+\par 在解决实际问题中逐渐形成的这种极限方法，已成为高等数学中的一种基本方法，因此有必要作进一步的阐明．\par
+
+
+\par 先说明数列的概念．如果按照某一法则，对每个 $n\in\mathbf N_+$，对应着一个确定的实数 $x_n$，这些实数 $x_n$ 按照下标 $n$ 从小到大排列得到的一个序列
+
+\[x_1,x_2,x_3,\ldots,x_n,\ldots\]
+
+就叫做\CJKunderwave{数列}，简记为数列 $\{x_n\}$．\par
+
+
+\par 数列中的每一个数叫做数列的\CJKunderwave{项}，第 $n$ 项 $x_n$ 叫做数列的\CJKunderwave{一般项}（或\CJKunderwave{通项}）．例如：
+
+\[\begin{aligned}
+&\frac12,\frac23,\frac34,\ldots,\frac{n}{n+1},\ldots;\\
+&2,4,8,\ldots,2^n,\ldots;\\
+&\frac12,\frac14,\frac18,\ldots,\frac{1}{2^n},\ldots;\\
+&1,-1,1,\ldots,(-1)^{n+1},\ldots;\\
+&2,\frac12,\frac43,\ldots,\frac{n+(-1)^{n-1}}{n},\ldots
+\end{aligned}\]
+
+都是数列的例子，它们的一般项依次为
+
+\[\frac{n}{n+1},\quad 2^n,\quad\frac{1}{2^n},\quad(-1)^{n+1},\quad\frac{n+(-1)^{n-1}}{n}.\]
+\par
+
+
+\par 在几何上，数列 $\{x_n\}$ 可看作数轴上的一个动点，它依次取数轴上的点 $x_1,\allowbreak x_2,\allowbreak x_3,\allowbreak\ldots,\allowbreak x_n,\allowbreak\ldots$（\hyperref[u_c1s2_sequence_axis]{图 1-21}）．\par
+
+
+\par\noindent \begin{minipage}[c]{.53\linewidth}
+%
+
+
+\par 数列 $\{x_n\}$ 可看作自变量为正整数 $n$ 的函数
+
+\[x_n=f(n),\ n\in\mathbf N_+.\]
+\par
+
+\end{minipage}\hfill\begin{minipage}[c]{.44\linewidth}
+
+\centering
+\setcounter{figure}{20}
+\input{figures/sequence_axis.tex}
+\captionof{figure}{}\label{u_c1s2_sequence_axis}
+
+\end{minipage}\par
+
+
+\par\noindent 当自变量 $n$ 依次取 $1,2,3,\ldots$ 一切正整数时，对应的函数值就排成数列 $\{x_n\}$．\par
+
+
+\par 对于我们要讨论的问题来说，重要的是：当 $n$ 无限增大时（即 $n\to\infty$ 时），对应的 $x_n=f(n)$ 是否能无限接近于某个确定的数值？如果能够的话，这个数值等于多少？\par

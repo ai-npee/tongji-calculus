@@ -1,0 +1,18 @@
+\documentclass[UTF8,10pt,twoside,openany,fontset=none]{ctexbook}
+\usepackage[paperwidth=497.76bp,paperheight=717.6bp,inner=50bp,outer=58bp,top=51bp,bottom=50bp,headsep=11bp]{geometry}
+\makeatletter\def\input@path{{../shared/}}\makeatother
+\usepackage{classical}
+\usepackage{longtable}
+\usepackage[standard]{tongji-workbook}
+\hypersetup{pdftitle={高等数学 第七版 下册 做题本}}
+\begin{document}
+\frontmatter
+\input{front/cover.tex}
+\input{front/contents.tex}
+\let\TongjiWorkbookOriginalDoublePage\cleardoublepage
+\let\cleardoublepage\clearpage
+\mainmatter
+\let\cleardoublepage\TongjiWorkbookOriginalDoublePage
+\input{questions/lower-ch08-10.tex}
+\input{questions/lower-ch11-12.tex}
+\end{document}

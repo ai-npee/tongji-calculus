@@ -1,0 +1,73 @@
+% Original printed folio 028; native LaTeX. No forced page break.
+% 原印028；原PDF物理043；须按印号拼流，不单独编译。
+% pages-028: continuation of the explanation and second original footnote.
+ $f(x)$ 满足不等式 $|f(x)-A|<\varepsilon$；而充分接近于 $x_0$ 的 $x$ 可表达为 $0<|x-x_0|<\delta$，其中 $\delta$ 是某个正数．从几何上看，适合不等式 $0<|x-x_0|<\delta$ 的 $x$ 的全体，就是点 $x_0$ 的去心 $\delta$ 邻域\footnote{设 $x_0\in\mathbf R,\delta>0$，开区间 $(x_0-\delta,x_0+\delta)$ 称为点 $x_0$ 的 $\delta$ 邻域，记作 $U(x_0,\delta)$，点 $x_0$ 的去心 $\delta$ 邻域记作 $\mathring U(x_0,\delta)$，$\delta$ 称为邻域半径．}，而邻域半径 $\delta$ 则体现了 $x$ 接近 $x_0$ 的程度．%
+\par
+
+% pages-028: opens with finite_neighborhood.tex.
+
+\par 通过以上分析，我们给出 $x\to x_0$ 时函数的极限的定义如下：\par
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{定义 1}]\phantomsection\label{u_c1s3_finite_def}
+\begingroup\bfseries 设函数 $f(x)$ 在点 $x_0$ 的某一去心邻域内有定义．如果存在常数 $A$，对于任意给定的正数 $\varepsilon$（不论它多么小），总存在正数 $\delta$，使得当 $x$ 满足不等式 $0<|x-x_0|<\delta$ 时，对应的函数值 $f(x)$ 都满足不等式
+
+\[|f(x)-A|<\varepsilon,\]
+
+那么常数 $A$ 就叫做\CJKunderwave{函数 $f(x)$ 当 $x\to x_0$ 时的极限}，记作
+
+\[\lim_{x\to x_0}f(x)=A\quad\text{或}\quad f(x)\to A\ \text{（当 }x\to x_0\text{）}.\]
+
+\endgroup
+\end{trivlist}
+
+
+\par 我们指出，定义中 $0<|x-x_0|$ 表示 $x\ne x_0$，所以 $x\to x_0$ 时 $f(x)$ 有没有极限，与 $f(x)$ 在点 $x_0$ 是否有定义并无关系．\par
+
+
+\par \hyperref[u_c1s3_finite_def]{定义 1}可以简单地表述为
+
+\[\lim_{x\to x_0}f(x)=A\Leftrightarrow\forall\,\varepsilon>0,\ \exists\,\delta>0,\text{ 当 }0<|x-x_0|<\delta\text{ 时，有 }|f(x)-A|<\varepsilon.\]
+\par
+
+
+\par 函数 $f(x)$ 当 $x\to x_0$ 时的极限为 $A$ 的几何解释如下：任意给定一正数 $\varepsilon$，作平行于 $x$ 轴的两条直线 $y=A+\varepsilon$ 和 $y=A-\varepsilon$，界于这两条直线之间是一横条区域．根据定义，对于给定的 $\varepsilon$，存在着点 $x_0$ 的一个 $\delta$ 邻域 $(x_0-\delta,x_0+\delta)$，当 $y=f(x)$ 的图形\par
+
+
+\par\noindent \begin{minipage}[c]{.53\linewidth}
+%
+
+
+\par\noindent 上的点的横坐标 $x$ 在邻域 $(x_0-\delta,x_0+\delta)$ 内，但 $x\ne x_0$ 时，这些点的纵坐标 $f(x)$ 满足不等式
+
+\[|f(x)-A|<\varepsilon,\]
+
+或
+
+\[A-\varepsilon<f(x)<A+\varepsilon.\]
+
+亦即这些点落在上面所作的横条区域内（\hyperref[u_c1s3_epsilon_band]{图 1-23}）．\par
+
+\end{minipage}\hfill\begin{minipage}[c]{.44\linewidth}
+
+\centering
+\setcounter{figure}{22}
+\input{figures/epsilon_band.tex}
+\captionof{figure}{}\label{u_c1s3_epsilon_band}
+
+\end{minipage}\par
+
+\setcounter{example}{0}
+\begin{example}
+\label{u_c1s3_x1}证明 $\displaystyle\lim_{x\to x_0}c=c$，此处 $c$ 为一常数．
+
+\begin{proof}[证]
+这里 $|f(x)-A|=|c-c|=0$，因此 $\forall\,\varepsilon>0$，可任取 $\delta>0$，当 $0<|x-x_0|<\delta$ 时，能使不等式
+
+\[|f(x)-A|=|c-c|=0<\varepsilon\]
+
+成立．所以 $\displaystyle\lim_{x\to x_0}c=c$．
+\end{proof}
+
+\end{example}

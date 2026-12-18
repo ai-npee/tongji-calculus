@@ -1,0 +1,38 @@
+% 图9-5. 柱向投影取自同一点；两截线的切线均过同一曲面点 M_0。
+\begin{tikzpicture}[x=.0097cm,y=-.0097cm,line cap=round,line join=round,
+  every node/.style={font=\scriptsize,inner sep=.5pt}]
+ \coordinate (O) at (182,320); \coordinate (M) at (230,164);
+ % 以 z 轴过原点，两水平投影方向分别平行 x、y 轴。
+ \draw[->] (O)--(22,480) node[right] {$x$};
+ \draw[->] (O)--(524,320) node[below left] {$y$};
+ \draw[->] (O)--(182,42) node[left] {$z$};
+ \node[below right] at (O) {$O$};
+ \draw[densely dashed,thin]
+    (54,264)--(54,448)--(324,448)--(456,320)
+    (125,173)--(125,376)--(398,376)--(398,210)
+    (160,238)--(160,448)--(285,320)--(285,136)
+    (M)--(230,376) (324,268)--(324,448) (456,183)--(456,320);
+ % 真实截割曲面：左、右边界在 x 方向，前、后边界在 y 方向。
+ \shade[inner color=black!9,outer color=black!52]
+   (54,264) .. controls (88,203) and (129,167) .. (182,126)
+   .. controls (274,126) and (386,155) .. (456,183)
+   .. controls (403,202) and (349,236) .. (324,268)
+   .. controls (263,231) and (139,223) .. (54,264)--cycle;
+ \draw (54,264) .. controls (88,203) and (129,167) .. (182,126)
+   .. controls (274,126) and (386,155) .. (456,183)
+   .. controls (403,202) and (349,236) .. (324,268)
+   .. controls (263,231) and (139,223) .. (54,264)--cycle;
+ \draw[semithick] (125,177) .. controls (159,167) and (198,163) .. (M)
+  .. controls (299,164) and (366,183) .. (398,210);
+ \draw[semithick] (160,238) .. controls (177,209) and (205,181) .. (M)
+  .. controls (249,149) and (271,139) .. (285,136);
+ \draw[thin] (154,218)--(258,144) (154,164)--(342,164);
+ \fill (M) circle[radius=1.6pt];
+ \node[above left] at (228,162) {$M_0$};
+ \node[below] at (351,162) {$T_y$};
+ \node[left] at (158,216) {$T_x$};
+ \node[above right] at (291,318) {$y_0$};
+ \node[above left] at (125,376) {$x_0$};
+ \draw[<-] (286,136).. controls (306,118) and (322,116)..(333,115) node[above right] {$z=f(x,y_0)$};
+ \draw[<-] (126,176).. controls (109,157) and (92,155)..(82,154) node[above left] {$z=f(x_0,y)$};
+\end{tikzpicture}

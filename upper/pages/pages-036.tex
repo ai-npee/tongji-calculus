@@ -1,0 +1,81 @@
+% Original printed folio 036; native LaTeX. No forced page break.
+% 原印036；原PDF物理051；须按印号拼流，不单独编译。
+% pages-036
+
+\par 如果在无穷大的定义中，把 $|f(x)|>M$ 换成 $f(x)>M$（或 $f(x)<-M$），就记作
+
+\[\lim_{\substack{x\to x_0\\(x\to\infty)}}f(x)=+\infty
+\quad\text{（或 }\lim_{\substack{x\to x_0\\(x\to\infty)}}f(x)=-\infty\text{）}.\]
+\par
+
+
+\par 必须注意，无穷大（$\infty$）不是数，不可与很大的数（如 $1$ 千万、$1$ 亿等）混为一谈．\par
+
+\setcounter{example}{1}
+\begin{example}
+\label{u_c1s4_large_ex}证明 $\displaystyle\lim_{x\to1}\frac1{x-1}=\infty$（\hyperref[u_c1s4_vertical_asymptote]{图 1-29}）．
+
+\begin{proof}[证]
+设 $\forall\,M>0$．要使
+
+\par\noindent \begin{minipage}[c]{.53\linewidth}
+%
+
+
+\par\noindent 
+\[\left|\frac1{x-1}\right|>M,\]
+
+只要
+
+\[|x-1|<\frac1M.\]
+
+所以，取 $\delta=\dfrac1M$，则只要 $x$ 适合不等式 $0<|x-1|<\delta=\dfrac1M$，就有\par
+
+\end{minipage}\hfill\begin{minipage}[c]{.44\linewidth}
+
+\centering
+\setcounter{figure}{28}
+
+\begin{adjustbox}{max width=\linewidth}
+\input{figures/vertical_asymptote.tex}
+\end{adjustbox}
+
+\captionof{figure}{}\label{u_c1s4_vertical_asymptote}
+
+\end{minipage}\par
+
+
+\par\noindent 
+\[\left|\frac1{x-1}\right|>M.\]
+
+这就证明了 $\displaystyle\lim_{x\to1}\frac1{x-1}=\infty$．\par
+
+\end{proof}
+
+\end{example}
+
+
+\par 直线 $x=1$ 是函数 $y=\dfrac1{x-1}$ 的图形的铅直渐近线．\par
+
+
+\par 一般地说，如果 $\displaystyle\lim_{x\to x_0}f(x)=\infty$，那么直线 $x=x_0$ 是函数 $y=f(x)$ 的图形的\CJKunderwave{铅直渐近线}．\par
+
+
+\par 无穷大与无穷小之间有一种简单的关系，即\par
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{定理 2}]\phantomsection\label{u_c1s4_reciprocal}
+\begingroup\bfseries 在自变量的同一变化过程中，如果 $f(x)$ 为无穷大，那么 $\dfrac1{f(x)}$ 为无穷小；反之，如果 $f(x)$ 为无穷小，且 $f(x)\ne0$，那么 $\dfrac1{f(x)}$ 为无穷大．
+\endgroup
+\end{trivlist}
+
+
+\begin{proof}[证]
+设 $\displaystyle\lim_{x\to x_0}f(x)=\infty$．
+
+\par $\forall\,\varepsilon>0$．根据无穷大的定义，对于 $M=\dfrac1\varepsilon$，$\exists\,\delta>0$，当 $0<|x-x_0|<\delta$ 时，有
+
+\[|f(x)|>M=\frac1\varepsilon,\]
+
+即

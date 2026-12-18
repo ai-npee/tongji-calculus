@@ -1,0 +1,28 @@
+\[E-L\frac{\mathrm{d} i}{\mathrm{d} t}-\frac qC-Ri=0,\]
+即
+\[LC\frac{\mathrm{d}^2u_c}{\mathrm{d} t^2}+RC\frac{\mathrm{d} u_c}{\mathrm{d} t}+u_c=E_{\mathrm m}\sin\omega t,\]
+或写成
+\begin{equation}\frac{\mathrm{d}^2u_c}{\mathrm{d} t^2}+2\beta\frac{\mathrm{d} u_c}{\mathrm{d} t}+\omega_0^2u_c=\frac{E_{\mathrm m}}{LC}\sin\omega t.\tag{6-3}\label{u_c7s6_eq03}\end{equation}
+式中 $\beta=\dfrac R{2L}$，$\omega_0=\dfrac1{\sqrt{LC}}$．这就是\CJKunderwave{串联电路的振荡方程}．
+
+如果电容器经充电后撤去外电源（$E=0$），那么方程\eqref{u_c7s6_eq03}成为
+\begin{equation}\frac{\mathrm{d}^2u_c}{\mathrm{d} t^2}+2\beta\frac{\mathrm{d} u_c}{\mathrm{d} t}+\omega_0^2u_c=0.\tag{6-4}\label{u_c7s6_eq04}\end{equation}
+\end{example}
+\hyperref[u_c7s6_ex01]{例 1}和\hyperref[u_c7s6_ex02]{例 2}虽然是两个不同的实际问题，但是仔细观察一下所得出的方程\newline \eqref{u_c7s6_eq02}和\eqref{u_c7s6_eq03}，就会发现它们可以归结为同一个形式
+\begin{equation}\frac{\mathrm{d}^2y}{\mathrm{d} x^2}+P(x)\frac{\mathrm{d} y}{\mathrm{d} x}+Q(x)y=f(x),\tag{6-5}\label{u_c7s6_eq05}\end{equation}
+而方程\eqref{u_c7s6_eq01}和方程\eqref{u_c7s6_eq04}都是方程\eqref{u_c7s6_eq05}的特殊情形：$f(x)\equiv0$．在工程技术的其他许多问题中，也会遇到上述类型的微分方程．
+
+方程\eqref{u_c7s6_eq05}叫做\CJKunderwave{二阶线性微分方程}．当方程右端 $f(x)\equiv0$ 时，方程叫做\CJKunderwave{齐次}的；当 $f(x)\not\equiv0$ 时，方程叫做\CJKunderwave{非齐次的}．
+
+于是方程\eqref{u_c7s6_eq02}、\eqref{u_c7s6_eq03}都是二阶非齐次线性微分方程，方程\eqref{u_c7s6_eq01}、\eqref{u_c7s6_eq04}都是二阶齐次线性微分方程．
+
+要进一步讨论\hyperref[u_c7s6_ex01]{例 1}和\hyperref[u_c7s6_ex02]{例 2}中的问题，就需要解二阶线性微分方程．为此，下面来讨论二阶线性微分方程的解的一些性质，这些性质可以推广到 $n$ 阶线性方程
+\[y^{(n)}+a_1(x)y^{(n-1)}+\cdots+a_{n-1}(x)y'+a_n(x)y=f(x).\]
+\subsection{线性微分方程的解的结构}\label{u_c7s6_structure}
+先讨论二阶齐次线性方程
+\begin{equation}y''+P(x)y'+Q(x)y=0.\tag{6-6}\label{u_c7s6_eq06}\end{equation}
+\begin{theorem}\label{u_c7s6_thm01}\bfseries
+如果函数 $y_1(x)$ 与 $y_2(x)$ 是方程\eqref{u_c7s6_eq06}的两个解，那么
+\begin{equation}y=C_1y_1(x)+C_2y_2(x)\tag{6-7}\label{u_c7s6_eq07}\end{equation}
+也是\eqref{u_c7s6_eq06}的解，其中 $C_1,C_2$ 是任意常数．
+\end{theorem}

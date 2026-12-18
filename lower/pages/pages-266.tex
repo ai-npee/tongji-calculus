@@ -1,0 +1,26 @@
+由于级数的前偶数项的和与奇数项的和趋于同一极限 $s$，故级数 $\sum_{n=1}^\infty(-1)^{n-1}u_n$ 的部分和 $s_n$ 当 $n\to\infty$ 时具有极限 $s$．这就证明了级数 $\sum_{n=1}^\infty(-1)^{n-1}u_n$ 收敛于和 $s$，且 $s\leqslant u_1$．
+
+最后，不难看出余项 $r_n$ 可以写成
+\[r_n=\pm(u_{n+1}-u_{n+2}+\cdots),\]
+其绝对值
+\[|r_n|=u_{n+1}-u_{n+2}+\cdots,\]
+上式右端也是一个交错级数，它也满足收敛的两个条件，所以其和小于级数的第一项，也就是说
+\[|r_n|\leqslant u_{n+1}.\]
+\renewcommand{\qedsymbol}{}证明完毕．\end{proof}
+
+例如，交错级数
+\[1-\frac12+\frac13-\frac14+\cdots+(-1)^{n-1}\frac1n+\cdots\]
+满足条件
+\begin{enumerate}[label=(\arabic*),leftmargin=*]
+\item $u_n=\dfrac1n>\dfrac1{n+1}=u_{n+1}\quad(n=1,2,\cdots)$
+
+及
+\item $\lim_{n\to\infty}u_n=\lim_{n\to\infty}\dfrac1n=0$，
+\end{enumerate}
+所以它是收敛的，且其和 $s<1$．如果取前 $n$ 项的和
+\[s_n=1-\frac12+\frac13-\cdots+(-1)^{n-1}\frac1n\]
+作为 $s$ 的近似值，所产生的误差 $|r_n|\leqslant\dfrac1{n+1}\ (=u_{n+1})$．
+\subsection[绝对收敛与条件收敛]{\hyperref[toc]{绝对收敛与条件收敛}}\label{l_c12s2c}
+现在我们讨论一般的级数
+\[u_1+u_2+\cdots+u_n+\cdots,\]
+它的各项为任意实数．如果级数 $\sum_{n=1}^\infty u_n$ 各项的绝对值所构成的正项级数 $\sum_{n=1}^\infty|u_n|$ 收敛，那么称级数 $\sum_{n=1}^\infty u_n$ \CJKunderwave{绝对收敛}；如果级数 $\sum_{n=1}^\infty u_n$ 收敛，而级数 $\sum_{n=1}^\infty|u_n|$ 发散，那么称级数 $\sum_{n=1}^\infty u_n$ \CJKunderwave{条件收敛}．容易知道，级数 $\sum_{n=1}^\infty(-1)^{n-1}\dfrac1{n^2}$ 是绝对收敛%

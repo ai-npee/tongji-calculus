@@ -1,0 +1,68 @@
+% 原书印页 66
+% 原印66（原扫物理73）。
+
+\begin{definition*}
+\label{l_def92_part}设函数 $z=f(x,y)$ 在点 $(x_0,y_0)$ 的某一邻域内有定义，当 $y$ 固定在 $y_0$ 而 $x$ 在 $x_0$ 处有增量 $\Delta x$ 时，相应的函数有增量
+ 
+\[f(x_0+\Delta x,y_0)-f(x_0,y_0),\]
+
+ 
+\par\noindent 如果\par
+
+ 
+\begin{equation}
+\lim_{\Delta x\to0}\frac{f(x_0+\Delta x,y_0)-f(x_0,y_0)}{\Delta x}\tag{2-1}\label{l_e92_1}
+\end{equation}
+
+ 
+\par\noindent 存在，那么称此极限为函数 $z=f(x,y)$ 在点 $(x_0,y_0)$ 处\CJKunderwave{对 $x$ 的偏导数}，记作\par
+
+ 
+\sbox{\TongjiLowerNoteMark}{\footnotemark}
+\[\left.\frac{\partial z}{\partial x}\right|_{\substack{x=x_0\\y=y_0}},\quad
+ \left.\frac{\partial f}{\partial x}\right|_{\substack{x=x_0\\y=y_0}},\quad
+ \left.z_x\right|_{\substack{x=x_0\\y=y_0}}\quad\text{或}\quad f_x(x_0,y_0).\text{\usebox{\TongjiLowerNoteMark}}\]
+\end{definition*}
+
+\footnotetext{偏导数记号 $z_x,f_x$ 也记成 $z'_x,f'_x$，下面高阶偏导数的记号也有类似的情形．}
+
+\par\indent 例如，极限\hyperref[l_e92_1]{(2-1)}可以表为\par
+
+
+\begin{equation}
+f_x(x_0,y_0)=\lim_{\Delta x\to0}\frac{f(x_0+\Delta x,y_0)-f(x_0,y_0)}{\Delta x}.\tag{2-2}\label{l_e92_2}
+\end{equation}
+
+
+\par\indent 类似地，函数 $z=f(x,y)$ 在点 $(x_0,y_0)$ 处\CJKunderwave{对 $y$ 的偏导数}定义为\par
+
+
+\begin{equation}
+\lim_{\Delta y\to0}\frac{f(x_0,y_0+\Delta y)-f(x_0,y_0)}{\Delta y},\tag{2-3}\label{l_e92_3}
+\end{equation}
+
+
+\par\noindent 记作\par
+
+
+\[\left.\frac{\partial z}{\partial y}\right|_{\substack{x=x_0\\y=y_0}},\quad
+ \left.\frac{\partial f}{\partial y}\right|_{\substack{x=x_0\\y=y_0}},\quad
+ \left.z_y\right|_{\substack{x=x_0\\y=y_0}}\quad\text{或}\quad f_y(x_0,y_0).\]
+
+
+\par\indent 如果函数 $z=f(x,y)$ 在区域 $D$ 内每一点 $(x,y)$ 处对 $x$ 的偏导数都存在，那么这个偏导数就是 $x,y$ 的函数，它就称为函数 $z=f(x,y)$ \CJKunderwave{对自变量 $x$ 的偏导函数}，记作\par
+
+
+\[\frac{\partial z}{\partial x},\quad\frac{\partial f}{\partial x},\quad z_x\quad\text{或}\quad f_x(x,y).\]
+
+
+\par\indent 类似地，可以定义函数 $z=f(x,y)$ \CJKunderwave{对自变量 $y$ 的偏导函数}，记作\par
+
+
+\[\frac{\partial z}{\partial y},\quad\frac{\partial f}{\partial y},\quad z_y\quad\text{或}\quad f_y(x,y).\]
+
+
+\par\indent 由偏导函数的概念可知，$f(x,y)$ 在点 $(x_0,y_0)$ 处对 $x$ 的偏导数 $f_x(x_0,y_0)$ 显然就是偏导函数 $f_x(x,y)$ 在点 $(x_0,y_0)$ 处的函数值；$f_y(x_0,y_0)$ 就是偏导函数 $f_y(x,y)$ 在点 $(x_0,y_0)$ 处的函数值．就像一元函数的导函数一样，以后在不至于混淆的地方也把偏导函数简称为\CJKunderwave{偏导数}．\par
+
+
+\par\indent 至于实际求 $z=f(x,y)$ 的偏导数，并不需要用新的方法，因为这里只有一个自变量在变动，另一个自变量是看做固定的，所以仍旧是一元函数的微分法问题．求 $\dfrac{\partial f}{\partial x}$ 时，只要把 $y$ 暂时看做常量而对 $x$ 求导数；求 $\dfrac{\partial f}{\partial y}$ 时，只要把 $x$ 暂时看做%

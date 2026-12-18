@@ -1,0 +1,39 @@
+% 原书印页 135；此处真起第十章。
+\chapter[重积分]{\hyperref[toc]{重\quad 积\quad 分}}\label{l_c10}
+\markboth{\protect\hyperref[l_c10]{第十章\quad 重积分}}{}
+
+本章和下一章是多元函数积分学的内容．在一元函数积分学中我们知道，定积分是某种确定形式的和的极限．这种和的极限的概念推广到定义在区域、曲线及曲面上的多元函数的情形，便得到重积分、曲线积分及曲面积分的概念．本章将介绍重积分（包括二重积分及三重积分）的概念、计算方法以及它们的一些应用．
+
+\section[二重积分的概念与性质]{\hyperref[toc]{二重积分的概念与性质}}\label{l_c10s1}
+\markright{\protect\hyperref[l_c10s1]{第一节\quad 二重积分的概念与性质}}
+\subsection[二重积分的概念]{\hyperref[toc]{二重积分的概念}}\label{l_c10s1a}
+
+{\renewcommand{\thesubsubsection}{\arabic{subsubsection}.}%
+\subsubsection{曲顶柱体的体积}\label{l_c10s1a1}}
+
+\newsavebox{\TongjiLowerVolumeNote}
+\begingroup
+\renewcommand{\thefootnote}{\ding{172}}%
+\sbox{\TongjiLowerVolumeNote}{\footnotemark}%
+\noindent\begin{minipage}[t]{.69\linewidth}
+\vspace{0pt}\setlength{\parindent}{2em}
+\indent 设有一立体，它的底是 $xOy$ 面上的闭区域 $D$\usebox{\TongjiLowerVolumeNote}，它的侧面是以 $D$ 的边界曲线为准线而母线平行于 $z$ 轴的柱面，它的顶是曲面 $z=f(x,y)$，这里 $f(x,y)\geqslant0$ 且在 $D$ 上连续（\hyperref[l_f10_1]{图10-1}）．这种立体叫做\CJKunderwave{曲顶柱体}．现在我们来讨论如何定义并计算上述曲顶柱体的体积 $V$．
+
+我们知道，平顶柱体的高是不变的，它的体积可以用公式
+\[
+ \text{体积}=\text{高}\times\text{底面积}
+\]
+\noindent 来定义和计算．关于曲顶柱体，当点 $(x,y)$ 在区域 $D$ 上变动时，高度 $f(x,y)$ 是个变量，因此它的体积不能直接用上式来定义和计算．但如果回忆起第五章中求曲边梯形面积的问题，就不难想到，那里所采用的解决办法，原则上可以用来解决目前的问题．
+\end{minipage}\hfill
+\begin{minipage}[t]{.27\linewidth}
+\vspace{0pt}\captionsetup{type=figure}\centering
+\adjustbox{max width=\linewidth}{\input{figures/ch10s01-fig-01.tex}}
+\caption{}\label{l_f10_1}
+\end{minipage}\par
+\footnotetext{\label{l_n101_1}为简便起见，本章以后除特别说明者外，都假定平面闭区域和空间闭区域是有界的，且平面闭区域有有限面积，空间闭区域有有限体积．}
+\endgroup
+
+首先，用一组曲线网把 $D$ 分成 $n$ 个小闭区域
+\[
+ \Delta\sigma_1,\ \Delta\sigma_2,\ \cdots,\ \Delta\sigma_n.
+\]

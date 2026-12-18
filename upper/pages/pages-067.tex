@@ -1,0 +1,77 @@
+% Original printed folio 067; native LaTeX. No forced page break.
+% 原印67，物理82。
+
+\subsection{有界性与最大值最小值定理}\label{u_c1s10_extrema}
+
+
+\par 先说明最大值和最小值的概念．对于在区间 $I$ 上有定义的函数 $f(x)$，如果有 $x_0\in I$，使得对于任一 $x\in I$ 都有\par
+
+
+\[f(x)\leqslant f(x_0)\quad(f(x)\geqslant f(x_0)),\]
+
+
+\par\noindent 那么称 $f(x_0)$ 是函数 $f(x)$ 在区间 $I$ 上的\CJKunderwave{最大值（最小值）}．\par
+
+
+\par 例如，函数 $f(x)=1+\sin x$ 在区间 $[0,2\pi]$ 上有最大值 $2$ 和最小值 $0$．又例如，函数 $f(x)=\operatorname{sgn}x$ 在区间 $(-\infty,+\infty)$ 内有最大值 $1$ 和最小值 $-1$．在开区间 $(0,+\infty)$ 内，$\operatorname{sgn}x$ 的最大值和最小值都等于 $1$（注意：最大值和最小值可以相等！）．但函数 $f(x)=x$ 在开区间 $(a,b)$ 内既无最大值又无最小值．下面的定理给出函数有界且最大值和最小值存在的充分条件．\par
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{定理（有界性与最大值最小值定理） 1}]\phantomsection\label{u_c1s10_extrema_thm}
+\begingroup\bfseries 在闭区间上连续的函数在该区间上有界且一定能取得它的最大值和最小值．
+\endgroup
+\end{trivlist}
+
+
+\par\noindent \begin{minipage}[c]{.53\linewidth}
+%
+
+
+\par 这就是说，如果函数 $f(x)$ 在闭区间 $[a,b]$ 上连续，那么存在常数 $M>0$，使得对任一 $x\in[a,b]$，满足 $|f(x)|\leqslant M$；且至少有一点 $\xi_1$，使 $f(\xi_1)$ 是 $f(x)$ 在 $[a,b]$ 上的最大值；又至少有一点 $\xi_2$，使 $f(\xi_2)$ 是 $f(x)$ 在 $[a,b]$ 上的最小值（\hyperref[u_c1s10_extrema_curve]{图 1-40}）．\par
+
+
+\par 这里不予证明．\par
+
+
+\end{minipage}\hfill\begin{minipage}[c]{.44\linewidth}
+
+\centering
+\setcounter{figure}{39}
+\input{figures/extrema.tex}
+\captionof{figure}{}\label{u_c1s10_extrema_curve}
+
+\end{minipage}\par
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{注意}]
+\begingroup\bfseries 如果函数在开区间内连续，或函数在闭区间上有间断点，那么函数在该区间上不一定有界，也不一定有最大值或最小值．例如，函数 $y=\tan x$ 在
+
+\par\noindent \begin{minipage}[c]{.53\linewidth}
+%
+
+
+\par\noindent 开区间 $\left(-\dfrac\pi2,\dfrac\pi2\right)$ 内是连续的，但它在开区间 $\left(-\dfrac\pi2,\dfrac\pi2\right)$ 内是无界的，且既无最大值又无最小值；又如，函数\par
+
+
+\[y=f(x)=\begin{cases}
+-x+1,&0\leqslant x<1,\\
+1,&x=1,\\
+-x+3,&1<x\leqslant2
+\end{cases}\]
+
+
+\par\noindent 在闭区间 $[0,2]$ 上有间断点 $x=1$，这函数 $f(x)$ 在闭区间 $[0,2]$ 上虽然有界，但是既无最大值又无最小值（\hyperref[u_c1s10_unattained_curve]{图 1-41}）．\par
+
+
+\end{minipage}\hfill\begin{minipage}[c]{.44\linewidth}
+
+\centering
+\setcounter{figure}{40}
+\input{figures/unattained.tex}
+\captionof{figure}{}\label{u_c1s10_unattained_curve}
+
+\end{minipage}\par
+
+\endgroup
+\end{trivlist}

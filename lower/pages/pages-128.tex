@@ -1,0 +1,41 @@
+% 原书印页 128：例1题干接续；本页开启解答。
+试根据上面的实验数据建立 $y$ 和 $t$ 之间的经验公式 $y=f(t)$．也就是，要找出一个能使上述数据大体适合的函数关系 $y=f(t)$．
+\end{example}
+
+\begin{proof}[解]
+首先，要确定 $f(t)$ 的类型．为此，可按下法处理．在直角坐标纸上取 $t$ 为\par
+\noindent\begin{minipage}[t]{.55\linewidth}
+\vspace{0pt}\setlength{\parindent}{2em}\noindent
+横坐标，$y$ 为纵坐标，描出上述各对数据的对应点，如图~\ref{l_f9_12} 所示．从图上可以看出，这些点的连线大致接近于一条直线．于是，就可以认为 $y=f(t)$ 是线性函数，并设
+\[
+f(t)=at+b,
+\]
+\noindent 其中 $a$ 和 $b$ 是待定常数．
+
+常数 $a$ 和 $b$ 如何确定呢？最理想的情形是选取这样的 $a$ 和 $b$，能使直线 $y=at+b$ 经过图~\ref{l_f9_12} 中所标出的各点．但在实际
+\end{minipage}\hfill
+\begin{minipage}[t]{.43\linewidth}
+\vspace{0pt}\centering
+\captionsetup{type=figure}%
+\input{figures/figure-09-12.tex}%
+\caption{}\label{l_f9_12}%
+\end{minipage}\par
+\noindent 上这是不可能的．因为这些点本来就不在同一条直线上．因此，只能要求选取这样的 $a,b$，使得 $f(t)=at+b$ 在 $t_0,t_1,t_2,\dots,t_7$ 处的函数值与实验数据 $y_0,y_1,y_2,\dots,y_7$ 相差都很小，就是要使偏差
+\[
+y_i-f(t_i)\quad (i=0,1,2,\dots,7)
+\]
+\noindent 都很小．那么如何达到这一要求呢？能否设法使偏差的和
+\[
+\sum_{i=0}^{7}\bigl[y_i-f(t_i)\bigr]
+\]
+\noindent 很小来保证每个偏差都很小呢？不能，因为偏差有正有负，在求和时，可能互相抵消．为了避免这种情形，可对偏差取绝对值再求和，只要
+\[
+\sum_{i=0}^{7}\lvert y_i-f(t_i)\rvert=\sum_{i=0}^{7}\lvert y_i-(at_i+b)\rvert
+\]
+\noindent 很小，就可以保证每个偏差的绝对值都很小．但是这个式子中有绝对值记号，不便于进一步分析讨论．由于任何实数的平方都是正数或零，因此可以考虑选取常数 $a$ 与 $b$，使
+\[
+M=\sum_{i=0}^{7}\bigl[y_i-(at_i+b)\bigr]^2
+\]
+\noindent 最小来保证每个偏差的绝对值都很小．这种根据偏差的平方和为最小的条件来选择常数 $a$ 与 $b$ 的方法叫做\CJKunderwave{最小二乘法}．这种确定常数 $a$ 与 $b$ 的方法是通常所采用的．
+
+现在我们来研究，经验公式 $y=at+b$ 中，$a$ 和 $b$ 符合什么条件时，可以使上述的 $M$ 为最小．如果把 $M$ 看成与自变量 $a$ 和 $b$ 相对应的因变量，那么问题就可%

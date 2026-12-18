@@ -1,0 +1,52 @@
+% 原印298：欧拉公式及图12-5，习题12-5起。
+\begin{equation}\label{l_e125_14}z=\rho(\cos\theta+\mathrm i\sin\theta)=\rho\mathrm e^{\mathrm i\theta},\tag{5-14}\end{equation}
+其中 $\rho=|z|$ 是 $z$ 的模，$\theta=\arg z$ 是 $z$ 的辐角（\hyperref[l_f12_5]{图12-5}）。
+
+\noindent\begin{minipage}[t]{.68\linewidth}
+在 \eqref{l_e125_13} 式中把 $x$ 换成 $-x$，又有
+\[\mathrm e^{-x\mathrm i}=\cos x-\mathrm i\sin x.\]
+把上式与 \eqref{l_e125_13} 相加或相减，得
+\begin{equation}\label{l_e125_15}\begin{cases}
+\displaystyle\cos x=\frac{\mathrm e^{x\mathrm i}+\mathrm e^{-x\mathrm i}}2,\\[4pt]
+\displaystyle\sin x=\frac{\mathrm e^{x\mathrm i}-\mathrm e^{-x\mathrm i}}{2\mathrm i}.
+\end{cases}\tag{5-15}\end{equation}
+\end{minipage}\hfill
+\begin{minipage}[t]{.26\linewidth}
+\vspace{0pt}\centering
+\adjustbox{max width=\linewidth}{\input{figures/ch12s05-fig-5.tex}}
+\captionof{figure}{}\label{l_f12_5}
+\end{minipage}\par\smallskip
+这两个式子也叫做\CJKunderwave{欧拉公式}。\eqref{l_e125_13} 式或 \eqref{l_e125_15} 式揭示了三角函数与复变量指数函数之间的一种联系。
+
+最后，根据定义式 \eqref{l_e125_12}，并利用幂级数的乘法，我们不难验证
+\[\mathrm e^{z_1+z_2}=\mathrm e^{z_1}\cdot\mathrm e^{z_2}.\]
+特殊地，取 $z_1$ 为实数 $x$，$z_2$ 为纯虚数 $y\mathrm i$，则有
+\[\mathrm e^{x+y\mathrm i}=\mathrm e^x\cdot\mathrm e^{y\mathrm i}=\mathrm e^x(\cos y+\mathrm i\sin y).\]
+这就是说，复变量指数函数 $\mathrm e^z$ 在 $z=x+y\mathrm i$ 处的值是模为 $\mathrm e^x$、辐角为 $y$ 的复数。
+
+\Needspace{5\baselineskip}
+\phantomsection\label{l_exercises125}
+\addcontentsline{toc}{subsection}{习题12-5}
+\begin{center}\sffamily\bfseries 习\quad 题\quad 12-5\end{center}
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,leftmargin=*]
+\item\label{l_q125_1} 利用函数的幂级数展开式求下列各数的近似值：
+\begin{enumerate}[label=(\arabic*),leftmargin=*]
+\item $\ln3$（误差不超过 $0.000\,1$）；
+\item $\sqrt{\mathrm e}$（误差不超过 $0.001$）；
+\item $\sqrt[9]{522}$（误差不超过 $0.000\,01$）；
+\item $\cos2^\circ$（误差不超过 $0.000\,1$）。
+\end{enumerate}
+\item\label{l_q125_2} 利用被积函数的幂级数展开式求下列定积分的近似值：
+\begin{enumerate}[label=(\arabic*),leftmargin=*]
+\item $\displaystyle\int_0^{0.5}\frac1{1+x^4}\,\mathrm dx$（误差不超过 $0.000\,1$）；
+\item $\displaystyle\int_0^{0.5}\frac{\arctan x}x\,\mathrm dx$（误差不超过 $0.001$）。
+\end{enumerate}
+\item\label{l_q125_3} 试用幂级数求下列各微分方程的解：
+\begin{enumerate}[label=(\arabic*),leftmargin=*]
+\item $y'-xy-x=1$；
+\item $y''+xy'+y=0$；
+\item $(1-x)y'=x^2-y$。
+\end{enumerate}
+\item\label{l_q125_4} 试用幂级数求下列方程满足所给初值条件的特解：
+\begin{enumerate}[label=(\arabic*),leftmargin=*]
+\item $y'=y^2+x^3,\left.y\right|_{x=0}=\dfrac12$；

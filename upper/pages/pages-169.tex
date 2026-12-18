@@ -1,0 +1,28 @@
+% Original printed folio 169. Continuation of arc differential; subsection II.
+等于 \(1\)，即
+\[\lim_{M'\to M}\frac{|\overset{\frown}{MM'}|}{|MM'|}=1,\]
+又
+\[\lim_{\Delta x\to0}\frac{\Delta y}{\Delta x}=y',\]
+因此得
+\[\frac{\mathrm ds}{\mathrm dx}=\pm\sqrt{1+y'^2}.\]
+由于 \(s=s(x)\) 是单调增加函数，从而根号前应取正号，于是有
+\begin{equation}
+\mathrm ds=\sqrt{1+y'^2}\,\mathrm dx. \tag{7-1}\label{u_c3s7_eq01}
+\end{equation}
+这就是\CJKunderwave{弧微分公式}．
+\subsection{曲率及其计算公式}\label{u_c3s7_compute}
+我们直觉地认识到：直线不弯曲，半径较小的圆弯曲得比半径较大的圆厉害些，而其他曲线的不同部分有不同的弯曲程度，例如抛物线 \(y=x^2\) 在顶点附近弯曲得比远离顶点的部分厉害些．
+
+在工程技术中，有时需要研究曲线的弯曲程度．例如，船体结构中的钢梁、机床的转轴等，它们在荷载作用下要产生弯曲变形，在设计时对它们的弯曲必须有一定的限制，这就要定量地研究它们的弯曲程度．为此首先要讨论如何用数量来描述曲线的弯曲程度．
+
+\noindent\begin{minipage}[t]{.48\linewidth}
+\vspace{0pt}\centering
+\input{figures/c3s7-fig28.tex}
+\captionof{figure}{}\label{u_c3s7_fig28}
+\end{minipage}\hfill
+\begin{minipage}[t]{.48\linewidth}
+\vspace{0pt}\centering
+\input{figures/c3s7-fig29.tex}
+\captionof{figure}{}\label{u_c3s7_fig29}
+\end{minipage}\par
+在\hyperref[u_c3s7_fig28]{图 3-28}中可以看出，弧段 \(\overset{\frown}{M_1M_2}\) 比较平直，当动点沿这段弧从 \(M_1\) 移动到 \(M_2\) 时，切线转过的角度 \(\varphi_1\) 不大，而弧段 \(\overset{\frown}{M_2M_3}\) 弯曲得比较厉害，角 \(\varphi_2\) 就比较大．

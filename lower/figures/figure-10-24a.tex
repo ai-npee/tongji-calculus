@@ -1,0 +1,11 @@
+\begin{tikzpicture}[x=0.86cm,y=0.86cm,>=stealth,font=\scriptsize,line join=round,line cap=round]
+\draw[->](0,0)--(4.6,0)node[below]{$u$};\draw[->](0,0)--(0,3.85)node[left]{$v$};\node[below left]at(0,0){$O$};
+\begin{scope}\clip[rotate around={27:(2.67,2.0)}] (2.67,2.0)ellipse(1.56 and 1.09);
+\foreach \x in {1.28,1.76,...,4.3}{\draw[thin](\x,.2)--(\x,3.8);}
+\foreach \y in {.7,1.18,...,3.7}{\draw[thin](.82,\y)--(4.48,\y);}
+\filldraw[fill=gray!40](2.24,2.14)rectangle(2.72,2.62);\end{scope}
+\draw[thick,rotate around={27:(2.67,2.0)}] (2.67,2.0)ellipse(1.56 and 1.09);
+\draw[thin](2.24,2.14)--(2.24,0)node[below]{$u$} (2.72,2.14)--(2.72,0)node[below]{$u+h$} (0,2.14)node[left]{$v$}--(2.24,2.14) (0,2.62)node[left]{$v+h$}--(2.24,2.62);
+\node[below left]at(2.24,2.14){$M'_1$};\node[below right]at(2.72,2.14){$M'_2$};\node[above right]at(2.72,2.62){$M'_3$};\node[above left]at(2.24,2.62){$M'_4$};
+\draw[<-](2.47,2.39)--(2.7,3.59)node[above]{$\Delta\sigma'$};
+\end{tikzpicture}

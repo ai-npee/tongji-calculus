@@ -1,0 +1,29 @@
+% 图2-2（原印74）：M、N在曲线上，两延长线的倾角和坐标辅助线。
+\begin{tikzpicture}[x=11mm,y=11mm,>=Latex,inner sep=1.05pt,font=\small]
+  \coordinate (M) at (2,.76);
+  \coordinate (N) at (3.12,2.03);
+  \coordinate (T0) at ({2-.76/.46},0);
+  \pgfmathsetmacro{\secantslope}{(2.03-.76)/(3.12-2)}
+  \coordinate (S0) at ({2-.76/\secantslope},0);
+  \draw[->] (-.30,0)--(4.19,0) node[below]{$x$};
+  \draw[->] (0,-.30)--(0,2.87) node[left]{$y$};
+  \draw[dashed] (2,0)--(M)--(3.12,.76) (3.12,0)--(N);
+  \draw (T0)--(3.91,{.76+.46*(3.91-2)}) node[right]{$T$};
+  \draw (S0)--(3.56,{.76+\secantslope*(3.56-2)});
+  \draw[thick] (.68,.59) .. controls (1.03,.34) and (1.55,.553) .. (M)
+      .. controls (2.48,.9808) and (3.07,1.60) .. (N)
+      .. controls (3.14,2.21) and (3.23,2.52) .. (3.24,2.73);
+  \pgfmathsetmacro{\sangle}{atan(\secantslope)}
+  \pgfmathsetmacro{\tangle}{atan(.46)}
+  \draw ($(T0)+(.37,0)$) arc (0:\tangle:.37);
+  \draw ($(S0)+(.31,0)$) arc (0:\sangle:.31);
+  \node at (.96,.12){$\alpha$};
+  \node at (1.79,.18){$\varphi$};
+  \node[below left] at (0,0){$O$};
+  \node[above left] at (M){$M$};
+  \node[right] at (N){$N$};
+  \node[left] at (.68,.59){$C$};
+  \node[above left] at (3.12,2.23){$y=f(x)$};
+  \node[below] at (2,0){$x_0$};
+  \node[below] at (3.12,0){$x$};
+\end{tikzpicture}

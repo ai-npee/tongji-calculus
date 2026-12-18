@@ -1,0 +1,9 @@
+\begin{tikzpicture}[>={Stealth[length=6.5pt,width=3.3pt,inset=.8pt]},line cap=round,line join=round,inner sep=1.3pt,line width=.86pt]
+\coordinate (O) at (0,0); \coordinate (A) at (1.65,0); \coordinate (M) at (.93,2.36);
+\draw (O) node[below] {$O$} -- (A) node[below] {$A$} -- (1.65,1.62) -- (0,1.62) -- cycle;
+\draw (O) -- (-.72,.74) -- (-.72,2.36) -- (M) node[above right] {$M$} -- (1.65,1.62)
+  (0,1.62) -- (-.72,2.36);
+\draw[dashed,line width=.54pt] (-.72,.74) -- (.93,.74) -- (A) (.93,.74) -- (M) (O) -- (M) -- (A);
+\draw[line width=.54pt] (.3,0) arc (0:68.5:.3);
+\node at (33:.56) {$\varphi$};
+\end{tikzpicture}

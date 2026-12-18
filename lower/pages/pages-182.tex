@@ -1,0 +1,50 @@
+是，当 $\Delta x\to0$ 时，
+\[\Phi(x+\Delta x)-\Phi(x)\to0\quad (a\leqslant x\leqslant b),\]
+所以函数 $\Phi(x)$ 在 $[a,b]$ 上连续．
+\end{proof}
+关于函数 $\Phi(x)$ 的微分，有下述定理：
+\begin{theorem}\label{l_t105_5}
+如果函数 $f(x,y)$ 及其偏导数 $f_x(x,y)$ 都在矩形 $R=[a,b]\times[c,d]$ 上连续，函数 $\alpha(x)$ 与 $\beta(x)$ 都在区间 $[a,b]$ 上可微，且
+\[c\leqslant\alpha(x)\leqslant d,\quad c\leqslant\beta(x)\leqslant d\quad(a\leqslant x\leqslant b),\]
+那么由积分\eqref{l_e105_7}确定的函数 $\Phi(x)$ 在 $[a,b]$ 上可微，且
+\begin{equation}\begin{aligned}
+\Phi'(x)&=\frac{\mathrm d}{\mathrm dx}\int_{\alpha(x)}^{\beta(x)} f(x,y)\,\mathrm dy\\
+&=\int_{\alpha(x)}^{\beta(x)} f_x(x,y)\,\mathrm dy
++f[x,\beta(x)]\beta'(x)-f[x,\alpha(x)]\alpha'(x).
+\end{aligned}\tag{5-9}\label{l_e105_9}\end{equation}
+\end{theorem}
+\begin{proof}[证]
+由\eqref{l_e105_8}式有
+\begin{equation}\begin{aligned}
+\frac{\Phi(x+\Delta x)-\Phi(x)}{\Delta x}
+&=\int_{\alpha(x)}^{\beta(x)}\frac{f(x+\Delta x,y)-f(x,y)}{\Delta x}\,\mathrm dy\\
+&\quad+\frac1{\Delta x}\int_{\beta(x)}^{\beta(x+\Delta x)}f(x+\Delta x,y)\,\mathrm dy\\
+&\quad-\frac1{\Delta x}\int_{\alpha(x)}^{\alpha(x+\Delta x)}f(x+\Delta x,y)\,\mathrm dy .
+\end{aligned}\tag{5-10}\label{l_e105_10}\end{equation}
+当 $\Delta x\to0$ 时，上式右端的第一个积分的积分限不变，根据证明\hyperref[l_t105_3]{定理\,3}时同样的理由，有
+\[
+\int_{\alpha(x)}^{\beta(x)}\frac{f(x+\Delta x,y)-f(x,y)}{\Delta x}\,\mathrm dy
+\to\int_{\alpha(x)}^{\beta(x)} f_x(x,y)\,\mathrm dy .
+\]
+对于\eqref{l_e105_10}式右端的第二项，应用积分中值定理得
+\[
+\frac1{\Delta x}\int_{\beta(x)}^{\beta(x+\Delta x)}f(x+\Delta x,y)\,\mathrm dy
+=\frac1{\Delta x}[\beta(x+\Delta x)-\beta(x)]f(x+\Delta x,\eta),
+\]
+其中 $\eta$ 在 $\beta(x)$ 与 $\beta(x+\Delta x)$ 之间．当 $\Delta x\to0$ 时，
+\[
+\frac1{\Delta x}[\beta(x+\Delta x)-\beta(x)]\to\beta'(x),\quad f(x+\Delta x,\eta)\to f[x,\beta(x)] .
+\]
+于是
+\[
+\frac1{\Delta x}\int_{\beta(x)}^{\beta(x+\Delta x)}f(x+\Delta x,y)\,\mathrm dy
+\to f[x,\beta(x)]\beta'(x).
+\]
+类似地可证，当 $\Delta x\to0$ 时，
+\[
+\frac1{\Delta x}\int_{\alpha(x)}^{\alpha(x+\Delta x)}f(x+\Delta x,y)\,\mathrm dy
+\to f[x,\alpha(x)]\alpha'(x).
+\]
+因此，令 $\Delta x\to0$，取\eqref{l_e105_10}式的极限便得公式\eqref{l_e105_9}．
+\end{proof}
+公式\eqref{l_e105_9}称为\CJKunderwave{莱布尼茨公式}．

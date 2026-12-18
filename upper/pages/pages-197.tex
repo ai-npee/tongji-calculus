@@ -1,0 +1,46 @@
+&=\frac1{2a}(\ln|x-a|-\ln|x+a|)+C=\frac1{2a}\ln\left|\frac{x-a}{x+a}\right|+C.
+\end{aligned}\]
+\end{proof}
+\begin{example}\label{u_c4s2_ex09}
+求 $\displaystyle\int\frac{\mathrm{d}x}{x(1+2\ln x)}$．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+\begin{align*}
+\int\frac{\mathrm{d}x}{x(1+2\ln x)}&=\int\frac{\mathrm{d}(\ln x)}{1+2\ln x}\\
+&=\frac12\int\frac{\mathrm{d}(1+2\ln x)}{1+2\ln x}=\frac12\ln|1+2\ln x|+C.
+\end{align*}
+\end{proof}
+\begin{example}\label{u_c4s2_ex10}
+求 $\displaystyle\int\frac{e^{3\sqrt{x}}}{\sqrt{x}}\mathrm{d}x$．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{} 由于 $\mathrm{d}\sqrt x=\dfrac1{2\sqrt x}\mathrm{d}x$，因此，
+\[\int\frac{e^{3\sqrt x}}{\sqrt x}\mathrm{d}x=2\int e^{3\sqrt x}\mathrm{d}\sqrt x=\frac23\int e^{3\sqrt x}\mathrm{d}(3\sqrt x)=\frac23e^{3\sqrt x}+C.\]
+\end{proof}
+下面再举一些积分的例子，它们的被积函数中含有三角函数，在计算这种积分的过程中，往往要用到一些三角恒等式．
+\begin{example}\label{u_c4s2_ex11}
+求 $\displaystyle\int\sin^3 x\mathrm{d}x$．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+\begin{align*}
+\int\sin^3x\mathrm{d}x&=\int\sin^2x\sin x\mathrm{d}x=-\int(1-\cos^2x)\mathrm{d}(\cos x)\\
+&=-\cos x+\frac13\cos^3x+C.
+\end{align*}
+\end{proof}
+\begin{example}\label{u_c4s2_ex12}
+求 $\displaystyle\int\sin^2x\cos^5x\mathrm{d}x$．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+\begin{align*}
+\int\sin^2x\cos^5x\mathrm{d}x&=\int\sin^2x\cos^4x\cos x\mathrm{d}x\\
+&=\int\sin^2x(1-\sin^2x)^2\mathrm{d}(\sin x)\\
+&=\int(\sin^2x-2\sin^4x+\sin^6x)\mathrm{d}(\sin x)\\
+&=\frac13\sin^3x-\frac25\sin^5x+\frac17\sin^7x+C.
+\end{align*}
+\end{proof}
+一般地，对于 $\sin^{2k+1}x\cos^n x$ 或 $\sin^n x\cos^{2k+1}x$（其中 $k\in\mathbf N$）型函数的积分，总可依次作变换 $u=\cos x$ 或 $u=\sin x$，求得结果．
+\begin{example}\label{u_c4s2_ex13}
+求 $\displaystyle\int\tan x\mathrm{d}x$．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+\[\int\tan x\mathrm{d}x=\int\frac{\sin x}{\cos x}\mathrm{d}x=-\int\frac1{\cos x}\mathrm{d}(\cos x)=-\ln|\cos x|+C.\]
+\end{proof}

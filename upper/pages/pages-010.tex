@@ -1,0 +1,61 @@
+% Original printed folio 010; native LaTeX. No forced page break.
+% 原印010；原PDF物理025；须按印号拼流，不单独编译。
+% pages-010
+数 $f$ 的\CJKunderwave{反函数}．%
+\par
+
+% pages-010: initial continuation in inverse.tex
+
+\par 按此定义，对每个 $y\in f(D)$，有唯一的 $x\in D$，使得 $f(x)=y$，于是有
+
+\[f^{-1}(y)=x.\]
+
+这就是说，反函数 $f^{-1}$ 的对应法则是完全由函数 $f$ 的对应法则所确定的．\par
+
+
+\par 例如，函数 $y=x^3,x\in\mathbf R$ 是单射，所以它的反函数存在，其反函数为 $x=y^{\frac13},y\in\mathbf R$．\par
+
+
+\par 由于习惯上自变量用 $x$ 表示，因变量用 $y$ 表示，于是 $y=x^3,x\in\mathbf R$ 的反函数通常写作 $y=x^{\frac13},x\in\mathbf R$．\par
+
+
+\par 一般地，$y=f(x),x\in D$ 的反函数记成 $y=f^{-1}(x),x\in f(D)$．\par
+
+
+\par 若 $f$ 是定义在 $D$ 上的单调函数，则 $f\colon D\to f(D)$ 是单射，于是 $f$ 的反函数 $f^{-1}$ 必定存在，而且容易证明 $f^{-1}$ 也是 $f(D)$ 上的单调函数．事实上，不妨设 $f$ 在 $D$ 上单调增加，现在来证明 $f^{-1}$ 在 $f(D)$ 上也是单调增加的．\par
+
+
+\par 任取 $y_1,y_2\in f(D)$，且 $y_1<y_2$．按函数 $f$ 的定义，对 $y_1$，在 $D$ 内存在唯一的原像 $x_1$，使得 $f(x_1)=y_1$，于是 $f^{-1}(y_1)=x_1$；对 $y_2$，在 $D$ 内存在唯一的原像 $x_2$，使得 $f(x_2)=y_2$，于是 $f^{-1}(y_2)=x_2$．\par
+
+
+\par 如果 $x_1>x_2$，则由 $f(x)$ 单调增加，必有 $y_1>y_2$；如果 $x_1=x_2$，则显然有 $y_1=y_2$．这两种情形都与假设 $y_1<y_2$ 不符，故必有 $x_1<x_2$，即 $f^{-1}(y_1)<f^{-1}(y_2)$．这就证明了 $f^{-1}$ 在 $f(D)$ 上是单调增加的．\par
+
+
+\par 相对于反函数 $y=f^{-1}(x)$ 来说，原来的函数 $y=f(x)$ 称为\CJKunderwave{直接函数}．把直接函数 $y=f(x)$ 和它的反函数 $y=f^{-1}(x)$ 的图形画在同一坐标平面上，这两个图形关于直线 $y=x$ 是对称的（\hyperref[u_c1s1_reflection]{图 1-14}）．这是因为如果 $P(a,b)$ 是 $y=f(x)$ 图形上的点，则有 $b=f(a)$．按反函数的定义，有 $a=f^{-1}(b)$，故 $Q(b,a)$ 是 $y=f^{-1}(x)$ 图形上的点；反之，若 $Q(b,a)$ 是 $y=f^{-1}(x)$ 图形上的点，则 $P(a,b)$ 是 $y=f(x)$ 图形上的点．而 $P(a,b)$ 与 $Q(b,a)$ 是关于直线 $y=x$ 对称的．\par
+
+
+\par\noindent \begin{minipage}[c]{.53\linewidth}
+%
+
+
+\par 复合函数是复合映射的一种特例，按照通常函数的记号，复合函数的概念可如下表述：\par
+
+
+\par 设函数 $y=f(u)$ 的定义域为 $D_f$，函数 $u=g(x)$ 的定义域为 $D_g$，且其值域 $R_g\subset D_f$，则由下式确定的函数
+
+\[y=f[g(x)],\quad x\in D_g\]
+
+称为由函数 $u=g(x)$ 与函数 $y=f(u)$ 构成的\CJKunderwave{复合函数}，它的定义域为 $D_g$，变量 $u$ 称为\CJKunderwave{中间变量}．\par
+
+
+\end{minipage}\hfill\begin{minipage}[c]{.44\linewidth}
+
+\centering
+\setcounter{figure}{13}
+\input{figures/inverse.tex}
+\captionof{figure}{}\label{u_c1s1_reflection}
+
+\end{minipage}\par
+
+
+\par 函数 $g$ 与函数 $f$ 构成的复合函数，即按“先 $g$ 后 $f$”的次序复合的函数，通常%

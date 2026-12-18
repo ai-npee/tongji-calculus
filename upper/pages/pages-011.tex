@@ -1,0 +1,46 @@
+% Original printed folio 011; native LaTeX. No forced page break.
+% 原印011；原PDF物理026；须按印号拼流，不单独编译。
+% pages-011
+记为 $f\circ g$，即
+
+\[(f\circ g)(x)=f[g(x)].\]
+
+\par
+
+% pages-011: initial continuation in function_composition.tex
+
+\par 与复合映射一样，$g$ 与 $f$ 能构成复合函数 $f\circ g$ 的条件是：函数 $g$ 的值域 $R_g$ 必须包含于函数 $f$ 的定义域 $D_f$，即 $R_g\subset D_f$．否则，不能构成复合函数．例如，$y=f(u)=\arcsin u$ 的定义域为 $[-1,1]$，$u=g(x)=\sin x$ 的定义域为 $\mathbf R$，且 $g(\mathbf R)\subset[-1,1]$，故 $g$ 与 $f$ 可构成复合函数．
+
+\[y=\arcsin\sin x,x\in\mathbf R;\]
+
+又如，$y=f(u)=\sqrt u$ 的定义域为 $D_f=[0,+\infty)$，$u=g(x)=\tan x$ 的值域为 $R_g=(-\infty,+\infty)$，显然 $R_g\not\subset D_f$，故 $g$ 与 $f$ 不能构成复合函数．但是，如果将函数 $g$ 限制在它的定义域的一个子集 $D=\left\{x\mid k\pi\leqslant x<\left(k+\dfrac12\right)\pi,k\in\mathbf Z\right\}$ 上，令 $g^*(x)=\tan x,x\in D$，那么 $R_{g^*}=g^*(D)\subset D_f$，$g^*$ 与 $f$ 就可以构成复合函数
+
+\[(f\circ g^*)(x)=\sqrt{\tan x},x\in D.\]
+\par
+
+
+\par 习惯上为了简便起见，仍称函数 $\sqrt{\tan x}$ 是由函数 $u=\tan x$ 与函数 $y=\sqrt u$ 构成的复合函数．这里函数 $u=\tan x$ 应理解成：$u=\tan x,x\in D$．以后，我们采取这种习惯说法．例如，我们称函数 $u=x+1$ 与函数 $y=\ln u$ 构成复合函数 $\ln(x+1)$，它的定义域不是 $u=x+1$ 的自然定义域 $\mathbf R$，而是 $\mathbf R$ 的一个子集 $D=(-1,+\infty)$．\par
+
+
+\par 有时，也会遇到两个以上函数所构成的复合函数，只要它们顺次满足构成复合函数的条件．例如，函数 $y=\sqrt u,u=\cot v,v=\dfrac x2$ 可构成复合函数 $y=\sqrt{\cot\dfrac x2}$，这里 $u$ 及 $v$ 都是中间变量，复合函数的定义域是 $D=\{x\mid 2k\pi<x\leqslant(2k+1)\pi,k\in\mathbf Z\}$，而不是 $v=\dfrac x2$ 的自然定义域 $\mathbf R$，$D$ 是 $\mathbf R$ 的一个非空子集．\par
+
+
+\subsubsection{函数的运算}\label{u_c1s1_operations}
+
+
+\par 设函数 $f(x),g(x)$ 的定义域依次为 $D_f,D_g$，$D=D_f\cap D_g\ne\varnothing$，则我们可以定义这两个函数的下列运算：\par
+
+
+\[
+\begin{array}{ll}
+\text{和（差）} f\pm g\text{：} &(f\pm g)(x)=f(x)\pm g(x),x\in D;\\
+\text{积 }f\cdot g\text{：} &(f\cdot g)(x)=f(x)\cdot g(x),x\in D;\\
+\text{商 }\dfrac fg\text{：} &\left(\dfrac fg\right)(x)=\dfrac{f(x)}{g(x)},x\in D\setminus\{x\mid g(x)=0,x\in D\}.
+\end{array}
+\]
+
+\setcounter{example}{10}
+\begin{example}
+\label{u_c1s1_split}设函数 $f(x)$ 的定义域为 $(-l,l)$，证明必存在 $(-l,l)$ 上的偶函数 $g(x)$ 及奇函数 $h(x)$，使得
+
+\[f(x)=g(x)+h(x).\]

@@ -1,0 +1,59 @@
+% 原书印页 129：例1解答接续。
+归结为求函数 $M=M(a,b)$ 在哪些点处取得最小值．由\hyperref[l_c9s8]{第八节}中的讨论可知，上述问题可以通过求方程组
+\[
+\begin{cases}
+M_a(a,b)=0,\\
+M_b(a,b)=0
+\end{cases}
+\]
+\noindent 的解来解决，即令
+\[
+\left\{
+\begin{aligned}
+\frac{\partial M}{\partial a}&=-2\sum_{i=0}^{7}\bigl[y_i-(at_i+b)\bigr]t_i=0,\\
+\frac{\partial M}{\partial b}&=-2\sum_{i=0}^{7}\bigl[y_i-(at_i+b)\bigr]=0,
+\end{aligned}
+\right.
+\]
+\noindent 亦即
+\[
+\left\{
+\begin{aligned}
+\sum_{i=0}^{7}t_i\bigl[y_i-(at_i+b)\bigr]&=0,\\
+\sum_{i=0}^{7}\bigl[y_i-(at_i+b)\bigr]&=0.
+\end{aligned}
+\right.
+\]
+\noindent 将括号内各项进行整理合并，并把未知数 $a$ 和 $b$ 分离出来，便得
+\begin{equation}\label{l_e910_1}
+\left\{
+\begin{aligned}
+a\sum_{i=0}^{7}t_i^2+b\sum_{i=0}^{7}t_i&=\sum_{i=0}^{7}y_it_i,\\
+a\sum_{i=0}^{7}t_i+8b&=\sum_{i=0}^{7}y_i.
+\end{aligned}
+\right.
+\end{equation}
+\noindent 下面通过列表来计算 $\displaystyle\sum_{i=0}^{7}t_i,\ \sum_{i=0}^{7}t_i^2,\ \sum_{i=0}^{7}y_i$ 及 $\displaystyle\sum_{i=0}^{7}y_it_i$．
+\begin{center}
+\small\renewcommand{\arraystretch}{1.23}\setlength{\tabcolsep}{4pt}%
+\begin{tabularx}{\linewidth}{@{}*{4}{>{\centering\arraybackslash}X|}>{\centering\arraybackslash}X@{}}
+\hline
+    & $t_i$ & $t_i^2$ & $y_i$ & $y_it_i$\\ \hline
+    & 0 & 0  & 27.0 & 0\\
+    & 1 & 1  & 26.8 & 26.8\\
+    & 2 & 4  & 26.5 & 53.0\\
+    & 3 & 9  & 26.3 & 78.9\\
+    & 4 & 16 & 26.1 & 104.4\\
+    & 5 & 25 & 25.7 & 128.5\\
+    & 6 & 36 & 25.3 & 151.8\\
+    & 7 & 49 & 24.8 & 173.6\\ \hline
+$\sum$ & 28 & 140 & 208.5 & 717.0\\ \hline
+\end{tabularx}
+\end{center}
+\noindent 代入方程组\eqref{l_e910_1}，得到
+\[
+\begin{cases}
+140a+28b=717,\\
+28a+8b=208.5.
+\end{cases}
+\]

@@ -1,0 +1,21 @@
+\begin{theorem}\label{u_c5s5_thm05} 设函数 \(f(x)\) 在区间 \([a,+\infty)\) 上连续．如果反常积分
+\[\int_a^{+\infty}|f(x)|\,\mathrm dx\]
+收敛，那么反常积分
+\[\int_a^{+\infty}f(x)\,\mathrm dx\]
+也收敛．
+\end{theorem}
+\begin{proof} 令 \(\varphi(x)=\dfrac12(f(x)+|f(x)|)\)．于是 \(\varphi(x)\geq0\)，且 \(\varphi(x)\leq|f(x)|\)，而 \(\displaystyle\int_a^{+\infty}|f(x)|\,\mathrm dx\) 收敛，由\hyperref[u_c5s5_thm03]{比较审敛法 1} 即知 \(\displaystyle\int_a^{+\infty}\varphi(x)\,\mathrm dx\) 也收敛．但 \(f(x)=2\varphi(x)-|f(x)|\)，因此
+\[\int_a^{+\infty}f(x)\,\mathrm dx=2\int_a^{+\infty}\varphi(x)\,\mathrm dx-\int_a^{+\infty}|f(x)|\,\mathrm dx.\]
+可见反常积分 \(\displaystyle\int_a^{+\infty}f(x)\,\mathrm dx\) 是两个收敛的反常积分的差，因此它是收敛的．
+\end{proof}
+通常称满足\hyperref[u_c5s5_thm05]{定理 5} 条件的反常积分 \(\displaystyle\int_a^{+\infty}f(x)\,\mathrm dx\) \CJKunderwave{绝对收敛}．于是，\hyperref[u_c5s5_thm05]{定理 5} 可简单地表达为：\textbf{绝对收敛的反常积分 \(\displaystyle\int_a^{+\infty}f(x)\,\mathrm dx\) 必定收敛．}
+\begin{example}\label{u_c5s5_ex05} 判定反常积分 \(\displaystyle\int_0^{+\infty}\mathrm e^{-ax}\sin bx\,\mathrm dx\)（\(a,b\) 都是常数，且 \(a>0\)）的收敛性．
+\begin{proof}[解] 因为 \(|\mathrm e^{-ax}\sin bx|\leq\mathrm e^{-ax}\)，而 \(\displaystyle\int_0^{+\infty}\mathrm e^{-ax}\,\mathrm dx\) 收敛，根据\hyperref[u_c5s5_thm03]{比较审敛法 1}，反常积分 \(\displaystyle\int_0^{+\infty}|\mathrm e^{-ax}\sin bx|\,\mathrm dx\) 收敛．由\hyperref[u_c5s5_thm05]{定理 5} 可知所给反常积分收敛．
+\end{proof}\end{example}
+\subsection{无界函数的反常积分的审敛法}\label{u_c5s5_unbounded}
+对于无界函数的反常积分，也有类似的审敛法．
+
+由\hyperref[u_c5s4_ex06]{上节例 6} 知道，反常积分
+\[\int_a^b\frac{\mathrm dx}{(x-a)^q}\]
+当 \(q<1\) 时收敛，当 \(q\geq1\) 时发散．于是，与\hyperref[u_c5s5_thm03]{定理 3}、\hyperref[u_c5s5_thm04]{定理 4} 类似可得如下两个审敛法：
+\begin{theorem}[比较审敛法 2]\label{u_c5s5_thm06} 设函数 \(f(x)\) 在区间 \((a,b]\) 上连续，且 \(f(x)\geq0\)，\(x=a\) 为 \(f(x)\) 的瑕点．如果存在常数 \(M>0\) 及 \(q<1\)，使得

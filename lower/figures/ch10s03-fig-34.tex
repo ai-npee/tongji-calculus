@@ -1,0 +1,12 @@
+% 原书图10-34，可编辑几何图，不载入扫描位图。
+\begin{tikzpicture}[x=.88cm,y=.88cm,>=Stealth,line cap=round,line join=round,inner sep=.6pt,every node/.style={font=\scriptsize}]
+\draw[->](0,0)--(2.82,0)node[right]{$y$};\draw[->](0,0)--(-1.07,-.9)node[below]{$x$};\draw[->](0,0)--(0,2.99)node[above]{$z$};\node[left]at(0,0){$O$};
+\coordinate(A)at(1.14,1.58);\coordinate(B)at(1.5,1.42);\coordinate(C)at(1.74,1.55);\coordinate(D)at(1.36,1.70);
+\path[draw,fill=black!44](A)--(B)--++(0,.49)--++(-.36,.16)--cycle;
+\path[draw,fill=black!22](B)--(C)--++(0,.49)--++(-.24,-.13)--cycle;
+\path[draw,fill=black!10](1.14,2.07)--(1.5,1.91)--(1.74,2.04)--(1.36,2.19)--cycle;
+\draw[dashed](0,1.95)--(B) (0,2.44)--(1.50,1.91) (0,1.95)--(C) (0,2.44)--(1.74,2.04) (0,0)--(1.50,-.53)--(B) (0,0)--(1.74,-.40)--(C) (1.14,-.37)--(A) (1.36,-.25)--(D);
+\node at(.62,1.66){$\rho$}; \draw[->](1.15,2.71)node[above]{$\rho\,\mathrm d\theta$}--(1.19,2.15);
+\draw[->](1.84,2.47)node[above]{$\mathrm d\rho$}--(1.57,2.09);\node[right]at(1.74,1.78){$\mathrm dz$};
+\draw[->](.95,-.93)node[below]{$\mathrm d\theta$}--(.83,-.31);
+\end{tikzpicture}

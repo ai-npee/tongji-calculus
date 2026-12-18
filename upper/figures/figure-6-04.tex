@@ -1,0 +1,10 @@
+\begin{tikzpicture}[x=1.32cm,y=.9cm,>=Latex,font=\small]
+\draw[->] (-1.65,0)--(1.86,0) node[below]{$x$};
+\draw[->] (0,-1.65)--(0,1.73) node[left]{$y$};
+\draw[thick] (0,0) ellipse[x radius=1.19,y radius=1.04];
+\filldraw[fill=black!33] (.43,0)--(.52,0)--(.52,.935)--(.43,.97)--cycle;
+\node[above left,inner sep=1pt] at (0,1.04){$b$};\node[below left,inner sep=1pt] at (0,0){$O$};
+\node[below left,inner sep=.4pt] at (.43,0){$x$};
+\node[below right,inner sep=.4pt] at (.52,0){$x+\mathrm{d}x$};
+\node[below right,inner sep=1pt] at (1.33,0){$a$};
+\end{tikzpicture}

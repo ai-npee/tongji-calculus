@@ -1,0 +1,62 @@
+% Original printed folio 064; native LaTeX. No forced page break.
+% 原印64，物理79。
+
+\subsection{初等函数的连续性}\label{u_c1s9_elementary}
+
+
+\par 前面证明了三角函数及反三角函数在它们的定义域内是连续的．\par
+
+
+\par 我们指出（但不详细讨论），指数函数 $a^x$（$a>0$，$a\ne1$）对于一切实数 $x$ 都有定义，且在区间 $(-\infty,+\infty)$ 内是单调的和连续的，它的值域为 $(0,+\infty)$．\par
+
+
+\par 由指数函数的单调性和连续性，引用\hyperref[u_c1s9_inverse_thm]{定理 2}可得：对数函数 $\log_a x$（$a>0$，$a\ne1$）在区间 $(0,+\infty)$ 内单调且连续．\par
+
+
+\par 幂函数 $y=x^\mu$ 的定义域随 $\mu$ 的值而异，但无论 $\mu$ 为何值，在区间 $(0,+\infty)$ 内幂函数总是有定义的．下面我们来证明，在 $(0,+\infty)$ 内幂函数是连续的．事实上，设 $x>0$，则\par
+
+
+\[y=x^\mu=a^{\mu\log_a x},\]
+
+
+\par\noindent 因此，幂函数 $x^\mu$ 可看作是由 $y=a^u$，$u=\mu\log_a x$ 复合而成的，由此，根据\hyperref[u_c1s9_composition_thm]{定理 4}，它在 $(0,+\infty)$ 内连续．如果对于 $\mu$ 取各种不同值加以分别讨论，可以证明（证明从略）幂函数在它的定义域内是连续的．\par
+
+
+\par 综合起来得到：
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{结论}]
+\begingroup\bfseries 基本初等函数在它们的定义域内都是连续的．
+\endgroup
+\end{trivlist}
+\par
+
+
+\par 最后，根据\hyperref[u_c1s1]{第一节}中关于初等函数的定义，由基本初等函数的连续性以及本节\hyperref[u_c1s9_arithmetic_thm]{定理 1}、\hyperref[u_c1s9_composition_thm]{定理 4}可得下列重要结论：
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{结论}]
+\begingroup\bfseries 一切初等函数在其定义区间内都是连续的．
+\endgroup
+\end{trivlist}
+所谓\CJKunderwave{定义区间}，就是包含在定义域内的区间．\par
+
+
+\par 根据函数 $f(x)$ 在点 $x_0$ 连续的定义，如果已知 $f(x)$ 在点 $x_0$ 连续，那么求 $f(x)$ 当 $x\to x_0$ 的极限时，只要求 $f(x)$ 在点 $x_0$ 的函数值就行了．因此，上述关于初等函数连续性的结论提供了求极限的一个方法，这就是：如果 $f(x)$ 是初等函数，且 $x_0$ 是 $f(x)$ 的定义区间内的点，那么\par
+
+
+\[\lim_{x\to x_0}f(x)=f(x_0).\]
+
+
+\par\noindent 例如，点 $x_0=0$ 是初等函数 $f(x)=\sqrt{1-x^2}$ 的定义区间 $[-1,1]$ 上的点，所以 $\displaystyle\lim_{x\to0}\sqrt{1-x^2}=\sqrt1=1$；又如点 $x_0=\dfrac\pi2$ 是初等函数 $f(x)=\ln\sin x$ 的一个定义区间 $(0,\pi)$ 内的点，所以\par
+
+
+\[\lim_{x\to\frac\pi2}\ln\sin x=\ln\sin\frac\pi2=0.\]
+
+\setcounter{example}{4}
+\begin{example}
+\label{u_c1s9_q_ex5}求 $\displaystyle\lim_{x\to0}\frac{\log_a(1+x)}{x}$．
+
+\begin{proof}[解]
+$\displaystyle\lim_{x\to0}\frac{\log_a(1+x)}{x}=\lim_{x\to0}\log_a(1+x)^{\frac1x}=\log_a\mathrm e=\frac1{\ln a}$．
+\end{proof}
+
+\end{example}

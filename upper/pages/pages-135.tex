@@ -1,0 +1,67 @@
+% Original printed folio 135; native LaTeX. No forced page break.
+% 原印135；函数增长数表。例7解续至136。
+
+\begin{proof}[解]
+$\displaystyle\lim_{x\to+\infty}\frac{\dfrac{\pi}2-\arctan x}{\dfrac1x}=\lim_{x\to+\infty}\frac{-\dfrac1{1+x^2}}{-\dfrac1{x^2}}=\lim_{x\to+\infty}\frac{x^2}{1+x^2}=1$．
+\end{proof}
+
+\end{example}
+
+\setcounter{example}{4}
+\begin{example}
+\label{u_c3s2_ex05}求 $\displaystyle\lim_{x\to+\infty}\dfrac{\ln x}{x^n}\ (n>0)$．
+
+\begin{proof}[解]
+$\displaystyle\lim_{x\to+\infty}\frac{\ln x}{x^n}=\lim_{x\to+\infty}\frac{\dfrac1x}{nx^{n-1}}=\lim_{x\to+\infty}\frac1{nx^n}=0$．
+\end{proof}
+
+\end{example}
+
+\setcounter{example}{5}
+\begin{example}
+\label{u_c3s2_ex06}求 $\displaystyle\lim_{x\to+\infty}\dfrac{x^n}{\mathrm e^{\lambda x}}$（$n$ 为正整数，$\lambda>0$）．
+
+\begin{proof}[解]
+相继应用洛必达法则 $n$ 次，得
+
+\[\lim_{x\to+\infty}\frac{x^n}{\mathrm e^{\lambda x}}=\lim_{x\to+\infty}\frac{nx^{n-1}}{\lambda\mathrm e^{\lambda x}}=\lim_{x\to+\infty}\frac{n(n-1)x^{n-2}}{\lambda^2\mathrm e^{\lambda x}}=\cdots=\lim_{x\to+\infty}\frac{n!}{\lambda^n\mathrm e^{\lambda x}}=0.\]
+
+\end{proof}
+
+\end{example}
+
+
+\par 事实上，如果\hyperref[u_c3s2_ex06]{例 6}中的 $n$ 不是正整数而是任何正数，那么极限仍为零．\par
+
+
+\par 对数函数 $\ln x$、幂函数 $x^n\ (n>0)$、指数函数 $\mathrm e^{\lambda x}\ (\lambda>0)$ 均为当 $x\to+\infty$ 时的无穷大，但从\hyperref[u_c3s2_ex05]{例 5}、\hyperref[u_c3s2_ex06]{6}可以看出，这三个函数增大的“速度”是很不一样的，幂函数增大的“速度”比对数函数快得多，而指数函数增大的“速度”又比幂函数快得多．\par
+
+
+\par 下表列出了 $x$ 分别取 $10,100,1\,000$ 时，函数 $\ln x,\sqrt{x},x^2$ 及 $\mathrm e^x$ 相应的函数值．从中可以看出当 $x$ 增大时这几个函数增大“速度”快慢的情况．\par
+
+
+\phantomsection\label{u_c3s2_growth_table}
+\begin{center}
+
+\begin{tabular}{c|c|c|c}
+\hline
+$x$ & $10$ & $100$ & $1\,000$ \\\hline
+$\ln x$ & $2.3$ & $4.6$ & $6.9$ \\\hline
+$\sqrt{x}$ & $3.2$ & $10$ & $31.6$ \\\hline
+$x^2$ & $100$ & $10^4$ & $10^6$ \\\hline
+$\mathrm e^x$ & $2.20\times10^4$ & $2.69\times10^{43}$ & $1.97\times10^{434}$ \\\hline
+\end{tabular}
+
+\end{center}
+
+
+\par 其他还有一些 $0\cdot\infty$、$\infty-\infty$、$0^0$、$1^\infty$、$\infty^0$ 型的未定式，也可通过 $\dfrac00$ 或 $\dfrac{\infty}{\infty}$ 型的未定式来计算，下面用例子说明．\par
+
+\setcounter{example}{6}
+\begin{example}
+\label{u_c3s2_ex07}求 $\displaystyle\lim_{x\to0^+}x^n\ln x\ (n>0)$．
+
+\begin{proof}[解]
+这是未定式 $0\cdot\infty$．因为
+
+\[x^n\ln x=\frac{\ln x}{\dfrac1{x^n}},\]

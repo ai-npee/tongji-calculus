@@ -1,0 +1,27 @@
+ &=\frac{a^2}{2}\int_0^\pi\left(\frac32+2\cos\theta+\frac12\cos2\theta\right)\mathrm{d}\theta\\
+ &=\frac{a^2}{2}\left[\frac32\theta+2\sin\theta+\frac14\sin2\theta\right]_0^\pi=\frac34\pi a^2,
+\end{aligned}\]
+因而所求面积为
+\[A=2A_1=\frac32\pi a^2.\]
+\end{proof}
+\subsection{体积}\label{u_c6s2_volume}
+\begingroup\ctexset{subsubsection={number=\arabic{subsubsection},name={,.},aftername=\enspace}}\subsubsection{旋转体的体积}\label{u_c6s2_revolution}\endgroup
+\CJKunderwave{旋转体}就是由一个平面图形绕这平面内一条直线旋转一周而成的立体．这直线叫做\CJKunderwave{旋转轴}．圆柱、圆锥、圆台、球可以分别看成是由矩形绕它的一条边、直角三角形绕它的直角边、直角梯形绕它的直角腰、半圆绕它的直径旋转一周而成的立体，所以它们都是旋转体．
+
+上述旋转体都可以看作是由连续曲线 $y=f(x)$、直线 $x=a$、$x=b$ 及 $x$ 轴所围成的曲边梯形绕 $x$ 轴旋转一周而成的立体．现在我们考虑用定积分来计算这种旋转体的体积．
+
+取横坐标 $x$ 为积分变量，它的变化区间为 $[a,b]$．相应于 $[a,b]$ 上的任一小区间 $[x,x+\mathrm{d} x]$ 的窄曲边梯形绕 $x$ 轴旋转而成的薄片的体积近似于以 $f(x)$ 为底半径、$\mathrm{d} x$ 为高的扁圆柱体的体积（\hyperref[u_c6s2_fig08]{图 6-8}），即体积元素
+\[\mathrm{d} V=\pi[f(x)]^2\,\mathrm{d}x.\]
+以 $\pi[f(x)]^2\,\mathrm{d}x$ 为被积表达式，在闭区间 $[a,b]$ 上作定积分，便得所求旋转体体积为
+\[V=\int_a^b\pi[f(x)]^2\,\mathrm{d}x.\]
+\par\noindent
+\begin{minipage}[t]{.48\linewidth}\centering
+\adjustbox{max width=\linewidth,max height=.24\textheight}{\input{figures/figure-6-08.tex}}
+\captionsetup{hypcap=false,labelsep=space,font={small,bf}}\captionof{figure}{}\label{u_c6s2_fig08}
+\end{minipage}\hfill
+\begin{minipage}[t]{.48\linewidth}\centering
+\adjustbox{max width=\linewidth,max height=.24\textheight}{\input{figures/figure-6-09.tex}}
+\captionsetup{hypcap=false,labelsep=space,font={small,bf}}\captionof{figure}{}\label{u_c6s2_fig09}
+\end{minipage}\par
+\begin{example}\label{u_c6s2_ex06}
+连接坐标原点 $O$ 及点 $P(h,r)$ 的直线、直线 $x=h$ 及 $x$ 轴围成一个直角

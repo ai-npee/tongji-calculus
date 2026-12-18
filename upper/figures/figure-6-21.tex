@@ -1,0 +1,14 @@
+\begin{tikzpicture}[x=1.39cm,y=1.28cm,>=Latex,font=\small]
+\draw[->] (-1.37,0)--(1.54,0) node[below]{$x$};
+\draw[->] (0,-1.15)--(0,1.49) node[left]{$y$};
+\draw[thick] plot[domain=0:360,samples=121,variable=\t] ({cos(\t)^3},{sin(\t)^3});
+\draw (0,1) arc[start angle=90,end angle=270,x radius=.31,y radius=1];
+\draw[dashed] (0,1) arc[start angle=90,end angle=-90,x radius=.31,y radius=1];
+\draw[dashed] (-1,0) .. controls (-.57,.07) and (-.27,.39) .. (0,1)
+ .. controls (.27,.39) and (.57,.07) .. (1,0)
+ .. controls (.57,-.07) and (.27,-.39) .. (0,-1)
+ .. controls (-.27,-.39) and (-.57,-.07) .. (-1,0);
+\node[above left,inner sep=1pt] at (0,1){$a$};\node[below left,inner sep=1pt] at (0,-1){$-a$};
+\node[below,inner sep=1pt] at (-1.04,0){$-a$};
+\node[below,inner sep=1pt] at (1.05,0){$a$};\node[below left,inner sep=1pt] at (0,0){$O$};
+\end{tikzpicture}

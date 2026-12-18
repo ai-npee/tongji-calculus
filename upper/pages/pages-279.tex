@@ -1,0 +1,35 @@
+\[\mathrm{d} A=\frac12[\rho(\theta)]^2\mathrm{d}\theta.\]
+以 $\dfrac12[\rho(\theta)]^2\mathrm{d}\theta$ 为被积表达式，在闭区间 $[\alpha,\beta]$ 上作定积分，便得所求曲边扇形的面积为
+\[A=\int_\alpha^\beta\frac12[\rho(\theta)]^2\mathrm{d}\theta.\]
+\begin{example}\label{u_c6s2_ex04}
+计算阿基米德螺线
+\[\rho=a\theta\quad(a>0)\]
+上相应于 $\theta$ 从 0 变到 $2\pi$ 的一段弧与极轴所围成的图形（\hyperref[u_c6s2_fig06]{图 6-6}）的面积．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+在指定的这段螺线上，$\theta$ 的变化区间为 $[0,2\pi]$．相应于 $[0,2\pi]$ 上任一小区间 $[\theta,\theta+\mathrm{d}\theta]$ 的窄曲边扇形的面积近似于半径为 $a\theta$、中心角为 $\mathrm{d}\theta$ 的扇形的面积，从而得到面积元素
+\[\mathrm{d} A=\frac12(a\theta)^2\mathrm{d}\theta.\]
+于是所求面积为
+\[A=\int_0^{2\pi}\frac{a^2}{2}\theta^2\mathrm{d}\theta=\frac{a^2}{2}\left[\frac{\theta^3}{3}\right]_0^{2\pi}=\frac43a^2\pi^3.\]
+\end{proof}
+\begin{center}
+\adjustbox{max width=\linewidth,max height=.24\textheight}{\input{figures/figure-6-06.tex}}
+\captionsetup{hypcap=false,labelsep=space,font={small,bf}}\captionof{figure}{}\label{u_c6s2_fig06}
+\end{center}
+\begin{example}\label{u_c6s2_ex05}
+计算心形线
+\[\rho=a(1+\cos\theta)\quad(a>0)\]
+所围成的图形的面积．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+心形线所围成的图形如\hyperref[u_c6s2_fig07]{图 6-7}所示．这个图形对称于极轴，因此所求图形的面积 $A$ 是极轴以上部分图形面积 $A_1$ 的 2 倍．
+\begin{center}
+\adjustbox{max width=\linewidth,max height=.24\textheight}{\input{figures/figure-6-07.tex}}
+\captionsetup{hypcap=false,labelsep=space,font={small,bf}}\captionof{figure}{}\label{u_c6s2_fig07}
+\end{center}
+对于极轴以上部分的图形，$\theta$ 的变化区间为 $[0,\pi]$．相应于 $[0,\pi]$ 上任一小区间 $[\theta,\theta+\mathrm{d}\theta]$ 的窄曲边扇形的面积近似于半径为 $a(1+\cos\theta)$、中心角为 $\mathrm{d}\theta$ 的扇形的面积．从而得到面积元素
+\[\mathrm{d} A=\frac12a^2(1+\cos\theta)^2\mathrm{d}\theta,\]
+于是
+\[\begin{aligned}
+ A_1&=\int_0^\pi\frac12a^2(1+\cos\theta)^2\mathrm{d}\theta
+ =\frac{a^2}{2}\int_0^\pi(1+2\cos\theta+\cos^2\theta)\mathrm{d}\theta\\

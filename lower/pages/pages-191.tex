@@ -1,0 +1,23 @@
+应用积分中值定理，有
+\[\Delta s_i=\sqrt{\varphi^{\prime 2}(\tau_i')+\psi^{\prime 2}(\tau_i')}\,\Delta t_i,\]
+其中 $\Delta t_i=t_i-t_{i-1},t_{i-1}\leqslant\tau_i'\leqslant t_i$．于是
+\[\int_L f(x,y)\,\mathrm ds=\lim_{\lambda\to0}\sum_{i=1}^n f[\varphi(\tau_i),\psi(\tau_i)]\sqrt{\varphi^{\prime 2}(\tau_i')+\psi^{\prime 2}(\tau_i')}\,\Delta t_i.\]
+由于函数 $\sqrt{\varphi^{\prime 2}(t)+\psi^{\prime 2}(t)}$ 在闭区间 $[\alpha,\beta]$ 上连续，我们可以把上式中的 $\tau_i'$ 换成 $\tau_i$%
+{\renewcommand{\thefootnote}{\ding{172}}\footnote{\label{l_n111_3}它的证明要用到函数 $\sqrt{\varphi^{\prime 2}(t)+\psi^{\prime 2}(t)}$ 在闭区间 $[\alpha,\beta]$ 上的一致连续性，这里从略．}}，从而
+\[\int_L f(x,y)\,\mathrm ds=\lim_{\lambda\to0}\sum_{i=1}^n f[\varphi(\tau_i),\psi(\tau_i)]\sqrt{\varphi^{\prime 2}(\tau_i)+\psi^{\prime 2}(\tau_i)}\,\Delta t_i.\]
+上式右端的和的极限就是函数 $f[\varphi(t),\psi(t)]\sqrt{\varphi^{\prime 2}(t)+\psi^{\prime 2}(t)}$ 在区间 $[\alpha,\beta]$ 上的定积分，因为这个函数在 $[\alpha,\beta]$ 上连续，所以这个定积分是存在的，因此上式左端的曲线积分 $\int_L f(x,y)\,\mathrm ds$ 也存在，并且有
+\begin{equation*}\int_L f(x,y)\,\mathrm ds=\int_\alpha^\beta f[\varphi(t),\psi(t)]\sqrt{\varphi^{\prime 2}(t)+\psi^{\prime 2}(t)}\,\mathrm dt\quad(\alpha<\beta).\tag*{\hyperref[l_e111_1]{(1-1)}}\end{equation*}
+\renewcommand{\qedsymbol}{}\end{proof}
+公式 \eqref{l_e111_1} 表明，计算对弧长的曲线积分 $\int_L f(x,y)\,\mathrm ds$ 时，只要把 $x,y,\mathrm ds$ 依次换为 $\varphi(t)$、$\psi(t)$、$\sqrt{\varphi^{\prime 2}(t)+\psi^{\prime 2}(t)}\,\mathrm dt$，然后从 $\alpha$ 到 $\beta$ 作定积分就行了，这里必须注意，\textbf{定积分的下限 $\alpha$ 一定要小于上限 $\beta$}．这是因为，从上述推导中可以看出，由于小弧段的长度 $\Delta s_i$ 总是正的，从而 $\Delta t_i>0$，所以定积分的下限 $\alpha$ 一定小于上限 $\beta$．
+
+如果曲线弧 $L$ 由方程
+\[y=\psi(x)\quad(x_0\leqslant x\leqslant X)\]
+给出，那么可以把这种情形看做是特殊的参数方程
+\[x=t,\ y=\psi(t)\quad(x_0\leqslant t\leqslant X)\]
+的情形，从而由公式 \eqref{l_e111_1} 得出
+\begin{equation}\label{l_e111_2}\int_L f(x,y)\,\mathrm ds=\int_{x_0}^{X}f[x,\psi(x)]\sqrt{1+\psi^{\prime 2}(x)}\,\mathrm dx\quad(x_0<X).\tag{1-2}\end{equation}
+类似地，如果曲线弧 $L$ 由方程
+\[x=\varphi(y)\quad(y_0\leqslant y\leqslant Y)\]
+给出，那么有
+\begin{equation}\label{l_e111_3}\int_L f(x,y)\,\mathrm ds=\int_{y_0}^{Y}f[\varphi(y),y]\sqrt{1+\varphi^{\prime 2}(y)}\,\mathrm dy\quad(y_0<Y).\tag{1-3}\end{equation}
+公式 \eqref{l_e111_1} 可推广到空间曲线弧 $\Gamma$ 由参数方程

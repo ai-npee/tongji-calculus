@@ -1,0 +1,32 @@
+\[y=C_1\cos x+C_2\sin x.\]
+又如，方程 $(x-1)y''-xy'+y=0$ 也是二阶齐次线性方程（这里 $P(x)=-\dfrac{x}{x-1}$，$Q(x)=\dfrac1{x-1}$）．容易验证 $y_1=x,y_2=\mathrm{e}^x$ 是所给方程的两个解，且 $\dfrac{y_2}{y_1}=\dfrac{\mathrm{e}^x}{x}\ne\text{常数}$，即它们是线性无关的．因此方程的通解为
+\[y=C_1x+C_2\mathrm{e}^x.\]
+\hyperref[u_c7s6_thm02]{定理 2}不难推广到 $n$ 阶齐次线性方程．
+\begin{corollary*}\phantomsection\label{u_c7s6_corollary}
+\bfseries
+如果 $y_1(x),y_2(x),\ldots,y_n(x)$ 是 $n$ 阶齐次线性方程
+\[y^{(n)}+a_1(x)y^{(n-1)}+\cdots+a_{n-1}(x)y'+a_n(x)y=0\]
+的 $n$ 个线性无关的解，那么，此方程的通解为
+\[y=C_1y_1(x)+C_2y_2(x)+\cdots+C_ny_n(x),\]
+\mdseries 其中 $C_1,C_2,\ldots,C_n$ 为任意常数．
+\end{corollary*}
+下面讨论二阶非齐次线性方程\eqref{u_c7s6_eq05}．我们把方程\eqref{u_c7s6_eq06}叫做与非齐次方程\eqref{u_c7s6_eq05}对应的齐次方程．
+
+在\ifcsname r@u_c7s4\endcsname\hyperref[u_c7s4]{第四节}\else 第四节\fi{}中我们已经看到，一阶非齐次线性微分方程的通解由两部分构成：一部分是对应的齐次方程的通解，另一部分是非齐次方程本身的一个特解．实际上，不仅一阶非齐次线性微分方程的通解具有这样的结构，而且二阶及更高阶的非齐次线性微分方程的通解也具有同样的结构．
+\begin{theorem}\label{u_c7s6_thm03}\bfseries
+设 $y^{*}(x)$ 是二阶非齐次线性方程
+\begin{equation}y''+P(x)y'+Q(x)y=f(x)\tag{\ref*{u_c7s6_eq05}}\end{equation}
+的一个特解．$Y(x)$ 是与\eqref{u_c7s6_eq05}对应的齐次方程\eqref{u_c7s6_eq06}的通解，则
+\begin{equation}y=Y(x)+y^{*}(x)\tag{6-8}\label{u_c7s6_eq08}\end{equation}
+是二阶非齐次线性微分方程\eqref{u_c7s6_eq05}的通解．
+\end{theorem}
+\begin{proof}\renewcommand{\qedsymbol}{}
+把\eqref{u_c7s6_eq08}式代入方程\eqref{u_c7s6_eq05}的左端，得
+\[\begin{aligned}
+ &(Y''+{y^{*}}'')+P(x)(Y'+{y^{*}}')+Q(x)(Y+y^{*})\\
+ &=\big[Y''+P(x)Y'+Q(x)Y\big]+\big[{y^{*}}''+P(x){y^{*}}'+Q(x)y^{*}\big],
+\end{aligned}\]
+由于 $Y$ 是方程\eqref{u_c7s6_eq06}的解，$y^{*}$ 是\eqref{u_c7s6_eq05}的解，可知第一个括号内的表达式恒等于零，第二个恒等于 $f(x)$．这样，$y=Y+y^{*}$ 使\eqref{u_c7s6_eq05}的两端恒等．即\eqref{u_c7s6_eq08}式是方程\eqref{u_c7s6_eq05}的解．
+
+由于对应的齐次方程\eqref{u_c7s6_eq06}的通解 $Y=C_1y_1+C_2y_2$ 中含有两个任意常数，所以 $y=Y+y^{*}$ 中也含有两个任意常数，从而它就是二阶非齐次线性方程\eqref{u_c7s6_eq05}的通解．
+\end{proof}

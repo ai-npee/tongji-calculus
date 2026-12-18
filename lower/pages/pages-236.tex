@@ -1,0 +1,18 @@
+将上式右端第二个积分移至左端便得所要证明的等式．\renewcommand{\qedsymbol}{}\end{proof}
+\subsection[* 沿任意闭曲面的曲面积分为零的条件]{\optionalmark 沿任意闭曲面的曲面积分为零的条件}\label{l_c11s6_closed}
+现在提出与\ifcsname r@l_c11s3b\endcsname\hyperref[l_c11s3b]{第三节第二目}\else 第三节第二目\fi 所讨论的问题相类似的问题，这就是：在怎样的条件下，曲面积分
+\[\iint_\Sigma P\,\mathrm dy\mathrm dz+Q\,\mathrm dz\mathrm dx+R\,\mathrm dx\mathrm dy\]
+与曲面 $\Sigma$ 无关而只取决于 $\Sigma$ 的边界曲线？这问题相当于在怎样的条件下，沿任意闭曲面的曲面积分为零？这问题可用高斯公式来解决．
+
+先介绍空间二维单连通区域及一维单连通区域的概念．对空间区域 $G$，如果 $G$ 内任一闭曲面所围成的区域全属于 $G$，则称 $G$ 是\CJKunderwave{空间二维单连通区域}；如果 $G$ 内任一闭曲线总可以张成一片完全属于 $G$ 的曲面，则称 $G$ 为\CJKunderwave{空间一维单连通区域}．例如球面所围成的区域既是空间二维单连通的，又是空间一维单连通的；环面所围成的区域是空间二维单连通的，但不是空间一维单连通的；两个同心球面之间的区域是空间一维单连通的，但不是空间二维单连通的．
+
+对于沿任意闭曲面的曲面积分为零的条件，我们有以下结论：
+\begin{theorem}\label{l_t116_2}
+设 $G$ 是空间二维单连通区域，若 $P(x,y,z),Q(x,y,z)$ 与 $R(x,y,z)$ 在 $G$ 内具有一阶连续偏导数，则曲面积分
+\[\iint_\Sigma P\,\mathrm dy\mathrm dz+Q\,\mathrm dz\mathrm dx+R\,\mathrm dx\mathrm dy\]
+在 $G$ 内与所取曲面 $\Sigma$ 无关而只取决于 $\Sigma$ 的边界曲线（或沿 $G$ 内任一闭曲面的曲面积分为零）的充分必要条件是
+\begin{equation}\label{l_e116_4}\frac{\partial P}{\partial x}+\frac{\partial Q}{\partial y}+\frac{\partial R}{\partial z}=0\tag{6-4}\end{equation}
+在 $G$ 内恒成立．\end{theorem}
+\begin{proof}若等式 \eqref{l_e116_4} 在 $G$ 内恒成立，则由高斯公式 \eqref{l_e116_1} 立即可看出沿 $G$ 内的任意闭曲面的曲面积分为零，因此条件 \eqref{l_e116_4} 是充分的．反之，设沿 $G$ 内的任一闭曲面的曲面积分为零，若等式 \eqref{l_e116_4} 在 $G$ 内不恒成立，就是说在 $G$ 内至少有一点 $M_0$ 使得
+\[\left(\frac{\partial P}{\partial x}+\frac{\partial Q}{\partial y}+\frac{\partial R}{\partial z}\right)_{M_0}\ne0,\]
+仿照\ifcsname r@l_c11s3b\endcsname\hyperref[l_c11s3b]{第三节第二目}\else 第三节第二目\fi 中所用的方法，就可得出 $G$ 内存在着闭曲面使得沿该闭曲面的曲面积分不等于零，这与假设相矛盾．因此条件 \eqref{l_e116_4} 是必要的．\renewcommand{\qedsymbol}{}证毕．\end{proof}

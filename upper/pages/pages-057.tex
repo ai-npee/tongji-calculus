@@ -1,0 +1,98 @@
+% Original printed folio 057; native LaTeX. No forced page break.
+% 原印57，物理72，首行承56。
+这样描述：如果当 $\Delta x$ 趋于零时，函数的对应增量 $\Delta y$ 也趋于零，即\par
+
+
+\begin{equation}
+\lim_{\Delta x\to0}\Delta y=0
+\tag{8-1}\label{u_c1s8_increment_limit}
+\end{equation}
+
+
+\par\noindent 或\par
+
+
+\[\lim_{\Delta x\to0}[f(x_0+\Delta x)-f(x_0)]=0,\]
+
+
+\par\noindent 那么就称函数 $y=f(x)$ 在点 $x_0$ 处是连续的，即有下述定义：\par
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{定义}]\phantomsection\label{u_c1s8_increment_def}
+\begingroup\bfseries 设函数 $y=f(x)$ 在点 $x_0$ 的某一邻域内有定义，如果
+
+\[\lim_{\Delta x\to0}\Delta y=\lim_{\Delta x\to0}[f(x_0+\Delta x)-f(x_0)]=0,\]
+
+
+\par\noindent 那么就称函数 $y=f(x)$ 在点 $x_0$ 连续．\par
+
+\endgroup
+\end{trivlist}
+
+
+\par 为了应用方便起见，下面把函数 $y=f(x)$ 在点 $x_0$ 连续的定义用不同的方式来叙述．\par
+
+
+\par 设 $x=x_0+\Delta x$，则 $\Delta x\to0$ 就是 $x\to x_0$．又由于\par
+
+
+\[\Delta y=f(x_0+\Delta x)-f(x_0)=f(x)-f(x_0),\]
+
+
+\par\noindent 即\par
+
+
+\[f(x)=f(x_0)+\Delta y,\]
+
+
+\par\noindent 可见 $\Delta y\to0$ 就是 $f(x)\to f(x_0)$，因此\hyperref[u_c1s8_increment_limit]{(8-1)}式与\par
+
+
+\[\lim_{x\to x_0}f(x)=f(x_0)\]
+
+
+\par\noindent 相当．所以，函数 $y=f(x)$ 在点 $x_0$ 连续的定义又可叙述如下：\par
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{定义}]\phantomsection\label{u_c1s8_limit_def}
+\begingroup\bfseries 设函数 $y=f(x)$ 在点 $x_0$ 的某一邻域内有定义，如果
+
+\begin{equation}
+\lim_{x\to x_0}f(x)=f(x_0),
+\tag{8-2}\label{u_c1s8_continuity_limit}
+\end{equation}
+
+
+\par\noindent 那么就称函数 $f(x)$ 在点 $x_0$ 连续．\par
+
+\endgroup
+\end{trivlist}
+
+
+\par 由函数 $f(x)$ 当 $x\to x_0$ 时的极限的定义可知，上述定义也可用“$\varepsilon$–$\delta$”语言表达如下：\par
+
+
+\par $f(x)$ 在点 $x_0$ 连续 $\Leftrightarrow\forall\,\varepsilon>0$，$\exists\,\delta>0$，当 $|x-x_0|<\delta$ 时，有 $|f(x)-f(x_0)|<\varepsilon$．\par
+
+
+\par 下面说明左连续及右连续的概念．\par
+
+
+\par 如果 $\displaystyle\lim_{x\to x_0^-}f(x)=f(x_0^-)$ 存在且等于 $f(x_0)$，即\par
+
+
+\[f(x_0^-)=f(x_0),\]
+
+
+\par\noindent 那么就说函数 $f(x)$ 在点 $x_0$ \CJKunderwave{左连续}．如果 $\displaystyle\lim_{x\to x_0^+}f(x)=f(x_0^+)$ 存在且等于 $f(x_0)$，即\par
+
+
+\[f(x_0^+)=f(x_0),\]
+
+
+\par\noindent 那么就说函数 $f(x)$ 在点 $x_0$ \CJKunderwave{右连续}．\par
+
+
+\par 在区间上每一点都连续的函数，叫做\CJKunderwave{在该区间上的连续函数}，或者说\CJKunderwave{函数在}%

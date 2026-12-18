@@ -1,0 +1,28 @@
+\[\begin{aligned}I&=\iiint_\Omega F(r,\varphi,\theta)r^2\sin\varphi\,\mathrm dr\mathrm d\varphi\mathrm d\theta\\
+&=\int_0^{2\pi}\mathrm d\theta\int_0^\pi\mathrm d\varphi\int_0^{r(\varphi,\theta)}F(r,\varphi,\theta)r^2\sin\varphi\,\mathrm dr.\end{aligned}\]
+当积分区域 $\Omega$ 为球面 $r=a$ 所围成时，则
+\[I=\int_0^{2\pi}\mathrm d\theta\int_0^\pi\mathrm d\varphi\int_0^a F(r,\varphi,\theta)r^2\sin\varphi\,\mathrm dr.\]
+特别地，当 $F(r,\varphi,\theta)=1$ 时，由上式即得球的体积
+\[V=\int_0^{2\pi}\mathrm d\theta\int_0^\pi\sin\varphi\,\mathrm d\varphi\int_0^a r^2\,\mathrm dr=2\pi\cdot2\cdot\frac{a^3}{3}=\frac43\pi a^3,\]
+这是我们所熟知的结果．
+\begin{example}\label{l_ex103_4}求半径为 $a$ 的球面与半顶角为 $\alpha$ 的内接锥面所围成的立体（\hyperref[l_f10_37]{图10-37}）的体积．\end{example}
+\noindent\textbf{解}\quad 设球面通过原点 $O$，球心在 $z$ 轴上，又内接锥面的顶点在原点 $O$，其轴与 $z$ 轴重合，则球面方程为 $r=2a\cos\varphi$，锥面方程为 $\varphi=\alpha$．因为立体所占有的空间闭区域 $\Omega$ 可用不等式
+\[0\leqslant r\leqslant2a\cos\varphi,\quad 0\leqslant\varphi\leqslant\alpha,\quad0\leqslant\theta\leqslant2\pi\]
+来表示，所以
+\[\begin{aligned}V&=\iiint_\Omega r^2\sin\varphi\,\mathrm dr\mathrm d\varphi\mathrm d\theta=\int_0^{2\pi}\mathrm d\theta\int_0^\alpha\mathrm d\varphi\int_0^{2a\cos\varphi}r^2\sin\varphi\,\mathrm dr\\
+&=2\pi\int_0^\alpha\sin\varphi\,\mathrm d\varphi\int_0^{2a\cos\varphi}r^2\,\mathrm dr=\frac{16\pi a^3}{3}\int_0^\alpha\cos^3\varphi\sin\varphi\,\mathrm d\varphi\\
+&=\frac{4\pi a^3}{3}(1-\cos^4\alpha).\end{aligned}\]
+\begin{center}\begin{minipage}{.49\linewidth}\centering\captionsetup{type=figure}\adjustbox{max width=\linewidth}{\input{figures/ch10s03-fig-37.tex}}\caption{}\label{l_f10_37}\end{minipage}\end{center}
+\Needspace{5\baselineskip}
+\subsection*{\hyperref[toc]{习题10-3}}\phantomsection\label{l_c10s3ex}
+\addcontentsline{toc}{subsection}{习题10-3}
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,leftmargin=*]
+\item\label{l_q103_1} 化三重积分 $I=\iiint_\Omega f(x,y,z)\,\mathrm dx\mathrm dy\mathrm dz$ 为三次积分，其中积分区域 $\Omega$ 分别是
+\begin{enumerate}[label=(\arabic*),leftmargin=*]
+\item 由双曲抛物面 $xy=z$ 及平面 $x+y-1=0,z=0$ 所围成的闭区域；
+\item 由曲面 $z=x^2+y^2$ 及平面 $z=1$ 所围成的闭区域；
+\item 由曲面 $z=x^2+2y^2$ 及 $z=2-x^2$ 所围成的闭区域；
+\item 由曲面 $cz=xy$（$c>0$），$\frac{x^2}{a^2}+\frac{y^2}{b^2}=1,z=0$ 所围成的在第一卦限内的闭区域．
+\end{enumerate}
+\item\label{l_q103_2} 设有一物体，占有空间闭区域 $\Omega=\{(x,y,z)\mid0\leqslant x\leqslant1,\,0\leqslant y\leqslant1,\,0\leqslant z\leqslant1\}$，在点 $(x,y,z)$ 处的密度为 $\rho(x,y,z)=x+y+z$，计算该物体的质量．
+\item\label{l_q103_3} 如果三重积分 $\iiint_\Omega f(x,y,z)\,\mathrm dx\mathrm dy\mathrm dz$ 的被积函数 $f(x,y,z)$ 是三个函数 $f_1(x),f_2(y),f_3(z)$%

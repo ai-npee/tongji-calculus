@@ -1,0 +1,12 @@
+\begin{tikzpicture}[x=1.25cm,y=.87cm,>=Stealth,font=\normalsize]
+\path[use as bounding box] (-.40,-.75) rectangle (4.05,3.16);
+\draw[->] (-.31,0)--(4.0,0) node[below left] {$x$};\draw[->] (0,-.72)--(0,3.1) node[below left] {$y$};
+\node[below left,inner sep=1pt] at (0,0) {$O$};
+\draw[thick] plot[smooth,domain=.5:3.54,samples=40] (\x,{-.32+.12*(\x-.5)+.102*(\x-.5)^3});
+\draw[dashed] (.5,0)--(.5,-.32) (2.5527,0.0000)--(2.5527,0.8086) (3.5400,0.0000)--(3.5400,2.9104);
+\draw (3.5400,2.9104)--(2.5527,0.0000) (2.5527,0.8086)--(1.9790,0.0000);
+\node at (2.35,2.05) {$y=f(x)$};
+\node[above,inner sep=1pt] at (.5,0) {$a$};\node[below,inner sep=1.4pt] at (3.5400,0.0000) {$b$};
+\node[below left,inner sep=2pt] at (1.6995,0.0000) {$\xi$};
+\node[below,inner sep=2pt] at (2.5527,0.0000) {$x_1$};\node[below right,inner sep=1pt] at (1.9090,0.0000) {$x_2$};
+\end{tikzpicture}

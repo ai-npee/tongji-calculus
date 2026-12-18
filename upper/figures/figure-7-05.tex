@@ -1,0 +1,20 @@
+\begin{tikzpicture}[x=1.38cm,y=1.24cm,thick,font=\small,>=Latex]
+ \draw (0,1.75)--(.84,1.75)
+  (1.51,1.75)--(2.40,1.75)--(2.40,1.08)
+  (2.40,.64)--(2.40,0)--(1.41,0)
+  (.91,0)--(0,0)--(0,.29) (0,1.31)--(0,1.75);
+ \draw (0,1.31)
+   arc[start angle=90,end angle=270,x radius=.12,y radius=.1275]
+   arc[start angle=90,end angle=270,x radius=.12,y radius=.1275]
+   arc[start angle=90,end angle=270,x radius=.12,y radius=.1275]
+   arc[start angle=90,end angle=270,x radius=.12,y radius=.1275];
+ \draw (.84,1.65) rectangle (1.51,1.85);
+ \node[above,inner sep=1pt] at (1.175,1.85) {$R$};
+ \node[left,inner sep=2pt] at (-.12,.8) {$L$};
+ \draw (2.40,1.08) circle[radius=.032] (2.40,.64) circle[radius=.032];
+ \draw (2.41,.67)--(2.49,1.045);
+ \node[right,inner sep=1pt] at (2.48,.87){S};
+ \draw (1.16,0) circle[radius=.25];
+ \node at (1.16,0){$\sim$};
+ \node[above,inner sep=1pt] at (1.16,.23){$E$};
+\end{tikzpicture}

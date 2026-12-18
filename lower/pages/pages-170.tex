@@ -1,0 +1,19 @@
+\[A=\iint_{D_{yz}}\sqrt{1+\left(\frac{\partial x}{\partial y}\right)^2+\left(\frac{\partial x}{\partial z}\right)^2}\,\mathrm dy\mathrm dz,\]
+或
+\[A=\iint_{D_{zx}}\sqrt{1+\left(\frac{\partial y}{\partial z}\right)^2+\left(\frac{\partial y}{\partial x}\right)^2}\,\mathrm dz\mathrm dx.\]
+\begin{example}\label{l_ex104_1}求半径为 $a$ 的球的表面积．\end{example}
+\noindent\textbf{解}\quad 取上半球面方程为 $z=\sqrt{a^2-x^2-y^2}$，则它在 $xOy$ 面上的投影区域 $D=\{(x,y)\mid x^2+y^2\leqslant a^2\}$．
+
+由 $\dfrac{\partial z}{\partial x}=\dfrac{-x}{\sqrt{a^2-x^2-y^2}}$，$\dfrac{\partial z}{\partial y}=\dfrac{-y}{\sqrt{a^2-x^2-y^2}}$，得
+\[\sqrt{1+\left(\frac{\partial z}{\partial x}\right)^2+\left(\frac{\partial z}{\partial y}\right)^2}=\frac{a}{\sqrt{a^2-x^2-y^2}},\]
+因为这函数在闭区域 $D$ 上无界，我们不能直接应用曲面面积公式．所以先取区域 $D_1=\{(x,y)\mid x^2+y^2\leqslant b^2\}$（$0<b<a$）为积分区域，算出相应于 $D_1$ 上的球面面积 $A_1$ 后，令 $b\to a$ 取 $A_1$ 的极限{\renewcommand{\thefootnote}{\ding{172}}\footnote{\label{l_n104_2}这极限就是函数 $\dfrac{a}{\sqrt{a^2-x^2-y^2}}$ 在闭区域 $D$ 上的所谓\CJKunderwave{反常二重积分}．}}就得半球面的面积．
+\[A_1=\iint_{D_1}\frac{a}{\sqrt{a^2-x^2-y^2}}\,\mathrm dx\mathrm dy,\]
+利用极坐标，得
+\[\begin{aligned}A_1&=\iint_{D_1}\frac{a}{\sqrt{a^2-\rho^2}}\rho\,\mathrm d\rho\mathrm d\theta=a\int_0^{2\pi}\mathrm d\theta\int_0^b\frac{\rho\,\mathrm d\rho}{\sqrt{a^2-\rho^2}}\\
+&=2\pi a\int_0^b\frac{\rho\,\mathrm d\rho}{\sqrt{a^2-\rho^2}}=2\pi a(a-\sqrt{a^2-b^2}).\end{aligned}\]
+于是
+\[\lim_{b\to a}A_1=\lim_{b\to a}2\pi a(a-\sqrt{a^2-b^2})=2\pi a^2.\]
+这就是半个球面的面积，因此整个球面的面积为
+\[A=4\pi a^2.\]
+\begin{example}\label{l_ex104_2}设有一颗地球同步轨道通信卫星，距地面的高度为 $h=36\,000\ \mathrm{km}$，运行的角速度与地球自转的角速度相同．试计算该通信卫星的覆盖面积与地球表面积的比值（地球半径 $R=6\,400\ \mathrm{km}$）．\end{example}
+\noindent\textbf{解}\quad 取地心为坐标原点，地心到通信卫星中心的连线为 $z$ 轴，建立坐标系，%

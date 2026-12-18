@@ -1,0 +1,27 @@
+\begin{example}\label{l_c12s4_ex02} 将函数 \(f(x)=\sin x\) 展开成 \(x\) 的幂级数．
+\begin{proof}[解] 所给函数的各阶导数为
+\[f^{(n)}(x)=\sin\left(x+n\cdot\frac\pi2\right)\quad(n=1,2,\ldots),\]
+\(f^{(n)}(0)\) 顺序循环地取 \(0,1,0,-1,\ldots\)（\(n=0,1,2,3,\ldots\)），于是得级数
+\[x-\frac{x^3}{3!}+\frac{x^5}{5!}-\cdots+(-1)^n\frac{x^{2n+1}}{(2n+1)!}+\cdots,\]
+它的收敛半径 \(R=+\infty\)．
+
+对于任何有限的数 \(x\) 与 \(\xi\)（\(\xi\) 在 \(0\) 与 \(x\) 之间），余项的绝对值当 \(n\to\infty\) 时的极限为零：
+\[|R_n(x)|=\left|\frac{\sin\big[\xi+\frac{(n+1)\pi}{2}\big]}{(n+1)!}\,x^{n+1}\right|
+\leq\frac{|x|^{n+1}}{(n+1)!}\to0\quad(n\to\infty).\]
+因此得展开式
+\begin{equation}\sin x=x-\frac{x^3}{3!}+\frac{x^5}{5!}-\cdots+(-1)^n\frac{x^{2n+1}}{(2n+1)!}+\cdots\quad(-\infty<x<+\infty).\tag{4-8}\label{l_c12s4_eq08}\end{equation}
+\end{proof}\end{example}
+以上将函数展开成幂级数的例子，是直接按公式 \(a_n=\dfrac{f^{(n)}(0)}{n!}\) 计算幂级数的系数，最后考察余项 \(R_n(x)\) 是否趋于零．这种直接展开的方法计算量较大，而且研究余项即使在初等函数中也不是一件容易的事．下面介绍间接展开的方法，这就是利用一些已知的函数展开式，通过幂级数的运算（如四则运算、\hyperref[l_p123_diff]{逐项求导}、\hyperref[l_p123_int]{逐项积分}）以及变量代换等，将所给函数展开成幂级数．这样做不但计算简单，而且可以避免研究余项．
+
+前面我们已经求得的幂级数展开式有
+\begin{align}
+\mathrm e^x&=\sum_{n=0}^\infty\frac1{n!}x^n\quad(-\infty<x<+\infty),\tag{4-7}\label{l_c12s4_eq07repeat}\\
+\sin x&=\sum_{n=0}^\infty\frac{(-1)^n}{(2n+1)!}x^{2n+1}\quad(-\infty<x<+\infty),\tag{4-8}\label{l_c12s4_eq08repeat}\\
+\frac1{1+x}&=\sum_{n=0}^\infty(-1)^n x^n\quad(-1<x<1).\tag{4-9}\label{l_c12s4_eq09}
+\end{align}
+利用这三个展开式，可以求得许多函数的幂级数展开式．例如
+
+对 \eqref{l_c12s4_eq09} 式两边从 \(0\) 到 \(x\) 积分，可得
+\begin{equation}
+\ln(1+x)=\sum_{n=0}^\infty\frac{(-1)^n}{n+1}x^{n+1}
+=\sum_{n=1}^\infty\frac{(-1)^{n-1}}{n}x^n\quad(-1<x\leq1);\tag{4-10}\label{l_c12s4_eq10}\end{equation}

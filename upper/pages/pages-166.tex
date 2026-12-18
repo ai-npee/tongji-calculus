@@ -1,0 +1,59 @@
+% 原印166。例2第(4)、(5)条继续。
+\item\leavevmode\phantomsection\label{u_c3s6_ex02_p4}
+由于 $\lim\limits_{x\to+\infty}f(x)=0$，所以图形有一条水平渐近线 $y=0$．
+\item\leavevmode\phantomsection\label{u_c3s6_ex02_p5}
+算出 $f(0)=\dfrac1{\sqrt{2\pi}},f(1)=\dfrac1{\sqrt{2\pi\mathrm e}}$．从而得到函数
+\[
+y=\frac1{\sqrt{2\pi}}\mathrm e^{-\frac{x^2}{2}}
+\]
+图形上的两点 $M_1\left(0,\dfrac1{\sqrt{2\pi}}\right)$ 和 $M_2\left(1,\dfrac1{\sqrt{2\pi\mathrm e}}\right)$．\newline 又由 $f(2)=\dfrac1{\sqrt{2\pi}\mathrm e^2}$ 得 $M_3\left(2,\dfrac1{\sqrt{2\pi}\mathrm e^2}\right)$．
+\end{enumerate}
+
+结合\hyperref[u_c3s6_ex02_p3]{(3)}、\hyperref[u_c3s6_ex02_p4]{(4)}的讨论，画出函数 $y=\dfrac1{\sqrt{2\pi}}\mathrm e^{-\frac{x^2}{2}}$ 在 $[0,+\infty)$ 上的图形．最后，利用图形的对称性，便可得到函数在 $(-\infty,0]$ 上的图形（\hyperref[u_c3s6_fig25]{图~\ref*{u_c3s6_fig25}}）．
+\begin{figure}[H]
+\centering
+\setcounter{figure}{24}
+\input{figures/curve-sketch-gauss.tex}
+\caption{}\label{u_c3s6_fig25}
+\end{figure}
+\end{proof}
+\end{example}
+
+\begin{example}\label{u_c3s6_ex03}
+描绘函数 $y=1+\dfrac{36x}{(x+3)^2}$ 的图形．
+\begin{proof}[解]
+\renewcommand{\qedsymbol}{}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*]
+\item\leavevmode\phantomsection\label{u_c3s6_ex03_p1}
+所给函数 $y=f(x)$ 的定义域为 $(-\infty,-3)$、$(-3,+\infty)$．
+\[
+f'(x)=\frac{36(3-x)}{(x+3)^3},\quad f''(x)=\frac{72(x-6)}{(x+3)^4}.
+\]
+\item\leavevmode\phantomsection\label{u_c3s6_ex03_p2}
+$f'(x)$ 的零点为 $x=3$；$f''(x)$ 的零点为 $x=6$；$x=-3$ 是函数的间断点．点 $x=-3,x=3$ 和 $x=6$ 把定义域划分成四个部分区间：
+\[
+(-\infty,-3),\quad(-3,3],\quad[3,6],\quad[6,+\infty).
+\]
+\item\leavevmode\phantomsection\label{u_c3s6_ex03_p3}
+在各部分区间内 $f'(x)$ 及 $f''(x)$ 的符号、相应曲线弧的升降、凹凸和拐点等如下表：
+\begin{center}
+\renewcommand{\arraystretch}{1.45}
+\setlength{\tabcolsep}{7.4pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{c|c|c|c|c|c|c}
+\hline
+$x$ & $(-\infty,-3)$ & $(-3,3)$ & $3$ & $(3,6)$ & $6$ & $(6,+\infty)$\\
+\hline
+$f'(x)$ & $-$ & $+$ & $0$ & $-$ & $-$ & $-$\\
+\hline
+$f''(x)$ & $-$ & $-$ & $-$ & $-$ & $0$ & $+$\\
+\hline
+$y=f(x)$ 的图形 & \TongjiCurveDownConvex & \TongjiCurveUpConvex & & \TongjiCurveDownConvex & 拐点 & \TongjiCurveDownConcave\\
+\hline
+\end{tabular}
+\end{adjustbox}
+\end{center}
+\item\leavevmode\phantomsection\label{u_c3s6_ex03_p4}
+由于 $\lim\limits_{x\to+\infty}f(x)=1,\lim\limits_{x\to-3}f(x)=-\infty$，所以图形有一条水平渐近线 $y=1$ 和一条铅直渐近线 $x=-3$．
+\item\leavevmode\phantomsection\label{u_c3s6_ex03_p5}
+算出 $x=3,6$ 处的函数值：

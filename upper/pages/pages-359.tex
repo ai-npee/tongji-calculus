@@ -1,0 +1,31 @@
+容易求得一个特解 $y^{*}=\mathrm{e}^t$，于是得\eqref{u_c7s10_eq10}的通解为
+\begin{equation}y=C_1\mathrm{e}^{-\alpha t}+C_2\mathrm{e}^{\alpha t}+C_3\cos\beta t+C_4\sin\beta t+\mathrm{e}^t.\tag{10-11}\label{u_c7s10_eq11}\end{equation}
+再求 $x$．由\eqref{u_c7s10_eq09}式，即有
+\[x=-\mathrm D^3y-\mathrm{e}^t,\]
+以\eqref{u_c7s10_eq11}式代入上式，即得
+\begin{equation}x=\alpha^3C_1\mathrm{e}^{-\alpha t}-\alpha^3C_2\mathrm{e}^{\alpha t}-\beta^3C_3\sin\beta t+\beta^3C_4\cos\beta t-2\mathrm{e}^t.\tag{10-12}\label{u_c7s10_eq12}\end{equation}
+将\eqref{u_c7s10_eq11}和\eqref{u_c7s10_eq12}两个函数联立，就是所求方程组的通解．
+\end{proof}
+这里要注意，在求得一个未知函数以后，再求另一个未知函数时，一般不再积分（积分就会出现新的任意常数，从\eqref{u_c7s10_eq11}、\eqref{u_c7s10_eq12}两式可知两式中的任意常数之间有着确定的关系）．
+
+我们也可用行列式解上述方程组．由\eqref{u_c7s10_eq07}和\eqref{u_c7s10_eq08}，有
+\[\begin{vmatrix}\mathrm D^2-1&\mathrm D\\\mathrm D&\mathrm D^2+1\end{vmatrix} y
+=\begin{vmatrix}\mathrm D^2-1&\mathrm{e}^t\\\mathrm D&0\end{vmatrix},\]
+即
+\[(\mathrm D^4-\mathrm D^2-1)y=-\mathrm{e}^t.\]
+这与\eqref{u_c7s10_eq10}式是一样的．但再求 $x$ 时，不宜再次应用行列式．如再应用行列式，得
+\[\begin{vmatrix}\mathrm D^2-1&\mathrm D\\\mathrm D&\mathrm D^2+1\end{vmatrix}x
+=\begin{vmatrix}\mathrm{e}^t&\mathrm D\\0&\mathrm D^2+1\end{vmatrix},\]
+即
+\[(\mathrm D^4-\mathrm D^2-1)x=2\mathrm{e}^t,\]
+解得
+\[x=A_1\mathrm{e}^{-\alpha t}+A_2\mathrm{e}^{\alpha t}+A_3\cos\beta t+A_4\sin\beta t-2\mathrm{e}^t,\]
+则必须说明 $A_1,A_2,A_3,A_4$ 与 $C_1,C_2,C_3,C_4$ 之间的关系．
+
+注意这里的“系数行列式”
+\[\begin{vmatrix}\mathrm D^2-1&\mathrm D\\\mathrm D&\mathrm D^2+1\end{vmatrix}=\mathrm D^4-\mathrm D^2-1\]
+是 $\mathrm D$ 的四次多项式，这就标志着微分方程组是四阶的，它的通解中一定恰含四个任意常数．
+\subsection*{\texorpdfstring{\textsuperscript{*}}{}习题 7-10}\phantomsection\label{u_c7s10_exercises}\addcontentsline{toc}{subsection}{习题 7-10}
+\begin{enumerate}[label=\arabic*.,ref=\arabic*]
+\item\label{u_c7s10_q01} 求下列微分方程组的通解：
+\setcounter{enumii}{0}

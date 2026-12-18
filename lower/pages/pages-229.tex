@@ -1,0 +1,34 @@
+\begin{example}\label{l_c11s5_ex02} 计算曲面积分 \(\displaystyle\iint_\Sigma xyz\,\mathrm dx\,\mathrm dy\)，其中 \(\Sigma\) 是球面 \(x^2+y^2+z^2=1\) 外侧在 \(x\geq0,\ y\geq0\) 的部分．
+\begin{proof}[解]
+\noindent\begin{minipage}[t]{.58\linewidth}\vspace{0pt}
+把 \(\Sigma\) 分为 \(\Sigma_1\) 和 \(\Sigma_2\) 两部分（\hyperref[l_c11s5_fig24]{图 11-24}），\(\Sigma_1\) 的方程为
+\[z_1=-\sqrt{1-x^2-y^2},\]
+\(\Sigma_2\) 的方程为
+\[z_2=\sqrt{1-x^2-y^2}.\]
+\end{minipage}\hfill
+\begin{minipage}[t]{.33\linewidth}\vspace{0pt}\centering
+\adjustbox{max width=.98\linewidth}{\input{figures/c11s5-fig24.tex}}\captionof{figure}{}\label{l_c11s5_fig24}
+\end{minipage}\par
+\[\iint_\Sigma xyz\,\mathrm dx\,\mathrm dy
+=\iint_{\Sigma_2} xyz\,\mathrm dx\,\mathrm dy+\iint_{\Sigma_1} xyz\,\mathrm dx\,\mathrm dy.\]
+上式右端的第一个积分的积分曲面 \(\Sigma_2\) 取上侧，第二个积分的积分曲面 \(\Sigma_1\) 取下侧，因此分别应用公式 \eqref{l_c11s5_eq03} 及 \eqref{l_c11s5_eq03p}，就有
+\begin{align*}
+\iint_\Sigma xyz\,\mathrm dx\,\mathrm dy
+&=\iint_{D_{xy}}xy\sqrt{1-x^2-y^2}\,\mathrm dx\,\mathrm dy\\
+&\quad-\iint_{D_{xy}}xy\bigl(-\sqrt{1-x^2-y^2}\bigr)\,\mathrm dx\,\mathrm dy\\
+&=2\iint_{D_{xy}}xy\sqrt{1-x^2-y^2}\,\mathrm dx\,\mathrm dy.
+\end{align*}
+其中 \(D_{xy}\) 是 \(\Sigma_1\) 及 \(\Sigma_2\) 在 \(xOy\) 面上的投影区域，就是位于第一象限内的扇形 \(x^2+y^2\leq1\)（\(x\geq0,\ y\geq0\)）．利用极坐标计算这个二重积分如下：
+\begin{align*}
+2\iint_{D_{xy}}xy\sqrt{1-x^2-y^2}\,\mathrm dx\,\mathrm dy
+&=2\iint_{D_{xy}}\rho^2\sin\theta\cos\theta\sqrt{1-\rho^2}\,\rho\,\mathrm d\rho\,\mathrm d\theta\\
+&=\int_0^{\frac\pi2}\sin2\theta\,\mathrm d\theta\int_0^1\rho^3\sqrt{1-\rho^2}\,\mathrm d\rho
+=1\cdot\frac2{15}=\frac2{15},
+\end{align*}
+从而
+\[\iint_\Sigma xyz\,\mathrm dx\,\mathrm dy=\frac2{15}.\]
+\end{proof}\end{example}
+
+\subsection{两类曲面积分之间的联系}\label{l_c11s5_relation}
+设有向曲面 \(\Sigma\) 由方程 \(z=z(x,y)\) 给出，\(\Sigma\) 在 \(xOy\) 面上的投影区域为 \(D_{xy}\)，函数 \(z=z(x,y)\) 在 \(D_{xy}\) 上具有一阶连续偏导数，\(R(x,y,z)\) 在 \(\Sigma\) 上连续．如果 \(\Sigma\) 取上侧，那么由对坐标的曲面积分计算公式 \eqref{l_c11s5_eq03} 有
+\[\iint_\Sigma R(x,y,z)\,\mathrm dx\,\mathrm dy=\iint_{D_{xy}}R[x,y,z(x,y)]\,\mathrm dx\,\mathrm dy.\]

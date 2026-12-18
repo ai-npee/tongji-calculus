@@ -1,0 +1,19 @@
+&\qquad\iiint_\Omega\frac{G\rho(x,y,z)(z-z_0)}{r^3}\,\mathrm dv\Biggr).\end{aligned}\]
+如果考虑平面薄片对薄片外一点 $P_0(x_0,y_0,z_0)$ 处单位质量的质点的引力，设平面薄片占有 $xOy$ 平面上的有界闭区域 $D$，其面密度为 $\mu(x,y)$，那么只要将上式中的密度 $\rho(x,y,z)$ 换成面密度 $\mu(x,y)$，将 $\Omega$ 上的三重积分换成 $D$ 上的二重积分，就可得到相应的计算公式．
+\begin{example}\label{l_ex104_7}设半径为 $R$ 的质量均匀的球占有空间闭区域 $\Omega=\{(x,y,z)\mid x^2+y^2+z^2\leqslant R^2\}$．求它对位于 $M_0(0,0,a)$（$a>R$）处的单位质量的质点的引力．\end{example}
+\noindent\textbf{解}\quad 设球的密度为 $\rho_0$，由球的对称性及质量分布的均匀性知 $F_x=F_y=0$，所求引力沿 $z$ 轴的分量为
+\[\begin{aligned}
+ F_z&=\iiint_\Omega G\rho_0\frac{z-a}{[x^2+y^2+(z-a)^2]^{3/2}}\,\mathrm dv\\
+ &=G\rho_0\int_{-R}^R(z-a)\,\mathrm dz\iint_{x^2+y^2\leqslant R^2-z^2}\frac{\mathrm dx\mathrm dy}{[x^2+y^2+(z-a)^2]^{3/2}}\\
+ &=G\rho_0\int_{-R}^R(z-a)\,\mathrm dz\int_0^{2\pi}\mathrm d\theta\int_0^{\sqrt{R^2-z^2}}\frac{\rho\,\mathrm d\rho}{[\rho^2+(z-a)^2]^{3/2}}\\
+ &=2\pi G\rho_0\int_{-R}^R(z-a)\left(\frac1{a-z}-\frac1{\sqrt{R^2-2az+a^2}}\right)\mathrm dz\\
+ &=2\pi G\rho_0\left[-2R+\frac1a\int_{-R}^R(z-a)\,\mathrm d\sqrt{R^2-2az+a^2}\right]\\
+ &=2\pi G\rho_0\left(-2R+2R-\frac{2R^3}{3a^2}\right)\\
+ &=-G\cdot\frac{4\pi R^3}3\rho_0\cdot \frac1{a^2}=-G\frac M{a^2},\end{aligned}\]
+其中 $M=\dfrac{4\pi R^3}3\rho_0$ 为球的质量．上述结果表明：质量均匀的球对球外一质点的引力如同球的质量集中于球心时两质点间的引力．
+\Needspace{5\baselineskip}
+\subsection*{\hyperref[toc]{习题10-4}}\phantomsection\label{l_c10s4ex}
+\addcontentsline{toc}{subsection}{习题10-4}
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,leftmargin=*]
+\item\label{l_q104_1} 求球面 $x^2+y^2+z^2=a^2$ 含在圆柱面 $x^2+y^2=ax$ 内部的那部分面积．
+\item\label{l_q104_2} 求锥面 $z=\sqrt{x^2+y^2}$ 被柱面 $z^2=2x$ 所割下部分的曲面面积．

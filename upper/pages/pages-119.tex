@@ -1,0 +1,49 @@
+% Original printed folio 119; native LaTeX. No forced page break.
+% 原印119；续例9。误差估计为选读；例10解续至120。
+$0.001$，这样的近似值在一般应用上已经够精确了．如果开方次数较高，就更能体现出用微分进行近似计算的优越性．\par
+
+\end{proof}
+
+\end{example}
+
+
+\subsubsection{误差估计}\label{u_c2s5_errors}
+
+
+\par 在生产实践中，经常要测量各种数据．但是有的数据不易直接测量，这时我们通过测量其他有关数据后，根据某种公式算出所要的数据．例如，要计算圆钢的截面积 $A$，可先用卡尺测量圆钢截面的直径 $D$，然后根据公式 $A=\dfrac\pi4D^2$ 算出 $A$．\par
+
+
+\par 由于测量仪器的精度、测量的条件和测量的方法等各种因素的影响，测得的数据往往带有误差，而根据带有误差的数据计算所得的结果也会有误差，我们把它叫做\CJKunderwave{间接测量误差}．\par
+
+
+\par 下面就讨论怎样利用微分来估计间接测量误差．\par
+
+
+\par 先说明绝对误差、相对误差的概念．\par
+
+
+\par 如果某个量的精确值为 $A$，它的近似值为 $a$，那么 $|A-a|$ 叫做 $a$ 的\CJKunderwave{绝对误差}，而绝对误差与 $|a|$ 的比值 $\dfrac{|A-a|}{|a|}$ 叫做 $a$ 的\CJKunderwave{相对误差}．\par
+
+
+\par 在实际工作中，某个量的精确值往往是无法知道的，于是绝对误差和相对误差也就无法求得．但是根据测量仪器的精度等因素，有时能够确定误差在某一个范围内．如果某个量的精确值是 $A$，测得它的近似值是 $a$，又知道它的误差不超过 $\delta_A$，即\par
+
+
+\[|A-a|\leqslant\delta_A,\]
+
+
+\par\noindent 那么 $\delta_A$ 叫做测量 $A$ 的\CJKunderwave{绝对误差限}，而 $\dfrac{\delta_A}{|a|}$ 叫做测量 $A$ 的\CJKunderwave{相对误差限}．\par
+
+\setcounter{example}{9}
+\begin{example}
+\label{u_c2s5_ex10}设测得圆钢截面的直径 $D=60.03\ \mathrm{mm}$，测量 $D$ 的绝对误差限 $\delta_D=0.05\ \mathrm{mm}$．利用公式
+
+\[A=\frac\pi4D^2\]
+
+
+\par\noindent 计算圆钢的截面积时，试估计面积的误差．\par
+
+
+\begin{proof}[解]
+如果我们把测量 $D$ 时所产生的误差当作自变量 $D$ 的增量 $\Delta D$，那么，利用公式 $A=\dfrac\pi4D^2$ 来计算 $A$ 时所产生的误差就是函数 $A$ 的对应增量 $\Delta A$．当 $|\Delta D|$ 很小时，可以利用微分 $\mathrm dA$ 近似地代替增量 $\Delta A$，即
+
+\[\Delta A\approx\mathrm dA=A'\cdot\Delta D=\frac\pi2D\cdot\Delta D.\]

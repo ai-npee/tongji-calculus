@@ -1,0 +1,16 @@
+% Domain and image of the graph C. Relative coordinates from pages-004.
+\begin{tikzpicture}[x=.95cm,y=.905cm,>=Stealth,font=\footnotesize,inner sep=1pt]
+\draw[->](-.35,0)--(4,0) node[below left,xshift=-1pt,yshift=-1.7pt]{$x$};
+\draw[->](0,-.33)--(0,3.12) node[left,xshift=-1.7pt,yshift=-4pt]{$y$};
+\node[below left] at (0,0) {$O$};
+\draw(0,.32)-|(1,0) (0,1.25)-|(2.67,0) (0,2.24)-|(3.45,0);
+\draw[line width=.85pt](1,.32).. controls (1.72,.52) and (2.19,.81) .. (2.67,1.25)
+ .. controls (3.02,1.58) and (3.24,1.87) .. (3.45,2.24);
+\node at (1.79,.85){$C$};
+\node[anchor=east] at (3.04,1.83){$y=f(x)$};
+\node[below right] at (2.67,1.25){$(x,y)$};
+\node[left] at (0,1.25){$y$};
+\node[below] at (2.67,0){$x$};
+\draw[decorate,decoration={brace,amplitude=2.4pt}](-.29,.32)--(-.29,2.24) node[midway,left=3pt]{$R_f$};
+\draw[decorate,decoration={brace,amplitude=2.4pt}](3.45,-.28)--(1,-.28) node[midway,below=3pt]{$D$};
+\end{tikzpicture}%

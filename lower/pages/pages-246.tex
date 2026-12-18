@@ -1,0 +1,38 @@
+% 原印246：定理3末，第三目环流量与旋度，例3及旋度定义开头。
+\noindent 积分路径在 $G$ 内）
+\begin{equation}
+u(x,y,z)=\int_{x_0}^x P(x,y_0,z_0)\,\mathrm dx+\int_{y_0}^y Q(x,y,z_0)\,\mathrm dy+\int_{z_0}^z R(x,y,z)\,\mathrm dz.
+\tag{7-6$'$}\label{l_e117_6p}
+\end{equation}
+其中 $M_0(x_0,y_0,z_0)$ 为 $G$ 内某一定点，点 $M(x,y,z)\in G$．
+\end{theorem}
+\subsection[\texorpdfstring{\textsuperscript{*}}{*}环流量与旋度]{\texorpdfstring{\textsuperscript{*}}{*}环流量与旋度}\label{l_s117_3}
+设有向量场
+\[\bm A(x,y,z)=P(x,y,z)\bm i+Q(x,y,z)\bm j+R(x,y,z)\bm k,\]
+其中函数 $P,Q$ 与 $R$ 均连续，$\Gamma$ 是 $\bm A$ 的定义域内的一条分段光滑的有向闭曲线，$\bm\tau$ 是 $\Gamma$ 在点 $(x,y,z)$ 处的单位切向量，则积分
+\[\oint_\Gamma\bm A\cdot\bm\tau\,\mathrm ds\]
+称为向量场 $\bm A$ 沿有向闭曲线 $\Gamma$ 的\textbf{环流量}．
+
+由两类曲线积分的关系，环流量又可表达为
+\[\oint_\Gamma \bm A\cdot\bm\tau\,\mathrm ds=\oint_\Gamma\bm A\cdot\mathrm d\bm r=\oint_\Gamma P\,\mathrm dx+Q\,\mathrm dy+R\,\mathrm dz.\]
+\begin{example}\label{l_ex117_3}
+求向量场 $\bm A=(x^2-y)\bm i+4z\bm j+x^2\bm k$ 沿闭曲线 $\Gamma$ 的环流量，其中 $\Gamma$ 为锥面 $z=\sqrt{x^2+y^2}$ 和平面 $z=2$ 的交线，从 $z$ 轴正向看 $\Gamma$ 为逆时针方向．
+\end{example}
+\begin{proof}[解]\renewcommand{\qed}{}
+$\Gamma$ 的向量方程为
+\[\bm r=2\cos\theta\,\bm i+2\sin\theta\,\bm j+2\bm k,\quad 0\leqslant\theta\leqslant2\pi.\]
+于是
+\[\bm A=(x^2-y)\bm i+4z\bm j+x^2\bm k
+=(4\cos^2\theta-2\sin\theta)\bm i+8\bm j+4\cos^2\theta\,\bm k,\]
+\[\mathrm d\bm r=(-2\sin\theta\,\mathrm d\theta)\bm i+(2\cos\theta\,\mathrm d\theta)\bm j,\]
+\[\oint_\Gamma\bm A\cdot\bm\tau\,\mathrm ds=\oint_\Gamma\bm A\cdot\mathrm d\bm r
+=\int_0^{2\pi}(-8\cos^2\theta\sin\theta+4\sin^2\theta+16\cos\theta)\,\mathrm d\theta=4\pi.\]
+\end{proof}
+类似于由向量场 $\bm A$ 的通量可以引出向量场 $\bm A$ 在一点的通量密度（即散度）一样，由向量场 $\bm A$ 沿一闭曲线的环流量可以引出向量场 $\bm A$ 在一点的环量密度或旋度．它是一个向量，定义如下：
+
+设有一向量场
+\[\bm A(x,y,z)=P(x,y,z)\bm i+Q(x,y,z)\bm j+R(x,y,z)\bm k,\]
+其中函数 $P,Q$ 与 $R$ 均具有一阶连续偏导数，则向量
+\[\left(\frac{\partial R}{\partial y}-\frac{\partial Q}{\partial z}\right)\bm i+
+ \left(\frac{\partial P}{\partial z}-\frac{\partial R}{\partial x}\right)\bm j+
+ \left(\frac{\partial Q}{\partial x}-\frac{\partial P}{\partial y}\right)\bm k\]

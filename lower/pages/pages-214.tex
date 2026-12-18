@@ -1,0 +1,32 @@
+\begin{example}\label{l_ex113_6}验证：在整个 $xOy$ 面内，$xy^2\,\mathrm dx+x^2y\,\mathrm dy$ 是某个函数的全微分，并求出一个这样的函数．\end{example}
+\noindent\textbf{解}\quad 现在 $P=xy^2,Q=x^2y$，且
+\[\frac{\partial P}{\partial y}=2xy=\frac{\partial Q}{\partial x}\]
+在整个 $xOy$ 面内恒成立，因此在整个 $xOy$ 面内，$xy^2\,\mathrm dx+x^2y\,\mathrm dy$ 是某个函数的全微分．
+
+取积分路线如\hyperref[l_f11_18]{图11-18}所示，利用公式 \eqref{l_e113_6} 得所求函数为
+\[\begin{aligned}u(x,y)&=\int_{(0,0)}^{(x,y)}xy^2\,\mathrm dx+x^2y\,\mathrm dy\\
+&=\int_{OA}xy^2\,\mathrm dx+x^2y\,\mathrm dy+\int_{AB}xy^2\,\mathrm dx+x^2y\,\mathrm dy\\
+&=0+\int_0^y x^2y\,\mathrm dy=x^2\int_0^y y\,\mathrm dy=\frac{x^2y^2}{2}.\end{aligned}\]
+\begin{center}\begin{minipage}[t]{.38\linewidth}\vspace{0pt}\centering\captionsetup{type=figure}\adjustbox{max width=\linewidth}{\input{figures/ch11s03-fig-18.tex}}\caption{}\label{l_f11_18}\end{minipage}\end{center}
+\subsubsection*{\optionalmark 全微分方程}
+利用二元函数的全微分求积，还可以用来求解下面一类一阶微分方程．
+
+一个微分方程写成
+\begin{equation}\label{l_e113_7}P(x,y)\,\mathrm dx+Q(x,y)\,\mathrm dy=0\tag{3-7}\end{equation}
+的形式后，如果它的左端恰好是某一个函数 $u(x,y)$ 的全微分：
+\[\mathrm du(x,y)=P(x,y)\,\mathrm dx+Q(x,y)\,\mathrm dy,\]
+那么方程 \eqref{l_e113_7} 就叫做\CJKunderwave{全微分方程}．
+
+容易知道，如果方程 \eqref{l_e113_7} 的左端是函数 $u(x,y)$ 的全微分，那么
+\[u(x,y)=C\]
+就是全微分方程 \eqref{l_e113_7} 的隐式通解，其中 $C$ 是任意常数．
+
+由\hyperref[l_t113_3]{定理3}及公式 \eqref{l_e113_6} 可知，当 $P(x,y)$ 与 $Q(x,y)$ 在单连通域 $G$ 内具有一阶连续偏导数时，方程 \eqref{l_e113_7} 成为全微分方程的充分必要条件是
+\[\frac{\partial P}{\partial y}=\frac{\partial Q}{\partial x}\]
+在区域 $G$ 内恒成立，且当此条件满足时，全微分方程 \eqref{l_e113_7} 的通解为
+\begin{equation}\label{l_e113_8}u(x,y)=\int_{(x_0,y_0)}^{(x,y)}P(x,y)\,\mathrm dx+Q(x,y)\,\mathrm dy=C,\tag{3-8}\end{equation}
+其中 $x_0$ 与 $y_0$ 是在区域 $G$ 内适当选定的点 $M_0$ 的坐标．
+\begin{example}\label{l_ex113_7}求解方程
+\[(5x^4+3xy^2-y^3)\,\mathrm dx+(3x^2y-3xy^2+y^2)\,\mathrm dy=0.\]\end{example}
+\noindent\textbf{解}\quad 设 $P(x,y)=5x^4+3xy^2-y^3,Q(x,y)=3x^2y-3xy^2+y^2$，则
+\[\frac{\partial P}{\partial y}=6xy-3y^2=\frac{\partial Q}{\partial x},\]

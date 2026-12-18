@@ -1,0 +1,18 @@
+% 原印125图3-1。弦AB、两处水平切线、a/xi/b的投影。
+\begin{tikzpicture}[x=8.15mm,y=8.1mm,>=latex,font=\scriptsize,line cap=round]
+\draw[thin,->] (-.18,0)--(5.60,0) node[below left] {$x$};
+\draw[thin,->] (0,-.17)--(0,4.18) node[left] {$y$};
+\node[below left] at (0,0) {$O$};
+\draw[thin,densely dashed] (.91,0) node[below] {$a$}--(.91,2.23)
+ (1.85,0) node[below] {$\xi$}--(1.85,2.81)
+ (4.65,0) node[below] {$b$}--(4.65,2.23);
+\draw[thin] (.91,2.23)--(4.65,2.23);
+\draw[semithick] (.91,2.23).. controls (1.20,2.57) and (1.54,2.81) .. (1.85,2.81)
+ .. controls (2.55,2.81) and (3.14,1.61) .. (3.73,1.61)
+ .. controls (4.03,1.61) and (4.34,1.88) .. (4.65,2.23);
+\draw[thin] (1.16,2.81)--(2.62,2.81) (2.92,1.61)--(4.47,1.61);
+\fill (.91,2.23) circle[radius=.45mm] node[left] {$A$};
+\fill (4.65,2.23) circle[radius=.45mm] node[right] {$B$};
+\fill (1.85,2.81) circle[radius=.45mm] node[above,inner sep=.7pt] {$C$};
+\fill (3.73,1.61) circle[radius=.45mm] node[below,inner sep=.7pt] {$D$};
+\end{tikzpicture}

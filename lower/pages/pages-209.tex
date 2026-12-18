@@ -1,0 +1,19 @@
+果对于 $G$ 内任意指定的两个点 $A,B$ 以及 $G$ 内从点 $A$ 到点 $B$ 的任意两条曲线 $L_1,L_2$（\hyperref[l_f11_14]{图11-14}），等式
+\[\int_{L_1}P\,\mathrm dx+Q\,\mathrm dy=\int_{L_2}P\,\mathrm dx+Q\,\mathrm dy\]
+恒成立，就说\CJKunderwave{曲线积分} $\int_L P\,\mathrm dx+Q\,\mathrm dy$ \CJKunderwave{在 $G$ 内与路径无关}，否则便说\CJKunderwave{与路径有关}．
+\begin{center}\begin{minipage}[t]{.38\linewidth}\vspace{0pt}\centering\captionsetup{type=figure}\adjustbox{max width=\linewidth}{\input{figures/ch11s03-fig-14.tex}}\caption{}\label{l_f11_14}\end{minipage}\end{center}
+在以上叙述中注意到，如果曲线积分与路径无关，那么
+\[\int_{L_1}P\,\mathrm dx+Q\,\mathrm dy=\int_{L_2}P\,\mathrm dx+Q\,\mathrm dy.\]
+由于
+\[\int_{L_2}P\,\mathrm dx+Q\,\mathrm dy=-\int_{L_2^-}P\,\mathrm dx+Q\,\mathrm dy,\]
+所以
+\[\int_{L_1}P\,\mathrm dx+Q\,\mathrm dy+\int_{L_2^-}P\,\mathrm dx+Q\,\mathrm dy=0,\]
+从而
+\[\oint_{L_1+L_2^-}P\,\mathrm dx+Q\,\mathrm dy=0,\]
+这里 $L_1+L_2^-$ 是一条有向闭曲线．因此，在区域 $G$ 内由曲线积分与路径无关可推得在 $G$ 内沿闭曲线的曲线积分为零．反过来，如果在区域 $G$ 内沿任意闭曲线的曲线积分为零，也可推得在 $G$ 内曲线积分与路径无关．由此得出结论：曲线积分 $\int_LP\,\mathrm dx+Q\,\mathrm dy$ 在 $G$ 内与路径无关相当于沿 $G$ 内任意闭曲线 $C$ 的曲线积分 $\oint_C P\,\mathrm dx+Q\,\mathrm dy$ 等于零．
+\begin{theorem}\label{l_t113_2}设区域 $G$ 是一个单连通域，若函数 $P(x,y)$ 与 $Q(x,y)$ 在 $G$ 内具有一阶连续偏导数，则曲线积分 $\int_L P\,\mathrm dx+Q\,\mathrm dy$ 在 $G$ 内与路径无关（或沿 $G$ 内任意闭曲线的曲线积分为零）的充分必要条件是
+\begin{equation}\label{l_e113_5}\frac{\partial P}{\partial y}=\frac{\partial Q}{\partial x}\tag{3-5}\end{equation}
+在 $G$ 内恒成立．\end{theorem}
+\begin{proof}
+先证条件 \eqref{l_e113_5} 是充分的．在 $G$ 内任取一条闭曲线 $C$，要证当条件 \eqref{l_e113_5} 成立时有\[\oint_C P\,\mathrm dx+Q\,\mathrm dy=0.\] 因为 $G$ 是单连通的，所以闭曲线 $C$ 所围成的闭区域 $D$ 全部在 $G$ 内，于是 \eqref{l_e113_5} 式在 $D$ 上恒成立．应用格林公式，有
+\[\iint_D\left(\frac{\partial Q}{\partial x}-\frac{\partial P}{\partial y}\right)\mathrm dx\mathrm dy=\oint_C P\,\mathrm dx+Q\,\mathrm dy.\]

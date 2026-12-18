@@ -1,0 +1,32 @@
+% 原印324，例3承上；例4悬链线及图7-6，证明跨325—326。
+\[\left.y\right|_{x=0}=1,\quad\left.y'\right|_{x=0}=3\]
+的特解．
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+所给方程是 $y''=f(x,y')$ 型的．设 $y'=p$，代入方程并分离变量后，有
+\[\frac{\mathrm dp}{p}=\frac{2x}{1+x^2}\,\mathrm dx.\]
+两端积分，得
+\[\ln|p|=\ln(1+x^2)+C,\]
+即
+\[p=y'=C_1(1+x^2)\quad(C_1=\pm\mathrm e^C).\]
+由条件 $\left.y'\right|_{x=0}=3$，得
+\[C_1=3,\]
+所以
+\[y'=3(1+x^2).\]
+两端再积分，得
+\[y=x^3+3x+C_2.\]
+又由条件 $\left.y\right|_{x=0}=1$，得
+\[C_2=1,\]
+于是所求的特解为
+\[y=x^3+3x+1.\]
+\end{proof}\end{example}
+\begin{example}\label{u_c7s5_ex04}
+设有一均匀、柔软的绳索，两端固定，绳索仅受重力的作用而下垂．试问该绳索在平衡状态时是怎样的曲线？
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+设绳索的最低点为 $A$．取 $y$ 轴通过点 $A$ 铅直向上，并取 $x$ 轴水平向右．且 $|OA|$ 等于某个定值（这个定值将在以后说明）．设绳索曲线的方程为 $y=\varphi(x)$．考察绳索上点 $A$ 到另一点 $M(x,y)$ 间的一段弧 $\overset{\frown}{AM}$，设其长为 $s$．假定绳索的线密度为 $\rho$，则弧 $\overset{\frown}{AM}$ 所受重力为 $\rho gs$．由于绳索是柔软的，因而在点 $A$ 处的张力沿水平的切线方向，其大小设为 $H$；在点 $M$ 处的张力沿该点处的切线方向，设其倾角为 $\theta$，其大小为 $T$（\hyperref[u_c7s5_fig06]{图7-6}）．
+\begin{figure}[H]\centering
+\input{figures/figure-7-06.tex}%
+\caption{}\label{u_c7s5_fig06}
+\end{figure}
+因作用于弧段 $\overset{\frown}{AM}$ 的外力相互平衡，把作用于弧 $\overset{\frown}{AM}$ 上的力沿铅直及水平方向分解，得
+\[T\sin\theta=\rho gs,\ T\cos\theta=H.\]
+将此两式相除，得

@@ -1,0 +1,154 @@
+% Original printed folio 052; native LaTeX. No forced page break.
+% 原印052；原PDF物理067；须按印号拼流，不单独编译。
+% 原印 52 首段；承原印 51 的柯西准则必要性。
+
+\par\noindent 因此，当 $m>N$，$n>N$ 时，有\par
+
+
+\[\begin{aligned}
+|x_n-x_m|&=|(x_n-a)-(x_m-a)|\\
+&\leqslant |x_n-a|+|x_m-a|<\frac{\varepsilon}2+\frac{\varepsilon}2=\varepsilon,
+\end{aligned}\]
+
+
+\par\noindent 所以条件是必要的．\par
+
+
+\par 充分性这里不予证明．\par
+
+
+\end{proof}
+
+% 原印 52，PDF 物理 67；开头必要性结尾在 cauchy_close.tex。
+
+\par 这准则的几何意义表示，数列 $\{x_n\}$ 收敛的充分必要条件是：对于任意给定的正数 $\varepsilon$，在数轴上一切具有足够大号码的点 $x_n$ 中，任意两点间的距离小于 $\varepsilon$．\par
+
+
+\par \hyperref[u_c1s6_cauchy]{柯西极限存在准则}有时也叫做\CJKunderwave{柯西审敛原理}．\par
+
+
+\subsection*{习题 1-6}\phantomsection\label{u_c1s6_exercises}\addcontentsline{toc}{subsection}{习题 1-6}
+
+
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,start=1]
+\ifcsname r@answer:u_c1s6_q01\endcsname\item[{\hyperref[answer:u_c1s6_q01]{1.}}]\refstepcounter{enumi}\leavevmode\phantomsection\label{u_c1s6_q01}\else\item\leavevmode\phantomsection\label{u_c1s6_q01}\fi{} 计算下列极限：
+
+
+\par\noindent \begin{minipage}[t]{.49\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=1,leftmargin=*,nosep,topsep=0pt]
+
+\item $\displaystyle\lim_{x\to0}\frac{\sin\omega x}{x}$；
+\end{enumerate}
+\end{minipage}\unskip\hfill\begin{minipage}[t]{.49\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=2,leftmargin=*,nosep,topsep=0pt]
+
+\item $\displaystyle\lim_{x\to0}\frac{\tan3x}{x}$；
+\end{enumerate}
+\end{minipage}\par
+
+\par\noindent \begin{minipage}[t]{.49\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=3,leftmargin=*,nosep,topsep=0pt]
+
+\item $\displaystyle\lim_{x\to0}\frac{\sin2x}{\sin5x}$；
+\end{enumerate}
+\end{minipage}\unskip\hfill\begin{minipage}[t]{.49\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=4,leftmargin=*,nosep,topsep=0pt]
+
+\item $\displaystyle\lim_{x\to0}x\cot x$；
+\end{enumerate}
+\end{minipage}\par
+
+\par\noindent \begin{minipage}[t]{.49\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=5,leftmargin=*,nosep,topsep=0pt]
+
+\item $\displaystyle\lim_{x\to0}\frac{1-\cos2x}{x\sin x}$；
+\end{enumerate}
+\end{minipage}\unskip\hfill\begin{minipage}[t]{.49\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=6,leftmargin=*,nosep,topsep=0pt]
+
+\item $\displaystyle\lim_{n\to\infty}2^n\sin\frac{x}{2^n}$（$x$ 为不等于零的常数）．
+\end{enumerate}
+\end{minipage}\par
+
+
+\end{enumerate}
+
+
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,start=2]
+\ifcsname r@answer:u_c1s6_q02\endcsname\item[{\hyperref[answer:u_c1s6_q02]{2.}}]\refstepcounter{enumi}\leavevmode\phantomsection\label{u_c1s6_q02}\else\item\leavevmode\phantomsection\label{u_c1s6_q02}\fi{} 计算下列极限：
+
+
+\par\noindent \begin{minipage}[t]{.49\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=1,leftmargin=*,nosep,topsep=0pt]
+
+\item $\displaystyle\lim_{x\to0}(1-x)^{\frac1x}$；
+\end{enumerate}
+\end{minipage}\unskip\hfill\begin{minipage}[t]{.49\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=2,leftmargin=*,nosep,topsep=0pt]
+
+\item $\displaystyle\lim_{x\to0}(1+2x)^{\frac1x}$；
+\end{enumerate}
+\end{minipage}\par
+
+\par\noindent \begin{minipage}[t]{.49\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=3,leftmargin=*,nosep,topsep=0pt]
+
+\item $\displaystyle\lim_{x\to\infty}\left(\frac{1+x}{x}\right)^{2x}$；
+\end{enumerate}
+\end{minipage}\unskip\hfill\begin{minipage}[t]{.49\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=4,leftmargin=*,nosep,topsep=0pt]
+
+\item $\displaystyle\lim_{x\to\infty}\left(1-\frac1x\right)^{kx}$（$k$ 为正整数）．
+\end{enumerate}
+\end{minipage}\par
+
+
+\end{enumerate}
+
+
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,start=3]
+\ifcsname r@answer:u_c1s6_q03\endcsname\item[{\hyperref[answer:u_c1s6_q03]{3.}}]\refstepcounter{enumi}\leavevmode\phantomsection\label{u_c1s6_q03}\else\item\leavevmode\phantomsection\label{u_c1s6_q03}\fi{} \optionalmark{} 根据函数极限的定义，证明极限存在的\hyperref[u_c1s6_squeeze_function]{I′}．
+\end{enumerate}
+
+
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,start=4]
+\ifcsname r@answer:u_c1s6_q04\endcsname\item[{\hyperref[answer:u_c1s6_q04]{4.}}]\refstepcounter{enumi}\leavevmode\phantomsection\label{u_c1s6_q04}\else\item\leavevmode\phantomsection\label{u_c1s6_q04}\fi{} 利用极限存在准则证明：
+
+
+\par\noindent \begin{minipage}[t]{.274\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=1,leftmargin=*,nosep,topsep=0pt]
+
+\item $\displaystyle\lim_{n\to\infty}\sqrt{1+\frac1n}=1$；
+\end{enumerate}
+\end{minipage}\unskip\hfill\begin{minipage}[t]{.706\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=2,leftmargin=*,nosep,topsep=0pt]
+
+\item $\displaystyle\lim_{n\to\infty}n\left(\frac1{n^2+\pi}+\frac1{n^2+2\pi}+\cdots+\frac1{n^2+n\pi}\right)=1$；
+\end{enumerate}
+\end{minipage}\par
+
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=3,leftmargin=*,nosep,topsep=0pt]
+
+\item 数列 $\sqrt2$，$\sqrt{2+\sqrt2}$，$\sqrt{2+\sqrt{2+\sqrt2}}$，$\ldots$ 的极限存在；
+\end{enumerate}
+
+\par\noindent \begin{minipage}[t]{.49\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=4,leftmargin=*,nosep,topsep=0pt]
+
+\item\label{u_c1s6_q04_p04} $\displaystyle\lim_{x\to0}\sqrt[n]{1+x}=1$；
+\end{enumerate}
+\end{minipage}\unskip\hfill\begin{minipage}[t]{.49\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=5,leftmargin=*,nosep,topsep=0pt]
+
+\item $\displaystyle\lim_{x\to0^+}x\left[\frac1x\right]=1$．
+\end{enumerate}
+\end{minipage}\par
+
+
+\end{enumerate}
+
+
+\section{无穷小的比较}\label{u_c1s7}
+
+
+\par 在\hyperref[u_c1s5]{第五节}中我们已经知道，两个无穷小的和、差及乘积仍旧是无穷小．但是，关于两个无穷小的商，却会出现不同的情况，例如，当 $x\to0$ 时，$3x,x^2,\sin x$ 都是无穷小，而\par

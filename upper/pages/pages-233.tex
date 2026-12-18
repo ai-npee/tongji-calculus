@@ -1,0 +1,33 @@
+\begin{proof} 因为函数 \(f(x)\) 在区间 \([a,b]\) 上可积，所以不论把 \([a,b]\) 怎样分，积分和的极限总是不变的．因此，在分区间时，可以使 \(c\) 永远是个分点．那么，\([a,b]\) 上的积分和等于 \([a,c]\) 上的积分和加 \([c,b]\) 上的积分和，记为
+\[\sum_{[a,b]} f(\xi_i)\Delta x_i=\sum_{[a,c]} f(\xi_i)\Delta x_i+\sum_{[c,b]} f(\xi_i)\Delta x_i.\]
+令 \(\lambda\to0\)，上式两端同时取极限，即得
+\[\int_a^b f(x)\,\mathrm dx=\int_a^c f(x)\,\mathrm dx+\int_c^b f(x)\,\mathrm dx.\]
+\end{proof}
+这个性质表明定积分对于积分区间具有\CJKunderwave{可加性}．
+
+按定积分的补充规定，我们有：不论 \(a,b,c\) 的相对位置如何，总有等式
+\[\int_a^b f(x)\,\mathrm dx=\int_a^c f(x)\,\mathrm dx+\int_c^b f(x)\,\mathrm dx\]
+成立．例如，当 \(a<b<c\) 时，由于
+\[\int_a^c f(x)\,\mathrm dx=\int_a^b f(x)\,\mathrm dx+\int_b^c f(x)\,\mathrm dx,\]
+于是得
+\begin{align*}
+\int_a^b f(x)\,\mathrm dx&=\int_a^c f(x)\,\mathrm dx-\int_b^c f(x)\,\mathrm dx\\
+&=\int_a^c f(x)\,\mathrm dx+\int_c^b f(x)\,\mathrm dx.
+\end{align*}
+\begin{property}\label{u_c5s1_prop03} 如果在区间 \([a,b]\) 上 \(f(x)\equiv1\)，那么
+\[\int_a^b1\,\mathrm dx=\int_a^b\mathrm dx=b-a.\]
+\end{property}
+这个性质的证明请读者自己完成．
+\begin{property}\label{u_c5s1_prop04} 如果在区间 \([a,b]\) 上 \(f(x)\geq0\)，那么
+\[\int_a^b f(x)\,\mathrm dx\geq0\quad(a<b).\]
+\end{property}
+\begin{proof} 因为 \(f(x)\geq0\)，所以
+\[f(\xi_i)\geq0\quad(i=1,2,\ldots,n).\]
+又由于 \(\Delta x_i\geq0\)（\(i=1,2,\ldots,n\)），因此
+\[\sum_{i=1}^n f(\xi_i)\Delta x_i\geq0,\]
+令 \(\lambda=\max\{\Delta x_1,\ldots,\Delta x_n\}\to0\)，便得要证的不等式．
+\end{proof}
+\begin{corollary}\label{u_c5s1_cor01} 如果在区间 \([a,b]\) 上 \(f(x)\leq g(x)\)，那么
+\[\int_a^b f(x)\,\mathrm dx\leq\int_a^b g(x)\,\mathrm dx\quad(a<b).\]
+\end{corollary}
+\begin{proof} 因为 \(g(x)-f(x)\geq0\)，由\hyperref[u_c5s1_prop04]{性质 4} 得

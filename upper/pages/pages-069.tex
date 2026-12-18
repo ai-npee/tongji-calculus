@@ -1,0 +1,63 @@
+% Original printed folio 069; native LaTeX. No forced page break.
+% 原印69，物理84；开始仍属例1证明。
+
+\[f(0)=1>0,\qquad f(1)=-2<0.\]
+
+
+\par\noindent 根据\hyperref[u_c1s10_zero_thm]{零点定理}，在 $(0,1)$ 内至少有一点 $\xi$，使得\par
+
+
+\[f(\xi)=0,\]
+
+
+\par\noindent 即\par
+
+
+\[\xi^3-4\xi^2+1=0\qquad(0<\xi<1).\]
+
+
+\par\noindent 这等式说明方程 $x^3-4x^2+1=0$ 在区间 $(0,1)$ 内至少有一个根是 $\xi$．\par
+
+\end{proof}
+
+\end{example}
+
+
+\subsection{一致连续性}\label{u_c1s10_uniform}
+
+
+\par 我们先介绍函数的一致连续性概念．\par
+
+
+\par 设函数在区间 $I$ 上连续，$x_0$ 是在 $I$ 上任意取定的一个点．由于 $f(x)$ 在点 $x_0$ 连续，因此 $\forall\,\varepsilon>0$，$\exists\,\delta>0$，使得当 $|x-x_0|<\delta$ 时，就有 $|f(x)-f(x_0)|<\varepsilon$．通常这个 $\delta$ 不仅与 $\varepsilon$ 有关，而且与所取定的 $x_0$ 有关，即使 $\varepsilon$ 不变，但选取区间 $I$ 上的其他点作为 $x_0$ 时，这个 $\delta$ 就不一定适用了．可是对于某些函数，却有这样一种重要情形：存在着只与 $\varepsilon$ 有关，而对区间 $I$ 上任何点 $x_0$ 都能适用的正数 $\delta$，即对任何 $x_0\in I$，只要 $|x-x_0|<\delta$ 时，就有 $|f(x)-f(x_0)|<\varepsilon$．如果函数 $f(x)$ 在区间 $I$ 上能使这种情形发生，就说函数 $f(x)$ 在区间 $I$ 上是\CJKunderwave{一致连续}的．\par
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{定义}]\phantomsection\label{u_c1s10_uniform_def}
+\begingroup\bfseries 设函数 $f(x)$ 在区间 $I$ 上有定义．如果对于任意给定的正数 $\varepsilon$，总存在正数 $\delta$，使得对于区间 $I$ 上的任意两点 $x_1$、$x_2$，当 $|x_1-x_2|<\delta$ 时，有
+
+\[|f(x_1)-f(x_2)|<\varepsilon,\]
+
+
+\par\noindent 那么称函数 $f(x)$ 在区间 $I$ 上一致连续．\par
+
+\endgroup
+\end{trivlist}
+
+
+\par 一致连续性表示，不论在区间 $I$ 的任何部分，只要自变量的两个数值接近到一定程度，就可使对应的函数值达到所指定的接近程度．\par
+
+
+\par 由上述定义可知，如果函数 $f(x)$ 在区间 $I$ 上一致连续，那么 $f(x)$ 在区间 $I$ 上也是连续的．但反过来不一定成立，举例说明如下：\par
+
+\setcounter{example}{1}
+\begin{example}
+\label{u_c1s10_q_ex2}函数 $f(x)=\dfrac1x$ 在区间 $(0,1]$ 上是连续的，但不是一致连续的．
+
+\par 因为函数 $f(x)=\dfrac1x$ 是初等函数，它在区间 $(0,1]$ 上有定义，所以在 $(0,1]$ 上是连续的．\par
+
+
+\par $\forall\,\varepsilon>0$（$0<\varepsilon<1$），假定 $f(x)=\dfrac1x$ 在 $(0,1]$ 上一致连续，应该 $\exists\,\delta>0$，使得对于 $(0,1]$ 上的任意两个值 $x_1$、$x_2$，当 $|x_1-x_2|<\delta$ 时，就有 $|f(x_1)-f(x_2)|<\varepsilon$．\par
+
+
+\par 现在取原点附近的两点\par

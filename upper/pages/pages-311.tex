@@ -1,0 +1,24 @@
+% 原印311；继承例2证明。
+线经点 $M$ 反射后是一条与 $x$ 轴平行的直线 $MS$．又设过点 $M$ 的切线 $AT$ 与 $x$ 轴的夹角为 $\alpha$．根据题意，$\angle SMT=\alpha$．另一方面，$\angle OMA$ 是入射角的余角，$\angle SMT$ 是反射角的余角，于是由光学中的反射定律有 $\angle OMA=\angle SMT=\alpha$．从而 $AO=OM$，但
+$AO=AP-OP=PM\cot\alpha-OP=\dfrac{y}{y'}-x$，而 $OM=\sqrt{x^2+y^2}$．于是得微分方程
+\[\frac{y}{y'}-x=\sqrt{x^2+y^2}.\]
+把 $x$ 看作因变量，$y$ 看作自变量，当 $y>0$ 时，上式即为
+\[\frac{\mathrm dx}{\mathrm dy}=\frac xy+\sqrt{\left(\frac xy\right)^2+1},\]
+这是齐次方程．令 $\dfrac xy=v$，则 $x=yv$，$\dfrac{\mathrm dx}{\mathrm dy}=v+y\dfrac{\mathrm dv}{\mathrm dy}$，代入上式，得
+\[v+y\frac{\mathrm dv}{\mathrm dy}=v+\sqrt{v^2+1},\]
+即
+\[y\frac{\mathrm dv}{\mathrm dy}=\sqrt{v^2+1}.\]
+分离变量，得
+\[\frac{\mathrm dv}{\sqrt{v^2+1}}=\frac{\mathrm dy}{y}.\]
+积分，得
+\[\ln(v+\sqrt{v^2+1})=\ln y-\ln C,\]
+或
+\[v+\sqrt{v^2+1}=\frac yC.\]
+由
+\[\left(\frac yC-v\right)^2=v^2+1,\]
+得
+\[\frac{y^2}{C^2}-\frac{2yv}{C}=1,\]
+以 $yv=x$ 代入上式，得
+\[y^2=2C\left(x+\frac C2\right).\]
+这是以 $x$ 轴为轴、焦点在原点的抛物线．
+\end{proof}\end{example}

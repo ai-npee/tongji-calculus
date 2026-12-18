@@ -1,0 +1,20 @@
+% 图1-33（原印56）：函数增量的几何解释。
+\begin{tikzpicture}[x=8.2mm,y=9mm,>=Latex,inner sep=1pt,font=\small]
+  \coordinate (B) at (1.72,1.65);
+  \coordinate (C) at (2.43,2.01);
+  \draw[->] (0,0)--(3.48,0) node[above right]{$x$};
+  \draw[->] (0,0)--(0,2.70) node[left]{$y$};
+  \draw[dashed] (0,1.65)--(2.43,1.65) (0,2.01)--(C)
+                (1.72,0)--(B) (2.43,0)--(C);
+  \draw[thick] (.47,.79) .. controls (1.00,1.40) and (1.45,1.53) .. (B)
+                   .. controls (2.05,1.80) and (2.22,1.91) .. (C)
+                   .. controls (2.77,2.21) and (3.05,2.34) .. (3.29,2.42);
+  \node[below left] at (0,0){$O$};
+  \node[left] at (0,2.01){$f(x_0+\Delta x)$};
+  \node[left] at (0,1.65){$f(x_0)$};
+  \node[below] at (1.67,0){$x_0$};
+  \node[below] at (2.76,0){$x_0+\Delta x$};
+  \node[below] at (2.08,1.63){$\Delta x$};
+  \node[right] at (2.43,1.80){$\Delta y$};
+  \node[above left] at (3.26,2.45){$y=f(x)$};
+\end{tikzpicture}

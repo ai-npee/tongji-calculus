@@ -1,0 +1,89 @@
+% Original printed folio 081; native LaTeX. No forced page break.
+% 原印81，物理96。
+\setcounter{example}{7}
+\begin{example}
+\label{u_c2s1_q_ex8}求等边双曲线 $y=\dfrac1x$ 在点 $\left(\dfrac12,2\right)$ 处的切线的斜率，并写出在该点处的切线方程和法线方程．
+
+\begin{proof}[解]
+根据导数的几何意义知道，所求切线的斜率为
+
+\[k_1=\left.y'\right|_{x=\frac12}.\]
+
+
+\par\noindent 由于 $y'=\left(\dfrac1x\right)'=-\dfrac1{x^2}$，于是\par
+
+
+\[k_1=\left.-\frac1{x^2}\right|_{x=\frac12}=-4.\]
+
+
+\par\noindent 从而所求切线方程为\par
+
+
+\[y-2=-4\left(x-\frac12\right),\]
+
+
+\par\noindent 即\par
+
+
+\[4x+y-4=0.\]
+
+
+\par 所求法线的斜率为\par
+
+
+\[k_2=-\frac1{k_1}=\frac14,\]
+
+
+\par\noindent 于是所求法线方程为\par
+
+
+\[y-2=\frac14\left(x-\frac12\right),\]
+
+
+\par\noindent 即\par
+
+
+\[2x-8y+15=0.\]
+
+\end{proof}
+
+\end{example}
+
+\setcounter{example}{8}
+\begin{example}
+\label{u_c2s1_q_ex9}求曲线 $y=x^{\frac32}$ 的通过点 $(0,-4)$ 的切线方程．
+
+\begin{proof}[解]
+设切点为 $(x_0,y_0)$，则切线的斜率为
+
+\[f'(x_0)=\left.\frac32\sqrt x\right|_{x=x_0}=\frac32\sqrt{x_0}.\]
+
+
+\par\noindent 于是所求切线方程可设为\par
+
+
+\begin{equation}
+y-y_0=\frac32\sqrt{x_0}(x-x_0).
+\tag{1-7}\label{u_c2s1_tangent_equation}
+\end{equation}
+
+
+\par 因切点 $(x_0,y_0)$ 在曲线 $y=x^{\frac32}$ 上，故有\par
+
+
+\begin{equation}
+y_0=x_0^{\frac32},
+\tag{1-8}\label{u_c2s1_contact_coords}
+\end{equation}
+
+
+\par 由已知切线\hyperref[u_c2s1_tangent_equation]{(1-7)}通过点 $(0,-4)$，故有\par
+
+
+\begin{equation}
+-4-y_0=\frac32\sqrt{x_0}(0-x_0).
+\tag{1-9}\label{u_c2s1_tangent_passes}
+\end{equation}
+
+
+\par 求得方程\hyperref[u_c2s1_contact_coords]{(1-8)}及\hyperref[u_c2s1_tangent_passes]{(1-9)}组成的方程组的解为 $x_0=4,y_0=8$，代入\hyperref[u_c2s1_tangent_equation]{(1-7)}式并%

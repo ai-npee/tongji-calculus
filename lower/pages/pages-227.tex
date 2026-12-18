@@ -1,0 +1,41 @@
+公式 \eqref{l_c11s5_eq01} 可以推广到 \(\Sigma\) 分成 \(\Sigma_1,\Sigma_2,\ldots,\Sigma_n\) 几部分的情形．
+\item\label{l_c11s5_prop02} 设 \(\Sigma\) 是有向曲面，\(\Sigma^{-}\) 表示与 \(\Sigma\) 取相反侧的有向曲面，则
+\begin{equation}\tag{5-2}\label{l_c11s5_eq02}
+\begin{aligned}
+\iint_{\Sigma^-} P(x,y,z)\,\mathrm dy\,\mathrm dz&=-\iint_\Sigma P(x,y,z)\,\mathrm dy\,\mathrm dz,\\
+\iint_{\Sigma^-} Q(x,y,z)\,\mathrm dz\,\mathrm dx&=-\iint_\Sigma Q(x,y,z)\,\mathrm dz\,\mathrm dx,\\
+\iint_{\Sigma^-} R(x,y,z)\,\mathrm dx\,\mathrm dy&=-\iint_\Sigma R(x,y,z)\,\mathrm dx\,\mathrm dy.
+\end{aligned}
+\end{equation}
+\end{enumerate}
+\eqref{l_c11s5_eq02} 式表示，当积分曲面改变为相反侧时，对坐标的曲面积分要改变符号．\textbf{因此关于对坐标的曲面积分，我们必须注意积分曲面所取的侧．}
+
+这些性质的证明从略．
+
+\subsection{对坐标的曲面积分的计算法}\label{l_c11s5_calculation}
+设积分曲面 \(\Sigma\) 是由方程 \(z=z(x,y)\) 所给出的曲面上侧，\(\Sigma\) 在 \(xOy\) 面上的投影区域为 \(D_{xy}\)，函数 \(z=z(x,y)\) 在 \(D_{xy}\) 上具有一阶连续偏导数，被积函数 \(R(x,y,z)\) 在 \(\Sigma\) 上连续．
+
+按对坐标的曲面积分的定义，有
+\[\iint_\Sigma R(x,y,z)\,\mathrm dx\,\mathrm dy
+=\lim_{\lambda\to0}\sum_{i=1}^n R(\xi_i,\eta_i,\zeta_i)(\Delta S_i)_{xy}.\]
+因为 \(\Sigma\) 取上侧，\(\cos\gamma>0\)，所以
+\[(\Delta S_i)_{xy}=(\Delta\sigma_i)_{xy}.\]
+又因 \((\xi_i,\eta_i,\zeta_i)\) 是 \(\Sigma\) 上的一点，故 \(\zeta_i=z(\xi_i,\eta_i)\)．从而有
+\begin{align*}
+\sum_{i=1}^n R(\xi_i,\eta_i,\zeta_i)(\Delta S_i)_{xy}
+&=\sum_{i=1}^n R[\xi_i,\eta_i,z(\xi_i,\eta_i)](\Delta\sigma_i)_{xy}.
+\end{align*}
+令各小块曲面的直径的最大值 \(\lambda\to0\) 取上式两端的极限，就得到
+\begin{equation}\tag{5-3}\label{l_c11s5_eq03}
+\begin{aligned}
+\iint_\Sigma R(x,y,z)\,\mathrm dx\,\mathrm dy
+&=\iint_{D_{xy}} R[x,y,z(x,y)]\,\mathrm dx\,\mathrm dy.
+\end{aligned}
+\end{equation}
+这就是把对坐标的曲面积分化为二重积分的公式．公式 \eqref{l_c11s5_eq03} 表明，计算曲面积分
+\[\iint_\Sigma R(x,y,z)\,\mathrm dx\,\mathrm dy\]
+时，只需将其中变量 \(z\) 换为表示 \(\Sigma\) 的函数 \(z(x,y)\)，然后在 \(\Sigma\) 的投影区域 \(D_{xy}\) 上计算二重积分即可．
+
+必须注意，公式 \eqref{l_c11s5_eq03} 的曲面积分是取在曲面 \(\Sigma\) 上侧的，如果曲面积分取在 \(\Sigma\) 的下侧，这时 \(\cos\gamma<0\)，那么
+\[(\Delta S_i)_{xy}=-(\Delta\sigma_i)_{xy},\]
+从而有

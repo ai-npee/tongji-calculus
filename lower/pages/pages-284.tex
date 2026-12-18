@@ -1,0 +1,18 @@
+并求出收敛半径 \(R\)．
+\item\label{l_c12s4_step04} 利用余项 \(R_n(x)\) 的表达式 \(R_n(x)=\dfrac{1}{(n+1)!}f^{(n+1)}(\theta x)x^{n+1}\)（\(0<\theta<1\)），考察当 \(x\) 在区间 \((-R,R)\) 内时余项 \(R_n(x)\) 的极限是否为零．如果为零，那么函数 \(f(x)\) 在区间 \((-R,R)\) 内的幂级数展开式为
+\[f(x)=f(0)+f'(0)x+\frac{f''(0)}{2!}x^2+\cdots+\frac{f^{(n)}(0)}{n!}x^n+\cdots\quad(-R<x<R).\]
+\end{enumerate}
+\begin{example}\label{l_c12s4_ex01} 将函数 \(f(x)=\mathrm e^x\) 展开成 \(x\) 的幂级数．
+\begin{proof}[解] 所给函数的各阶导数为 \(f^{(n)}(x)=\mathrm e^x\)（\(n=1,2,\ldots\)），因此 \(f^{(n)}(0)=1\)（\(n=0,1,2,\ldots\)），这里 \(f^{(0)}(0)=f(0)\)．于是得级数
+\[1+x+\frac{x^2}{2!}+\cdots+\frac{x^n}{n!}+\cdots,\]
+它的收敛半径 \(R=+\infty\)．
+
+对于任何有限的数 \(x\) 与 \(\xi\)（\(\xi\) 在 \(0\) 与 \(x\) 之间），余项的绝对值为
+\[|R_n(x)|=\left|\frac{\mathrm e^\xi}{(n+1)!}x^{n+1}\right|<\mathrm e^{|x|}\cdot\frac{|x|^{n+1}}{(n+1)!}.\]
+因 \(\mathrm e^{|x|}\) 有限，而 \(\dfrac{|x|^{n+1}}{(n+1)!}\) 是收敛级数 \(\displaystyle\sum_{n=0}^\infty\frac{|x|^{n+1}}{(n+1)!}\) 的一般项，所以当 \(n\to\infty\) 时，\(\mathrm e^{|x|}\cdot\dfrac{|x|^{n+1}}{(n+1)!}\to0\)，即当 \(n\to\infty\) 时，有 \(|R_n(x)|\to0\)．于是得展开式
+\begin{equation}\mathrm e^x=1+x+\frac{x^2}{2!}+\cdots+\frac{x^n}{n!}+\cdots\quad(-\infty<x<+\infty).\tag{4-7}\label{l_c12s4_eq07}\end{equation}
+\end{proof}\end{example}
+如果在 \(x=0\) 处附近，用级数的部分和（即多项式）来近似代替 \(\mathrm e^x\)，那么随着项数的增加，它们就越来越接近于 \(\mathrm e^x\)，如\hyperref[l_c12s4_fig04]{图 12-4} 所示．
+\begin{center}
+\input{figures/c12s4-fig04.tex}\captionof{figure}{}\label{l_c12s4_fig04}
+\end{center}

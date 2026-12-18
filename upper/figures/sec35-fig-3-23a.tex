@@ -1,0 +1,17 @@
+% 图3-23(a)，原印163：屋架透视及三条尺寸。
+\begin{tikzpicture}[x=8mm,y=8mm,>=Stealth,font=\scriptsize,line cap=round]
+\coordinate (L) at (0,0);
+\coordinate (F) at (1.60,.62);
+\coordinate (R) at (3.67,0);
+\coordinate (B) at (4.64,.93);
+\coordinate (A) at (.97,.93);
+\coordinate (T) at (2.57,1.55);
+\shade[left color=black!70,right color=black!90] (L)--(F)--(T)--(A)--cycle;
+\shade[left color=black!87,right color=black!55] (F)--(R)--(B)--(T)--cycle;
+\fill[black!79] (L)--(F)--(R)--cycle;
+\draw[thin] (L) -- ++(0,-.70) (R)--++(0,-.70) (B)--++(0,-.68);
+\draw[<->,thin] (0,-.45)--(3.67,-.45) node[midway,fill=white,inner sep=1pt] {$12\,\mathrm m$};
+\draw[<->,thin] (3.67,-.42)--(4.64,.51) node[midway,rotate=42,above,inner sep=1pt] {$6\,\mathrm m$};
+\draw[thin] (L)--(-.61,0) (F)--(-.61,.62);
+\draw[<->,thin] (-.25,0)--(-.25,.62) node[midway,left] {$2\,\mathrm m$};
+\end{tikzpicture}

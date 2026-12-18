@@ -1,0 +1,80 @@
+% 原书印页 11
+
+\[|\overrightarrow{AB}|=\sqrt{3^2+1^2+(-2)^2}=\sqrt{14},\]
+
+
+\par\noindent 于是\par
+
+
+\[\bm{e}_{\overrightarrow{AB}}=\frac{\overrightarrow{AB}}{|\overrightarrow{AB}|}=\frac1{\sqrt{14}}(3,1,-2).\]
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\subsubsection{方向角与方向余弦}\label{l_c8s1e2}
+
+
+\par\noindent\begin{minipage}[t]{.56\linewidth}\vspace{0pt}
+%
+  
+\par\indent 非零向量 $\bm{r}$ 与三条坐标轴的夹角 $\alpha$、$\beta$、$\gamma$ 称为向量 $\bm{r}$ 的\CJKunderwave{方向角}．从\hyperref[l_f8_15]{图\,8-15}可见，设 $\overrightarrow{OM}=\bm{r}=(x,y,z)$，由于 $x$ 是有向线段 $\overrightarrow{OP}$ 的值，$MP\perp OP$，故\par
+
+  
+\[\cos\alpha=\frac{x}{|OM|}=\frac{x}{|\bm{r}|},\]
+
+  
+\par\noindent 类似可知\par
+
+  
+\[\cos\beta=\frac{y}{|\bm{r}|},\quad \cos\gamma=\frac{z}{|\bm{r}|}.\]
+\end{minipage}\hfill\begin{minipage}[t]{.40\linewidth}\vspace{0pt}
+\captionsetup{type=figure}\centering
+\adjustbox{max width=\linewidth}{\input{figures/ch08s01-fig-15.tex}}
+\caption{}\label{l_f8_15}
+\end{minipage}\par
+
+
+\par\noindent 从而\par
+
+
+\[(\cos\alpha,\cos\beta,\cos\gamma)=\left(\frac{x}{|\bm{r}|},\frac{y}{|\bm{r}|},\frac{z}{|\bm{r}|}\right)=\frac1{|\bm{r}|}(x,y,z)=\frac{\bm{r}}{|\bm{r}|}=\bm{e}_{\bm{r}}.\]
+
+
+\par\indent $\cos\alpha,\cos\beta,\cos\gamma$ 称为向量 $\bm{r}$ 的\CJKunderwave{方向余弦}．上式表明，以向量 $\bm{r}$ 的方向余弦为坐标的向量就是与 $\bm{r}$ 同方向的单位向量 $\bm{e}_{\bm{r}}$．并由此可得\par
+
+
+\[\cos^2\alpha+\cos^2\beta+\cos^2\gamma=1.\]
+
+
+
+\begin{example}
+\label{l_ex81_7}已知两点 $M_1(2,2,\sqrt2)$ 和 $M_2(1,3,0)$，计算向量 $\overrightarrow{M_1M_2}$ 的模、方向余弦和方向角．
+\end{example}
+
+
+\begin{proof}[解]
+$\overrightarrow{M_1M_2}=(1-2,3-2,0-\sqrt2)=(-1,1,-\sqrt2)$，
+  
+\[|\overrightarrow{M_1M_2}|=\sqrt{(-1)^2+1^2+(-\sqrt2)^2}=\sqrt{1+1+2}=\sqrt4=2;\]
+
+  
+\[\cos\alpha=-\frac12,\quad\cos\beta=\frac12,\quad\cos\gamma=-\frac{\sqrt2}{2};\]
+
+  
+\[\alpha=\frac{2\pi}3,\quad\beta=\frac\pi3,\quad\gamma=\frac{3\pi}4.\]
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+
+\begin{example}
+\label{l_ex81_8}设点 $A$ 位于第 $\mathrm{I}$ 卦限，向径 $\overrightarrow{OA}$ 与 $x$ 轴、$y$ 轴的夹角依次为 $\dfrac\pi3$ 和 $\dfrac\pi4$，且 $|\overrightarrow{OA}|=6$，求点 $A$ 的坐标．
+\end{example}
+
+
+\begin{proof}[解]
+$\alpha=\dfrac\pi3,\beta=\dfrac\pi4$．由关系式 $\cos^2\alpha+\cos^2\beta+\cos^2\gamma=1$，得
+  
+\[\cos^2\gamma=1-\left(\frac12\right)^2-\left(\frac{\sqrt2}2\right)^2=\frac14,\]
+
+  %

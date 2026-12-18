@@ -1,0 +1,39 @@
+% 原书印页 122
+
+\item\label{l_q98_12} 设有一圆板占有平面闭区域 $\{(x,y)\mid x^2+y^2\leqslant1\}$．该圆板被加热，以致在点 $(x,y)$ 的温度是 $T=x^2+2y^2-x$．求该圆板的最热点和最冷点．
+
+
+\item\label{l_q98_13} 形状为椭球 $4x^2+y^2+4z^2\leqslant16$ 的空间探测器进入地球大气层，其表面开始受热，$1$ 小时后在探测器的点 $(x,y,z)$ 处的温度 $T=8x^2+4yz-16z+600$，求探测器表面最热的点．
+
+
+\end{enumerate}
+
+% 原印122下。前接同叶§9.8习题12、13，不另开PDF页。
+\section[\texorpdfstring{\textsuperscript{*}}{*}二元函数的泰勒公式]{\texorpdfstring{\textsuperscript{*}}{*}\hyperref[toc]{二元函数的泰勒公式}}\label{l_c9s9}
+\markright{\protect\hyperref[l_c9s9]{\protect\textsuperscript{*}第九节\quad 二元函数的泰勒公式}}
+\subsection[二元函数的泰勒公式]{\hyperref[toc]{二元函数的泰勒公式}}\label{l_c9s9a}
+
+在上册第三章，我们已经知道：若函数 $f(x)$ 在 $x_0$ 的某邻域内具有直到 $(n+1)$ 阶导数，则对该邻域内的任一 $x$，有下面的 $n$ 阶泰勒公式
+\begin{align*}
+f(x)&=f(x_0)+f'(x_0)(x-x_0)+{}\\
+&\quad \frac{f''(x_0)}{2!}(x-x_0)^2+\cdots
+   +\frac{f^{(n)}(x_0)}{n!}(x-x_0)^n+{}\\
+&\quad \frac{f^{(n+1)}(x_0+\theta(x-x_0))}{(n+1)!}
+   (x-x_0)^{n+1}\quad (0<\theta<1)
+\end{align*}
+\noindent 成立．利用一元函数的泰勒公式，我们可用 $n$ 次多项式来近似表达函数 $f(x)$，且误差是当 $x\to x_0$ 时比 $(x-x_0)^n$ 高阶的无穷小．对于多元函数来说，无论是为了理论的或实际计算的目的，也都有必要考虑用多个变量的多项式来近似表达一个给定的多元函数，并能具体地估算出误差的大小来．今以二元函数为例，设 $z=f(x,y)$ 在点 $(x_0,y_0)$ 的某一邻域内连续且有 $(n+1)$ 阶连续偏导数，$(x_0+h,y_0+k)$ 为此邻域内任一点，我们的问题是要把函数 $f(x_0+h,y_0+k)$ 近似地表达为 $h=x-x_0,k=y-y_0$ 的 $n$ 次多项式，而由此所产生的误差是当 $\rho=\sqrt{h^2+k^2}\to0$ 时比 $\rho^n$ 高阶的无穷小．为了解决这个问题，就要把一元函数的泰勒中值定理推广到多元函数的情形．
+
+\begin{theorem*}\label{l_th99_taylor}
+设 $z=f(x,y)$ 在点 $(x_0,y_0)$ 的某一邻域内连续且有 $(n+1)$ 阶连续偏导数，$(x_0+h,y_0+k)$ 为此邻域内任一点，则有
+\begin{align*}
+&f(x_0+h,y_0+k)\\
+&\quad = f(x_0,y_0)+\left(h\frac{\partial}{\partial x}
+         +k\frac{\partial}{\partial y}\right)f(x_0,y_0)+{}\\
+&\qquad \frac{1}{2!}\left(h\frac{\partial}{\partial x}
+         +k\frac{\partial}{\partial y}\right)^2f(x_0,y_0)
+         +\cdots+\frac{1}{n!}\left(h\frac{\partial}{\partial x}
+         +k\frac{\partial}{\partial y}\right)^nf(x_0,y_0)+{}\\
+&\qquad \frac{1}{(n+1)!}\left(h\frac{\partial}{\partial x}
+         +k\frac{\partial}{\partial y}\right)^{n+1}f(x_0+\theta h,y_0+\theta k)
+         \quad(0<\theta<1).
+\end{align*}

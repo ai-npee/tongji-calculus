@@ -1,0 +1,86 @@
+% Original printed folio 130; native LaTeX. No forced page break.
+% 原印130，柯西中值定理与证明前的分析。
+
+\[\begin{cases}x=\varphi(t),\\ y=\psi(t)\end{cases}\qquad(a\leqslant t\leqslant b)\]
+
+
+\par\noindent 表示，其中 $t$ 为参数，则曲线上点 $(x,y)$ 处的切线斜率为\par
+
+
+\[\frac{\mathrm dy}{\mathrm dx}=\frac{\psi'(t)}{\varphi'(t)},\]
+
+
+\par\noindent 弦 $AB$ 的斜率为\par
+
+
+\[\frac{\psi(b)-\psi(a)}{\varphi(b)-\varphi(a)}.\]
+
+
+\par\noindent 假定点 $C$ 对应于参数 $t=\xi$，那么曲线上点 $C$ 处的切线平行于弦 $AB$，可表示为\par
+
+
+\[\frac{\psi(b)-\psi(a)}{\varphi(b)-\varphi(a)}=\frac{\psi'(\xi)}{\varphi'(\xi)}.\]
+
+
+\par\noindent 这是函数在参数方程形式下的拉格朗日中值定理的表达形式．通过对这个特殊问题的思考，可以得到以下一般性的结论．\par
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{柯西中值定理}]\phantomsection\label{u_c3s1_cauchy}
+\begingroup\bfseries 如果函数 $f(x)$ 及 $F(x)$ 满足
+
+\begin{enumerate}[label=(\arabic*)]
+
+
+\item 在闭区间 $[a,b]$ 上连续；
+
+\item 在开区间 $(a,b)$ 内可导；
+
+\item 对任一 $x\in(a,b)$，$F'(x)\ne0$，
+
+\end{enumerate}
+
+
+\par\noindent 那么在 $(a,b)$ 内至少有一点 $\xi$，使等式\par
+
+
+\begin{equation}
+\frac{f(b)-f(a)}{F(b)-F(a)}=\frac{f'(\xi)}{F'(\xi)}
+\tag{1-4}\label{u_c3s1_form04}
+\end{equation}
+
+
+\par\noindent 成立．\par
+
+\endgroup
+\end{trivlist}
+
+
+\par 在定理证明之前，先对要证的结论作一些分析，以便寻找证明的思路．\par
+
+
+\par 要证在 $(a,b)$ 内至少有一点 $\xi$，使等式\hyperref[u_c3s1_form04]{(1-4)}成立，即成立\par
+
+
+\[\frac{f(b)-f(a)}{F(b)-F(a)}F'(\xi)=f'(\xi)\]
+
+
+\par\noindent 或\par
+
+
+\[f'(\xi)-\frac{f(b)-f(a)}{F(b)-F(a)}F'(\xi)=0.\]
+
+
+\par 若设函数\par
+
+
+\[\varphi(x)=f(x)-\frac{f(b)-f(a)}{F(b)-F(a)}F(x),\]
+
+
+\par\noindent 则要证成立\par
+
+
+\[\varphi'(\xi)=f'(\xi)-\frac{f(b)-f(a)}{F(b)-F(a)}F'(\xi)=0.\]
+
+
+\par 由此联想到：是否可以利用\hyperref[u_c3s1_rolle]{罗尔定理}来证明．而要做到这一点，关键是需要检查函数 $\varphi(x)$ 在闭区间 $[a,b]$ 两端点处的函数值是否相等？\par

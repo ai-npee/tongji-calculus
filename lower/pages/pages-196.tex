@@ -1,0 +1,30 @@
+% 原印196：空间曲线积分分量公式与向量写法，原印脚注①。
+\begin{align*}
+\int_\Gamma Q(x,y,z)\,\mathrm dy&=\lim_{\lambda\to0}\sum_{i=1}^nQ(\xi_i,\eta_i,\zeta_i)\Delta y_i,\\
+\int_\Gamma R(x,y,z)\,\mathrm dz&=\lim_{\lambda\to0}\sum_{i=1}^nR(\xi_i,\eta_i,\zeta_i)\Delta z_i.
+\end{align*}
+应用上经常出现的是
+\[\int_L P(x,y)\,\mathrm dx+\int_L Q(x,y)\,\mathrm dy\]
+这种合并起来的形式，为简便起见，把上式写成
+\[\int_L P(x,y)\,\mathrm dx+Q(x,y)\,\mathrm dy,\]
+也可写成向量形式
+\[\int_L \bm F(x,y)\cdot\mathrm d\bm r,\]
+其中 $\bm F(x,y)=P(x,y)\bm i+Q(x,y)\bm j$ 为向量值函数，$\mathrm d\bm r=\mathrm dx\,\bm i+\mathrm dy\,\bm j$．
+
+例如，本目开始时讨论过的变力 $\bm F$ 所作的功可以表达成
+\[W=\int_L P(x,y)\,\mathrm dx+Q(x,y)\,\mathrm dy,\]
+或
+\[W=\int_L\bm F(x,y)\cdot\mathrm d\bm r.\]
+
+类似地，把
+\[\int_\Gamma P(x,y,z)\,\mathrm dx+\int_\Gamma Q(x,y,z)\,\mathrm dy+\int_\Gamma R(x,y,z)\,\mathrm dz\]
+简写成
+\[\int_\Gamma P(x,y,z)\,\mathrm dx+Q(x,y,z)\,\mathrm dy+R(x,y,z)\,\mathrm dz,\]
+或
+\[\int_\Gamma\bm A(x,y,z)\cdot\mathrm d\bm r,\]
+其中 $\bm A(x,y,z)=P(x,y,z)\bm i+Q(x,y,z)\bm j+R(x,y,z)\bm k$，$\mathrm d\bm r=\mathrm dx\,\bm i+\mathrm dy\,\bm j+\mathrm dz\,\bm k$．
+
+如果 $L$（或 $\Gamma$）是分段光滑的，我们规定函数在有向曲线弧 $L$（或 $\Gamma$）上对坐标的曲线积分等于在光滑的各段上对坐标的曲线积分之和．
+
+根据上述曲线积分的定义，可以导出对坐标的曲线积分的一些性质．为了表达简便起见，我们用向量形式表达，并假定其中的向量值函数在曲线 $L$ 上连续%
+{\renewcommand{\thefootnote}{\ding{172}}\footnote{\label{l_n112_196}向量值函数 $\bm F(x,y)$ 在曲线 $L$ 上连续是指：对 $L$ 上任意点 $M_0(x_0,y_0)$，当 $L$ 上的动点 $M(x,y)$ 沿 $L$ 趋于 $M_0$ 时，有 $|\bm F(x,y)-\bm F(x_0,y_0)|\to0$．若 $\bm F(x,y)=P(x,y)\bm i+Q(x,y)\bm j$，则 $\bm F(x,y)$ 在 $L$ 上连续等价于 $P(x,y)$ 与 $Q(x,y)$ 均在 $L$ 上连续．}}．

@@ -1,0 +1,18 @@
+\begin{tikzpicture}[>={Stealth[length=6.7pt,width=3.45pt,inset=.7pt]},line cap=round,line join=round,inner sep=1.15pt,line width=.85pt,x=.905cm,y=.905cm]
+\coordinate (O) at (0,0);
+\draw[->,line width=.59pt] (O) node[below] {$O$} -- (-2.07,-1.39) node[below right] {$x$};
+\draw[->,line width=.59pt] (O) -- (2.67,-1.53) node[below left] {$y$};
+\draw[line width=.6pt] (O) -- (0,.31);
+\shade[top color=white,bottom color=black!62,shading angle=-35,draw=black]
+  (.50,1.20) .. controls (1.38,1.53) and (2.05,1.29) .. (2.66,.73)
+  .. controls (2.15,.84) and (1.65,.71) .. (1.35,.40)
+  .. controls (1.08,.62) and (.90,.64) .. (.69,.58) -- cycle;
+\shade[inner color=white,outer color=black!80,draw=black]
+  (-2.00,.72) .. controls (-1.50,1.60) and (-.40,2.07) .. (.30,1.88)
+  .. controls (1.40,1.85) and (2.30,1.27) .. (2.66,.73)
+  .. controls (1.63,1.05) and (1.02,.66) .. (.49,-.09)
+  .. controls (-.24,.49) and (-.99,.89) .. (-2.00,.72) -- cycle;
+\draw[->,line width=.6pt] (0,1.90) -- (0,2.99) node[left] {$z$};
+\draw[dashed,line width=.6pt] (0,.31) -- (0,1.90);
+\node[right] at (.04,2.10) {$F(x,y,z)=0$}; \node[right] at (.26,1.07) {$S$};
+\end{tikzpicture}

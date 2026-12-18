@@ -1,0 +1,9 @@
+\begin{tikzpicture}[x=0.89cm,y=0.89cm,>=stealth,font=\scriptsize,line join=round,line cap=round]
+\begin{scope}[x={(-.55cm,-.68cm)},y={(1.42cm,0cm)},z={(0cm,1.32cm)}]
+\filldraw[thick,fill=gray!45] (0,0,0)--(2,0,0) plot[domain=0:90,samples=38] ({2*cos(\x)^2},{2*cos(\x)*sin(\x)},0)--cycle;
+\filldraw[thick,fill=gray!23] (0,0,2) plot[domain=90:0,samples=40] ({2*cos(\x)},0,{2*sin(\x)}) plot[domain=0:90,samples=40] ({2*cos(\x)^2},{2*cos(\x)*sin(\x)},{2*sin(\x)})--cycle;
+\draw[thick] plot[domain=90:0,samples=40](0,{2*cos(\x)},{2*sin(\x)}) plot[domain=90:0,samples=40]({2*cos(\x)},{2*sin(\x)},0);
+\draw[dashed](0,0,0)--(2,0,0) (0,0,0)--(0,0,2) (0,0,0)--(0,1.42,0);
+\draw[->](2,0,0)--(2.8,0,0)node[right]{$x$};\draw[->](0,1.42,0)--(0,2.8,0)node[below]{$y$};\draw[->](0,0,2)--(0,0,2.63)node[left]{$z$};
+\node[left]at(0,0,0){$O$};\node[below right]at(2,0,0){$2a$};\node at(1.22,.61,0){$D$};\end{scope}
+\end{tikzpicture}

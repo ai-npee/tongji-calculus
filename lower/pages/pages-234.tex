@@ -1,0 +1,24 @@
+把以上三式两端分别相加，即得高斯公式 \eqref{l_e116_1}．
+
+在上述证明中，我们对闭区域 $\Omega$ 作了这样的限制，即穿过 $\Omega$ 内部且平行于坐标轴的直线与 $\Omega$ 的边界曲面 $\Sigma$ 的交点恰好是两点．如果 $\Omega$ 不满足这样的条件，可以引进几张辅助曲面把 $\Omega$ 分为有限个闭区域，使得每个闭区域满足这样的条件，并注意到沿辅助曲面相反两侧的两个曲面积分的绝对值相等而符号相反，相加时正好抵消，因此公式 \eqref{l_e116_1} 对于这样的闭区域仍然是正确的．\renewcommand{\qedsymbol}{}\end{proof}
+\begin{example}\label{l_ex116_1}利用高斯公式计算曲面积分
+\[\TongjiGaussClosedSurface_\Sigma(x-y)\,\mathrm dx\mathrm dy+(y-z)x\,\mathrm dy\mathrm dz,\]
+其中 $\Sigma$ 为柱面 $x^2+y^2=1$ 及平面 $z=0,z=3$ 所围成的空间闭区域 $\Omega$ 的整个边界曲面的外侧（\hyperref[l_f11_26]{图11-26}）．\end{example}
+\noindent\textbf{解}\quad 因 $P=(y-z)x,Q=0,R=x-y$，
+\[\frac{\partial P}{\partial x}=y-z,\qquad\frac{\partial Q}{\partial y}=0,\qquad\frac{\partial R}{\partial z}=0,\]
+利用高斯公式把所给曲面积分化为三重积分，再利用柱面坐标计算三重积分，得
+\[\begin{aligned}
+&\TongjiGaussClosedSurface_\Sigma(x-y)\,\mathrm dx\mathrm dy+(y-z)x\,\mathrm dy\mathrm dz\\
+&=\iiint_\Omega(y-z)\,\mathrm dx\mathrm dy\mathrm dz=\iiint_\Omega(\rho\sin\theta-z)\rho\,\mathrm d\rho\mathrm d\theta\mathrm dz\\
+&=\int_0^{2\pi}\mathrm d\theta\int_0^1\rho\,\mathrm d\rho\int_0^3(\rho\sin\theta-z)\,\mathrm dz=-\frac{9\pi}{2}.
+\end{aligned}\]
+\begin{center}\begin{minipage}[t]{.35\linewidth}\vspace{0pt}\centering\captionsetup{type=figure}\adjustbox{max width=\linewidth}{\input{figures/ch11s06-fig-26.tex}}\caption{}\label{l_f11_26}\end{minipage}\end{center}
+\begin{example}\label{l_ex116_2}利用高斯公式计算曲面积分
+\[\iint_\Sigma(x^2\cos\alpha+y^2\cos\beta+z^2\cos\gamma)\,\mathrm dS,\]
+其中 $\Sigma$ 为锥面 $x^2+y^2=z^2$ 介于平面 $z=0$ 及平面 $z=h\ (h>0)$ 之间的部分的下侧，$\cos\alpha,\cos\beta$ 与 $\cos\gamma$ 是 $\Sigma$ 在点 $(x,y,z)$ 处的法向量的方向余弦．\end{example}
+\noindent\textbf{解}\quad 因曲面 $\Sigma$ 不是封闭曲面，故不能直接利用高斯公式．若设 $\Sigma_1$ 为 $z=h\ (x^2+y^2\leqslant h^2)$ 的上侧，则 $\Sigma$ 与 $\Sigma_1$ 一起构成一个封闭曲面，记它们围成的空间闭区域为 $\Omega$，利用高斯公式，便得
+\[\begin{aligned}
+&\TongjiGaussClosedSurface_{\Sigma+\Sigma_1}(x^2\cos\alpha+y^2\cos\beta+z^2\cos\gamma)\,\mathrm dS\\
+&=2\iiint_\Omega(x+y+z)\,\mathrm dv=2\iint_{D_{xy}}\mathrm dx\mathrm dy\int_{\sqrt{x^2+y^2}}^h(x+y+z)\,\mathrm dz,
+\end{aligned}\]
+其中 $D_{xy}=\{(x,y)\mid x^2+y^2\leqslant h^2\}$．注意到

@@ -1,0 +1,101 @@
+% Original printed folio 037; native LaTeX. No forced page break.
+% 原印037；原PDF物理052；须按印号拼流，不单独编译。
+% pages-037: full remainder of the same theorem proof.
+
+\[\left|\frac1{f(x)}\right|<\varepsilon,\]
+
+所以 $\dfrac1{f(x)}$ 为当 $x\to x_0$ 时的无穷小．
+
+\par 反之，设 $\displaystyle\lim_{x\to x_0}f(x)=0$，且 $f(x)\ne0$．\par
+
+
+\par $\forall\,M>0$．根据无穷小的定义，对于 $\varepsilon=\dfrac1M$，$\exists\,\delta>0$，当 $0<|x-x_0|<\delta$ 时，有
+
+\[|f(x)|<\varepsilon=\frac1M,\]
+
+由于当 $0<|x-x_0|<\delta$ 时 $f(x)\ne0$，从而
+
+\[\left|\frac1{f(x)}\right|>M,\]
+
+所以 $\dfrac1{f(x)}$ 为当 $x\to x_0$ 时的无穷大．\par
+
+
+\par 类似地可证当 $x\to\infty$ 时的情形．\par
+
+\par
+
+\end{proof}
+
+% pages-037: the opening proof continuation is in infinity_proof.tex.
+
+\subsection*{习题 1-4}\phantomsection\label{u_c1s4_exercises}\addcontentsline{toc}{subsection}{习题 1-4}
+
+
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,start=1]
+\ifcsname r@answer:u_c1s4_q01\endcsname\item[{\hyperref[answer:u_c1s4_q01]{1.}}]\refstepcounter{enumi}\leavevmode\phantomsection\label{u_c1s4_q01}\else\item\leavevmode\phantomsection\label{u_c1s4_q01}\fi{} 两个无穷小的商是否一定是无穷小？举例说明之．
+\end{enumerate}
+
+
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,start=2]
+\ifcsname r@answer:u_c1s4_q02\endcsname\item[{\hyperref[answer:u_c1s4_q02]{2.}}]\refstepcounter{enumi}\leavevmode\phantomsection\label{u_c1s4_q02}\else\item\leavevmode\phantomsection\label{u_c1s4_q02}\fi{} \optionalmark{} 根据定义证明：
+
+
+\par\noindent \begin{minipage}[t]{.49\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=1,leftmargin=*,nosep,topsep=0pt]
+
+\item $y=\dfrac{x^2-9}{x+3}$ 为当 $x\to3$ 时的无穷小；
+\end{enumerate}
+\end{minipage}\unskip\hfill\begin{minipage}[t]{.49\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=2,leftmargin=*,nosep,topsep=0pt]
+
+\item $y=x\sin\dfrac1x$ 为当 $x\to0$ 时的无穷小．
+\end{enumerate}
+\end{minipage}\par
+
+
+\end{enumerate}
+
+
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,start=3]
+\ifcsname r@answer:u_c1s4_q03\endcsname\item[{\hyperref[answer:u_c1s4_q03]{3.}}]\refstepcounter{enumi}\leavevmode\phantomsection\label{u_c1s4_q03}\else\item\leavevmode\phantomsection\label{u_c1s4_q03}\fi{} \optionalmark{} 根据定义证明：函数 $y=\dfrac{1+2x}{x}$ 为当 $x\to0$ 时的无穷大．问 $x$ 应满足什么条件，能使 $|y|>10^4$？
+\end{enumerate}
+
+
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,start=4]
+\ifcsname r@answer:u_c1s4_q04\endcsname\item[{\hyperref[answer:u_c1s4_q04]{4.}}]\refstepcounter{enumi}\leavevmode\phantomsection\label{u_c1s4_q04}\else\item\leavevmode\phantomsection\label{u_c1s4_q04}\fi{} 求下列极限并说明理由：
+
+
+\par\noindent \begin{minipage}[t]{.49\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=1,leftmargin=*,nosep,topsep=0pt]
+
+\item $\displaystyle\lim_{x\to\infty}\frac{2x+1}{x}$；
+\end{enumerate}
+\end{minipage}\unskip\hfill\begin{minipage}[t]{.49\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=2,leftmargin=*,nosep,topsep=0pt]
+
+\item $\displaystyle\lim_{x\to0}\frac{1-x^2}{1-x}$．
+\end{enumerate}
+\end{minipage}\par
+
+
+\end{enumerate}
+
+
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,start=5]
+\ifcsname r@answer:u_c1s4_q05\endcsname\item[{\hyperref[answer:u_c1s4_q05]{5.}}]\refstepcounter{enumi}\leavevmode\phantomsection\label{u_c1s4_q05}\else\item\leavevmode\phantomsection\label{u_c1s4_q05}\fi{} 根据函数极限或无穷大定义，填写下表：
+
+
+\begin{center}
+\begingroup\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\centering\arraybackslash}p{.10\linewidth}|>{\centering\arraybackslash}p{.268\linewidth}|>{\centering\arraybackslash}p{.214\linewidth}|>{\centering\arraybackslash}p{.147\linewidth}|>{\centering\arraybackslash}p{.127\linewidth}}
+\hline
+ & $f(x)\to A$ & $f(x)\to\infty$ & $f(x)\to+\infty$ & $f(x)\to-\infty$ \\\hline
+$x\to x_0$ & 
+\par\noindent $\forall\,\varepsilon>0$，\par
+
+\par\noindent $\exists\,\delta>0$，\par
+
+\par\noindent 使当 $0<|x-x_0|<\delta$ 时，\par
+
+\par\noindent 即有 $|f(x)-A|<\varepsilon$．\par
+ &  &  &  \\\hline

@@ -1,0 +1,42 @@
+% 原印158；例4续，图3-15(a,b)，例5原题与折射图。
+即
+\[
+ y=5k\sqrt{400+x^2}+3k(100-x)\qquad(0\leqslant x\leqslant100).
+\]
+现在，问题就归结为：$x$ 在 $[0,100]$ 内取何值时目标函数 $y$ 的值最小．
+
+先求 $y$ 对 $x$ 的导数
+\[
+ y'=k\left(\frac{5x}{\sqrt{400+x^2}}-3\right).
+\]
+解方程 $y'=0$，得 $x=15\,\mathrm{km}$．
+
+由于 $y|_{x=0}=400k$、$y|_{x=15}=380k$、$y|_{x=100}=500k\sqrt{1+\dfrac{1}{5^2}}$，其中以 $y|_{x=15}=380k$ 为最小，因此，当 $AD=x=15\,\mathrm{km}$ 时，总运费为最省．
+\end{proof}
+
+在求函数的最大值（或最小值）时，特别值得指出的是下述情形：$f(x)$ 在一个区间（有限或无限，开或闭）内可导且只有一个驻点 $x_0$，并且这个驻点 $x_0$ 是函数 $f(x)$ 的极值点，那么，当 $f(x_0)$ 是极大值时，$f(x_0)$ 就是 $f(x)$ 在该区间上的最大值（\hyperref[u_c3s5_fig15a]{图 3-15(a)}）；当 $f(x_0)$ 是极小值时，$f(x_0)$ 就是 $f(x)$ 在该区间上的最小值（\hyperref[u_c3s5_fig15b]{图 3-15(b)}）．在应用问题中往往遇到这样的情形．
+
+\begin{figure}[H]\centering
+\setcounter{figure}{14}
+\captionsetup[subfigure]{hypcap=true}\begin{subfigure}[t]{.44\linewidth}\centering
+\adjustbox{max width=\linewidth}{\input{figures/sec35-fig-3-15a.tex}}\subcaption{}\label{u_c3s5_fig15a}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{.44\linewidth}\centering
+\adjustbox{max width=\linewidth}{\input{figures/sec35-fig-3-15b.tex}}\subcaption{}\label{u_c3s5_fig15b}
+\end{subfigure}
+\caption{}\label{u_c3s5_fig15}
+\end{figure}
+
+\begin{example}\label{u_c3s5_ex05}
+一束光线由空气中点 $A$ 经过水面折射后到达水中点 $B$（\hyperref[u_c3s5_fig16]{图 3-16}）．已知光在空气中和水中传播的速度分别是 $v_1$ 和 $v_2$，光线在介质中总是沿着耗时最少的路径传播．试确定光线传播的路径．
+\end{example}
+
+\begin{figure}[H]\centering
+\setcounter{figure}{15}
+\input{figures/sec35-fig-3-16.tex}
+\caption{}\label{u_c3s5_fig16}
+\end{figure}
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+设点 $A$ 到水面的垂直距离为 $AO=h_1$，点 $B$ 到水面的垂直距离为 $BQ=h_2$，$x$ 轴沿水面过点 $O$ 和 $Q$，$OQ$ 的长度为 $l$．
+
+由于光线总是沿着耗时最少的路径传播，因此光线在同一均匀介质中必沿直线传播．设光线的传播路径与 $x$ 轴的交点为 $P$，$OP=x$，则光线从

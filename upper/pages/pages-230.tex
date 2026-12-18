@@ -1,0 +1,31 @@
+在小区间 \([x_{i-1},x_i]\) 上，取 \(\xi_i=x_{i-1}\)，应有
+\[\int_a^b f(x)\,\mathrm dx=\lim_{n\to\infty}\frac{b-a}{n}\sum_{i=1}^n f(x_{i-1}),\]
+从而对于任一确定的正整数 \(n\)，有
+\[\int_a^b f(x)\,\mathrm dx\approx\frac{b-a}{n}\sum_{i=1}^n f(x_{i-1}).\]
+记 \(f(x_i)=y_i\)（\(i=0,1,2,\ldots,n\)），上式可记作
+\begin{equation}\int_a^b f(x)\,\mathrm dx\approx\frac{b-a}{n}(y_0+y_1+\cdots+y_{n-1}).\tag{1-3}\label{u_c5s1_eq03}\end{equation}
+如果取 \(\xi_i=x_i\)，则可得近似公式
+\begin{equation}\int_a^b f(x)\,\mathrm dx\approx\frac{b-a}{n}(y_1+y_2+\cdots+y_n).\tag{1-4}\label{u_c5s1_eq04}\end{equation}
+以上求定积分近似值的方法称为\CJKunderwave{矩形法}，公式 \eqref{u_c5s1_eq03}、\eqref{u_c5s1_eq04} 称为矩形法公式．
+
+\noindent\begin{minipage}[t]{.61\linewidth}\vspace{0pt}
+矩形法的几何意义是：用窄条矩形的面积作为窄条曲边梯形面积的近似值．整体上用台阶形的面积作为曲边梯形面积的近似值．如\hyperref[u_c5s1_fig03]{图 5-3} 所示．
+
+求定积分近似值的方法，常用的还有梯形法和抛物线法（又称辛普森（Simpson）法），简单介绍如下：
+
+和矩形法一样，将区间 \([a,b]\) \(n\) 等分．设 \(f(x_i)=y_i\)，曲线 \(y=f(x)\) 上的点 \((x_i,y_i)\) 记作 \(M_i\)（\(i=0,1,2,\ldots,n\)）．
+\end{minipage}\hfill
+\begin{minipage}[t]{.36\linewidth}\vspace{0pt}\centering
+\adjustbox{max width=.985\linewidth}{\input{figures/c5s1-fig03.tex}}\captionof{figure}{}\label{u_c5s1_fig03}
+\end{minipage}\par
+
+梯形法的原理是：将曲线 \(y=f(x)\) 上的小弧段 \(\overset{\frown}{M_{i-1}M_i}\) 用直线段 \(\overline{M_{i-1}M_i}\) 代替，也就是把窄条曲边梯形用窄条梯形代替（\hyperref[u_c5s1_fig04a]{图 5-4（a）}），由此得到定积分的近似值为
+\begin{equation}\tag{1-5}\label{u_c5s1_eq05}
+\begin{aligned}
+\int_a^b f(x)\,\mathrm dx&\approx\frac{b-a}{n}\left(\frac{y_0+y_1}2+\frac{y_1+y_2}2+\cdots+\frac{y_{n-1}+y_n}2\right)\\
+&=\frac{b-a}{n}\left(\frac{y_0+y_n}2+y_1+y_2+\cdots+y_{n-1}\right).
+\end{aligned}
+\end{equation}
+显然，梯形法公式 \eqref{u_c5s1_eq05} 所得近似值就是矩形法公式 \eqref{u_c5s1_eq03} 和 \eqref{u_c5s1_eq04} 所得两个近似值的平均值．
+
+抛物线法的原理是：将曲线 \(y=f(x)\) 上的两个小弧段 \(\overset{\frown}{M_{i-1}M_i}\) 和 \(\overset{\frown}{M_iM_{i+1}}\) 合起来，用过 \(M_{i-1},M_i,M_{i+1}\) 三点的抛物线 \(y=px^2+qx+r\) 代替（\hyperref[u_c5s1_fig04b]{图 5-4（b）}）．经推导可%

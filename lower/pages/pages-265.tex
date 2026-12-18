@@ -1,0 +1,28 @@
+\noindent\textbf{解}\quad 因为
+\[\begin{aligned}\lim_{n\to\infty}n^{3/2}u_n&=\lim_{n\to\infty}n^{3/2}\sqrt{n+1}\left(1-\cos\frac\pi n\right)\\
+&=\lim_{n\to\infty}n^2\sqrt{\frac{n+1}{n}}\cdot\frac12\left(\frac\pi n\right)^2=\frac12\pi^2,\end{aligned}\]
+根据\hyperref[l_t122_6]{极限审敛法}，知所给级数收敛．
+\subsection[交错级数及其审敛法]{\hyperref[toc]{交错级数及其审敛法}}\label{l_c12s2b}
+所谓\CJKunderwave{交错级数}是这样的级数，它的各项是正负交错的，从而可以写成下面的形式：
+\begin{equation}\label{l_e122_3}u_1-u_2+u_3-u_4+\cdots,\tag{2-3}\end{equation}
+或
+\begin{equation}\label{l_e122_4}-u_1+u_2-u_3+u_4-\cdots,\tag{2-4}\end{equation}
+其中 $u_1,u_2,\cdots$ 都是正数．我们按级数 \eqref{l_e122_3} 的形式来证明关于交错级数的一个审敛法．
+\begin{theorem}[莱布尼茨定理]\label{l_t122_7}
+如果交错级数 $\sum_{n=1}^\infty(-1)^{n-1}u_n$ 满足条件：
+\begin{enumerate}[label=(\arabic*),leftmargin=*]
+\item $u_n\geqslant u_{n+1}\ (n=1,2,3,\cdots)$；
+\item $\lim_{n\to\infty}u_n=0$，
+\end{enumerate}
+那么级数收敛，且其和 $s\leqslant u_1$，其余项 $r_n$ 的绝对值 $|r_n|\leqslant u_{n+1}$．\end{theorem}
+\begin{proof}
+先证明前 $2n$ 项的和 $s_{2n}$ 的极限存在．为此把 $s_{2n}$ 写成两种形式：
+\[s_{2n}=(u_1-u_2)+(u_3-u_4)+\cdots+(u_{2n-1}-u_{2n})\]
+及
+\[s_{2n}=u_1-(u_2-u_3)-(u_4-u_5)-\cdots-(u_{2n-2}-u_{2n-1})-u_{2n}.\]
+根据条件（1）知道所有括号中的差都是非负的．由第一种形式可见数列 $\{s_{2n}\}$ 是单调增加的，由第二种形式可见 $s_{2n}<u_1$．于是，根据单调有界数列必有极限的准则知道，当 $n$ 无限增大时，$s_{2n}$ 趋于一个极限 $s$，并且 $s$ 不大于 $u_1$：
+\[\lim_{n\to\infty}s_{2n}=s\leqslant u_1.\]
+再证明前 $2n+1$ 项的和 $s_{2n+1}$ 的极限也是 $s$．事实上，我们有
+\[s_{2n+1}=s_{2n}+u_{2n+1}.\]
+由条件（2）知 $\lim_{n\to\infty}u_{2n+1}=0$，因此
+\[\lim_{n\to\infty}s_{2n+1}=\lim_{n\to\infty}(s_{2n}+u_{2n+1})=s.\]

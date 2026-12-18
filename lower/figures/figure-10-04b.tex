@@ -1,0 +1,15 @@
+% 原印141，图10-4(b)：两界在端点相会。
+\begin{tikzpicture}[x=1.02cm,y=.95cm,>=Latex,font=\small]
+ \draw[->,thin] (0,0)--(3.40,0) node[below left]{$x$};
+ \draw[->,thin] (0,0)--(0,3.03) node[below left]{$y$};
+ \node[below left] at (0,0){$O$};
+ \draw[dashed] (.70,0)--(.70,1.46) (2.70,0)--(2.70,1.78);
+ \path[fill=black!28,draw=black,thick]
+ (.70,1.46) .. controls (1.07,.71) and (2.15,.65) .. (2.70,1.78)
+ .. controls (2.08,1.59) and (1.96,2.25) .. (1.40,2.12)
+ .. controls (1.04,2.08) and (.82,1.71) .. (.70,1.46) -- cycle;
+ \node[below] at (.70,0){$a$}; \node[below] at (2.70,0){$b$};
+ \node at (1.67,1.53){$D$};
+ \node[above] at (1.74,2.26){$y=\varphi_2(x)$};
+ \node[below] at (1.74,.85){$y=\varphi_1(x)$};
+\end{tikzpicture}

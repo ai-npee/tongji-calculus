@@ -1,0 +1,14 @@
+% 图12-5。原印298：复平面的极坐标表示；原图线、弧、字均为矢量/可编辑。
+\begin{tikzpicture}[x=1cm,y=1cm,>=stealth,line cap=round,line join=round,
+ every node/.style={font=\small,inner sep=1pt}]
+\coordinate (O) at (0,0);
+\coordinate (P) at (2.26,1.55);
+\draw[->,line width=.52pt] (-.62,0)--(3.66,0) node[below left] {$x$};
+\draw[->,line width=.52pt] (0,-.48)--(0,2.22) node[left] {$y$};
+\node[below left] at (O) {$O$};
+\draw[line width=.73pt] (O)--(P) node[pos=.51,above] {$\rho$} node[above] {$z=x+y\mathrm i$};
+\draw[line width=.73pt] (P)--(2.26,0) node[pos=.53,right] {$y$};
+\node[below] at (1.49,0) {$x$};
+\draw[->,line width=.46pt] (.92,0) arc[start angle=0,end angle=34.45,radius=.92cm];
+\node at (1.12,.30) {$\theta$};
+\end{tikzpicture}

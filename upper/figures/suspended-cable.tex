@@ -1,0 +1,20 @@
+% 原印121 图2-13：对称塔架、电缆、垂距和跨度。
+\begin{tikzpicture}[x=7.0mm,y=7.0mm,>=latex,line cap=round,font=\scriptsize]
+\foreach \x/\lab in {0/A,7/B}{
+\draw[semithick] (\x-.25,0)--(\x-.085,2.53)--(\x+.085,2.53)--(\x+.25,0)--cycle;
+\draw[semithick] (\x-.34,2.62)--(\x+.34,2.62) (\x-.23,2.83)--(\x+.23,2.83);
+\foreach \i in {0,1,...,8}{
+\pgfmathsetmacro\w{.25-\i*.0183}\pgfmathsetmacro\z{\i*.281}
+\draw[thin] (\x-\w,\z)--({\x+\w-.0183},{\z+.281}) (\x+\w,\z)--({\x-\w+.0183},{\z+.281}) (\x-\w,\z)--(\x+\w,\z);
+}
+\node[above] at (\x,2.84) {$\lab$};
+}
+\draw[semithick] (0,2.64).. controls(.45,1.67) and (6.55,1.67)..(7,2.64);
+\draw[thin,dashed] (0,2.61)--(7,2.61);
+\draw[->,thin] (3.5,2.61)--(3.5,1.91);
+\node[right] at (3.5,2.25) {$f$};\node[below] at (3.5,1.91) {$O$};\node[below] at (1.42,2.24) {$s$};
+\draw[semithick] (-.58,0)--(7.58,0);
+\foreach \i in {-2,-1,...,32}{\draw[thin] ({.23*\i},0)--({.23*\i-.14},-.25);}
+\draw[thin] (0,0)--(0,-1.04) (7,0)--(7,-1.04);
+\draw[<->,thin] (0,-.85)--(7,-.85) node[midway,fill=white,inner sep=1pt] {$2l$};
+\end{tikzpicture}

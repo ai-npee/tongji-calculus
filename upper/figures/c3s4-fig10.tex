@@ -1,0 +1,42 @@
+% 图3-10，印151，习题4的四个并列候选；各图都有点选目标。
+\resizebox{.97\linewidth}{!}{%
+\begin{tikzpicture}[x=1cm,y=1cm,font=\scriptsize,line cap=round]
+\foreach \offset/\letter in {0/a,3.24/b,6.48/c,9.72/d}{
+  \begin{scope}[xshift=\offset cm]
+    \draw[-{Stealth[length=2.8pt]}] (-1.28,0)--(1.62,0) node[below] {$x$};
+    \draw[-{Stealth[length=2.8pt]}] (0,-1.17)--(0,1.72) node[left] {$y$};
+    \node[below left,inner sep=1pt] at (0,0) {$O$};
+    \node at (.17,-1.71) {(\letter)};
+  \end{scope}
+}
+\begin{scope}
+\node[inner sep=0] at (-1.25,1.60) {\phantomsection\label{u_c3s4_fig10_a}};
+\draw[very thick] (-1.27,-.72) ..controls (-.80,-.58) and (-.27,-.15) .. (-.14,.76)
+ ..controls (-.07,1.00) and (-.07,1.26)..(-.065,1.52);
+\draw[very thick] (.085,-1.04)..controls (.17,-.46) and (.19,.40)..(.48,.48)
+ ..controls (.69,.57) and (.78,.02)..(.99,.028)
+ ..controls (1.28,.15) and (1.41,.62)..(1.58,1.09);
+\end{scope}
+\begin{scope}[xshift=3.24cm]
+\node[inner sep=0] at (-1.25,1.60) {\phantomsection\label{u_c3s4_fig10_b}};
+\draw[very thick] (-1.27,.078) ..controls (-.82,.13) and (-.24,.40) ..(-.14,.89)
+ ..controls (-.09,1.02) and (-.07,1.23)..(-.065,1.52);
+\draw[very thick] (.085,-1.04)..controls (.17,-.44) and (.19,.39)..(.48,.48)
+ ..controls (.69,.57) and (.78,.02)..(.99,.028)
+ ..controls (1.28,.15) and (1.41,.62)..(1.58,1.09);
+\end{scope}
+\begin{scope}[xshift=6.48cm]
+\node[inner sep=0] at (-1.25,1.60) {\phantomsection\label{u_c3s4_fig10_c}};
+\draw[very thick] (-1.27,-.70) ..controls (-.85,-.61) and (-.26,-.12) ..(-.14,.77)
+ ..controls (-.09,1.00) and (-.08,1.24)..(-.07,1.52);
+\draw[very thick] (.11,1.55)..controls (.35,.75) and (.65,-.22)..(.98,-.24)
+ ..controls (1.31,-.26) and (1.52,.39)..(1.59,.84);
+\end{scope}
+\begin{scope}[xshift=9.72cm]
+\node[inner sep=0] at (-1.25,1.60) {\phantomsection\label{u_c3s4_fig10_d}};
+\draw[very thick] (-1.27,.083) ..controls (-.85,.16) and (-.26,.36) ..(-.14,.84)
+ ..controls (-.09,1.02) and (-.07,1.25)..(-.06,1.53);
+\draw[very thick] (.106,1.54)..controls (.35,.78) and (.66,-.21)..(.98,-.24)
+ ..controls (1.31,-.26) and (1.52,.39)..(1.59,.84);
+\end{scope}
+\end{tikzpicture}}

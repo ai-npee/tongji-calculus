@@ -1,0 +1,51 @@
+% 原书印页 127
+  &\quad \bigl[f_{xx}(x_0,y_0)\bigr]^2 f_{yy}(x_0+\theta h,y_0+\theta k)\bigr\}.
+\end{aligned}\tag{9-10}\label{l_e99_10}
+\end{equation}
+\noindent 上式右端花括号内的式子当 $s\to0$ 时趋于极限
+\[
+ f_{xx}(x_0,y_0)\bigl\{f_{xx}(x_0,y_0)f_{yy}(x_0,y_0)-\bigl[f_{xy}(x_0,y_0)\bigr]^2\bigr\}.
+\]
+\noindent 由不等式\eqref{l_e99_8}，上式花括号内的值为负，因此当 $s$ 充分接近零时，\eqref{l_e99_10}式右端（从而 $\Delta f$）与 $f_{xx}(x_0,y_0)$ 异号．
+
+以上已经证得：在点 $(x_0,y_0)$ 的任意邻近，$\Delta f$ 可取不同符号的值，因此 $f(x_0,y_0)$ 不是极值．
+
+\noindent\hspace{2em}(3) 考察函数
+\[
+ f(x,y)=x^2+y^4\quad\text{及}\quad g(x,y)=x^2+y^3.
+\]
+\noindent 容易验证，这两个函数都以 $(0,0)$ 为驻点，且在点 $(0,0)$ 处都满足 $AC-B^2=0$．但 $f(x,y)$ 在点 $(0,0)$ 处有极小值，而 $g(x,y)$ 在点 $(0,0)$ 处却没有极值．
+
+\Needspace{5\baselineskip}
+\subsection*{\texorpdfstring{\textsuperscript{*}}{*}\hyperref[toc]{习题9-9}}\label{l_c9s9ex}
+\addcontentsline{toc}{subsection}{\texorpdfstring{\textsuperscript{*}}{*}习题9-9}
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,leftmargin=*]
+\item\label{l_q99_1} 求函数 $f(x,y)=2x^2-xy-y^2-6x-3y+5$ 在点 $(1,-2)$ 的泰勒公式．
+\item\label{l_q99_2} 求函数 $f(x,y)=\mathrm e^x\ln(1+y)$ 在点 $(0,0)$ 的三阶泰勒公式．
+\item\label{l_q99_3} 求函数 $f(x,y)=\sin x\sin y$ 在点 $\left(\dfrac\pi4,\dfrac\pi4\right)$ 的二阶泰勒公式．
+\item\label{l_q99_4} 利用函数 $f(x,y)=x^y$ 的三阶泰勒公式，计算 $1.1^{1.02}$ 的近似值．
+\item\label{l_q99_5} 求函数 $f(x,y)=\mathrm e^{x+y}$ 在点 $(0,0)$ 的 $n$ 阶泰勒公式．
+\end{enumerate}
+
+% 原书印页 127 续：在习题9-9末 \end{enumerate} 后接入。
+\begingroup
+\renewcommand{\theequation}{\arabic{section}-\arabic{equation}}%
+\setcounter{equation}{0}%
+\ctexset{section/name={\texorpdfstring{\optionalmark}{}第,节}}%
+\section[\texorpdfstring{}{*}最小二乘法]{\hyperref[toc]{最小二乘法}}\label{l_c9s10}%
+\ctexset{section/name={第,节}}%
+\markright{\protect\hyperref[l_c9s10]{\protect\textsuperscript{*}第\chinese{section}节\quad 最小二乘法}}%
+
+许多工程问题，常常需要根据两个变量的几组实验数值——实验数据，来找出这两个变量间的函数关系的近似表达式．通常把这样得到的函数的近似表达式叫做\CJKunderwave{经验公式}．经验公式建立以后，就可以把生产或实验中所积累的某些经验，提高到理论上加以分析．下面通过举例介绍常用的一种建立经验公式的方法．
+
+\begin{example}\label{l_ex910_1}
+为了测定刀具的磨损速度，我们做这样的实验：经过一定时间（如每隔一小时），测量一次刀具的厚度，得到一组实验数据如下：
+\begin{center}
+\small\renewcommand{\arraystretch}{1.36}\setlength{\tabcolsep}{3pt}%
+\begin{tabularx}{\linewidth}{@{}c|*{7}{>{\centering\arraybackslash}X|}>{\centering\arraybackslash}X@{}}
+\hline
+顺序编号 $i$ & 0 & 1 & 2 & 3 & 4 & 5 & 6 & 7\\ \hline
+时间 $t_i/\mathrm{h}$ & 0 & 1 & 2 & 3 & 4 & 5 & 6 & 7\\ \hline
+刀具厚度 $y_i/\mathrm{mm}$ & 27.0 & 26.8 & 26.5 & 26.3 & 26.1 & 25.7 & 25.3 & 24.8\\ \hline
+\end{tabularx}
+\end{center}%

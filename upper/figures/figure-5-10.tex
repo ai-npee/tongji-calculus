@@ -1,0 +1,13 @@
+\begin{tikzpicture}[x=1.47cm,y=.73cm,>=Latex,thin]
+  \path[fill=black!32] (0,0) -- plot[domain=0:.916,samples=65] ({1.25*\x},{.66/sqrt(1-\x*\x)}) -- (1.145,0) -- cycle;
+  \draw[->] (-.09,0)--(1.92,0) node[below,font=\scriptsize] {$x$};
+  \draw[->] (0,-.05)--(0,2.62) node[left,font=\scriptsize] {$y$};
+  \draw[semithick] plot[domain=0:.97,samples=75] ({1.25*\x},{.66/sqrt(1-\x*\x)});
+  \draw (1.145,0)--(1.145,{.66/sqrt(1-.916*.916)});
+  \draw (1.25,0)--(1.25,2.72);
+  \node[below left,font=\scriptsize,inner sep=1pt] at (0,0) {$O$};
+  \node[below left,font=\scriptsize,inner sep=.4pt] at (1.145,0) {$x$};
+  \node[below right,font=\scriptsize,inner sep=.4pt] at (1.25,0) {$a$};
+  \node[left,font=\scriptsize,inner sep=1pt] at (0,.66) {$\dfrac1a$};
+  \node[anchor=east,font=\tiny,inner sep=0pt] at (1.02,1.93) {$y=\dfrac{1}{\sqrt{a^2-x^2}}$};
+\end{tikzpicture}

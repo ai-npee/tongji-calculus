@@ -1,0 +1,32 @@
+% Original printed folio 171. Cartesian curvature calculation.
+\[\frac{\Delta\alpha}{\Delta s}=\frac{\dfrac{\Delta s}{a}}{\Delta s}=\frac1a,\]
+从而
+\[K=\left|\frac{\mathrm d\alpha}{\mathrm ds}\right|=\frac1a.\]
+\noindent\begin{minipage}[t]{.48\linewidth}
+\vspace{0pt}\centering
+\input{figures/c3s7-fig31.tex}
+\captionof{figure}{}\label{u_c3s7_fig31}
+\end{minipage}\hfill
+\begin{minipage}[t]{.48\linewidth}
+\vspace{0pt}\centering
+\input{figures/c3s7-fig32.tex}
+\captionof{figure}{}\label{u_c3s7_fig32}
+\end{minipage}\par
+因为点 \(M\) 是圆上任意取定的一点，上述结论表示圆上各点处的曲率都等于半径 \(a\) 的倒数 \(\dfrac1a\)．这就是说，圆的弯曲程度到处一样，且半径越小曲率越大，即圆弯曲得越厉害．
+
+在一般情况下，我们根据\eqref{u_c3s7_eq02}式来导出便于实际计算曲率的公式．
+
+设曲线的直角坐标方程是 \(y=f(x)\)，且 \(f(x)\) 具有二阶导数（这时 \(f'(x)\) 连续，从而曲线是光滑的）．因为 \(\tan\alpha=y'\)，所以
+\begin{gather*}
+ \sec^2\alpha\,\frac{\mathrm d\alpha}{\mathrm dx}=y'',\\
+ \frac{\mathrm d\alpha}{\mathrm dx}=\frac{y''}{1+\tan^2\alpha}=\frac{y''}{1+y'^2},
+\end{gather*}
+于是
+\[\mathrm d\alpha=\frac{y''}{1+y'^2}\,\mathrm dx.\]
+又由\eqref{u_c3s7_eq01}知道
+\[\mathrm ds=\sqrt{1+y'^2}\,\mathrm dx.\]
+从而，根据曲率 \(K\) 的表达式\eqref{u_c3s7_eq02}，有
+\begin{equation}
+K=\frac{|y''|}{(1+y'^2)^{3/2}}. \tag{7-3}\label{u_c3s7_eq03}
+\end{equation}
+设曲线由参数方程

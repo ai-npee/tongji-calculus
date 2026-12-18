@@ -1,0 +1,64 @@
+% Original printed folio 050; native LaTeX. No forced page break.
+% 原印050；原PDF物理065；须按印号拼流，不单独编译。
+% 原印 50 首行；承原印 49。
+开式中各项括号内的数用较大的数 $1$ 代替，得
+\par
+
+% 原印 50，PDF 物理 65；列表开头承 bounded_open.tex。
+
+\[\begin{aligned}
+x_n&\leqslant1+\left(1+\frac1{2!}+\frac1{3!}+\cdots+\frac1{n!}\right)
+\leqslant1+\left(1+\frac12+\frac1{2^2}+\cdots+\frac1{2^{n-1}}\right)\\
+&=1+\frac{1-\dfrac1{2^n}}{1-\dfrac12}=3-\frac1{2^{n-1}}<3,
+\end{aligned}\]
+
+
+\par\noindent 这就说明数列 $\{x_n\}$ 是有界的．根据极限存在\hyperref[u_c1s6_monotone_sequence]{II}，这个数列 $\{x_n\}$ 的极限存在，通常用字母 $\mathrm e$ 来表示它，即\par
+
+
+\[\lim_{n\to\infty}\left(1+\frac1n\right)^n=\mathrm e.\]
+
+
+\par 可以证明，当 $x$ 取实数而趋于 $+\infty$ 或 $-\infty$ 时，函数 $\left(1+\dfrac1x\right)^x$ 的极限都存在且都等于 $\mathrm e$\footnote{设 $n\leqslant x<n+1$，则
+\[
+\left(1+\frac1{n+1}\right)^n<\left(1+\frac1x\right)^x<\left(1+\frac1n\right)^{n+1},
+\]
+且 $n$ 与 $x$ 同时趋于 $+\infty$，因为
+\[
+\begin{aligned}
+\lim_{n\to\infty}\left(1+\frac1{n+1}\right)^n&=\lim_{n\to\infty}\frac{\left(1+\dfrac1{n+1}\right)^{n+1}}{1+\dfrac1{n+1}}=\mathrm e,\\
+\lim_{n\to\infty}\left(1+\frac1n\right)^{n+1}&=\lim_{n\to\infty}\left[\left(1+\frac1n\right)^n\cdot\left(1+\frac1n\right)\right]=\mathrm e,
+\end{aligned}
+\]
+应用夹逼准则，即得
+\[
+\lim_{x\to+\infty}\left(1+\frac1x\right)^x=\mathrm e.
+\]
+令 $x=-(t+1)$，则 $x\to-\infty$ 时，$t\to+\infty$．从而
+\[
+\begin{aligned}
+\lim_{x\to-\infty}\left(1+\frac1x\right)^x
+&=\lim_{t\to+\infty}\left(1-\frac1{t+1}\right)^{-(t+1)}
+=\lim_{t\to+\infty}\left(\frac{t}{t+1}\right)^{-(t+1)}\\
+&=\lim_{t\to+\infty}\left(1+\frac1t\right)^{t+1}
+=\lim_{t\to+\infty}\left[\left(1+\frac1t\right)^t\cdot\left(1+\frac1t\right)\right]=\mathrm e.
+\end{aligned}
+\]}．因此\footnote{参阅\hyperref[u_c1s3_q10]{习题 1-3 第 10 题}．}，\par
+
+
+\begin{equation}
+\lim_{x\to\infty}\left(1+\frac1x\right)^x=\mathrm e.
+\tag{6-2}\label{u_c1s6_e_limit}
+\end{equation}
+
+
+\par\noindent 这个数 $\mathrm e$ 是无理数，它的值是\par
+
+
+\[\mathrm e=2.718\,281\,828\,459\,045\cdots.\]
+
+
+\par\noindent 在\hyperref[u_c1s1]{第一节}中提到的指数函数 $y=\mathrm e^x$ 以及自然对数 $y=\ln x$ 中的底 $\mathrm e$ 就是这个常数．\par
+
+
+\par 利用复合函数的极限运算法则，可把\hyperref[u_c1s6_e_limit]{(6-2)}式写成另一形式．在 $(1+z)^{\frac1z}$ 中作代换 $x=\dfrac1z$，得 $\left(1+\dfrac1x\right)^x$．又当 $z\to0$ 时 $x\to\infty$．因此由复合函数的极限运算法则得\par

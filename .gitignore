@@ -1,0 +1,12 @@
+/dist/
+**/build/
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.toc
+*.xdv
+*.synctex.gz
+Thumbs.db
+.DS_Store

@@ -1,0 +1,40 @@
+\begin{align*}
+f'(x)&=m(1+x)^{m-1},\\
+f''(x)&=m(m-1)(1+x)^{m-2},\\
+&\quad\ldots\ldots\\
+f^{(n)}(x)&=m(m-1)(m-2)\cdots(m-n+1)(1+x)^{m-n},\\
+&\quad\ldots\ldots
+\end{align*}
+所以
+\begin{gather*}
+f(0)=1,\ f'(0)=m,\ f''(0)=m(m-1),\ \ldots,\\
+f^{(n)}(0)=m(m-1)\cdots(m-n+1),\\
+\ldots\ldots,
+\end{gather*}
+于是得级数
+\[1+mx+\frac{m(m-1)}{2!}x^2+\cdots+\frac{m(m-1)\cdots(m-n+1)}{n!}x^n+\cdots.\]
+这级数相邻两项的系数之比的绝对值
+\[\left|\frac{a_{n+1}}{a_n}\right|=\left|\frac{m-n}{n+1}\right|\to1\quad(n\to\infty),\]
+因此，对于任何实数 \(m\) 这级数在开区间 \((-1,1)\) 内收敛．
+
+为了避免直接研究余项，设这级数在开区间 \((-1,1)\) 内收敛到函数 \(F(x)\)：
+\begin{align*}
+F(x)&=1+mx+\frac{m(m-1)}{2!}x^2+\cdots\\
+&\quad{}+\frac{m(m-1)\cdots(m-n+1)}{n!}x^n+\cdots\quad(-1<x<1),
+\end{align*}
+下面证明 \(F(x)=(1+x)^m\quad(-1<x<1)\)．
+
+\hyperref[l_p123_diff]{逐项求导}，得
+\[F'(x)=m\left[1+\frac{m-1}{1}x+\cdots
++\frac{(m-1)\cdots(m-n+1)}{(n-1)!}x^{n-1}+\cdots\right],\]
+两边各乘 \((1+x)\)，并把含有 \(x^n\)（\(n=1,2,\ldots\)）的两项合并起来．根据恒等式
+\begin{align*}
+&\frac{(m-1)\cdots(m-n+1)}{(n-1)!}+\frac{(m-1)\cdots(m-n)}{n!}\\
+&\qquad=\frac{m(m-1)\cdots(m-n+1)}{n!}\quad(n=1,2,\ldots),
+\end{align*}
+可得
+\begin{align*}
+&(1+x)F'(x)\\
+&=m\left[1+mx+\frac{m(m-1)}{2!}x^2+\cdots+\frac{m(m-1)\cdots(m-n+1)}{n!}x^n+\cdots\right]\\
+&=mF(x)\quad(-1<x<1).
+\end{align*}

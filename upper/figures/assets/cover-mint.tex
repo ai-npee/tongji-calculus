@@ -1,0 +1,14 @@
+\definecolor{TongjiUpperMint}{HTML}{85F2DE}
+\definecolor{TongjiUpperGreen}{HTML}{368C61}
+\shade[top color=TongjiUpperMint!94,bottom color=TongjiUpperMint,middle color=white] (0,0) rectangle (1,1);
+\fill[white,opacity=.87] (0,0) rectangle (.245,1);
+\fill[white,opacity=.23] (.913,0) rectangle (1,1);
+\foreach \j in {0,...,28}{\draw[TongjiUpperGreen!32,opacity=.52,line width=.23bp] (0,{.596+\j*.0086})--(1,{.596+\j*.0086});}
+\foreach \k/\a in {.17/.095,.14/.115,.11/.165,.085/.210,.060/.265,.036/.34,.018/.38}{
+ \draw[white,opacity=\a,line width={1.36*\k*\paperwidth}]
+  (-.2,.012)..controls(.41,-.012)and(1.05,.092)..(.773,.460)
+  ..controls(.647,.698)and(.96,.93)..(-.092,.945);}
+\foreach \k in {0,.017,.040,.080,.125}{
+ \draw[white,opacity=.8,line width=.85bp](-.15,{.094+\k})..controls({.29+\k},.005)and({1.12-\k},.068)..({.92-\k},{.542-\k})
+ ..controls(.8,.679)and(.4,{.872-\k})..(-.05,{.782-\k});}
+\draw[white,opacity=.62,line width=1.8bp](-.05,.272)..controls(.60,.17)and(.84,.286)..(.709,.509)..controls(.65,.64)and(.14,.647)..(-.05,.645);

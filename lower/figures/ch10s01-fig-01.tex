@@ -1,0 +1,29 @@
+% 图10-1：纸书曲顶柱体；以矢量轮廓/渐变画正面和曲顶，三坐标轴按可见性断开。
+\begin{tikzpicture}[x=.026cm,y=-.026cm,>=Stealth,line cap=round,line join=round,inner sep=.8pt,
+ every node/.style={font=\scriptsize}]
+ \coordinate (L) at (39,91);
+ \coordinate (R) at (105,61);
+ \coordinate (BL) at (39,155);
+ \coordinate (BR) at (105,153);
+ \shade[left color=black!65,middle color=black!10,right color=black!86]
+   (L) -- (BL) .. controls (41,174) and (101,179) .. (BR)
+   -- (R) .. controls (100,87) and (61,113) .. (L) -- cycle;
+ \shade[top color=black!4,bottom color=black!79,middle color=black!31]
+   (L) .. controls (31,79) and (53,52) .. (76,44)
+       .. controls (98,35) and (107,43) .. (R)
+       .. controls (100,87) and (61,113) .. (L) -- cycle;
+ \draw[line width=.64pt] (L) -- (BL) .. controls (41,174) and (101,179) .. (BR) -- (R);
+ \draw[line width=.63pt] (L) .. controls (31,79) and (53,52) .. (76,44)
+       .. controls (98,35) and (107,43) .. (R)
+       .. controls (100,87) and (61,113) .. (L);
+ \draw[dashed,line width=.48pt] (BL) .. controls (41,140) and (95,133) .. (BR)
+   (38,101) .. controls (55,76) and (83,66) .. (104,61);
+ \coordinate (O) at (51,123);
+ \draw[dashed,line width=.49pt] (51,77)--(O)--(105,123) (O)--(38,143);
+ \draw[->,line width=.52pt] (51,77)--(51,25) node[above left]{$z$};
+ \draw[->,line width=.52pt] (105,123)--(135,123) node[below]{$y$};
+ \draw[->,line width=.52pt] (38,143)--(17,175) node[below right]{$x$};
+ \node[below right] at (50,122) {$O$};
+ \node at (75,151) {$D$};
+ \node[anchor=west] at (102,44) {$z=f(x,y)$};
+\end{tikzpicture}

@@ -1,0 +1,29 @@
+\begin{proof} 因为在 \((-\infty,+\infty)\) 内
+\[\left|\frac{\sin n^2x}{n^2}\right|\leq\frac1{n^2}\quad(n=1,2,3,\ldots),\]
+而 \(\displaystyle\sum_{n=1}^{\infty}\frac1{n^2}\) 收敛，故由\hyperref[l_c12s6_mtest]{魏尔斯特拉斯判别法}，所给级数在 \((-\infty,+\infty)\) 内一致收敛．
+\end{proof}\end{example}
+\subsection{一致收敛级数的基本性质}\label{l_c12s6_properties}
+
+一致收敛级数有如下\textbf{基本性质}：
+
+\begin{theorem}\label{l_c12s6_thm01} 如果级数 \(\displaystyle\sum_{n=1}^{\infty}u_n(x)\) 的各项 \(u_n(x)\) 在区间 \([a,b]\) 上都连续，且 \(\displaystyle\sum_{n=1}^{\infty}u_n(x)\) 在区间 \([a,b]\) 上一致收敛于 \(s(x)\)，那么 \(s(x)\) 在 \([a,b]\) 上也连续．
+\end{theorem}
+\begin{proof} 设 \(x_0,x\) 为 \([a,b]\) 上任意两点．由等式
+\[s(x)=s_n(x)+r_n(x),\quad s(x_0)=s_n(x_0)+r_n(x_0)\]
+得
+\begin{equation}\tag{6-1}\label{l_c12s6_eq01}
+\begin{aligned}
+|s(x)-s(x_0)|&=|s_n(x)-s_n(x_0)+r_n(x)-r_n(x_0)|\\
+&\leq |s_n(x)-s_n(x_0)|+|r_n(x)|+|r_n(x_0)|.
+\end{aligned}
+\end{equation}
+因为级数 \(\displaystyle\sum_{n=1}^{\infty}u_n(x)\) 一致收敛于 \(s(x)\)，所以对任意给定的正数 \(\varepsilon\)，必有正整数 \(N=N(\varepsilon)\)，使得当 \(n>N\) 时，对 \([a,b]\) 上的一切 \(x\)，都有
+\begin{equation}\tag{6-2}\label{l_c12s6_eq02}|r_n(x)|<\frac{\varepsilon}3.\end{equation}
+当然，也有 \(|r_n(x_0)|<\dfrac{\varepsilon}3\)．选定满足大于 \(N\) 的 \(n\) 之后，\(s_n(x)\) 是有限项连续函数之和，故 \(s_n(x)\) 在点 \(x_0\) 连续，从而必有一个 \(\delta>0\) 存在，当 \(|x-x_0|<\delta\) 时，总有
+\begin{equation}\tag{6-3}\label{l_c12s6_eq03}|s_n(x)-s_n(x_0)|<\frac{\varepsilon}3.\end{equation}
+由 \eqref{l_c12s6_eq01}、\eqref{l_c12s6_eq02}、\eqref{l_c12s6_eq03} 式可见，对任给 \(\varepsilon>0\)，必有 \(\delta>0\)，当 \(|x-x_0|<\delta\) 时，有
+\[|s(x)-s(x_0)|<\varepsilon.\]
+所以 \(s(x)\) 在点 \(x_0\) 处连续，而 \(x_0\) 在 \([a,b]\) 上是任意的，因此 \(s(x)\) 在 \([a,b]\) 上连续．
+\end{proof}
+
+\begin{theorem}\label{l_c12s6_thm02} 如果级数 \(\displaystyle\sum_{n=1}^{\infty}u_n(x)\) 的各项 \(u_n(x)\) 在区间 \([a,b]\) 上都连续，且 \(\displaystyle\sum_{n=1}^{\infty}u_n(x)\) 在 \([a,b]\) 上一致收敛于 \(s(x)\)，那么级数 \(\displaystyle\sum_{n=1}^{\infty}u_n(x)\) 在 \([a,b]\) 上可以逐项积分，即

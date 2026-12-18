@@ -1,0 +1,85 @@
+% Original printed folio 078; native LaTeX. No forced page break.
+% 原印78，物理93；首段延续同一例3的解答。
+
+\[\bigl(x^{\frac12}\bigr)'=\frac12x^{\frac12-1}=\frac12x^{-\frac12},\]
+
+
+\par\noindent 即\par
+
+
+\[(\sqrt x)'=\frac1{2\sqrt x};\]
+
+
+\par 当 $\mu=-1$ 时，$y=x^{-1}=\dfrac1x$（$x\ne0$）的导数为\par
+
+
+\[(x^{-1})'=(-1)x^{-1-1}=-x^{-2},\]
+
+
+\par\noindent 即\par
+
+
+\[\left(\frac1x\right)'=-\frac1{x^2}.\]
+
+\end{proof}
+
+\end{example}
+
+\setcounter{example}{3}
+\begin{example}
+\label{u_c2s1_q_ex4}求函数 $f(x)=\sin x$ 的导数．
+
+\begin{proof}[解]
+\(\displaystyle\begin{aligned}[t]
+f'(x)&=\lim_{h\to0}\frac{f(x+h)-f(x)}h=\lim_{h\to0}\frac{\sin(x+h)-\sin x}h\\
+&=\lim_{h\to0}\frac1h\cdot2\cos\left(x+\frac h2\right)\sin\frac h2\\
+&=\lim_{h\to0}\cos\left(x+\frac h2\right)\cdot\frac{\sin\dfrac h2}{\dfrac h2}=\cos x,
+\end{aligned}\)
+
+\par\noindent 即\par
+
+
+\[(\sin x)'=\cos x.\]
+
+
+\par 这就是说，正弦函数的导数是余弦函数．\par
+
+
+\par 用类似的方法，可求得\par
+
+
+\[(\cos x)'=-\sin x,\]
+
+
+\par\noindent 就是说，余弦函数的导数是负的正弦函数．\par
+
+\end{proof}
+
+\end{example}
+
+\setcounter{example}{4}
+\begin{example}
+\label{u_c2s1_q_ex5}求函数 $f(x)=a^x$（$a>0,a\ne1$）的导数．
+
+\begin{proof}[解]
+$\displaystyle f'(x)=\lim_{h\to0}\frac{f(x+h)-f(x)}h=\lim_{h\to0}\frac{a^{x+h}-a^x}h=a^x\lim_{h\to0}\frac{a^h-1}h$．
+
+\par 利用\hyperref[u_c1]{第一章}\hyperref[u_c1s9]{第九节}\hyperref[u_c1s9_q_ex6]{例 6}的结果得\par
+
+
+\[f'(x)=a^x\ln a,\]
+
+
+\par\noindent 即\par
+
+
+\[(a^x)'=a^x\ln a.\]
+
+
+\par 这就是指数函数的导数公式．特殊地，当 $a=\mathrm e$ 时，因 $\ln\mathrm e=1$，故有\par
+
+
+\[(\mathrm e^x)'=\mathrm e^x.\]
+
+
+\par 上式表明，以 $\mathrm e$ 为底的指数函数的导数就是它自己，这是以 $\mathrm e$ 为底的指数函%

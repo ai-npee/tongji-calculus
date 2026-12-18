@@ -1,0 +1,9 @@
+\begin{tikzpicture}[x=6.6mm,y=6.6mm,>=Stealth,font=\scriptsize]
+\draw[fill=black!42] (2.0,0)--(2.0,3.0)--(3.35,2.76)--(3.35,0)--cycle;
+\draw[->] (0,0)--(6.20,0)node[below]{$x$};\draw[->](0,0)--(0,4.05)node[left]{$y$};
+\draw[semithick] (.68,2.97)..controls (1.16,2.73) and (1.72,2.88)..(2,3)..controls (2.59,3.18) and (3.02,2.89)..(3.35,2.76)..controls (4.08,2.36) and (4.70,2.35)..(5.25,2.62);
+\fill (2,3)circle(1pt)node[above]{$M_{i-1}$};\fill (3.35,2.76)circle(1pt)node[above right,inner sep=1pt]{$M_i$};
+\node[below left]at(0,0){$O$};\node[below]at(2,0){$x_{i-1}$};\node[below]at(3.35,0){$x_i$};
+\node[left]at(2,1.45){$y_{i-1}$};\node[right]at(3.35,1.45){$y_i$};\node at(5.19,2.19){$y=f(x)$};
+\node[overlay,anchor=north west,inner sep=0pt,outer sep=0pt] at (current bounding box.north west) {\TongjiCfiveStoreAnchor{a}};
+\end{tikzpicture}

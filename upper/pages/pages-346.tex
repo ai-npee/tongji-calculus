@@ -1,0 +1,45 @@
+% 原印346，例6、例7；习题7-7第二题(1)后跨347。
+一个根都对应着通解中的一项，且每项各含一个任意常数，这样就得到 $n$ 阶常系数齐次线性微分方程的通解
+\[y=C_1y_1+C_2y_2+\cdots+C_ny_n.\]
+\begin{example}\label{u_c7s7_ex06}
+求方程 $y^{(4)}-2y'''+5y''=0$ 的通解．
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+这里的特征方程为
+\[r^4-2r^3+5r^2=0,\]
+即
+\[r^2(r^2-2r+5)=0.\]
+它的根是 $r_1=r_2=0$ 和 $r_{3,4}=1\pm2\mathrm i$．因此所给微分方程的通解为
+\[y=C_1+C_2x+\mathrm e^x(C_3\cos2x+C_4\sin2x).\]
+\end{proof}\end{example}
+\begin{example}\label{u_c7s7_ex07}
+求方程 $\dfrac{\mathrm d^4w}{\mathrm dx^4}+\beta^4w=0$ 的通解，其中 $\beta>0$．
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+这里的特征方程为
+\[r^4+\beta^4=0.\]
+由于
+\begin{align*}
+r^4+\beta^4&=r^4+2r^2\beta^2+\beta^4-2r^2\beta^2=(r^2+\beta^2)^2-2r^2\beta^2\\
+&=(r^2-\sqrt2\beta r+\beta^2)(r^2+\sqrt2\beta r+\beta^2),
+\end{align*}
+所以特征方程可以写为
+\[(r^2-\sqrt2\beta r+\beta^2)(r^2+\sqrt2\beta r+\beta^2)=0.\]
+它的根为 $r_{1,2}=\dfrac{\beta}{\sqrt2}(1\pm\mathrm i),r_{3,4}=-\dfrac{\beta}{\sqrt2}(1\pm\mathrm i)$，因此所给方程的通解为
+\[w=\mathrm e^{\frac{\beta}{\sqrt2}x}\left(C_1\cos\frac{\beta}{\sqrt2}x+C_2\sin\frac{\beta}{\sqrt2}x\right)
++\mathrm e^{-\frac{\beta}{\sqrt2}x}\left(C_3\cos\frac{\beta}{\sqrt2}x+C_4\sin\frac{\beta}{\sqrt2}x\right).\]
+\end{proof}\end{example}
+\phantomsection\addcontentsline{toc}{subsection}{习题 7-7}\label{u_c7s7_exercises}
+\begin{center}\bfseries\large 习\quad 题\quad 7-7\end{center}
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,leftmargin=2em,itemsep=.35em]
+\item\label{u_c7s7_q01} 求下列微分方程的通解：
+\begingroup\setcounter{enumii}{0}\renewcommand{\theenumii}{\arabic{enumii}}
+\def\TJSSevenSevenPart#1#2{\refstepcounter{enumii}\label{#1}(\arabic{enumii})\enspace$\displaystyle #2$}
+\def\TJSSevenSevenRow#1#2{\par\noindent\begin{tabular}{@{}p{.48\linewidth}@{\hspace{.02\linewidth}}p{.49\linewidth}@{}}#1&#2\end{tabular}\par\smallskip}
+\TJSSevenSevenRow{\TJSSevenSevenPart{u_c7s7_q01a}{y''+y'-2y=0\,;}}{\TJSSevenSevenPart{u_c7s7_q01b}{y''-4y'=0\,;}}
+\TJSSevenSevenRow{\TJSSevenSevenPart{u_c7s7_q01c}{y''+y=0\,;}}{\TJSSevenSevenPart{u_c7s7_q01d}{y''+6y'+13y=0\,;}}
+\TJSSevenSevenRow{\TJSSevenSevenPart{u_c7s7_q01e}{4\frac{\mathrm d^2x}{\mathrm dt^2}-20\frac{\mathrm dx}{\mathrm dt}+25x=0\,;}}{\TJSSevenSevenPart{u_c7s7_q01f}{y''-4y'+5y=0\,;}}
+\TJSSevenSevenRow{\TJSSevenSevenPart{u_c7s7_q01g}{y^{(4)}-y=0\,;}}{\TJSSevenSevenPart{u_c7s7_q01h}{y^{(4)}+2y''+y=0\,;}}
+\TJSSevenSevenRow{\TJSSevenSevenPart{u_c7s7_q01i}{y^{(4)}-2y'''+y''=0\,;}}{\TJSSevenSevenPart{u_c7s7_q01j}{y^{(4)}+5y''-36y=0.}}
+\endgroup
+\item\label{u_c7s7_q02} 求下列微分方程满足所给初值条件的特解：
+\begin{enumerate}[label=(\arabic*),ref=\arabic*]
+\item\label{u_c7s7_q02a} $y''-4y'+3y=0,\left.y\right|_{x=0}=6,\left.y'\right|_{x=0}=10$；

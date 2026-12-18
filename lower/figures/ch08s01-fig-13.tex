@@ -1,0 +1,13 @@
+\begin{tikzpicture}[>={Stealth[length=6.5pt,width=3.3pt,inset=.8pt]},line cap=round,line join=round,inner sep=1.3pt,line width=.86pt]
+\coordinate (O) at (0,0); \coordinate (P) at (-.73,-.72); \coordinate (Q) at (2.34,0);
+\coordinate (N) at (1.61,-.72); \coordinate (R) at (0,1.71); \coordinate (H) at (-.73,.99);
+\coordinate (K) at (2.34,1.71); \coordinate (M) at (1.61,.99);
+\draw[->,line width=.54pt] (R) -- (0,2.6) node[left] {$z$};
+\draw[->,line width=.54pt] (Q) -- (3.03,0) node[below] {$y$};
+\draw[->,line width=.54pt] (P) -- (-1.44,-1.42) node[below right] {$x$};
+\draw[dashed,line width=.54pt] (P) -- (O) node[below right] {$O$} -- (Q) (O) -- (R);
+\draw (P) node[below] {$P$} -- (N) node[below] {$N$} -- (Q) node[below right] {$Q$}
+   -- (K) node[above right] {$K$} -- (R) node[above right] {$R$} -- (H) node[left] {$H$} -- cycle;
+\draw (H) -- (M) node[right] {$M$} -- (K) (M) -- (N);
+\draw[->,dashed,line width=.65pt] (O) -- node[below right] {$\bm{r}$} (M);
+\end{tikzpicture}

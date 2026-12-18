@@ -1,0 +1,26 @@
+\subsection{第一类换元法}\label{u_c4s2_first}
+设 $f(u)$ 具有原函数 $F(u)$，即
+\[ F'(u)=f(u),\quad \int f(u)\mathrm{d}u=F(u)+C. \]
+如果 $u$ 是中间变量：$u=\varphi(x)$，且设 $\varphi(x)$ 可微，那么，根据复合函数微分法，有
+\[ \mathrm{d} F[\varphi(x)]=f[\varphi(x)]\varphi'(x)\mathrm{d}x, \]
+从而根据不定积分的定义就得
+\[ \int f[\varphi(x)]\varphi'(x)\mathrm{d}x=F[\varphi(x)]+C=\left[\int f(u)\mathrm{d}u\right]_{u=\varphi(x)}. \]
+于是有下述定理：
+\begin{theorem}\label{u_c4s2_thm01}
+设 $f(u)$ 具有原函数，$u=\varphi(x)$ 可导，则有换元公式
+\begin{equation}\int f[\varphi(x)]\varphi'(x)\mathrm{d}x=\left[\int f(u)\mathrm{d}u\right]_{u=\varphi(x)}.\tag{2-1}\label{u_c4s2_form01}\end{equation}
+\end{theorem}
+由此定理可见，虽然 $\int f[\varphi(x)]\varphi'(x)\mathrm{d}x$ 是一个整体的记号，但从形式上看，被积表达式中的 $\mathrm{d}x$ 也可当作变量 $x$ 的微分来对待，从而微分等式 $\varphi'(x)\mathrm{d}x=\mathrm{d}u$ 可以方便地应用到被积表达式中来，我们在\ifcsname r@u_c4s1_primitive\endcsname\hyperref[u_c4s1_primitive]{上节第一目}\else 上节第一目\fi{}中已经这样用了，那里把积分 $\int F'(x)\mathrm{d}x$ 记作 $\int \mathrm{d} F(x)$，就是按微分 $F'(x)\mathrm{d}x=\mathrm{d} F(x)$，把被积表达式 $F'(x)\mathrm{d}x$ 记作 $\mathrm{d} F(x)$．
+
+如何应用公式\eqref{u_c4s2_form01}来求不定积分？设要求 $\int g(x)\mathrm{d}x$，如果函数 $g(x)$ 可以化为 $g(x)=f[\varphi(x)]\varphi'(x)$ 的形式，那么
+\[ \int g(x)\mathrm{d}x=\int f[\varphi(x)]\varphi'(x)\mathrm{d}x=\left[\int f(u)\mathrm{d}u\right]_{u=\varphi(x)}, \]
+这样，函数 $g(x)$ 的积分即转化为函数 $f(u)$ 的积分．如果能求得 $f(u)$ 的原函数，那么也就得到了 $g(x)$ 的原函数．
+
+\begin{example}\label{u_c4s2_ex01}
+求 $\displaystyle\int 2\cos2x\mathrm{d}x$．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{} 被积函数中，$\cos2x$ 是一个由 $\cos2x=\cos u,u=2x$ 复合而成的复合函数，常数因子恰好是中间变量 $u$ 的导数．因此，作变换 $u=2x$，便有
+\begin{align*}
+\int2\cos2x\mathrm{d}x&=\int\cos2x\cdot2\mathrm{d}x=\int\cos2x\cdot(2x)'\mathrm{d}x\\
+&=\int\cos u\mathrm{d}u=\sin u+C,
+\end{align*}

@@ -1,0 +1,65 @@
+% 原书印页 22
+不共面，则必能以 $\bm{a},\bm{b},\bm{c}$ 为棱构成平行六面体，从而 $[\bm{a}\,\bm{b}\,\bm{c}]\ne0$．于是有下述结论：\par
+
+
+\par\indent 三向量 $\bm{a},\bm{b},\bm{c}$ 共面的充分必要条件是它们的混合积 $[\bm{a}\,\bm{b}\,\bm{c}]=0$，即\par
+
+
+\[\begin{vmatrix} a_x&a_y&a_z\\b_x&b_y&b_z\\c_x&c_y&c_z\end{vmatrix}=0.\]
+
+
+\begin{example}
+\label{l_ex82_7}已知不在一平面上的四点：$A(x_1,y_1,z_1)$、$B(x_2,y_2,z_2)$、$C(x_3,y_3,z_3)$、$D(x_4,y_4,z_4)$．求四面体 $ABCD$ 的体积．
+\end{example}
+
+
+\begin{proof}[解]
+由立体几何知道，四面体的体积 $V$ 等于以向量 $\overrightarrow{AB}$、$\overrightarrow{AC}$ 和 $\overrightarrow{AD}$ 为棱的平行六面体的体积的六分之一．因而
+  
+\[V=\frac16\left|\left[\overrightarrow{AB}\;\overrightarrow{AC}\;\overrightarrow{AD}\right]\right|.\]
+
+  
+\par\noindent 由于\par
+
+  
+\[\begin{aligned}
+    \overrightarrow{AB}&=(x_2-x_1,y_2-y_1,z_2-z_1),\\
+    \overrightarrow{AC}&=(x_3-x_1,y_3-y_1,z_3-z_1),\\
+    \overrightarrow{AD}&=(x_4-x_1,y_4-y_1,z_4-z_1),
+  \end{aligned}\]
+
+  
+\par\noindent 所以\par
+
+  
+\[V=\pm\frac16\begin{vmatrix} x_2-x_1&y_2-y_1&z_2-z_1\\x_3-x_1&y_3-y_1&z_3-z_1\\x_4-x_1&y_4-y_1&z_4-z_1\end{vmatrix},\]
+
+  
+\par\noindent 上式中符号的选择必须和行列式的符号一致．\par
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\begin{example}
+\label{l_ex82_8}已知 $A(1,2,0)$、$B(2,3,1)$、$C(4,2,2)$、$M(x,y,z)$ 四点共面，求点 $M$ 的坐标 $x,y,z$ 所满足的关系式．
+\end{example}
+
+
+\begin{proof}[解]
+$A$、$B$、$C$、$M$ 四点共面相当于 $\overrightarrow{AM}$、$\overrightarrow{AB}$、$\overrightarrow{AC}$ 三向量共面．这里 $\overrightarrow{AM}=\left(x-1,y-2,z\right),\allowbreak\overrightarrow{AB}=(1,1,1),\allowbreak\overrightarrow{AC}=(3,0,2)$．
+  
+\par\noindent 按三向量共面的充分必要条件，可得\par
+
+  
+\[\begin{vmatrix} x-1&y-2&z\\1&1&1\\3&0&2\end{vmatrix}=0,\]
+
+  
+\par\noindent 即\par
+
+  
+\[2x+y-3z-4=0.\]
+
+  
+\par\indent 这就是点 $M$ 的坐标所满足的关系式．\par
+\renewcommand{\qedsymbol}{}
+\end{proof}

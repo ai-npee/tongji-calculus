@@ -1,0 +1,30 @@
+% 原印294：例5尾、第二目、例6首。
+在区间 $[0,1]$ 上逐项积分，得
+\[\int_0^1\frac{\sin x}x\,\mathrm dx
+=1-\frac1{3\cdot3!}+\frac1{5\cdot5!}-\frac1{7\cdot7!}+\cdots+(-1)^n\frac1{(2n+1)(2n+1)!}+\cdots.\]
+因为第四项的绝对值
+\[\frac1{7\cdot7!}<\frac1{30\,000},\]
+所以取前三项的和作为积分的近似值：
+\[\int_0^1\frac{\sin x}x\,\mathrm dx\approx1-\frac1{3\cdot3!}+\frac1{5\cdot5!},\]
+算得
+\[\int_0^1\frac{\sin x}x\,\mathrm dx\approx0.946\,1.\]
+\par
+
+\subsection[微分方程的幂级数解法]{\hyperref[toc]{微分方程的幂级数解法}}\label{l_c12s5b}
+这里，我们简单介绍一阶微分方程和二阶齐次线性微分方程的幂级数解法。
+
+为求一阶微分方程
+\begin{equation}\label{l_e125_1}\frac{\mathrm dy}{\mathrm dx}=f(x,y)\tag{5-1}\end{equation}
+满足初值条件 $\left.y\right|_{x=x_0}=y_0$ 的特解，如果其中函数 $f(x,y)$ 是 $(x-x_0),(y-y_0)$ 的多项式
+\[f(x,y)=a_{00}+a_{10}(x-x_0)+a_{01}(y-y_0)+\cdots+a_{lm}(x-x_0)^l(y-y_0)^m.\]
+那么可以设所求特解可展开为 $x-x_0$ 的幂级数：
+\begin{equation}\label{l_e125_2}y=y_0+a_1(x-x_0)+a_2(x-x_0)^2+\cdots+a_n(x-x_0)^n+\cdots,\tag{5-2}\end{equation}
+其中 $a_1,a_2,\cdots,a_n,\cdots$ 是待定的系数。把 \eqref{l_e125_2} 代入 \eqref{l_e125_1} 中，便得一恒等式。比较所得恒等式两端 $x-x_0$ 的同次幂的系数，就可定出常数 $a_1,a_2,\cdots$，以这些常数为系数的级数 \eqref{l_e125_2} 在其收敛区间内就是方程 \eqref{l_e125_1} 满足初值条件 $\left.y\right|_{x=x_0}=y_0$ 的特解。
+
+\begin{example}\label{l_ex125_6}求方程 $\dfrac{\mathrm dy}{\mathrm dx}=-y-x$ 满足 $\left.y\right|_{x=0}=2$ 的特解。\end{example}
+\noindent\textbf{解}\quad 
+这时，$x_0=0,y_0=2$。故设方程的特解为
+\[y=2+a_1x+a_2x^2+\cdots+a_nx^n+\cdots.\]
+由此，得 $y'=a_1+2a_2x+\cdots+na_nx^{n-1}+\cdots$。
+
+将 $y$ 及 $y'$ 的幂级数展开式代入方程，得

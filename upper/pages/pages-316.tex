@@ -1,0 +1,35 @@
+\begin{equation}y=\mathrm{e}^{-\int P(x)\,\mathrm{d}x}\left(\int Q(x)\mathrm{e}^{\int P(x)\,\mathrm{d}x}\,\mathrm{d}x+C\right).\tag{4-5}\label{u_c7s4_eq05}\end{equation}
+将\eqref{u_c7s4_eq05}式改写成两项之和
+\[y=C\mathrm{e}^{-\int P(x)\,\mathrm{d}x}+\mathrm{e}^{-\int P(x)\,\mathrm{d}x}\int Q(x)\mathrm{e}^{\int P(x)\,\mathrm{d}x}\,\mathrm{d}x,\]
+\begingroup\emergencystretch=1.5em 上式右端第一项是对应的齐次线性方程\eqref{u_c7s4_eq02}的通解，第二项是非齐次线性方程\eqref{u_c7s4_eq01}的一个特解（在\eqref{u_c7s4_eq01}的通解\eqref{u_c7s4_eq05}中取 $C=0$ 便得到这个特解）．由此可知，一阶非齐次线性方程的通解等于对应的齐次方程的通解与非齐次方程的一个特解之和．\par\endgroup
+\begin{example}\label{u_c7s4_ex01}
+求方程
+\[\frac{\mathrm{d} y}{\mathrm{d} x}-\frac{2y}{x+1}=(x+1)^{\frac52}\]
+的通解．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+这是一个非齐次线性方程．先求对应的齐次方程的通解．
+\[\begin{gathered}
+\frac{\mathrm{d} y}{\mathrm{d} x}-\frac{2}{x+1}y=0,\\
+\frac{\mathrm{d} y}{y}=\frac{2\mathrm{d} x}{x+1},\\
+\ln|y|=2\ln|x+1|+C_1,\\
+y=C(x+1)^2\quad(C=\pm\mathrm{e}^{C_1}).
+\end{gathered}\]
+用常数变易法，把 $C$ 换成 $u$，即令
+\begin{equation}y=u(x+1)^2,\tag{4-6}\label{u_c7s4_eq06}\end{equation}
+那么
+\[\frac{\mathrm{d} y}{\mathrm{d} x}=u'(x+1)^2+2u(x+1),\]
+代入所给非齐次方程，得
+\[u'=(x+1)^{\frac12}.\]
+两端积分，得
+\[u=\frac23(x+1)^{\frac32}+C.\]
+再把上式代入\eqref{u_c7s4_eq06}式，即得所求方程的通解为
+\[y=(x+1)^2\left[\frac23(x+1)^{\frac32}+C\right].\]
+\end{proof}
+\begin{example}\label{u_c7s4_ex02}
+有一个电路如\hyperref[u_c7s4_fig05]{图 7-5}所示，其中电源电动势为 $E=E_{\mathrm{m}}\sin\omega t$（$E_{\mathrm{m}}$、$\omega$ 都是常量），电阻 $R$ 和电感 $L$ 都是常量．求电流 $i(t)$．
+\end{example}
+\begin{center}
+\input{figures/figure-7-05.tex}%
+\captionsetup{hypcap=false,labelsep=space,font={small,bf}}\captionof{figure}{}\label{u_c7s4_fig05}
+\end{center}

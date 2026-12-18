@@ -1,0 +1,18 @@
+\begin{tikzpicture}[x=2.58cm,y=2.58cm,>=Stealth,font=\scriptsize,line cap=round]
+\draw[->] (0,0)--(1.36,0) node[below] {$x$};
+\draw[->] (0,0)--(0,1.3) node[left] {$y$};
+\draw[line width=.65pt,postaction={decorate},
+ decoration={markings,mark=at position .50 with {\arrow{>}}}]
+ plot[domain=0:1,samples=33,variable=\t] ({\t*\t},\t);
+\draw[line width=.65pt,postaction={decorate},
+ decoration={markings,mark=at position .50 with {\arrow{>}}}]
+ plot[domain=0:1,samples=33,variable=\t] (\t,{\t*\t});
+\draw[line width=.65pt,postaction={decorate},
+ decoration={markings,mark=at position .26 with {\arrow{>}},mark=at position .72 with {\arrow{>}}}]
+ (0,0)--(1,0)--(1,1);
+\node[below left,inner sep=1pt] at (0,0) {$O$};
+\node[below,inner sep=1pt] at (1,0) {$A(1,0)$};
+\node[right,inner sep=1pt] at (1,1) {$B(1,1)$};
+\node[above left,inner sep=1pt] at (.64,.81) {$x=y^2$};
+\node[below right,inner sep=1pt] at (.56,.40) {$y=x^2$};
+\end{tikzpicture}

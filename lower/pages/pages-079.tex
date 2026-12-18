@@ -1,0 +1,59 @@
+% 原书印页 79
+
+\begin{proof}[证]
+设 $t$ 获得增量 $\Delta t$，这时 $u=\varphi(t)$、$v=\psi(t)$ 的对应增量为 $\Delta u,\Delta v$，由此，函数 $z=f(u,v)$ 相应地获得增量 $\Delta z$．按假定，函数 $z=f(u,v)$ 在点 $(u,v)$ 具有连续偏导数，这时函数的全增量 $\Delta z$ 可表示为
+ 
+\[\Delta z=\frac{\partial z}{\partial u}\Delta u+\frac{\partial z}{\partial v}\Delta v+\varepsilon_1\Delta u+\varepsilon_2\Delta v,\]
+
+ 
+\par\noindent 这里，当 $\Delta u\to0,\Delta v\to0$ 时，$\varepsilon_1\to0,\varepsilon_2\to0$．\footnote{在偏导数连续的条件下，这一公式成立的证明参见本章\hyperref[l_c9s3]{第三节}\hyperref[l_th93_2]{定理\,2}的证明．}\par
+
+ 
+\par\indent 将上式两边各除以 $\Delta t$，得\par
+
+ 
+\[\frac{\Delta z}{\Delta t}=\frac{\partial z}{\partial u}\frac{\Delta u}{\Delta t}+\frac{\partial z}{\partial v}\frac{\Delta v}{\Delta t}+\varepsilon_1\frac{\Delta u}{\Delta t}+\varepsilon_2\frac{\Delta v}{\Delta t}.\]
+
+ 
+\par\noindent 因为当 $\Delta t\to0$ 时，$\Delta u\to0,\Delta v\to0,\dfrac{\Delta u}{\Delta t}\to\dfrac{\mathrm du}{\mathrm dt},\dfrac{\Delta v}{\Delta t}\to\dfrac{\mathrm dv}{\mathrm dt}$，所以\par
+
+ 
+\[\lim_{\Delta t\to0}\frac{\Delta z}{\Delta t}=\frac{\partial z}{\partial u}\frac{\mathrm du}{\mathrm dt}+\frac{\partial z}{\partial v}\frac{\mathrm dv}{\mathrm dt}.\]
+
+ 
+\par\noindent 这就证明了复合函数 $z=f[\varphi(t),\psi(t)]$ 在点 $t$ 可导，且其导数可用公式\hyperref[l_e94_1]{(4-1)}计算．证毕．\par
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\par\indent 用同样的方法，可把定理推广到复合函数的中间变量多于两个的情形．例如，设 $z=f(u,v,w)$，$u=\varphi(t),v=\psi(t),w=\omega(t)$ 复合而得复合函数
+ 
+\[z=f[\varphi(t),\psi(t),\omega(t)],\]
+
+ 
+\par\noindent 则在与定理相类似的条件下，这复合函数在点 $t$ 可导，且其导数可用下列公式计算：\par
+
+ 
+\begin{equation}
+\frac{\mathrm dz}{\mathrm dt}=\frac{\partial z}{\partial u}\frac{\mathrm du}{\mathrm dt}+\frac{\partial z}{\partial v}\frac{\mathrm dv}{\mathrm dt}+\frac{\partial z}{\partial w}\frac{\mathrm dw}{\mathrm dt}.\tag{4-2}\label{l_e94_2}
+\end{equation}\par
+
+
+\par\indent 在公式\hyperref[l_e94_1]{(4-1)}及\hyperref[l_e94_2]{(4-2)}中的导数 $\dfrac{\mathrm dz}{\mathrm dt}$ 称为\CJKunderwave{全导数}．\par
+
+
+\Needspace{4\baselineskip}\subsection*{2. 多元函数与多元函数复合的情形}\label{l_c9s4b}\pdfbookmark[2]{多元函数与多元函数复合的情形}{case.l_c9s4b}
+
+
+\begin{theorem}
+\label{l_th94_2}如果函数 $u=\varphi(x,y)$ 及 $v=\psi(x,y)$ 都在点 $(x,y)$ 具有对 $x$ 及对 $y$ 的偏导数，函数 $z=f(u,v)$ 在对应点 $(u,v)$ 具有连续偏导数，那么复合函数 $z=f[\varphi(x,y),\psi(x,y)]$ 在点 $(x,y)$ 的两个偏导数都存在，且有
+ 
+\begin{equation}
+\frac{\partial z}{\partial x}=\frac{\partial z}{\partial u}\frac{\partial u}{\partial x}+\frac{\partial z}{\partial v}\frac{\partial v}{\partial x},\tag{4-3}\label{l_e94_3}
+\end{equation}
+
+ 
+\begin{equation}
+\frac{\partial z}{\partial y}=\frac{\partial z}{\partial u}\frac{\partial u}{\partial y}+\frac{\partial z}{\partial v}\frac{\partial v}{\partial y}.\tag{4-4}\label{l_e94_4}
+\end{equation}
+\end{theorem}

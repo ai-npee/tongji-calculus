@@ -1,0 +1,26 @@
+值都有
+\[\lim_{n\to\infty}\frac{u_{n+1}}{u_n}=\lim_{n\to\infty}\frac{\dfrac1{(n+1)^p}}{\dfrac1{n^p}}=1.\]
+但我们知道，当 $p>1$ 时级数收敛，当 $p\leqslant1$ 时级数发散，因此只根据 $\rho=1$ 不能判定级数的收敛性．
+\end{enumerate}\renewcommand{\qedsymbol}{}\end{proof}
+\begin{example}\label{l_ex122_4}证明级数
+\[1+\frac11+\frac1{1\cdot2}+\frac1{1\cdot2\cdot3}+\cdots+\frac1{(n-1)!}+\cdots\]
+是收敛的，并估计以级数的部分和 $s_n$ 近似代替和 $s$ 所产生的误差．\end{example}
+\noindent\textbf{解}\quad 因为
+\[\lim_{n\to\infty}\frac{u_{n+1}}{u_n}=\lim_{n\to\infty}\frac{(n-1)!}{n!}=\lim_{n\to\infty}\frac1n=0<1,\]
+根据\hyperref[l_t122_4]{比值审敛法}可知所给级数收敛．
+
+以这级数的部分和 $s_n$ 近似代替和 $s$ 所产生的误差为
+\[\begin{aligned}|r_n|&=\frac1{n!}+\frac1{(n+1)!}+\frac1{(n+2)!}+\cdots\\
+&=\frac1{n!}\left(1+\frac1{n+1}+\frac1{(n+1)(n+2)}+\cdots\right)\\
+&<\frac1{n!}\left(1+\frac1n+\frac1{n^2}+\cdots\right)\\
+&=\frac1{n!}\frac1{1-\frac1n}=\frac1{(n-1)(n-1)!}.\end{aligned}\]
+\begin{example}\label{l_ex122_5}判定级数
+\[\frac1{10}+\frac{1\cdot2}{10^2}+\frac{1\cdot2\cdot3}{10^3}+\cdots+\frac{n!}{10^n}+\cdots\]
+的收敛性．\end{example}
+\noindent\textbf{解}\quad 因为
+\[\frac{u_{n+1}}{u_n}=\frac{(n+1)!}{10^{n+1}}\cdot\frac{10^n}{n!}=\frac{n+1}{10},\]
+\[\lim_{n\to\infty}\frac{u_{n+1}}{u_n}=\lim_{n\to\infty}\frac{n+1}{10}=\infty.\]
+根据\hyperref[l_t122_4]{比值审敛法}可知所给级数发散．
+
+{\renewcommand{\thetheorem}{\texorpdfstring{\optionalmark}{*}\arabic{theorem}}
+\begin{theorem}[根值审敛法，柯西判别法]\label{l_t122_5}设 $\sum_{n=1}^\infty u_n$ 为正项级数，如果

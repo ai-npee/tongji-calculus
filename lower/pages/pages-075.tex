@@ -1,0 +1,82 @@
+% 原书印页 75
+ 
+\[\left|\frac{\varepsilon_1\Delta x+\varepsilon_2\Delta y}{\rho}\right|\leqslant|\varepsilon_1|+|\varepsilon_2|,\]
+
+ 
+\par\noindent 它是随着 $(\Delta x,\Delta y)\to(0,0)$ 即 $\rho\to0$ 而趋于零的．\par
+
+ 
+\par\indent 这就证明了 $z=f(x,y)$ 在点 $P(x,y)$ 是可微分的．\par
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\par\indent 以上关于二元函数全微分的定义及可微分的必要条件和充分条件，可以完全类似地推广到三元和三元以上的多元函数．\par
+
+
+\par\indent 习惯上，我们将自变量的增量 $\Delta x$ 与 $\Delta y$ 分别记作 $\mathrm dx$ 与 $\mathrm dy$，并分别称为自变量 $x$ 与 $y$ 的微分．这样，函数 $z=f(x,y)$ 的全微分就可写为
+ 
+\begin{equation}
+\mathrm dz=\frac{\partial z}{\partial x}\mathrm dx+\frac{\partial z}{\partial y}\mathrm dy.\tag{3-7}\label{l_e93_7}
+\end{equation}\par
+
+
+\par\indent 通常把二元函数的全微分等于它的两个偏微分之和这件事称为二元函数的微分符合\CJKunderwave{叠加原理}．\par
+
+
+\par\indent 叠加原理也适用于二元以上的函数．例如，如果三元函数 $u=f(x,y,z)$ 可微分，那么它的全微分就等于它的三个偏微分之和，即
+ 
+\[\mathrm du=\frac{\partial u}{\partial x}\mathrm dx+\frac{\partial u}{\partial y}\mathrm dy+\frac{\partial u}{\partial z}\mathrm dz.\]\par
+
+
+\begin{example}
+\label{l_ex93_1}\nopagebreak 计算函数 $z=x^2y+y^2$ 的全微分．
+\end{example}
+
+
+\begin{proof}[解]
+因为 $\dfrac{\partial z}{\partial x}=2xy,\ \dfrac{\partial z}{\partial y}=x^2+2y$，所以
+ 
+\[\mathrm dz=2xy\mathrm dx+(x^2+2y)\mathrm dy.\]
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\begin{example}
+\label{l_ex93_2}计算函数 $z=\mathrm e^{xy}$ 在点 $(2,1)$ 处的全微分．
+\end{example}
+
+
+\begin{proof}[解]
+因为
+ 
+\[\frac{\partial z}{\partial x}=y\mathrm e^{xy},\quad\frac{\partial z}{\partial y}=x\mathrm e^{xy},\quad
+ \left.\frac{\partial z}{\partial x}\right|_{\substack{x=2\\y=1}}=\mathrm e^2,\quad
+ \left.\frac{\partial z}{\partial y}\right|_{\substack{x=2\\y=1}}=2\mathrm e^2,\]
+
+ 
+\par\noindent 所以\par
+
+ 
+\[\left.\mathrm dz\right|_{\substack{x=2\\y=1}}=\mathrm e^2\,\mathrm dx+2\mathrm e^2\,\mathrm dy.\]
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\begin{example}
+\label{l_ex93_3}计算函数 $u=x+\sin\dfrac y2+\mathrm e^{yz}$ 的全微分．
+\end{example}
+
+
+\begin{proof}[解]
+因为 $\dfrac{\partial u}{\partial x}=1,\ \dfrac{\partial u}{\partial y}=\dfrac12\cos\dfrac y2+z\mathrm e^{yz},\ \dfrac{\partial u}{\partial z}=y\mathrm e^{yz}$，所以
+ 
+\[\mathrm du=\mathrm dx+\left(\frac12\cos\frac y2+z\mathrm e^{yz}\right)\mathrm dy+y\mathrm e^{yz}\,\mathrm dz.\]
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\subsection[\texorpdfstring{\textsuperscript{*}}{*}全微分在近似计算中的应用]{\hyperref[toc]{\texorpdfstring{\textsuperscript{*}}{*}全微分在近似计算中的应用}}\label{l_c9s3b}
+
+
+\par\indent 由二元函数全微分的定义及关于全微分存在的充分条件可知，当二元函数% 原印75至76，自然接同一段

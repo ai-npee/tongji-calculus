@@ -1,0 +1,73 @@
+% Original printed folio 113; native LaTeX. No forced page break.
+% 原印113；图2-11及微分公式表首段。
+
+\subsection{微分的几何意义}\label{u_c2s5_geometry}
+
+
+\par 为了对微分有比较直观的了解，我们来说明微分的几何意义．\par
+
+
+\par 在直角坐标系中，函数 $y=f(x)$ 的图形是一条曲线．对于某一固定的 $x_0$ 值，曲线上有一个确定点 $M(x_0,y_0)$，当自变量 $x$ 有微小增量 $\Delta x$ 时，就得到曲线上另一点 $N(x_0+\Delta x,y_0+\Delta y)$．从\hyperref[u_c2s5_fig11]{图 2-11}可知：\par
+
+
+\par\noindent \begin{minipage}[c]{.53\linewidth}
+%
+
+
+\[\begin{aligned}MQ&=\Delta x,\\ QN&=\Delta y.\end{aligned}\]
+
+
+\par 过点 $M$ 作曲线的切线 $MT$，它的倾角为 $\alpha$，则\par
+
+
+\[QP=MQ\cdot\tan\alpha=\Delta x\cdot f'(x_0),\]
+
+
+\par\noindent 即\par
+
+
+\[\mathrm dy=QP.\]
+
+
+\end{minipage}\hfill\begin{minipage}[c]{.44\linewidth}
+
+\centering
+\setcounter{figure}{10}
+\input{figures/differential-geometry.tex}
+\captionof{figure}{}\label{u_c2s5_fig11}
+
+\end{minipage}\par
+
+
+\par 由此可见，对于可微函数 $y=f(x)$ 而言，当 $\Delta y$ 是曲线 $y=f(x)$ 上的点的纵坐标的增量时，$\mathrm dy$ 就是曲线的切线上点的纵坐标的相应增量．当 $|\Delta x|$ 很小时，$|\Delta y-\mathrm dy|$ 比 $|\Delta x|$ 小得多．因此在点 $M$ 的邻近，我们可以用切线段来近似代替曲线段．在局部范围内用线性函数近似代替非线性函数，在几何上就是局部用切线段近似代替曲线段，这在数学上称为非线性函数的局部线性化，这是微分学的基本思想方法之一．这种思想方法在自然科学和工程问题的研究中是经常采用的．\par
+
+
+\subsection{基本初等函数的微分公式与微分运算法则}\label{u_c2s5_calculation}
+
+
+\par 从函数的微分的表达式\par
+
+
+\[\mathrm dy=f'(x)\mathrm dx\]
+
+
+\par\noindent 可以看出，要计算函数的微分，只要计算函数的导数，再乘自变量的微分．因此，可得如下的微分公式和微分运算法则．\par
+
+
+\subsubsection{基本初等函数的微分公式}\label{u_c2s5_basic_rules}
+
+
+\par 由基本初等函数的导数公式，可以直接写出基本初等函数的微分公式．为了便于对照，列表于下：\par
+
+
+\phantomsection\label{u_c2s5_differential_table}
+\begin{center}
+
+\begin{tabular}{c|c}
+\hline
+导数公式 & 微分公式 \\\hline
+$(x^\mu)'=\mu x^{\mu-1}$ & $\mathrm d(x^\mu)=\mu x^{\mu-1}\mathrm dx$ \\\hline
+$(\sin x)'=\cos x$ & $\mathrm d(\sin x)=\cos x\mathrm dx$ \\\hline
+\end{tabular}
+
+\end{center}

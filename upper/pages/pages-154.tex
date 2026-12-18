@@ -1,0 +1,39 @@
+% 原印154；接153连续段。四幅可编辑分图、定理2跨至155。
+$f(x)=|x|$ 在点 $x=0$ 处不可导，但函数在该点取得极小值．
+
+怎样判定函数在驻点或不可导的点处究竟是否取得极值？如果是的话，究竟取得极大值还是极小值？下面给出两个判定极值的充分条件：
+
+\begin{theorem}[第一充分条件]\label{u_c3s5_thm02}
+\upshape\bfseries 设函数 $f(x)$ 在 $x_0$ 处连续，且在 $x_0$ 的某去心邻域 $\mathring U(x_0,\delta)$ 内可导．
+\begin{enumerate}[label=（\arabic*）,leftmargin=*,nosep]
+\item 若 $x\in(x_0-\delta,x_0)$ 时，$f'(x)>0$，而 $x\in(x_0,x_0+\delta)$ 时，$f'(x)<0$，则 $f(x)$ 在 $x_0$ 处取得极大值；
+\item 若 $x\in(x_0-\delta,x_0)$ 时，$f'(x)<0$，而 $x\in(x_0,x_0+\delta)$ 时，$f'(x)>0$，则 $f(x)$ 在 $x_0$ 处取得极小值；
+\item 若 $x\in\mathring U(x_0,\delta)$ 时，$f'(x)$ 的符号保持不变，则 $f(x)$ 在 $x_0$ 处没有极值．
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}[证]
+\renewcommand{\qedsymbol}{}
+事实上，就情形（1）来说，根据函数单调性的判定法，函数 $f(x)$ 在 $(x_0-\delta,x_0)$ 内单调增加，而在 $(x_0,x_0+\delta)$ 内单调减少，又由于函数 $f(x)$ 在 $x_0$ 处是连续的，故当 $x\in\mathring U(x_0,\delta)$ 时，总有 $f(x)<f(x_0)$．所以，$f(x_0)$ 是 $f(x)$ 的一个极大值（\hyperref[u_c3s5_fig12a]{图 3-12(a)}）．
+
+\begin{figure}[H]\centering
+\setcounter{figure}{11}
+\captionsetup[subfigure]{hypcap=true}\begin{subfigure}[t]{.43\linewidth}\centering
+\adjustbox{max width=\linewidth}{\input{figures/sec35-fig-3-12a.tex}}\subcaption{}\label{u_c3s5_fig12a}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{.43\linewidth}\centering
+\adjustbox{max width=\linewidth}{\input{figures/sec35-fig-3-12b.tex}}\subcaption{}\label{u_c3s5_fig12b}
+\end{subfigure}\par\smallskip
+\begin{subfigure}[t]{.43\linewidth}\centering
+\adjustbox{max width=\linewidth}{\input{figures/sec35-fig-3-12c.tex}}\subcaption{}\label{u_c3s5_fig12c}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{.43\linewidth}\centering
+\adjustbox{max width=\linewidth}{\input{figures/sec35-fig-3-12d.tex}}\subcaption{}\label{u_c3s5_fig12d}
+\end{subfigure}
+\caption{}\label{u_c3s5_fig12}
+\end{figure}
+
+类似地可论证情形（2）（\hyperref[u_c3s5_fig12b]{图 3-12(b)}）及情形（3）（图 3-12\hyperref[u_c3s5_fig12c]{(c)}、\hyperref[u_c3s5_fig12d]{(d)}）．
+\end{proof}
+
+\hyperref[u_c3s5_thm02]{定理 2}也可简单地这样说：当 $x$ 在 $x_0$ 的邻近渐增地经过 $x_0$ 时，如果 $f'(x)$ 的符号由正变负，那么 $f(x)$ 在 $x_0$ 处取得极大值；如果 $f'(x)$ 的符号由负变正，那么 $f(x)$ 在 $x_0$

@@ -1,0 +1,32 @@
+% 原印291：承例1，至例2对数近似式。
+计算时应取五位小数，然后再四舍五入。因此最后得
+\[\sqrt[5]{240}\approx2.992\,6.\]
+\par
+
+\begin{example}\label{l_ex125_2}计算 $\ln 2$ 的近似值，要求误差不超过 $0.000\,1$。\end{example}
+\noindent\textbf{解}\quad 
+在公式 \TongjiPowerSeriesApplicationEqRef{l_c12s4_eq10}{4-10} 中，令 $x=1$ 可得
+\[\ln2=1-\frac12+\frac13-\cdots+(-1)^{n-1}\frac1n+\cdots.\]
+取这级数前 $n$ 项的和作为 $\ln 2$ 的近似值，其误差为
+\[|r_n|\leqslant\frac1{n+1}\]
+（见\TongjiPowerSeriesApplicationRef{l_c12s2b}{第二节第二目}）。为了保证误差不超过 $10^{-4}$，就需要取级数的前 $10\,000$ 项进行计算。这样做计算量太大了，我们必须用收敛较快的级数来代替它。
+
+把公式 \TongjiPowerSeriesApplicationEqRef{l_c12s4_eq10}{4-10}
+\[\ln(1+x)=x-\frac{x^2}2+\frac{x^3}3-\frac{x^4}4+\cdots+(-1)^{n-1}\frac{x^n}n+\cdots\quad(-1<x\leqslant1)\]
+中将 $x$ 换成 $-x$，得
+\[\ln(1-x)=-x-\frac{x^2}2-\frac{x^3}3-\frac{x^4}4-\cdots+(-1)^{n-1}\frac{(-x)^n}n+\cdots\quad(-1\leqslant x<1),\]
+两式相减，得到不含有偶次幂的展开式
+\[\begin{aligned}
+\ln\frac{1+x}{1-x}&=\ln(1+x)-\ln(1-x)\\
+&=2\left(x+\frac13x^3+\frac15x^5+\cdots+\frac1{2n+1}x^{2n+1}+\cdots\right)\quad(-1<x<1).
+\end{aligned}\]
+令 $\dfrac{1+x}{1-x}=2$，解出 $x=\dfrac13$。以 $x=\dfrac13$ 代入最后一个展开式，得
+\[\ln2=2\left(\frac13+\frac13\cdot\frac1{3^3}+\frac15\cdot\frac1{3^5}+\frac17\cdot\frac1{3^7}+\cdots+\frac1{2n+1}\cdot\frac1{3^{2n+1}}+\cdots\right).\]
+取前四项作为 $\ln2$ 的近似值，其误差为
+\[\begin{aligned}
+|r_4|&=2\left(\frac19\cdot\frac1{3^9}+\frac1{11}\cdot\frac1{3^{11}}+\frac1{13}\cdot\frac1{3^{13}}+\cdots+\frac1{2n+1}\cdot\frac1{3^{2n+1}}+\cdots\right)\\
+&<\frac2{3^{11}}\left[1+\frac19+\left(\frac19\right)^2+\cdots+\left(\frac19\right)^n+\cdots\right]\\
+&=\frac2{3^{11}}\cdot\frac1{1-\dfrac19}=\frac1{4\cdot3^9}<\frac1{70\,000}.
+\end{aligned}\]
+于是取
+\[\ln2\approx2\left(\frac13+\frac13\cdot\frac1{3^3}+\frac15\cdot\frac1{3^5}+\frac17\cdot\frac1{3^7}\right).\]

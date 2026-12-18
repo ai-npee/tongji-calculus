@@ -1,0 +1,88 @@
+% Original printed folio 106; native LaTeX. No forced page break.
+% 原印106；图2-8。例8的解续于107。
+
+\par 如果 $x=\varphi(t),y=\psi(t)$ 还是二阶可导的，那么从\hyperref[u_c2s4_form04]{(4-4)}式又可得到函数的二阶导数公式\par
+
+
+\[\begin{aligned}
+\frac{\mathrm d^2y}{\mathrm dx^2}&=\frac{\mathrm d}{\mathrm dx}\left(\frac{\mathrm dy}{\mathrm dx}\right)=\frac{\mathrm d}{\mathrm dt}\left(\frac{\psi'(t)}{\varphi'(t)}\right)\cdot\frac{\mathrm dt}{\mathrm dx}\\
+&=\frac{\psi''(t)\varphi'(t)-\psi'(t)\varphi''(t)}{\varphi'^2(t)}\cdot\frac1{\varphi'(t)},
+\end{aligned}\]
+
+
+\par\noindent 即\par
+
+
+\begin{equation}
+\frac{\mathrm d^2y}{\mathrm dx^2}=\frac{\psi''(t)\varphi'(t)-\psi'(t)\varphi''(t)}{\varphi'^3(t)}.
+\tag{4-5}\label{u_c2s4_form05}
+\end{equation}
+
+\setcounter{example}{6}
+\begin{example}
+\label{u_c2s4_ex07}已知椭圆的参数方程为
+
+\[\begin{cases}x=a\cos t,\\ y=b\sin t,\end{cases}\]
+
+
+\par\noindent 求椭圆在 $t=\dfrac{\pi}4$ 相应的点处的切线方程（\hyperref[u_c2s4_fig08]{图 2-8}）．\par
+
+
+\begin{proof}[解]
+当 $t=\dfrac{\pi}4$ 时，椭圆上的相应点 $M_0$ 的坐标是
+
+\par\noindent \begin{minipage}[c]{.53\linewidth}
+%
+
+
+\[x_0=a\cos\frac{\pi}4=\frac{\sqrt2a}{2},\]
+
+
+\[y_0=b\sin\frac{\pi}4=\frac{\sqrt2b}{2}.\]
+
+
+\end{minipage}\hfill\begin{minipage}[c]{.44\linewidth}
+
+\centering
+\setcounter{figure}{7}
+
+\begin{adjustbox}{max width=\linewidth}
+\input{figures/ellipse-parameter.tex}
+\end{adjustbox}
+
+\captionof{figure}{}\label{u_c2s4_fig08}
+
+\end{minipage}\par
+
+
+\par\noindent 曲线在点 $M_0$ 处的切线斜率为\par
+
+
+\[\left.\frac{\mathrm dy}{\mathrm dx}\right|_{t=\frac{\pi}4}
+=\left.\frac{(b\sin t)'}{(a\cos t)'}\right|_{t=\frac{\pi}4}
+=\left.\frac{b\cos t}{-a\sin t}\right|_{t=\frac{\pi}4}=-\frac ba.\]
+
+
+\par\noindent 代入点斜式方程，即得椭圆在点 $M_0$ 处的切线方程\par
+
+
+\[y-\frac{\sqrt2b}{2}=-\frac ba\left(x-\frac{\sqrt2a}{2}\right).\]
+
+
+\par\noindent 化简后得\par
+
+
+\[bx+ay-\sqrt2ab=0.\]
+
+\end{proof}
+
+\end{example}
+
+\setcounter{example}{7}
+\begin{example}
+\label{u_c2s4_ex08}已知抛射体的运动轨迹的参数方程为
+
+\[\begin{cases}x=v_1t,\\ y=v_2t-\dfrac12gt^2,\end{cases}\]
+
+
+\par\noindent 求抛射体在时刻 $t$ 的运动速度的大小和方向．\par

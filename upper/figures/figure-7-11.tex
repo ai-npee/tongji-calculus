@@ -1,0 +1,11 @@
+% 原印344：欠阻尼振动初位0，双指数包络及一个等相位时间跨度。
+\begin{tikzpicture}[x=.97cm,y=.90cm,line cap=round,>=stealth,font=\small]
+\draw[->] (0,-1.77)--(0,1.80) node[left] {$x$};
+\draw[->] (-.07,0)--(5.70,0) node[below left] {$t$};
+\draw[dashed,domain=0:5.36,samples=70,variable=\t] plot (\t,{1.47*exp(-.56*\t)});
+\draw[dashed,domain=0:5.36,samples=70,variable=\t] plot (\t,{-1.47*exp(-.56*\t)});
+\draw[thick,domain=0:5.24,samples=128,variable=\t] plot (\t,{1.47*exp(-.56*\t)*sin((2*pi*\t/1.96)r)});
+\node[below left,inner sep=1.1pt] at (0,0) {$O$};
+\draw[dashed] (.98,0)--(.98,-1.07) (2.94,0)--(2.94,-1.07);
+\draw[<->] (.98,-1.03)--(2.94,-1.03) node[midway,above,inner sep=.6pt] {$T$};
+\end{tikzpicture}

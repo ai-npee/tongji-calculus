@@ -1,0 +1,7 @@
+% 原印244。图5-8横截点、零点两侧切向与双峰形状。
+\begin{tikzpicture}[x=.82cm,y=.85cm,>=stealth,line cap=round,line join=round,font=\scriptsize]
+\draw[->] (-1.69,0)--(4.08,0) node[below left] {$x$};\draw[->] (0,-.91)--(0,1.82) node[left] {$y$};
+\draw[thick] (-1.26,-.20) .. controls (-.88,.17) and (-.38,.39) .. (.25,.40) .. controls (.53,.42) and (.48,.60) .. (.63,.89) .. controls (.79,1.26) and (.94,1.19) .. (1.02,.82) .. controls (1.09,.47) and (1.27,.65) .. (1.45,.79) .. controls (1.64,.94) and (1.85,.90) .. (2.10,.64) .. controls (2.39,.36) and (2.71,.12) .. (3.00,.00) .. controls (3.13,-.05) and (3.28,-.07) .. (3.38,-.10);
+\foreach \xx in {-1,1,2,3}{\draw (\xx,0)--(\xx,.08);\node[below] at (\xx,0) {$\xx$};}
+\node[below left,inner sep=1pt] at (0,0) {$O$};\node at (1.70,1.15) {$y=f(x)$};
+\end{tikzpicture}\captionof{figure}{}\label{u_c5s2_fig08}

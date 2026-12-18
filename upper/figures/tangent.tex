@@ -1,0 +1,13 @@
+% 图1-34（原印59）：横轴单位 pi/2，虚线为三条渐近线。
+\begin{tikzpicture}[x=6.1mm,y=5.4mm,>=Latex,inner sep=1pt,font=\small]
+  \draw[->] (-1.85,0)--(3.91,0) node[below]{$x$};
+  \draw[->] (0,-2.75)--(0,2.84) node[left]{$y$};
+  \foreach \u in {-1,1,3}{\draw[dashed] (\u,-2.58)--(\u,2.55);}
+  \draw[thick,->,samples=72,domain=-.77:.77] plot (\x,{tan(90*\x)});
+  \draw[thick,<-,samples=72,domain=1.23:2.77] plot (\x,{tan(90*\x)});
+  \node[below left] at (-.93,-.005){$-\dfrac{\pi}{2}$};
+  \node[below,xshift=-.25mm] at (1,-.005){$\dfrac{\pi}{2}$};
+  \node[below left] at (3,-.005){$\dfrac{3\pi}{2}$};
+  \node[above] at (1.90,.02){$\pi$};
+  \node[below right] at (0,0){$O$};
+\end{tikzpicture}

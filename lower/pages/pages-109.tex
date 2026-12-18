@@ -1,0 +1,100 @@
+% 原书印页 109
+
+\begin{example}
+\label{l_ex97_4}设 $f(x,y)=\dfrac12(x^2+y^2),P_0(1,1)$，求
+ 
+\begin{enumerate}[label={(\arabic*)},ref=\arabic*,leftmargin=*]
+%
+ 
+\item $f(x,y)$ 在 $P_0$ 处增加最快的方向以及 $f(x,y)$ 沿这个方向的方向导数；
+
+ 
+\item $f(x,y)$ 在 $P_0$ 处减少最快的方向以及 $f(x,y)$ 沿这个方向的方向导数；
+
+ 
+\item $f(x,y)$ 在 $P_0$ 处的变化率为零的方向．
+\end{enumerate}
+\end{example}
+
+
+\begin{proof}[解]
+
+\begin{enumerate}[label={(\arabic*)},ref=\arabic*,leftmargin=*]
+%
+ 
+\item $f(x,y)$ 在 $P_0$ 处沿 $\nabla f(1,1)$ 的方向增加最快，
+  
+\[\nabla f(1,1)=\left.(x\bm{i}+y\bm{j})\right|_{(1,1)}=\bm{i}+\bm{j},\]
+
+  
+\par\noindent 故所求方向可取为\par
+
+  
+\[\bm{n}=\frac{\nabla f(1,1)}{|\nabla f(1,1)|}
+  =\frac1{\sqrt2}\bm{i}+\frac1{\sqrt2}\bm{j},\]
+
+  
+\par\noindent 方向导数为\par
+
+  
+\[\left.\frac{\partial f}{\partial n}\right|_{(1,1)}=|\nabla f(1,1)|=\sqrt2.\]
+
+ 
+\item $f(x,y)$ 在 $P_0$ 处沿 $-\nabla f(1,1)$ 的方向减少最快，这方向可取为
+  
+\[\bm{n}_1=-\bm{n}=-\frac1{\sqrt2}\bm{i}-\frac1{\sqrt2}\bm{j},\]
+
+  
+\par\noindent 方向导数为\par
+
+  
+\[\left.\frac{\partial f}{\partial n_1}\right|_{(1,1)}=-|\nabla f(1,1)|=-\sqrt2.\]
+
+ 
+\item $f(x,y)$ 在 $P_0$ 处沿垂直于 $\nabla f(1,1)$ 的方向变化率为零，这方向是
+  
+\[\bm{n}_2=-\frac1{\sqrt2}\bm{i}+\frac1{\sqrt2}\bm{j}\quad\text{或}\quad
+  \bm{n}_3=\frac1{\sqrt2}\bm{i}-\frac1{\sqrt2}\bm{j}.\]
+\end{enumerate}
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\begin{example}
+\label{l_ex97_5}设 $f(x,y,z)=x^3-xy^2-z,P_0(1,1,0)$．问 $f(x,y,z)$ 在 $P_0$ 处沿什么方向变化最快，在这个方向的变化率是多少？
+\end{example}
+
+
+\begin{proof}[解]
+%
+ 
+\[\nabla f=f_x\bm{i}+f_y\bm{j}+f_z\bm{k}
+ =(3x^2-y^2)\bm{i}-2xy\bm{j}-\bm{k},\quad
+ \nabla f(1,1,0)=2\bm{i}-2\bm{j}-\bm{k}.\]
+
+ 
+\par\indent $f(x,y,z)$ 在 $P_0$ 处沿 $\nabla f(1,1,0)$ 的方向增加最快，沿 $-\nabla f(1,1,0)$ 的方向减少最快，在这两个方向的变化率分别是
+  
+\[\begin{aligned}
+  |\nabla f(1,1,0)|&=\sqrt{2^2+(-2)^2+1}=3,\\
+  -|\nabla f(1,1,0)|&=-3.
+  \end{aligned}\]\par
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\begin{example}
+\label{l_ex97_6}求曲面 $x^2+y^2+z=9$ 在点 $P_0(1,2,4)$ 的切平面和法线方程．
+\end{example}
+
+
+\begin{proof}[解]
+设 $f(x,y,z)=x^2+y^2+z$．由梯度与等值面的关系可知，梯度
+ 
+\[\left.\nabla f\right|_{P_0}=\left.(2x\bm{i}+2y\bm{j}+\bm{k})\right|_{(1,2,4)}=2\bm{i}+4\bm{j}+\bm{k}\]
+
+ 
+\par\noindent 的方向是等值面 $f(x,y,z)=9$ 在点 $P_0$ 的法线方向，因此切平面方程是\par
+
+ 
+\[2(x-1)+4(y-2)+(z-4)=0,\]

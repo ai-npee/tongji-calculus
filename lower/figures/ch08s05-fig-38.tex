@@ -1,0 +1,20 @@
+\begin{tikzpicture}[>={Stealth[length=6.7pt,width=3.45pt,inset=.7pt]},line cap=round,line join=round,inner sep=1.15pt,line width=.85pt,x=.729cm,y=.78cm]
+\coordinate (O) at (0,0); \coordinate (T) at (0,2.20);
+\draw[->,line width=.58pt] (O) -- (0,3.43) node[left] {$z$};
+\draw[->,line width=.58pt] (O) -- (-1.46,-1.45) node[below right] {$x$};
+\draw[->,line width=.58pt] (O) -- (2.65,0) node[below left] {$y$};
+\shade[inner color=white,outer color=black!83,draw=black] (-.82,2.20)
+  .. controls (-.87,1.34) and (-1.06,.60) .. (-1.56,.14)
+  .. controls (-1.98,-.28) and (-1.31,-.65) .. (0,-.65)
+  .. controls (1.24,-.65) and (2.00,-.26) .. (1.56,.14)
+  .. controls (1.06,.60) and (.87,1.38) .. (.82,2.20) -- cycle;
+\draw[line width=.60pt,dashed] (O) node[below right] {$O$} -- (1.59,0)
+ (O) -- (-.59,-.59) (O) -- (0,2.20);
+\draw[dashed,line width=.61pt] (-1.60,0) arc (180:0:1.60 and .57);
+\shade[draw=black,top color=white,bottom color=black!77,shading angle=108]
+  (T) ellipse [x radius=.82,y radius=.29];
+\draw[line width=.57pt] (T) -- (0,3.43);
+\fill (.76,2.14) circle (1pt) node[above right] {$M_1(0,y_1,z_1)$};
+\fill (.41,1.96) circle (1pt) node[below] {$M$};
+\node[right] at (.97,1.21) {$C$};
+\end{tikzpicture}

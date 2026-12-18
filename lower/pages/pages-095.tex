@@ -1,0 +1,68 @@
+% 原书印页 95
+ 
+\item $\dfrac{\mathrm d}{\mathrm dt}[\varphi(t)\bm{u}(t)]=\varphi'(t)\bm{u}(t)+\varphi(t)\bm{u}'(t)$；
+
+ 
+\item $\dfrac{\mathrm d}{\mathrm dt}[\bm{u}(t)\cdot\bm{v}(t)]=\bm{u}'(t)\cdot\bm{v}(t)+\bm{u}(t)\cdot\bm{v}'(t)$；
+
+ 
+\item $\dfrac{\mathrm d}{\mathrm dt}[\bm{u}(t)\times\bm{v}(t)]=\bm{u}'(t)\times\bm{v}(t)+\bm{u}(t)\times\bm{v}'(t)$；
+
+ 
+\item $\dfrac{\mathrm d}{\mathrm dt}\bm{u}[\varphi(t)]=\varphi'(t)\bm{u}'[\varphi(t)]$．
+\end{enumerate}\par
+
+
+\par\indent 仿照对数量函数的导数运算法则的证明方法，或对向量函数的分量运用对应的数量函数的导数运算法则，可以证明以上法则，读者可作为练习自行证明．\par
+
+
+\par\noindent\begin{minipage}[t]{.56\linewidth}\vspace{0pt}
+%
+ 
+\par\indent 下面，讨论向量值函数 $\bm{r}=\bm{f}(t)$ 的导向量的几何意义．\par
+
+ 
+\par\indent 设空间曲线 $\Gamma$ 是向量值函数 $\bm{r}=\bm{f}(t),t\in D$ 的终端曲线，向量 $\overrightarrow{OM}=\bm{f}(t_0)$，$\overrightarrow{ON}=\bm{f}(t_0+\Delta t)$，如\hyperref[l_f9_7]{图\,9-7}所示．又设导向量 $\bm{f}'(t_0)$ 不是零向量．\par
+
+ 
+\par\indent 当 $\Delta t>0$ 时，向量 $\Delta\bm{r}=\bm{f}(t_0+\Delta t)-\bm{f}(t_0)$ 的指向与 $t$ 增大时点 $M$ 移动的走向（以下简称 $t$ 的增长方向）一致；当 $\Delta t<0$ 时，向量 $\Delta\bm{r}=\bm{f}(t_0+\Delta t)-\bm{f}(t_0)$ 的指向与 $t$ 的增长方向相反．\par
+\end{minipage}\hfill\begin{minipage}[t]{.40\linewidth}\vspace{0pt}
+\captionsetup{type=figure}\centering
+\adjustbox{max width=\linewidth}{\input{figures/ch09s06-fig-07.tex}}
+\caption{}\label{l_f9_7}
+\end{minipage}\par
+
+
+\par\noindent 但不论 $\Delta t>0$ 或 $\Delta t<0$，向量 $\dfrac{\Delta\bm{r}}{\Delta t}=\dfrac1{\Delta t}\Delta\bm{r}$ 的指向总与 $t$ 的增长方向一致．于是，导向量 $\bm{f}'(t_0)=\displaystyle\lim_{\Delta t\to0}\dfrac{\Delta\bm{r}}{\Delta t}$ 是向量值函数 $\bm{r}=\bm{f}(t)$ 的终端曲线 $\Gamma$ 在点 $M$ 处的一个切向量，其指向与 $t$ 的增长方向一致．\par
+
+
+\par\indent 设向量值函数 $\bm{r}=\bm{f}(t)$ 是沿空间光滑曲线运动的质点 $M$ 的位置向量，则向量值函数 $\bm{r}=\bm{f}(t)$ 的导向量有以下的物理意义：\par
+
+
+\par\indent $\bm{v}(t)=\dfrac{\mathrm d\bm{r}}{\mathrm dt}$ 是质点 $M$ 的速度向量，其方向与曲线相切；\par
+
+
+\par\indent $\bm{a}(t)=\dfrac{\mathrm d\bm{v}}{\mathrm dt}=\dfrac{\mathrm d^2\bm{r}}{\mathrm dt^2}$ 是质点 $M$ 的加速度向量．\par
+
+
+\begin{example}
+\label{l_ex96_1}设 $\bm{f}(t)=(\cos t)\bm{i}+(\sin t)\bm{j}+t\bm{k}$，求 $\displaystyle\lim_{t\to\frac\pi4}\bm{f}(t)$．
+\end{example}
+
+
+\begin{proof}[解]
+%
+ 
+\[\begin{aligned}
+ \lim_{t\to\frac\pi4}\bm{f}(t)
+ &=\left(\lim_{t\to\frac\pi4}\cos t\right)\bm{i}
+ +\left(\lim_{t\to\frac\pi4}\sin t\right)\bm{j}
+ +\left(\lim_{t\to\frac\pi4}t\right)\bm{k}\\
+ &=\frac{\sqrt2}2\bm{i}+\frac{\sqrt2}2\bm{j}+\frac\pi4\bm{k}.
+ \end{aligned}\]
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\begin{example}
+\label{l_ex96_2}设空间曲线 $\Gamma$ 的向量方程为

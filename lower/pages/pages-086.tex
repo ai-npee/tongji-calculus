@@ -1,0 +1,59 @@
+% 原书印页 86
+
+
+\end{enumerate}
+
+\section[隐函数的求导公式]{\hyperref[toc]{隐函数的求导公式}}\label{l_c9s5}\markright{\protect\hyperref[l_c9s5]{第五节\quad 隐函数的求导公式}}
+
+
+\subsection[一个方程的情形]{\hyperref[toc]{一个方程的情形}}\label{l_c9s5a}
+
+
+\par\indent 在第二章第四节中我们已经提出了隐函数的概念，并且指出了不经过显化直接由方程
+ 
+\begin{equation}
+F(x,y)=0\tag{5-1}\label{l_e95_1}
+\end{equation}
+
+ 
+\par\noindent 求它所确定的隐函数的导数的方法．现在介绍隐函数存在定理，并根据多元复合函数的求导法来导出隐函数的导数公式．\par\par
+
+
+\begin{implicitfunctiontheorem}
+\begingroup\setlength{\emergencystretch}{3em}\label{l_th95_1}设函数 $F(x,y)$ 在点 $P(x_0,y_0)$ 的某一邻域内具有连续偏导数，且 $F(x_0,y_0)=0,\allowbreak F_y(x_0,y_0)\ne0$，则方程\allowbreak\ $F(x,y)=0$ 在点 $(x_0,y_0)$ 的某一邻域内恒能唯一确定一个连续且具有连续导数的函数 $y=f(x)$，它满足条件 $y_0=f(x_0)$，并有\par\endgroup
+ 
+\begin{equation}
+\frac{\mathrm dy}{\mathrm dx}=-\frac{F_x}{F_y}.\tag{5-2}\label{l_e95_2}
+\end{equation}
+\end{implicitfunctiontheorem}
+
+
+\par\indent 公式\hyperref[l_e95_2]{(5-2)}就是隐函数的求导公式．\par
+
+
+\par\indent 这个定理我们不证．现仅就公式\hyperref[l_e95_2]{(5-2)}作如下推导．\par
+
+
+\par\indent 将方程\hyperref[l_e95_1]{(5-1)}所确定的函数 $y=f(x)$ 代入\hyperref[l_e95_1]{(5-1)}，得恒等式
+ 
+\[F(x,f(x))\equiv0,\]
+
+ 
+\par\noindent 其左端可以看做是 $x$ 的一个复合函数，求这个函数的全导数，由于恒等式两端求导后仍然恒等，即得\par
+
+ 
+\[\frac{\partial F}{\partial x}+\frac{\partial F}{\partial y}\frac{\mathrm dy}{\mathrm dx}=0,\]
+
+ 
+\par\noindent 因为 $F_y$ 连续，且 $F_y(x_0,y_0)\ne0$，所以存在 $(x_0,y_0)$ 的一个邻域，在这个邻域内 $F_y\ne0$，于是得\par
+
+ 
+\[\frac{\mathrm dy}{\mathrm dx}=-\frac{F_x}{F_y}.\]\par
+
+
+\par\indent 如果 $F(x,y)$ 的二阶偏导数也都连续，我们可以把等式\hyperref[l_e95_2]{(5-2)}的两端看做 $x$ 的复合函数而再一次求导，即得
+ 
+\[\begin{aligned}
+ \frac{\mathrm d^2y}{\mathrm dx^2}
+ &=\frac{\partial}{\partial x}\left(-\frac{F_x}{F_y}\right)+\frac{\partial}{\partial y}\left(-\frac{F_x}{F_y}\right)\frac{\mathrm dy}{\mathrm dx}\\
+ &=-\frac{F_{xx}F_y-F_{yx}F_x}{F_y^2}-\frac{F_{xy}F_y-F_{yy}F_x}{F_y^2}\left(-\frac{F_x}{F_y}\right)\\

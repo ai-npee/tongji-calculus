@@ -1,0 +1,18 @@
+% 原印121 图2-12 (a)–(d)。曲线、切线和两个横坐标的独立可编辑子图。
+\newcommand\tongjiDifferentialPanel[4]{%
+\begin{tikzpicture}[x=7.1mm,y=6.65mm,>=latex,line cap=round,font=\scriptsize]
+\draw[->,thin] (-.12,0)--(5.17,0) node[below left] {$x$};
+\draw[->,thin] (0,-.14)--(0,3.86) node[left] {$y$};\node[below left=-1pt] at (0,0) {$O$};
+\draw[semithick] plot[domain=1.10:4.16,samples=33] (\x,{#1*(\x-2.12)+#2*(\x-2.12)^2+#3});
+\draw[thin] (1.02,{#1*(1.02-2.12)+#3})--(4.63,{#1*(4.63-2.12)+#3});
+\draw[thin] (2.12,0) node[below] {$x_0$}--(2.12,#3);
+\draw[thin] (3.77,0) node[below] {$x_0+\Delta x$}--(3.77,{#1*1.65+#2*1.65^2+#3});
+\fill (2.12,#3) circle[radius=.50mm];
+\fill (3.77,{#1*1.65+#2*1.65^2+#3}) circle[radius=.50mm];
+\node[anchor=east,inner sep=.6pt] at (1.92,{#3+#4}) {$y=f(x)$};
+\end{tikzpicture}}
+\shortstack{%
+\subcaptionbox{\label{u_c2s5_fig12a}}{\tongjiDifferentialPanel{.59}{.26}{1.64}{.22}}\qquad
+\subcaptionbox{\label{u_c2s5_fig12b}}{\tongjiDifferentialPanel{.68}{-.20}{2.20}{.22}}\\[.45em]
+\subcaptionbox{\label{u_c2s5_fig12c}}{\tongjiDifferentialPanel{-.50}{-.25}{2.84}{-.35}}\qquad
+\subcaptionbox{\label{u_c2s5_fig12d}}{\tongjiDifferentialPanel{-.62}{.20}{2.51}{-.36}}}

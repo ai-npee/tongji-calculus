@@ -1,0 +1,26 @@
+\chapter{不定积分}\label{u_c4}
+在\hyperref[u_c2]{第二章}中，我们讨论了如何求一个函数的导函数问题，本章将讨论它的反问题，即要寻求一个可导函数，使它的导函数等于已知函数．这是积分学的基本问题之一．
+\section{不定积分的概念与性质}\label{u_c4s1}
+\subsection{原函数与不定积分的概念}\label{u_c4s1_primitive}
+\begin{definition}\label{u_c4s1_d1}
+如果在区间 \(I\) 上，可导函数 \(F(x)\) 的导函数为 \(f(x)\)，即对任一 \(x\in I\)，都有
+\[F'(x)=f(x)\quad\text{或}\quad \mathrm dF(x)=f(x)\,\mathrm dx,\]
+那么函数 \(F(x)\) 就称为 \(f(x)\)（或 \(f(x)\,\mathrm dx\)）在区间 \(I\) 上的一个\CJKunderwave{原函数}．
+\end{definition}
+例如，因 \((\sin x)'=\cos x\)，故 \(\sin x\) 是 \(\cos x\) 的一个原函数．
+
+又如当 \(x\in(1,+\infty)\) 时，
+\[\big[\ln\big(x+\sqrt{x^2-1}\big)\big]'=\frac{1}{x+\sqrt{x^2-1}}\left(1+\frac{x}{\sqrt{x^2-1}}\right)=\frac1{\sqrt{x^2-1}},\]
+故 \(\ln\big(x+\sqrt{x^2-1}\big)\) 是 \(\dfrac1{\sqrt{x^2-1}}\) 在区间 \((1,+\infty)\) 内的一个原函数．
+
+关于原函数，我们首先要问：一个函数具备什么条件，能保证它的原函数一定存在？这个问题将在下一章中讨论，这里先介绍一个结论．
+
+\noindent\phantomsection\label{u_c4s1_existence}\textbf{原函数存在定理}\quad \textbf{如果函数 \(f(x)\) 在区间 \(I\) 上连续，那么在区间 \(I\) 上存在可导函数 \(F(x)\)，使对任一 \(x\in I\) 都有}
+\[F'(x)=f(x).\]
+简单地说就是：\textbf{连续函数一定有原函数．}
+
+下面还要说明两点：
+
+第一，如果 \(f(x)\) 在区间 \(I\) 上有原函数，即有一个函数 \(F(x)\)，使对任一 \(x\in I\)，都有 \(F'(x)=f(x)\)，那么，对任何常数 \(C\)，显然也有
+\[[F(x)+C]'=f(x),\]
+即对任何常数 \(C\)，函数 \(F(x)+C\) 也是 \(f(x)\) 的原函数．这说明，如果 \(f(x)\) 有一个原%

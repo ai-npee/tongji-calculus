@@ -1,0 +1,85 @@
+% Original printed folio 117; native LaTeX. No forced page break.
+% 原印117，接上段；例8解续至118。
+计算，那是很费力的．利用微分往往可以把一些复杂的计算公式用简单的近似公式来代替．\par
+
+
+\par 前面说过，如果 $y=f(x)$ 在点 $x_0$ 处的导数 $f'(x_0)\ne0$，且 $|\Delta x|$ 很小时，我们有\par
+
+
+\[\Delta y\approx\mathrm dy=f'(x_0)\Delta x.\]
+
+
+\par\noindent 这个式子也可以写为\par
+
+
+\begin{equation}
+\Delta y=f(x_0+\Delta x)-f(x_0)\approx f'(x_0)\Delta x,
+\tag{5-4}\label{u_c2s5_form04}
+\end{equation}
+
+
+\par\noindent 或\par
+
+
+\begin{equation}
+f(x_0+\Delta x)\approx f(x_0)+f'(x_0)\Delta x.
+\tag{5-5}\label{u_c2s5_form05}
+\end{equation}
+
+
+\par 在\hyperref[u_c2s5_form05]{(5-5)}式中令 $x=x_0+\Delta x$，即 $\Delta x=x-x_0$，那么\hyperref[u_c2s5_form05]{(5-5)}式可改写为\par
+
+
+\begin{equation}
+f(x)\approx f(x_0)+f'(x_0)(x-x_0).
+\tag{5-6}\label{u_c2s5_form06}
+\end{equation}
+
+
+\par 如果 $f(x_0)$ 与 $f'(x_0)$ 都容易计算，那么可利用\hyperref[u_c2s5_form04]{(5-4)}式来近似计算 $\Delta y$，利用\hyperref[u_c2s5_form05]{(5-5)}式来近似计算 $f(x_0+\Delta x)$，或利用\hyperref[u_c2s5_form06]{(5-6)}式来近似计算 $f(x)$．这种近似计算的实质就是用 $x$ 的线性函数 $f(x_0)+f'(x_0)(x-x_0)$ 来近似表达函数 $f(x)$．从导数的几何意义可知，这也就是用曲线 $y=f(x)$ 在点 $(x_0,f(x_0))$ 处的切线来近似代替该曲线（就切点邻近部分来说）．\par
+
+\setcounter{example}{6}
+\begin{example}
+\label{u_c2s5_ex07}有一批半径为 $1\ \mathrm{cm}$ 的球，为了提高球面的光洁度，要镀上一层铜，厚度定为 $0.01\ \mathrm{cm}$．估计一下每只球需用铜多少克（铜的密度是 $8.9\ \mathrm{g/cm^3}$）？
+
+\begin{proof}[解]
+先求出镀层的体积，再乘密度就得到每只球需用铜的质量．
+
+\par 因为镀层的体积等于两个球体体积之差，所以它就是球体体积 $V=\dfrac43\pi R^3$ 当 $R$ 自 $R_0$ 取得增量 $\Delta R$ 时的增量 $\Delta V$．我们求 $V$ 对 $R$ 的导数\par
+
+
+\[\left.V'\right|_{R=R_0}=\left.\left(\frac43\pi R^3\right)'\right|_{R=R_0}=4\pi R_0^2,\]
+
+
+\par\noindent 由\hyperref[u_c2s5_form04]{(5-4)}式得\par
+
+
+\[\Delta V\approx4\pi R_0^2\Delta R.\]
+
+
+\par 将 $R_0=1,\Delta R=0.01$ 代入上式，得\par
+
+
+\[\Delta V\approx4\times3.14\times1^2\times0.01\approx0.13\ (\mathrm{cm^3}),\]
+
+
+\par\noindent 于是镀每只球需用的铜约为\par
+
+
+\[0.13\times8.9\approx1.16\ (\mathrm g).\]
+
+\end{proof}
+
+\end{example}
+
+\setcounter{example}{7}
+\begin{example}
+\label{u_c2s5_ex08}利用微分计算 $\sin30^\circ30'$ 的近似值．
+
+\begin{proof}[解]
+把 $30^\circ30'$ 化为弧度，得
+
+\[30^\circ30'=\frac{\pi}6+\frac{\pi}{360}.\]
+
+
+\par 由于所求的是正弦函数的值，故设 $f(x)=\sin x$．此时 $f'(x)=\cos x$．如果取 $x_0$

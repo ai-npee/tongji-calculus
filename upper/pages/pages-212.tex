@@ -1,0 +1,62 @@
+% 原印212，承前叶例8题干。
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+\[
+\begin{aligned}
+ \int\sec^3x\,\mathrm dx
+ &=\int\sec x\,\mathrm d(\tan x)\\
+ &=\sec x\tan x-\int\sec x\tan^2x\,\mathrm dx\\
+ &=\sec x\tan x-\int\sec x(\sec^2x-1)\,\mathrm dx\\
+ &=\sec x\tan x-\int\sec^3x\,\mathrm dx+\int\sec x\,\mathrm dx\\
+ &=\sec x\tan x+\ln\lvert\sec x+\tan x\rvert-\int\sec^3x\,\mathrm dx.
+\end{aligned}
+\]
+由于上式右端的第三项就是所求的积分 $\int\sec^3x\,\mathrm dx$，把它移到等号左端去，等式两端再同时除以 $2$，便得
+\[
+ \int\sec^3x\,\mathrm dx=\frac12\bigl(\sec x\tan x+\ln\lvert\sec x+\tan x\rvert\bigr)+C .
+\]
+\end{proof}
+\end{example}
+
+在积分的过程中往往要兼用换元法与分部积分法，如\hyperref[u_c4s3_ex05]{例~\ref*{u_c4s3_ex05}}，下面再来举一个例子．
+
+\begin{example}\label{u_c4s3_ex09}
+求 $\displaystyle\int\mathrm e^{\sqrt{x}}\,\mathrm dx$．
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+令 $\sqrt{x}=t$，则 $x=t^2,\mathrm dx=2t\,\mathrm dt$．于是
+\[
+ \int\mathrm e^{\sqrt{x}}\,\mathrm dx=2\int t\mathrm e^t\,\mathrm dt .
+\]
+利用\hyperref[u_c4s3_ex02]{例~\ref*{u_c4s3_ex02}}的结果，并用 $t=\sqrt{x}$ 代回，便得所求积分：
+\[
+ \int\mathrm e^{\sqrt{x}}\,\mathrm dx=2\int t\mathrm e^t\,\mathrm dt
+ =2\mathrm e^t(t-1)+C=2\mathrm e^{\sqrt{x}}(\sqrt{x}-1)+C .
+\]
+\end{proof}
+\end{example}
+
+\Needspace{7\baselineskip}
+\subsection*{习题 4-3}\phantomsection\label{u_c4s3_exercises}\addcontentsline{toc}{subsection}{习题 4-3}
+求下列不定积分：
+\begingroup
+\setcounter{enumi}{0}
+\def\TongjiLocalIntegralItem#1#2{\refstepcounter{enumi}\label{#1}\makebox[2em][r]{\arabic{enumi}.\ }$\displaystyle#2$．}
+\par\noindent\begin{tabular}{@{}p{.46\linewidth}p{.47\linewidth}@{}}
+\TongjiLocalIntegralItem{u_c4s3_q01}{\int x\sin x\,\mathrm dx} &
+\TongjiLocalIntegralItem{u_c4s3_q02}{\int \ln x\,\mathrm dx}
+\end{tabular}\par\smallskip
+\par\noindent\begin{tabular}{@{}p{.46\linewidth}p{.47\linewidth}@{}}
+\TongjiLocalIntegralItem{u_c4s3_q03}{\int \arcsin x\,\mathrm dx} &
+\TongjiLocalIntegralItem{u_c4s3_q04}{\int x\mathrm e^{-x}\,\mathrm dx}
+\end{tabular}\par\smallskip
+\par\noindent\begin{tabular}{@{}p{.46\linewidth}p{.47\linewidth}@{}}
+\TongjiLocalIntegralItem{u_c4s3_q05}{\int x^2\ln x\,\mathrm dx} &
+\TongjiLocalIntegralItem{u_c4s3_q06}{\int \mathrm e^{-x}\cos x\,\mathrm dx}
+\end{tabular}\par\smallskip
+\par\noindent\begin{tabular}{@{}p{.46\linewidth}p{.47\linewidth}@{}}
+\TongjiLocalIntegralItem{u_c4s3_q07}{\int \mathrm e^{-2x}\sin\dfrac{x}{2}\,\mathrm dx} &
+\TongjiLocalIntegralItem{u_c4s3_q08}{\int x\cos\dfrac{x}{2}\,\mathrm dx}
+\end{tabular}\par\smallskip
+\par\noindent\begin{tabular}{@{}p{.46\linewidth}p{.47\linewidth}@{}}
+\TongjiLocalIntegralItem{u_c4s3_q09}{\int x^2\arctan x\,\mathrm dx} &
+\TongjiLocalIntegralItem{u_c4s3_q10}{\int x\tan^2x\,\mathrm dx}
+\end{tabular}\par\smallskip

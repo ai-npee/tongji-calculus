@@ -1,0 +1,18 @@
+% One identical period per 1.8 cm; translation by the period preserves the curve.
+\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth,font=\footnotesize,inner sep=1pt]
+\draw[->](-3.22,0)--(3.15,0) node[below left,xshift=-1pt,yshift=-1.7pt]{$x$};
+\draw[->](0,-.64)--(0,1.30) node[left,xshift=-1.7pt,yshift=-4pt]{$y$};
+\node[below left] at (0,0){$O$};
+\foreach \u in {-2.7,-.9,.9}{
+ \begin{scope}[xshift=\u cm]
+ \draw[line width=.85pt](0,.401)..controls (.13,.50) and (.26,.54)..(.39,.54)
+ ..controls (.68,.54) and (.93,.32)..(1.1,0)
+ ..controls (1.27,-.30) and (1.41,-.28)..(1.55,0)
+ ..controls (1.63,.16) and (1.68,.307)..(1.8,.401);
+ \end{scope}}
+\draw[dashed](-.9,0)--(-.9,.401) (.9,0)--(.9,.401);
+\draw(-2.7,.06)--(-2.7,0) node[below=2pt]{$-\dfrac{3l}{2}$};
+\draw(2.7,.06)--(2.7,0) node[below=2pt]{$\dfrac{3l}{2}$};
+\node[below=2pt] at (-.9,0){$-\dfrac{l}{2}$};
+\node[below=2pt] at (.9,0){$\dfrac{l}{2}$};
+\end{tikzpicture}%

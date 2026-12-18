@@ -1,0 +1,18 @@
+\begin{tikzpicture}[>={Stealth[length=6.7pt,width=3.45pt,inset=.7pt]},line cap=round,line join=round,inner sep=1.15pt,line width=.85pt,x=.90cm,y=.90cm]
+\coordinate (O) at (0,0);
+\draw[->,thin] (0,-2.11)--(0,2.68) node[right] {$z$};
+\draw[->,thin] (-2.15,0)--(2.54,0) node[below left] {$y$};
+\draw[->,thin] (O)--(-1.72,-1.98) node[left] {$x$};
+\shade[ball color=black!46,draw=black,line width=.81pt] (O) circle [radius=1.93];
+\begin{scope}
+\clip (O) circle [radius=1.92];
+\draw[dashed,thin] (0,-2.09)--(0,2.11) (-2,0)--(2,0) (1.42,1.55)--(-1.72,-1.98);
+\draw[dashed,thin] (-1.93,0) arc (180:0:1.93 and .86);
+\draw[line width=.73pt] (-1.93,0) arc (180:360:1.93 and .86);
+\draw[line width=.79pt] (0,1.93).. controls (-.99,1.62) and (-1.06,-1.70)..(0,-1.93);
+\draw[line width=.72pt] (0,1.47) ellipse [x radius=1.19,y radius=.43];
+\draw[dashed,thin] (-1.19,1.47)--(1.19,1.47);
+\end{scope}
+\fill (-.55,1.09) circle (1pt) node[below right] {$M_1$};
+\node[below right] at (O) {$O$};
+\end{tikzpicture}

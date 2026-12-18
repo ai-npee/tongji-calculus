@@ -1,0 +1,16 @@
+\clearpage
+\thispagestyle{empty}
+\phantomsection\label{cover}\pdfbookmark[0]{封面}{upper-front-cover}
+\newCJKfontfamily\TongjiUpperTitleFont{FandolSong-Bold.otf}
+\begin{tikzpicture}[remember picture,overlay,shift={(current page.north west)},x=\paperwidth,y=-\paperheight]
+\clip (0,0) rectangle (1,1);
+\input{figures/assets/cover-mint.tex}
+\fill[TongjiUpperGreen] (0,.333) rectangle (.937,.595);
+\fill[white,opacity=.105] (0,.333) rectangle (.245,.595);
+\node[inner sep=0pt] at (.324,.058){\includegraphics[width=.078\paperwidth]{figures/assets/planning-seal-cover.pdf}};
+\node[anchor=east,inner sep=0pt,font=\sffamily\fontsize{10.3}{13}\selectfont] at (.870,.058){“十二五”普通高等教育本科国家级规划教材};
+\node[anchor=east,inner sep=0pt,text=white] at (.870,.391){\TongjiUpperTitleFont\fontsize{47}{57}\selectfont 高等数学};
+\node[anchor=east,inner sep=0pt,text=white,font=\sffamily\fontsize{25}{32}\selectfont] at (.870,.466){第七版\quad 上册};
+\node[anchor=east,inner sep=0pt,text=white,font=\sffamily\fontsize{17.5}{23}\selectfont] at (.870,.551){同济大学数学系\enspace 编};
+\node[anchor=east,inner sep=0pt] at (.870,.939){\includegraphics[width=.20\paperwidth]{../shared/assets/publisher.pdf}};
+\end{tikzpicture}\null

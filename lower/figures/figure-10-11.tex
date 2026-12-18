@@ -1,0 +1,5 @@
+\begin{tikzpicture}[x=1.04cm,y=1.04cm,>=stealth,font=\scriptsize,line join=round,line cap=round]
+\filldraw[fill=gray!23,thick] (1,1)--(2,1)--(2,2)--cycle;\draw[->] (0,0)--(2.85,0) node[below]{$x$};\draw[->](0,0)--(0,2.6) node[left]{$y$};\node[below left] at (0,0){$O$};
+\draw(1.45,1.45)--(2,1.45);\foreach \y/\l in {1/1,1.45/y,2/2}{\draw[dashed](0,\y)node[left]{$\l$}--(\y,\y);}
+\node[above left] at(1.77,1.77){$x=y$};\node[right] at(2,1.75){$x=2$};\node at(1.83,1.23){$D$};
+\end{tikzpicture}

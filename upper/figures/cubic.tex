@@ -1,0 +1,7 @@
+\begin{tikzpicture}[x=1cm,y=1.68cm,>=Stealth,font=\footnotesize,inner sep=1pt]
+\draw[->](-1.62,0)--(2.32,0) node[below left,xshift=-1pt,yshift=-1.7pt]{$x$};
+\draw[->](0,-1.12)--(0,1.47) node[left,xshift=-1.7pt,yshift=-4pt]{$y$};
+\node[below right] at (0,0){$O$};
+\draw[line width=.85pt]plot[domain=-1.01:1.08,samples=107] (\x,{\x*\x*\x});
+\node[right] at (1.23,1.09){$y=x^3$};
+\end{tikzpicture}%

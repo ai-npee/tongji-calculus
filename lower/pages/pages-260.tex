@@ -1,0 +1,23 @@
+即部分和数列 $\{s_n\}$ 有界，由\hyperref[l_t122_1]{定理1}知级数 $\sum_{n=1}^\infty u_n$ 收敛．
+
+反之，设级数 $\sum_{n=1}^\infty u_n$ 发散，则级数 $\sum_{n=1}^\infty v_n$ 必发散．因为若级数 $\sum_{n=1}^\infty v_n$ 收敛，由上面已证明的结论，将有级数 $\sum_{n=1}^\infty u_n$ 也收敛，与假设矛盾．\renewcommand{\qedsymbol}{}\end{proof}
+注意到级数的每一项同乘不为零的常数 $k$ 以及去掉级数前面部分的有限项不会影响级数的收敛性，我们可得如下推论：
+\phantomsection\label{l_cor122}
+\begin{corollary*}设 $\sum_{n=1}^\infty u_n$ 和 $\sum_{n=1}^\infty v_n$ 都是正项级数，如果级数 $\sum_{n=1}^\infty v_n$ 收敛，且存在正整数 $N$，使当 $n\geqslant N$ 时有 $u_n\leqslant kv_n\ (k>0)$ 成立，那么级数 $\sum_{n=1}^\infty u_n$ 收敛；如果级数 $\sum_{n=1}^\infty v_n$ 发散，且当 $n\geqslant N$ 时有 $u_n\geqslant kv_n\ (k>0)$ 成立，那么级数 $\sum_{n=1}^\infty u_n$ 发散．\end{corollary*}
+\begin{example}\label{l_ex122_1}讨论 $p$ 级数
+\begin{equation}\label{l_e122_2}1+\frac1{2^p}+\frac1{3^p}+\frac1{4^p}+\cdots+\frac1{n^p}+\cdots\tag{2-2}\end{equation}
+的收敛性，其中常数 $p>0$．\end{example}
+\noindent\textbf{解}\quad 设 $p\leqslant1$．这时级数的各项不小于\ifcsname r@l_e121_5\endcsname\hyperref[l_e121_5]{调和级数}\else 调和级数\fi 的对应项：$\dfrac1{n^p}\geqslant\dfrac1n$．但调和级数发散，因此根据\hyperref[l_t122_2]{比较审敛法}可知，当 $p\leqslant1$ 时级数 \eqref{l_e122_2} 发散．
+
+设 $p>1$．因为当 $k-1\leqslant x\leqslant k$ 时，有 $\dfrac1{k^p}\leqslant\dfrac1{x^p}$，所以
+\[\frac1{k^p}=\int_{k-1}^k\frac1{k^p}\,\mathrm dx\leqslant\int_{k-1}^k\frac1{x^p}\,\mathrm dx\quad(k=2,3,\cdots),\]
+从而级数 \eqref{l_e122_2} 的部分和
+\[\begin{aligned}
+s_n&=1+\sum_{k=2}^n\frac1{k^p}\leqslant1+\sum_{k=2}^n\int_{k-1}^{k}\frac1{x^p}\,\mathrm dx=1+\int_1^n\frac1{x^p}\,\mathrm dx\\
+&=1+\frac1{p-1}\left(1-\frac1{n^{p-1}}\right)<1+\frac1{p-1}\quad(n=2,3,\cdots),
+\end{aligned}\]
+这表明数列 $\{s_n\}$ 有界，因此级数 \eqref{l_e122_2} 收敛．
+
+综合上述结果，我们得到：$p$ 级数 \eqref{l_e122_2} 当 $p>1$ 时收敛，当 $p\leqslant1$ 时发散．
+\begin{example}\label{l_ex122_2}证明级数 $\sum_{n=1}^\infty\dfrac1{\sqrt{n(n+1)}}$ 是发散的．\end{example}
+\begin{proof}因为 $n(n+1)<(n+1)^2$，所以 $\dfrac1{\sqrt{n(n+1)}}>\dfrac1{n+1}$．而级数

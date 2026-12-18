@@ -1,0 +1,47 @@
+\begin{example}\label{l_ex105_1}
+设 $\Phi(x)=\int_x^{x^2}\dfrac{\sin(xy)}{y}\,\mathrm dy$，求 $\Phi'(x)$．
+\end{example}
+\begin{proof}[解]
+应用\hyperref[l_e105_9]{莱布尼茨公式}，得
+\begin{align*}
+\Phi'(x)&=\int_x^{x^2}\cos(xy)\,\mathrm dy+\frac{\sin x^3}{x^2}\cdot2x-\frac{\sin x^2}{x}\cdot1\\
+&=\left[\frac{\sin(xy)}x\right]_x^{x^2}+\frac{2\sin x^3}x-\frac{\sin x^2}x=\frac{3\sin x^3-2\sin x^2}{x}.
+\end{align*}
+\end{proof}
+\begin{example}\label{l_ex105_2}
+求 $I=\int_0^1\dfrac{x^b-x^a}{\ln x}\,\mathrm dx\quad(0<a<b)$．
+\end{example}
+\begin{proof}[解]
+因为
+\[
+\int_a^b x^y\,\mathrm dy=\left[\frac{x^y}{\ln x}\right]_a^b=\frac{x^b-x^a}{\ln x},
+\]
+所以
+\[I=\int_0^1\mathrm dx\int_a^b x^y\,\mathrm dy .\]
+这里函数 $f(x,y)=x^y$ 在矩形 $R=[0,1]\times[a,b]$ 上连续，根据\hyperref[l_t105_2]{定理\,2}，可交换积分次序，由此有
+\[
+I=\int_a^b\mathrm dy\int_0^1 x^y\,\mathrm dx
+=\int_a^b\left[\frac{x^{y+1}}{y+1}\right]_0^1\mathrm dy
+=\int_a^b\frac1{y+1}\,\mathrm dy=\ln\frac{b+1}{a+1}.
+\]
+\end{proof}
+\begin{example}\label{l_ex105_3}
+计算定积分 $I=\int_0^1\dfrac{\ln(1+x)}{1+x^2}\,\mathrm dx$．
+\end{example}
+\begin{proof}[解]
+考虑含参变量 $\alpha$ 的积分所确定的函数
+\[\varphi(\alpha)=\int_0^1\frac{\ln(1+\alpha x)}{1+x^2}\,\mathrm dx .\]
+显然，$\varphi(0)=0,\varphi(1)=I$．根据公式\eqref{l_e105_4}得
+\[\varphi'(\alpha)=\int_0^1\frac{x}{(1+\alpha x)(1+x^2)}\,\mathrm dx .\]
+把被积函数分解为部分分式，得到
+\[
+\frac{x}{(1+\alpha x)(1+x^2)}=\frac1{1+\alpha^2}\left(\frac{-\alpha}{1+\alpha x}
++\frac{x}{1+x^2}+\frac{\alpha}{1+x^2}\right).
+\]
+于是
+\begin{align*}
+\varphi'(\alpha)&=\frac1{1+\alpha^2}\left(\int_0^1\frac{-\alpha\,\mathrm dx}{1+\alpha x}
++\int_0^1\frac{x\,\mathrm dx}{1+x^2}+\int_0^1\frac{\alpha\,\mathrm dx}{1+x^2}\right)\\
+&=\frac1{1+\alpha^2}\left[-\ln(1+\alpha)+\frac12\ln2+\alpha\cdot\frac\pi4\right],
+\end{align*}
+上式在 $[0,1]$ 上对 $\alpha$ 积分，得到

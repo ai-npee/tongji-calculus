@@ -1,0 +1,22 @@
+一个这样得到的正方形闭区域，设其顶点为 $M'_1(u,v),M'_2(u+h,v),M'_3(u+h,v+h),M'_4(u,v+h)$，其面积为 $\Delta\sigma'=h^2$（\hyperref[l_f10_24a]{图\,10--24(a)}）．正方形闭区域 $M'_1M'_2M'_3M'_4$ 经变换\eqref{l_e102_7}变成 $xOy$ 平面上的一个曲边四边形 $M_1M_2M_3M_4$，它的四个顶点的坐标是
+\begin{align*}
+M_1:\ x_1&=x(u,v),\ y_1=y(u,v);\\
+M_2:\ x_2&=x(u+h,v)=x(u,v)+x_u(u,v)h+o(h),\\
+ y_2&=y(u+h,v)=y(u,v)+y_u(u,v)h+o(h);\\
+M_3:\ x_3&=x(u+h,v+h)=x(u,v)+x_u(u,v)h+x_v(u,v)h+o(h),\\
+ y_3&=y(u+h,v+h)=y(u,v)+y_u(u,v)h+y_v(u,v)h+o(h);\\
+M_4:\ x_4&=x(u,v+h)=x(u,v)+x_v(u,v)h+o(h),\\
+ y_4&=y(u,v+h)=y(u,v)+y_v(u,v)h+o(h),
+\end{align*}
+其面积为 $\Delta\sigma$（\hyperref[l_f10_24b]{图\,10--24(b)}）．可以证明，曲边四边形 $M_1M_2M_3M_4$ 的面积与直边四边形 $M_1M_2M_3M_4$（四个顶点用直线相连）的面积当 $h\to0$ 时只相差高阶无穷小．又由上面这些坐标表示式可知，若不计高阶无穷小，则有
+\begin{gather*}
+x_2-x_1=x_3-x_4,\quad y_2-y_1=y_3-y_4,\\
+x_4-x_1=x_3-x_2,\quad y_4-y_1=y_3-y_2,
+\end{gather*}
+\begin{figure}[H]\centering
+\begin{minipage}[b]{.46\linewidth}\centering\phantomsection\label{l_f10_24a}\adjustbox{max width=\linewidth}{\input{figures/figure-10-24a.tex}}\par (a)\end{minipage}\hfill
+\begin{minipage}[b]{.46\linewidth}\centering\phantomsection\label{l_f10_24b}\adjustbox{max width=\linewidth}{\input{figures/figure-10-24b.tex}}\par (b)\end{minipage}
+\caption{}\label{l_f10_24}\end{figure}
+这表示，直边四边形 $M_1M_2M_3M_4$ 的对边的长度可看做两两相等．因此，若不计高阶无穷小，曲边四边形 $M_1M_2M_3M_4$ 可看做平行四边形，于是它的面积 $\Delta\sigma$ 近似等于 $\triangle M_1M_2M_3$ 的面积的两倍．根据解析几何，$\triangle M_1M_2M_3$ 的面积的两倍等于行列式
+\[\begin{vmatrix}x_2-x_1&x_3-x_2\\y_2-y_1&y_3-y_2\end{vmatrix}\]
+的绝对值，由于

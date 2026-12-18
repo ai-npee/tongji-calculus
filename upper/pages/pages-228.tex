@@ -1,0 +1,23 @@
+b]\) 上可积．\end{theorem}
+
+利用定积分的定义，前面所讨论的两个实际问题可以分别表述如下：
+
+曲线 \(y=f(x)\)（\(f(x)\geq0\)）、\(x\) 轴及两条直线 \(x=a,\ x=b\) 所围成的曲边梯形的面积 \(A\) 等于函数 \(f(x)\) 在区间 \([a,b]\) 上的定积分，即
+\[A=\int_a^b f(x)\,\mathrm dx.\]
+物体以变速 \(v=v(t)\)（\(v(t)\geq0\)）做直线运动，从时刻 \(t=T_1\) 到时刻 \(t=T_2\)，这物体经过的路程 \(s\) 等于函数 \(v(t)\) 在区间 \([T_1,T_2]\) 上的定积分，即
+\[s=\int_{T_1}^{T_2} v(t)\,\mathrm dt.\]
+下面讨论定积分的几何意义．在 \([a,b]\) 上 \(f(x)\geq0\) 时，我们已经知道，定积分 \(\displaystyle\int_a^b f(x)\,\mathrm dx\) 表示由曲线 \(y=f(x)\)、两条直线 \(x=a,\ x=b\) 与 \(x\) 轴所围成的曲边梯形的面积；在 \([a,b]\) 上 \(f(x)\leq0\) 时，由曲线 \(y=f(x)\)、两条直线 \(x=a,\ x=b\) 与 \(x\) 轴所围成的曲边梯形位于 \(x\) 轴的下方，定积分
+\[\int_a^b f(x)\,\mathrm dx\]
+\noindent\begin{minipage}[t]{.59\linewidth}\vspace{0pt}
+表示上述曲边梯形面积的负值；在 \([a,b]\) 上 \(f(x)\) 既取得正值又取得负值时，函数 \(f(x)\) 的图形某些部分在 \(x\) 轴的上方，而其他部分在 \(x\) 轴下方（\hyperref[u_c5s1_fig02]{图 5-2}），此时定积分 \(\displaystyle\int_a^b f(x)\,\mathrm dx\) 表示 \(x\) 轴上方图形面积减去 \(x\) 轴下方图形面积所得之差．
+\end{minipage}\hfill
+\begin{minipage}[t]{.38\linewidth}\vspace{0pt}\centering
+\adjustbox{max width=.985\linewidth}{\input{figures/c5s1-fig02.tex}}\captionof{figure}{}\label{u_c5s1_fig02}
+\end{minipage}\par
+最后，举一个按定义计算定积分的例子．
+\begin{example}\label{u_c5s1_ex01} 利用定义计算定积分 \(\displaystyle\int_0^1 x^2\,\mathrm dx\)．
+\begin{proof}[解] 因为被积函数 \(f(x)=x^2\) 在积分区间 \([0,1]\) 上连续，而连续函数是可积的，所以积分与区间 \([0,1]\) 的分法及点 \(\xi_i\) 的取法无关．因此，为了便于计算，不妨把区间 \([0,1]\) 分成 \(n\) 等份，分点为 \(x_i=\dfrac in,\ i=1,2,\ldots,n-1\)．这样，每个小区间 \([x_{i-1},x_i]\) 的长度 \(\Delta x_i=\dfrac1n,\ i=1,2,\ldots,n\)．取 \(\xi_i=x_i,\ i=1,2,\ldots,n\)．于是，得和式
+\newsavebox{\TongjiFiveOneFootBox}\sbox{\TongjiFiveOneFootBox}{\footnotemark}
+\def\TongjiFirstQuadratureRows{%
+\sum_{i=1}^n f(\xi_i)\Delta x_i&=\sum_{i=1}^n \xi_i^2\Delta x_i=\sum_{i=1}^n x_i^2\Delta x_i\\
+&=\sum_{i=1}^n\left(\frac in\right)^2\cdot\frac1n=\frac1{n^3}\sum_{i=1}^n i^2}

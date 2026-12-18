@@ -1,0 +1,17 @@
+上式左端的二重积分等于零（因为被积函数 $\dfrac{\partial Q}{\partial x}-\dfrac{\partial P}{\partial y}$ 在 $D$ 上恒为零），从而右端的曲线积分也等于零．
+
+再证条件 \eqref{l_e113_5} 是必要的．现在要证的是：如果沿 $G$ 内任意闭曲线的曲线积分为零，那么 \eqref{l_e113_5} 式在 $G$ 内恒成立．用反证法来证．假设上述论断不成立，那么 $G$ 内至少有一点 $M_0$，使
+\[\left(\frac{\partial Q}{\partial x}-\frac{\partial P}{\partial y}\right)_{M_0}\ne0.\]
+不妨假定
+\[\left(\frac{\partial Q}{\partial x}-\frac{\partial P}{\partial y}\right)_{M_0}=\eta>0.\]
+由于 $\dfrac{\partial P}{\partial y}$ 与 $\dfrac{\partial Q}{\partial x}$ 在 $G$ 内连续，可以在 $G$ 内取得一个以 $M_0$ 为圆心、半径足够小的圆形闭区域 $K$，使得在 $K$ 上恒有
+\[\frac{\partial Q}{\partial x}-\frac{\partial P}{\partial y}\geqslant\frac\eta2.\]
+于是由格林公式及二重积分的性质就有
+\[\oint_\gamma P\,\mathrm dx+Q\,\mathrm dy=\iint_K\left(\frac{\partial Q}{\partial x}-\frac{\partial P}{\partial y}\right)\mathrm dx\mathrm dy\geqslant\frac\eta2\cdot\sigma,\]
+这里 $\gamma$ 是 $K$ 的正向边界曲线，$\sigma$ 是 $K$ 的面积．因为 $\eta>0,\sigma>0$，从而
+\[\oint_\gamma P\,\mathrm dx+Q\,\mathrm dy>0.\]
+这结果与沿 $G$ 内任意闭曲线的曲线积分为零的假定相矛盾，可见 $G$ 内使 \eqref{l_e113_5} 式不成立的点不可能存在，即 \eqref{l_e113_5} 式在 $G$ 内处处成立．\renewcommand{\qedsymbol}{}证毕．\end{proof}
+
+在\ifcsname r@l_ex112_3\endcsname\hyperref[l_ex112_3]{第二节第二目例3}\else 第二节第二目例3\fi 中我们看到，起点与终点相同的三个曲线积分 $\int_L2xy\,\mathrm dx+x^2\,\mathrm dy$ 相等．由\hyperref[l_t113_2]{定理2}来看，这不是偶然的，因为这里 $\dfrac{\partial Q}{\partial x}=\dfrac{\partial P}{\partial y}=2x$ 在整个 $xOy$ 面内恒成立，而整个 $xOy$ 面是单连通域，因此曲线积分 $\int_L2xy\,\mathrm dx+x^2\,\mathrm dy$ 与路径无关．
+
+在\hyperref[l_t113_2]{定理2}中，要求区域 $G$ 是单连通区域，且函数 $P(x,y)$ 与 $Q(x,y)$ 在 $G$ 内具有一阶连续偏导数．如果这两个条件之一不能满足，那么定理的结论不能保证成立．例如，在\hyperref[l_ex113_4]{例4}中我们已经看到，当 $L$ 所围成的区域含有原点时，虽然除去原点外，恒有 $\dfrac{\partial Q}{\partial x}=\dfrac{\partial P}{\partial y}$，但沿闭曲线的积分 $\oint_L P\,\mathrm dx+Q\,\mathrm dy\ne0$，其原因在于区域内含有破坏函数 $P,Q$ 及 $\dfrac{\partial Q}{\partial x},\dfrac{\partial P}{\partial y}$ 连续性条件的点 $O$，这种点通常称为\CJKunderwave{奇点}．

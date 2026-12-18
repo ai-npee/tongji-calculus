@@ -1,0 +1,37 @@
+% 原印326：复系数(8-12)、例3与图12-17。
+\[\begin{aligned}
+={}&\frac12\left[\frac1l\int_{-l}^l f(x)\cos\frac{n\pi x}l\,\mathrm dx-\frac{\mathrm i}l\int_{-l}^l f(x)\sin\frac{n\pi x}l\,\mathrm dx\right]\\
+={}&\frac1{2l}\int_{-l}^l f(x)\left(\cos\frac{n\pi x}l-\mathrm i\sin\frac{n\pi x}l\right)\,\mathrm dx\\
+={}&\frac1{2l}\int_{-l}^l f(x)\mathrm e^{-\frac{n\pi x}l\mathrm i}\,\mathrm dx\quad(n=1,2,3,\cdots);\\
+c_{-n}={}&\frac{a_n+b_n\mathrm i}2
+=\frac1{2l}\int_{-l}^l f(x)\mathrm e^{\frac{n\pi x}l\mathrm i}\,\mathrm dx\quad(n=1,2,3,\cdots).
+\end{aligned}\]
+将已得的结果合并写为
+\begin{equation}\label{l_e128_12}
+c_n=\frac1{2l}\int_{-l}^l f(x)\mathrm e^{-\frac{n\pi x}l\mathrm i}\,\mathrm dx\quad(n=0,\pm1,\pm2,\cdots).\tag{8-12}
+\end{equation}
+这就是\CJKunderwave{傅里叶系数的复数形式}。
+
+傅里叶级数的两种形式本质上是一样的，但复数形式比较简洁，且只用一个算式计算系数。
+
+\begin{example}\label{l_ex128_3}
+把宽为 $\tau$、高为 $h$、周期为 $T$ 的矩形波（\hyperref[l_f12_17]{图12-17}）展开成复数形式的傅里叶级数。\end{example}
+\begin{center}
+\begin{minipage}{.62\linewidth}\centering
+\adjustbox{max width=\linewidth}{\input{figures/ch12s08-fig-17.tex}}
+\captionof{figure}{}\label{l_f12_17}
+\end{minipage}
+\end{center}
+\noindent\textbf{解}\quad 在一个周期 $\left[-\dfrac T2,\dfrac T2\right)$ 内矩形波的函数表达式为
+\[u(t)=\begin{cases}
+0,&-\dfrac T2\leqslant t<-\dfrac{\tau}2,\\[4pt]
+h,&-\dfrac{\tau}2\leqslant t<\dfrac{\tau}2,\\[4pt]
+0,&\dfrac{\tau}2\leqslant t<\dfrac T2.
+\end{cases}\]
+按公式 \eqref{l_e128_12} 有
+\[\begin{aligned}
+c_n&=\frac1T\int_{-T/2}^{T/2}u(t)\mathrm e^{-\frac{2n\pi t}T\mathrm i}\,\mathrm dt
+=\frac1T\int_{-\tau/2}^{\tau/2}h\mathrm e^{-\frac{2n\pi t}T\mathrm i}\,\mathrm dt\\
+&=\frac hT\left[\frac{-T}{2n\pi\mathrm i}\mathrm e^{-\frac{2n\pi t}T\mathrm i}\right]_{-\tau/2}^{\tau/2}
+=\frac h{n\pi}\sin\frac{n\pi\tau}T\quad(n=\pm1,\pm2,\cdots),
+\end{aligned}\]

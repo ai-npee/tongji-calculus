@@ -1,0 +1,26 @@
+\[\int\frac{\sqrt{a^2-x^2}}{x^4}\mathrm{d}x=\int\frac{\sqrt{a^2-\frac1{t^2}}\cdot(-\frac{\mathrm{d}t}{t^2})}{\frac1{t^4}}=-\int(a^2t^2-1)^{\frac12}|t|\mathrm{d}t,\]
+当 $x>0$ 时，有
+\begin{align*}
+\int\frac{\sqrt{a^2-x^2}}{x^4}\mathrm{d}x&=-\frac1{2a^2}\int(a^2t^2-1)^{\frac12}\mathrm{d}(a^2t^2-1)\\
+&=-\frac{(a^2t^2-1)^{\frac32}}{3a^2}+C=-\frac{(a^2-x^2)^{\frac32}}{3a^2x^3}+C,
+\end{align*}
+当 $x<0$ 时，有相同的结果．
+\end{proof}
+在本节的例题中，有几个积分是以后经常会遇到的，所以它们通常也被当作公式使用．这样，常用的积分公式，除了基本积分表中的几个外，再添加下面几个（其中常数 $a>0$）：
+\begin{enumerate}[label=\protect\TongjiPrimitiveCircle{\arabic*},ref=\arabic*,start=16,leftmargin=2.8em,itemsep=.7em]
+\item\label{u_c4s2_tab16} $\displaystyle \int\tan x\mathrm{d}x=-\ln|\cos x|+C,$
+\item\label{u_c4s2_tab17} $\displaystyle \int\cot x\mathrm{d}x=\ln|\sin x|+C,$
+\item\label{u_c4s2_tab18} $\displaystyle \int\sec x\mathrm{d}x=\ln|\sec x+\tan x|+C,$
+\item\label{u_c4s2_tab19} $\displaystyle \int\csc x\mathrm{d}x=\ln|\csc x-\cot x|+C,$
+\item\label{u_c4s2_tab20} $\displaystyle \int\frac{\mathrm{d}x}{a^2+x^2}=\frac1a\arctan\frac xa+C,$
+\item\label{u_c4s2_tab21} $\displaystyle \int\frac{\mathrm{d}x}{x^2-a^2}=\frac1{2a}\ln\left|\frac{x-a}{x+a}\right|+C,$
+\item\label{u_c4s2_tab22} $\displaystyle \int\frac{\mathrm{d}x}{\sqrt{a^2-x^2}}=\arcsin\frac xa+C,$
+\item\label{u_c4s2_tab23} $\displaystyle \int\frac{\mathrm{d}x}{\sqrt{x^2+a^2}}=\ln(x+\sqrt{x^2+a^2})+C,$
+\item\label{u_c4s2_tab24} $\displaystyle \int\frac{\mathrm{d}x}{\sqrt{x^2-a^2}}=\ln|x+\sqrt{x^2-a^2}|+C.$
+\end{enumerate}
+\begin{example}\label{u_c4s2_ex25}
+求 $\displaystyle\int\frac{\mathrm{d}x}{\sqrt{4x^2+9}}$．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{} $\displaystyle \int\frac{\mathrm{d}x}{\sqrt{4x^2+9}}=\int\frac{\mathrm{d}x}{\sqrt{(2x)^2+3^2}}=\frac12\int\frac{\mathrm{d}(2x)}{\sqrt{(2x)^2+3^2}},$
+
+利用公式\hyperref[u_c4s2_tab23]{\TongjiPrimitiveCircle{23}}，便得

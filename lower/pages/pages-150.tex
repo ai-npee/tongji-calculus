@@ -1,0 +1,50 @@
+在极坐标系中，面积元素 $\mathrm d\sigma=\rho\,\mathrm d\rho\,\mathrm d\theta$，上式成为
+\[\sigma=\iint\limits_D\rho\,\mathrm d\rho\,\mathrm d\theta.\]
+如果闭区域 $D$ 如\hyperref[l_f10_18a]{图\,10--18(a)}所示，那么由公式\eqref{l_e102_5p}有
+\[
+\sigma=\iint\limits_D\rho\,\mathrm d\rho\,\mathrm d\theta
+=\int_\alpha^\beta\mathrm d\theta\int_{\varphi_1(\theta)}^{\varphi_2(\theta)}
+ \rho\,\mathrm d\rho
+=\tfrac12\int_\alpha^\beta[\varphi_2^2(\theta)-\varphi_1^2(\theta)]\,\mathrm d\theta .
+\]
+特别地，如果闭区域 $D$ 如\hyperref[l_f10_20]{图\,10--20}所示，那么 $\varphi_1(\theta)=0,\varphi_2(\theta)=\varphi(\theta)$．于是
+\[\sigma=\frac12\int_\alpha^\beta \varphi^2(\theta)\,\mathrm d\theta .\]
+\begin{example}\label{l_ex102_5}
+计算 $\iint\limits_D\mathrm e^{-x^2-y^2}\,\mathrm dx\,\mathrm dy$，其中 $D$ 是由圆心在原点、半径为 $a$ 的圆周所围成的闭区域．
+\end{example}
+\begin{proof}[解]
+在极坐标系中，闭区域 $D$ 可表示为
+\[0\leqslant\rho\leqslant a,\qquad0\leqslant\theta\leqslant2\pi .\]
+由公式\eqref{l_e102_4}及\eqref{l_e102_5}有
+\begin{align*}
+\iint\limits_D\mathrm e^{-x^2-y^2}\,\mathrm dx\,\mathrm dy
+&=\iint\limits_D\mathrm e^{-\rho^2}\rho\,\mathrm d\rho\,\mathrm d\theta
+=\int_0^{2\pi}\left[\int_0^a\mathrm e^{-\rho^2}\rho\,\mathrm d\rho\right]\mathrm d\theta\\
+&=\int_0^{2\pi}\left[-\tfrac12\mathrm e^{-\rho^2}\right]_0^a\mathrm d\theta
+=\tfrac12(1-\mathrm e^{-a^2})\int_0^{2\pi}\mathrm d\theta\\
+&=\pi(1-\mathrm e^{-a^2}).
+\end{align*}
+本题如果用直角坐标计算，因为积分 $\int\mathrm e^{-x^2}\,\mathrm dx$ 不能用初等函数表示，所以算不出来．现在我们利用上面的结果来计算工程上常用的反常积分 $\int_0^{+\infty}\mathrm e^{-x^2}\,\mathrm dx$．
+
+设
+\begin{align*}
+D_1&=\{(x,y)\mid x^2+y^2\leqslant R^2,\,x\geqslant0,y\geqslant0\},\\
+D_2&=\{(x,y)\mid x^2+y^2\leqslant2R^2,\,x\geqslant0,y\geqslant0\},\\
+S&=\{(x,y)\mid0\leqslant x\leqslant R,\,0\leqslant y\leqslant R\}.
+\end{align*}
+显然 $D_1\subset S\subset D_2$（\hyperref[l_f10_22]{图\,10--22}）．由于 $\mathrm e^{-x^2-y^2}>0$，从而在这些闭区域上的二重积分之间有不等式
+\[
+\iint\limits_{D_1}\mathrm e^{-x^2-y^2}\,\mathrm dx\,\mathrm dy
+<\iint\limits_S\mathrm e^{-x^2-y^2}\,\mathrm dx\,\mathrm dy
+<\iint\limits_{D_2}\mathrm e^{-x^2-y^2}\,\mathrm dx\,\mathrm dy.
+\]
+因为
+\[
+\iint\limits_S\mathrm e^{-x^2-y^2}\,\mathrm dx\,\mathrm dy
+=\int_0^R\mathrm e^{-x^2}\,\mathrm dx\cdot\int_0^R\mathrm e^{-y^2}\,\mathrm dy
+=\left(\int_0^R\mathrm e^{-x^2}\,\mathrm dx\right)^2,
+\]
+\begin{figure}[H]
+\centering
+\begin{minipage}[b]{.60\linewidth}\centering\adjustbox{max width=\linewidth}{\input{figures/figure-10-22.tex}}\caption{}\label{l_f10_22}\end{minipage}
+\end{figure}

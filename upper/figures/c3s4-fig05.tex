@@ -1,0 +1,12 @@
+% 图3-5，原印145：y=cuberoot(x^2)。正负支用同一个参数式保留尖点。
+\resizebox{.97\linewidth}{!}{%
+\begin{tikzpicture}[x=1cm,y=1cm,font=\scriptsize,line cap=round]
+\draw[-{Stealth[length=3pt]}] (-2.25,0)--(2.5,0) node[below] {$x$};
+\draw[-{Stealth[length=3pt]}] (0,-.26)--(0,2.82) node[left] {$y$};
+\node[below left,inner sep=1pt] at (0,0) {$O$};
+\draw (-.92,-.06)--(-.92,.06) (.92,-.06)--(.92,.06) (-.06,.89)--(.06,.89);
+\node[below] at (-.92,0) {$-1$};\node[below] at (.92,0) {$1$};\node[left] at (0,.89) {$1$};
+\draw[very thick,samples=40,domain=-1.31:0,variable=\t] plot ({.92*\t*\t*\t},{.89*\t*\t});
+\draw[very thick,samples=40,domain=0:1.32,variable=\t] plot ({.92*\t*\t*\t},{.89*\t*\t});
+\node at (1.37,1.72) {$y=\sqrt[3]{x^2}$};
+\end{tikzpicture}}

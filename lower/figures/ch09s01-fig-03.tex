@@ -1,0 +1,10 @@
+% 图9-3：x^2+y^2<=1。
+\begin{tikzpicture}[x=1.03cm,y=1.03cm,line cap=round,
+  every node/.style={inner sep=1pt,font=\small}]
+  \fill[black!37] (0,0) circle[radius=1.07];
+  \draw[semithick] (0,0) circle[radius=1.07];
+  \draw[->] (-1.55,0)--(1.68,0) node[below left] {$x$};
+  \draw[->] (0,-1.49)--(0,1.68) node[left] {$y$};
+  \node[below left] at (0,0) {$O$};
+  \node[anchor=south west] at (.025,1.03) {$x^2+y^2=1$};
+\end{tikzpicture}

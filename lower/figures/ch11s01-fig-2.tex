@@ -1,0 +1,6 @@
+\begin{tikzpicture}[x=3.3cm,y=3.3cm,>=Stealth,every node/.style={font=\scriptsize,inner sep=.8pt}]
+\draw[->](0,0)--(1.32,0)node[below]{$x$};\draw[->](0,0)--(0,1.17)node[left]{$y$};\node[below left] at(0,0){$O$};
+\draw[thick,samples=50,domain=0:1]plot(\x,{\x*\x});
+\draw[dashed](1,0)node[below]{$1$}--(1,1);\fill(1,1)circle(1.35pt)node[right]{$B(1,1)$};
+\node at(.68,.40){$L$};\node[above left]at(.83,.67){$y=x^2$};
+\end{tikzpicture}

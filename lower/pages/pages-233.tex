@@ -1,0 +1,20 @@
+\par
+\noindent\begin{minipage}[t]{.61\linewidth}\vspace{0pt}\setlength{\parindent}{2em}\indent
+设闭区域 $\Omega$ 在 $xOy$ 面上的投影区域为 $D_{xy}$．假定穿过 $\Omega$ 内部且平行于 $z$ 轴的直线与 $\Omega$ 的边界曲面 $\Sigma$ 的交点恰好是两个．这样，可设 $\Sigma$ 由 $\Sigma_1,\Sigma_2$ 和 $\Sigma_3$ 三部分组成（\hyperref[l_f11_25]{图11-25}），其中 $\Sigma_1$ 和 $\Sigma_2$ 分别由方程 $z=z_1(x,y)$ 和 $z=z_2(x,y)$ 给定，这里 $z_1(x,y)\leqslant z_2(x,y)$，$\Sigma_1$ 取下侧，$\Sigma_2$ 取上侧，$\Sigma_3$ 是以 $D_{xy}$ 的边界曲线为准线而母线平行于 $z$ 轴的柱面上的一部分，取外侧．
+\end{minipage}\hfill\begin{minipage}[t]{.35\linewidth}\vspace{0pt}\centering\captionsetup{type=figure}\adjustbox{max width=\linewidth}{\input{figures/ch11s06-fig-25.tex}}\caption{}\label{l_f11_25}\end{minipage}\par
+根据三重积分的计算法，有
+\begin{equation}\label{l_e116_2}\begin{aligned}\iiint_\Omega\frac{\partial R}{\partial z}\,\mathrm dv
+&=\iint_{D_{xy}}\left\{\int_{z_1(x,y)}^{z_2(x,y)}\frac{\partial R}{\partial z}\,\mathrm dz\right\}\mathrm dx\mathrm dy\\
+&=\iint_{D_{xy}}\{R[x,y,z_2(x,y)]-R[x,y,z_1(x,y)]\}\,\mathrm dx\mathrm dy.\end{aligned}\tag{6-2}\end{equation}
+根据曲面积分的计算法，有
+\[\begin{aligned}\iint_{\Sigma_1}R(x,y,z)\,\mathrm dx\mathrm dy&=-\iint_{D_{xy}}R[x,y,z_1(x,y)]\,\mathrm dx\mathrm dy,\\
+\iint_{\Sigma_2}R(x,y,z)\,\mathrm dx\mathrm dy&=\iint_{D_{xy}}R[x,y,z_2(x,y)]\,\mathrm dx\mathrm dy.\end{aligned}\]
+因为 $\Sigma_3$ 上任意一块曲面在 $xOy$ 面上的投影为零，所以直接根据对坐标的曲面积分的定义可知
+\[\iint_{\Sigma_3}R(x,y,z)\,\mathrm dx\mathrm dy=0.\]
+把以上三式相加，得
+\begin{equation}\label{l_e116_3}\iint_\Sigma R(x,y,z)\,\mathrm dx\mathrm dy=\iint_{D_{xy}}\{R[x,y,z_2(x,y)]-R[x,y,z_1(x,y)]\}\,\mathrm dx\mathrm dy.\tag{6-3}\end{equation}
+比较 \eqref{l_e116_2} 与 \eqref{l_e116_3} 两式，得
+\[\iiint_\Omega\frac{\partial R}{\partial z}\,\mathrm dv=\TongjiGaussClosedSurface_\Sigma R(x,y,z)\,\mathrm dx\mathrm dy.\]
+如果穿过 $\Omega$ 内部且平行于 $x$ 轴的直线以及平行于 $y$ 轴的直线与 $\Omega$ 的边界曲面 $\Sigma$ 的交点也都恰好是两个，那么类似地可得
+\[\begin{aligned}\iiint_\Omega\frac{\partial P}{\partial x}\,\mathrm dv&=\TongjiGaussClosedSurface_\Sigma P(x,y,z)\,\mathrm dy\mathrm dz,\\
+\iiint_\Omega\frac{\partial Q}{\partial y}\,\mathrm dv&=\TongjiGaussClosedSurface_\Sigma Q(x,y,z)\,\mathrm dz\mathrm dx,\end{aligned}\]

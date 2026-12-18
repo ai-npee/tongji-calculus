@@ -1,0 +1,11 @@
+% 原印285；曲线 y=(2/3)x^{3/2} 真实采样，保留区间 a、b 的两投影。
+\begin{tikzpicture}[x=1.15cm,y=.92cm,>=stealth,line cap=round,line join=round,font=\small]
+\draw[->] (0,0)--(4.32,0) node[below left] {$x$};
+\draw[->] (0,0)--(0,3.55) node[left] {$y$};
+\draw[thick,domain=0:3.49,samples=75,variable=\t] plot (\t,{.453*pow(\t,1.5)});
+\draw (1.28,0)--(1.28,{.453*pow(1.28,1.5)}) (3.49,0)--(3.49,{.453*pow(3.49,1.5)});
+\node[below left,inner sep=1pt] at (0,0) {$O$};
+\node[below,inner sep=1.5pt] at (1.28,0) {$a$};
+\node[below,inner sep=1.5pt] at (3.49,0) {$b$};
+\node[above left,inner sep=1.5pt] at (3.02,2.05) {$y=\dfrac23x^{\frac32}$};
+\end{tikzpicture}

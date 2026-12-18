@@ -1,0 +1,66 @@
+% Original printed folio 009; native LaTeX. No forced page break.
+% 原印009；原PDF物理024；须按印号拼流，不单独编译。
+% pages-009
+
+\par\noindent \begin{minipage}[t]{0.4700\linewidth}
+
+\centering
+\setcounter{figure}{10}
+\input{figures/even.tex}
+\captionof{figure}{}\label{u_c1s1_even}
+
+\end{minipage}\hfill\begin{minipage}[t]{0.4700\linewidth}
+
+\centering
+\setcounter{figure}{11}
+\input{figures/odd.tex}
+\captionof{figure}{}\label{u_c1s1_odd}
+
+\end{minipage}\hfill\par
+
+
+
+
+
+\par \phantomsection\label{u_c1s1_period}\textbf{函数的周期性}设函数 $f(x)$ 的定义域为 $D$．如果存在一个正数 $l$，使得对于任一 $x\in D$ 有 $(x\pm l)\in D$，且
+
+\[f(x+l)=f(x)\]
+
+恒成立，那么称 $f(x)$ 为\CJKunderwave{周期函数}，$l$ 称为 $f(x)$ 的\CJKunderwave{周期}，通常我们说周期函数的\textbf{周期}是指\CJKunderwave{最小正周期}．\par
+
+
+\par 例如，函数 $\sin x,\cos x$ 都是以 $2\pi$ 为周期的周期函数；函数 $\tan x$ 是以 $\pi$ 为周期的周期函数．\par
+
+
+\par \hyperref[u_c1s1_wave]{图 1-13}表示周期为 $l$ 的一个周期函数．在每个长度为 $l$ 的区间上，函数图形有相同的形状．\par
+
+
+\begin{figure}[H]
+\centering
+\setcounter{figure}{12}
+\input{figures/periodic.tex}
+\caption{}\label{u_c1s1_wave}
+\end{figure}
+
+
+\par 并非每个周期函数都有最小正周期．下面的函数就属于这种情形．\par
+
+\setcounter{example}{9}
+\begin{example}
+\label{u_c1s1_dirichlet}狄利克雷（Dirichlet）函数
+
+\[D(x)=\begin{cases}1,&x\in\mathbf Q,\\0,&x\in\mathbf Q^{\mathrm c}.\end{cases}\]
+
+
+\par 容易验证这是一个周期函数，任何正有理数 $r$ 都是它的周期．因为不存在最小的正有理数，所以它没有最小正周期．\par
+
+\end{example}
+
+
+\subsubsection{反函数与复合函数}\label{u_c1s1_inverse_function}
+
+
+\par 作为逆映射的特例，我们有以下反函数的概念．\par
+
+
+\par 设函数 $f\colon D\to f(D)$ 是单射，则它存在逆映射 $f^{-1}\colon f(D)\to D$，称此映射 $f^{-1}$ 为函%

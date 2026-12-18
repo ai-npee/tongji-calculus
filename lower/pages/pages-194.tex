@@ -1,0 +1,35 @@
+$\rho(x,y,z)=x^2+y^2+z^2$．求：
+\begin{enumerate}[label=(\arabic*),leftmargin=*]
+\item 它关于 $z$ 轴的转动惯量 $I_z$；
+\item 它的质心．
+\end{enumerate}
+\end{enumerate}
+% 原印194下起于第二节标题；同印叶上半为习题11-1第5题的末尾。
+\providecommand{\TongjiArcChXI}[1]{\overset{\resizebox{\widthof{$#1$}}{.65ex}{$\frown$}}{#1}}
+\Needspace{6\baselineskip}
+\section[对坐标的曲线积分]{\hyperref[toc]{对坐标的曲线积分}}\label{l_c11s2}
+\markright{\protect\hyperref[l_c11s2]{第二节\quad 对坐标的曲线积分}}
+\subsection{对坐标的曲线积分的概念与性质}\label{l_s112_1}
+
+\textbf{变力沿曲线所作的功}\quad 设一个质点在 $xOy$ 面内受到力
+\[\bm F(x,y)=P(x,y)\bm i+Q(x,y)\bm j\]
+的作用，从点 $A$ 沿光滑曲线弧 $L$ 移动到点 $B$，其中函数 $P(x,y)$ 与 $Q(x,y)$ 在 $L$ 上连续．要计算在上述移动过程中变力 $\bm F(x,y)$ 所作的功（\hyperref[l_f11_4]{图\,11--4}）．
+\par\noindent\begin{minipage}[t]{.64\linewidth}\vspace{0pt}%
+\setlength{\parindent}{2em}
+我们知道，如果力 $\bm F$ 是恒力，且质点从 $A$ 沿直线移动到 $B$，那么恒力 $\bm F$ 所作的功 $W$ 等于向量 $\bm F$ 与向量 $\overrightarrow{AB}$ 的数量积，即
+\[W=\bm F\cdot\overrightarrow{AB}.\]
+\noindent 现在 $\bm F(x,y)$ 是变力，且质点沿曲线 $L$ 移动，功 $W$ 不能直接按以上公式计算．然而\ifcsname r@l_c11s1\endcsname\hyperref[l_c11s1]{第一节}\else 第一节\fi 中用来处理曲线形构件质量问题的方法，原则上也适用于目前的问题．
+\end{minipage}\hfill
+\begin{minipage}[t]{.33\linewidth}\vspace{0pt}\captionsetup{type=figure}\centering
+\adjustbox{max width=\linewidth}{\input{figures/figure-11-04.tex}}
+\caption{}\label{l_f11_4}
+\end{minipage}
+
+先用曲线弧 $L$ 上的点 $M_1(x_1,y_1),M_2(x_2,y_2),\cdots,M_{n-1}(x_{n-1},y_{n-1})$ 把 $L$ 分成 $n$ 个小弧段，取其中一个有向小弧段 $\TongjiArcChXI{M_{i-1}M_i}$ 来分析：由于 $\TongjiArcChXI{M_{i-1}M_i}$ 光滑而且很短，可以用有向线段
+\[\overrightarrow{M_{i-1}M_i}=(\Delta x_i)\bm i+(\Delta y_i)\bm j\]
+来近似代替它，其中 $\Delta x_i=x_i-x_{i-1},\Delta y_i=y_i-y_{i-1}$．又由于函数 $P(x,y)$ 与 $Q(x,y)$ 在 $L$ 上连续，可以用 $\TongjiArcChXI{M_{i-1}M_i}$ 上任意取定的一点 $(\xi_i,\eta_i)$ 处的力
+\[\bm F(\xi_i,\eta_i)=P(\xi_i,\eta_i)\bm i+Q(\xi_i,\eta_i)\bm j\]
+来近似代替这小弧段上各点处的力．这样，变力 $\bm F(x,y)$ 沿有向小弧段 $\TongjiArcChXI{M_{i-1}M_i}$ 所作的功 $\Delta W_i$ 可以认为近似地等于恒力 $\bm F(\xi_i,\eta_i)$ 沿 $\overrightarrow{M_{i-1}M_i}$ 所作的功：
+\[\Delta W_i\approx\bm F(\xi_i,\eta_i)\cdot\overrightarrow{M_{i-1}M_i},\]
+即
+\[\Delta W_i\approx P(\xi_i,\eta_i)\Delta x_i+Q(\xi_i,\eta_i)\Delta y_i.\]

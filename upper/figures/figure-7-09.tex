@@ -1,0 +1,25 @@
+\begin{tikzpicture}[x=1.28cm,y=1.18cm,thick,font=\small,>=Latex]
+ \draw (0,1.99)--(.93,1.99) (1.54,1.99)--(2.60,1.99)--(2.60,1.27)
+  (2.60,.76)--(2.60,.12)--(2.14,.12)
+  (1.67,.12)--(.80,.12) (.68,.12)--(0,.12)--(0,.40)
+  (0,1.48)--(0,1.99);
+ \draw (0,1.48)
+   arc[start angle=90,end angle=270,x radius=.13,y radius=.135]
+   arc[start angle=90,end angle=270,x radius=.13,y radius=.135]
+   arc[start angle=90,end angle=270,x radius=.13,y radius=.135]
+   arc[start angle=90,end angle=270,x radius=.13,y radius=.135];
+ \draw (.93,1.90) rectangle (1.54,2.08);
+ \node[above,inner sep=2pt] at (1.235,2.08) {$R$};
+ \node[left,inner sep=2pt] at (-.13,.92) {$L$};
+ \draw (2.60,1.015) circle[radius=.255];\node at (2.60,1.015) {$\sim$};
+ \node[left,inner sep=1pt] at (2.34,1.015) {$E$};
+ \draw (.68,-.06)--(.68,.30) (.80,-.06)--(.80,.30);
+ \node[above,inner sep=1pt] at (.74,.30) {$C$};
+ \node[below left,inner sep=1pt] at (.68,.03) {$+q$};\node[below right,inner sep=1pt] at (.80,.03) {$-q$};
+ \node[below,inner sep=1pt] at (.62,-.26) {$A$};\node[below,inner sep=1pt] at (.86,-.26) {$B$};
+ \draw (1.67,.12) circle[radius=.04] (2.14,.12) circle[radius=.04];
+ \draw (1.717,.14)--(2.075,.06);
+ \node[below,inner sep=1pt] at (1.91,.00) {S};
+ \draw[->] (2.52,1.46) .. controls (2.55,1.76) and (2.37,1.87) .. (2.00,1.89);
+ \node at (2.31,1.62) {$i$};
+\end{tikzpicture}

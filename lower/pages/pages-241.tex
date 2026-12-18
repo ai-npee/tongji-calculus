@@ -1,0 +1,49 @@
+% 原印241：公式(7–1)右端，定理1证明上半，图11–28。
+\begin{equation}
+ {}=\oint_\Gamma P\,\mathrm dx+Q\,\mathrm dy+R\,\mathrm dz .
+ \tag{7-1}\label{l_e117_1}
+\end{equation}
+\end{theorem}
+公式\eqref{l_e117_1}叫做\CJKunderwave{斯托克斯公式}．
+\begin{proof}[证]\renewcommand{\qed}{}
+先假定 $\Sigma$ 与平行于 $z$ 轴的直线相交不多于一点，并设 $\Sigma$ 为曲面 $z=f(x,y)$ 的上侧，$\Sigma$ 的正向边界曲线 $\Gamma$ 在 $xOy$ 面上的投影为平面有向曲线 $C$，$C$ 所围成的闭区域为 $D_{xy}$（\hyperref[l_f11_28]{\mbox{图\,11--28}}）．
+\par\noindent\begin{minipage}[t]{.69\linewidth}\vspace{0pt}\setlength{\parindent}{2em}\indent
+我们设法把曲面积分
+\[\iint_\Sigma\frac{\partial P}{\partial z}\,\mathrm dz\mathrm dx-\frac{\partial P}{\partial y}\,\mathrm dx\mathrm dy\]
+化为闭区域 $D_{xy}$ 上的二重积分，然后通过格林公式使它与曲线积分相联系．
+
+根据对面积的和对坐标的曲面积分间的关系，有
+\begin{equation}
+\begin{aligned}
+&\iint_\Sigma\frac{\partial P}{\partial z}\,\mathrm dz\mathrm dx-\frac{\partial P}{\partial y}\,\mathrm dx\mathrm dy\\
+&=\iint_\Sigma\left(\frac{\partial P}{\partial z}\cos\beta-\frac{\partial P}{\partial y}\cos\gamma\right)\mathrm dS.
+\end{aligned}
+\tag{7-2}\label{l_e117_2}
+\end{equation}
+\end{minipage}\hfill
+\begin{minipage}[t]{.28\linewidth}\vspace{0pt}\captionsetup{type=figure}\centering
+\adjustbox{max width=\linewidth}{\input{figures/figure-11-28.tex}}
+\caption{}\label{l_f11_28}
+\end{minipage}\par
+\noindent 由\ifcsname r@l_c9s6\endcsname\hyperref[l_c9s6]{第九章第六节}\else 第九章第六节\fi 知道，有向曲面 $\Sigma$ 的法向量的方向余弦为
+\[
+ \cos\alpha=\frac{-f_x}{\sqrt{1+f_x^2+f_y^2}},\ 
+ \cos\beta=\frac{-f_y}{\sqrt{1+f_x^2+f_y^2}},\ 
+ \cos\gamma=\frac{1}{\sqrt{1+f_x^2+f_y^2}},
+\]
+因此 $\cos\beta=-f_y\cos\gamma$，把它代入\eqref{l_e117_2}式得
+\[\iint_\Sigma\frac{\partial P}{\partial z}\,\mathrm dz\mathrm dx-\frac{\partial P}{\partial y}\,\mathrm dx\mathrm dy
+=-\iint_\Sigma\left(\frac{\partial P}{\partial y}+\frac{\partial P}{\partial z}f_y\right)\cos\gamma\,\mathrm dS,\]
+即
+\begin{equation}
+ \iint_\Sigma\frac{\partial P}{\partial z}\,\mathrm dz\mathrm dx-\frac{\partial P}{\partial y}\,\mathrm dx\mathrm dy
+ =-\iint_\Sigma\left(\frac{\partial P}{\partial y}+\frac{\partial P}{\partial z}f_y\right)\mathrm dx\mathrm dy .
+ \tag{7-3}\label{l_e117_3}
+\end{equation}
+上式右端的曲面积分化为二重积分时，应把 $P(x,y,z)$ 中的 $z$ 用 $f(x,y)$ 来代替．因为由复合函数的微分法，有
+\[\frac{\partial}{\partial y}P[x,y,f(x,y)]=\frac{\partial P}{\partial y}+\frac{\partial P}{\partial z}\cdot f_y,\]
+所以，\eqref{l_e117_3}式可写成
+\[\iint_\Sigma\frac{\partial P}{\partial z}\,\mathrm dz\mathrm dx-\frac{\partial P}{\partial y}\,\mathrm dx\mathrm dy
+=-\iint_{D_{xy}}\frac{\partial}{\partial y}P[x,y,f(x,y)]\,\mathrm dx\mathrm dy.\]
+根据\ifcsname r@l_e113_1\endcsname\hyperref[l_e113_1]{格林公式}\else 格林公式\fi，上式右端的二重积分可化为沿闭区域 $D_{xy}$ 的边界 $C$ 的曲线积分
+\[-\iint_{D_{xy}}\frac{\partial}{\partial y}P[x,y,f(x,y)]\,\mathrm dx\mathrm dy=\oint_C P[x,y,f(x,y)]\,\mathrm dx,\]

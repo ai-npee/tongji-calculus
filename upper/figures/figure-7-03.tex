@@ -1,0 +1,20 @@
+\begin{tikzpicture}[x=1.40cm,y=1.42cm,>=Latex,font=\small]
+ \begin{scope}
+ \clip (-1.25,-.06) rectangle (1.25,1.43);
+ \fill[pattern=north east lines] (-.86,.44)--(.86,.44)--(.91,.55)--(-.91,.55)--cycle;
+ \end{scope}
+ \draw[thick] (-1,1)--(1,1);
+ \draw[thick] (-1,1) arc[start angle=180,end angle=267,radius=1]
+   --(-.052,-.15) (1,1) arc[start angle=0,end angle=-87,radius=1] --(.052,-.15);
+ \draw (-1.15,.55)--(.91,.55) (-.86,.44)--(.86,.44);
+ \draw (0,-.27)--(0,1.22);
+ \draw[dashed] (.053,0)--(1.46,0);
+ \draw[<->] (.064,.25)--(.86,.25) node[midway,above]{$r$};
+ \draw (.86,.23)--(.86,.44);
+ \draw (1.02,.55)--(1.17,.55) (1.33,1)--(1.52,1);
+ \draw[<->] (1.11,.02)--(1.11,.53) node[midway,right,inner sep=1pt]{$h$};
+ \draw[<->] (1.44,0)--(1.44,1) node[midway,right,inner sep=1pt]{$1\,\mathrm{m}$};
+ \node[above left,inner sep=1pt] at (0,.55){$h$};
+ \node[below left,inner sep=1pt] at (0,.44){$h+\mathrm{d}h$};
+ \node[below left,inner sep=1pt] at (0,0){$O$};
+\end{tikzpicture}

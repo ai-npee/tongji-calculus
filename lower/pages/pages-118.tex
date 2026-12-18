@@ -1,0 +1,88 @@
+% 原书印页 118
+
+\par\indent \phantomsection\label{l_method98_lagrange}\textbf{拉格朗日乘数法}\quad 要找函数 $z=f(x,y)$ 在附加条件 $\varphi(x,y)=0$ 下的可能极值点，可以先作拉格朗日函数
+ 
+\[L(x,y)=f(x,y)+\lambda\varphi(x,y),\]
+
+ 
+\par\noindent 其中 $\lambda$ 为参数．求其对 $x$ 与 $y$ 的一阶偏导数，并使之为零，然后与方程\hyperref[l_e98_2]{(8-2)}联立起来：\par
+
+ 
+\begin{equation}
+\begin{cases}
+ f_x(x,y)+\lambda\varphi_x(x,y)=0,\\
+ f_y(x,y)+\lambda\varphi_y(x,y)=0,\\
+ \varphi(x,y)=0.
+ \end{cases}\tag{8-8}\label{l_e98_8}
+\end{equation}
+
+ 
+\par\noindent 由这方程组解出 $x,y$ 及 $\lambda$，这样得到的 $(x,y)$ 就是函数 $f(x,y)$ 在附加条件 $\varphi(x,y)=0$ 下的可能极值点．\par\par
+
+
+\par\indent 这方法还可以推广到自变量多于两个而条件多于一个的情形．例如，要求函数
+ 
+\[u=f(x,y,z,t)\]
+
+ 
+\par\noindent 在附加条件\par
+
+ 
+\begin{equation}
+\varphi(x,y,z,t)=0,\quad \psi(x,y,z,t)=0\tag{8-9}\label{l_e98_9}
+\end{equation}
+
+ 
+\par\noindent 下的极值，可以先作拉格朗日函数\par
+
+ 
+\[L(x,y,z,t)=f(x,y,z,t)+\lambda\varphi(x,y,z,t)+\mu\psi(x,y,z,t),\]
+
+ 
+\par\noindent 其中 $\lambda,\mu$ 均为参数，求其一阶偏导数，并使之为零，然后与\hyperref[l_e98_9]{(8-9)}中的两个方程联立起来求解，这样得出的 $(x,y,z,t)$ 就是函数 $f(x,y,z,t)$ 在附加条件\hyperref[l_e98_9]{(8-9)}下的可能极值点．\par\par
+
+
+\par\indent 至于如何确定所求得的点是否极值点，在实际问题中往往可根据问题本身的性质来判定．\par
+
+
+\begin{example}
+\label{l_ex98_7}求表面积为 $a^2$ 而体积为最大的长方体的体积．
+\end{example}
+
+
+\begin{proof}[解]
+设长方体的三棱长为 $x,y$ 与 $z$，则问题就是在条件
+ 
+\begin{equation}
+\varphi(x,y,z)=2xy+2yz+2xz-a^2=0\tag{8-10}\label{l_e98_10}
+\end{equation}
+
+ 
+\par\noindent 下，求函数\par
+
+ 
+\[V=xyz\quad(x>0,y>0,z>0)\]
+
+ 
+\par\noindent 的最大值．作拉格朗日函数\par
+
+ 
+\[L(x,y,z)=xyz+\lambda(2xy+2yz+2xz-a^2),\]
+
+ 
+\par\noindent 求其对 $x,y$ 与 $z$ 的偏导数，并使之为零，得到\par
+
+ 
+\begin{equation}
+\begin{cases}
+ yz+2\lambda(y+z)=0,\\
+ xz+2\lambda(x+z)=0,\\
+ xy+2\lambda(y+x)=0.
+ \end{cases}\tag{8-11}\label{l_e98_11}
+\end{equation}
+
+ 
+\par\noindent 再与\hyperref[l_e98_10]{(8-10)}联立求解．\par
+
+ 
+\par\indent 因为 $x,y$ 与 $z$ 都不等于零，所以由\hyperref[l_e98_11]{(8-11)}可得\par

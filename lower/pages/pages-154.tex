@@ -1,0 +1,42 @@
+\begin{gather*}
+x_2-x_1=x_u(u,v)h+o(h),\quad x_3-x_2=x_v(u,v)h+o(h),\\
+y_2-y_1=y_u(u,v)h+o(h),\quad y_3-y_2=y_v(u,v)h+o(h),
+\end{gather*}
+因此上面的行列式与行列式
+\[
+\begin{vmatrix}x_u(u,v)h&x_v(u,v)h\\y_u(u,v)h&y_v(u,v)h\end{vmatrix}
+=\begin{vmatrix}x_u(u,v)&x_v(u,v)\\y_u(u,v)&y_v(u,v)\end{vmatrix}h^2
+\]
+只相差一个比 $h^2$ 高阶的无穷小．于是
+\[
+\Delta\sigma=\left|\frac{\partial(x,y)}{\partial(u,v)}\right|\Delta\sigma'+o(\Delta\sigma')\quad(h\to0).
+\]
+把 $f(x,y)=f[x(u,v),y(u,v)]$ 的两端分别与上式两端相乘，得
+\begin{align*}
+&f(x,y)\Delta\sigma\\
+&=f[x(u,v),y(u,v)]\left|\frac{\partial(x,y)}{\partial(u,v)}\right|\Delta\sigma'
+  +f[x(u,v),y(u,v)]\cdot o(\Delta\sigma').
+\end{align*}
+上式对一切小正方形闭区域取和并令 $h\to0$ 求极限，由于上式右端第二项的和的极限为零，于是得公式\eqref{l_e102_8}．定理证毕．
+\end{proof}
+这里我们指出，如果雅可比式 $J(u,v)$ 只在 $D'$ 内个别点上，或一条曲线上为零，而在其他点上不为零，那么换元公式\eqref{l_e102_8}仍成立．
+
+在变换为极坐标 $x=\rho\cos\theta,y=\rho\sin\theta$ 的特殊情形下，雅可比式
+\[
+J=\begin{vmatrix}\dfrac{\partial x}{\partial\rho}&\dfrac{\partial x}{\partial\theta}\\[3pt]
+\dfrac{\partial y}{\partial\rho}&\dfrac{\partial y}{\partial\theta}\end{vmatrix}
+=\begin{vmatrix}\cos\theta&-\rho\sin\theta\\\sin\theta&\rho\cos\theta\end{vmatrix}=\rho,
+\]
+它仅在 $\rho=0$ 处为零，故不论闭区域 $D'$ 是否含有极点，换元公式仍成立．即有
+\[
+\iint\limits_D f(x,y)\,\mathrm dx\,\mathrm dy
+=\iint\limits_{D'} f(\rho\cos\theta,\rho\sin\theta)\rho\,\mathrm d\rho\,\mathrm d\theta,
+\]
+这里 $D'$ 是 $D$ 在直角坐标平面 $\rho O\theta$ 上的对应区域．在上一目内所证得的相同的公式中用的是 $D$ 而不是 $D'$，当积分区域 $D$ 用极坐标表示时，其形式就与上式右端的形式完全等同了．
+\begin{example}\label{l_ex102_7}
+计算 $\iint\limits_D\mathrm e^{\frac{y-x}{y+x}}\,\mathrm dx\,\mathrm dy$，其中 $D$ 是由 $x$ 轴、$y$ 轴和直线 $x+y=2$ 所围成的闭区域．
+\end{example}
+\begin{proof}[解]
+令 $u=y-x,v=y+x$，则 $x=\dfrac{v-u}{2},y=\dfrac{v+u}{2}$．
+
+作变换 $x=\dfrac{v-u}{2},y=\dfrac{v+u}{2}$，则 $xOy$ 平面上的闭区域 $D$ 和它在 $uOv$ 平面上的对应区域 $D'$ 如\hyperref[l_f10_25]{图\,10--25}所示．

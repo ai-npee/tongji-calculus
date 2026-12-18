@@ -1,0 +1,31 @@
+% 原印300，初值问题和例3；继承上一叶的二阶条件。
+件是
+\[x=x_0\text{ 时},\,y=y_0,\,y'=y'_0,\]
+或写成
+\[\left.y\right|_{x=x_0}=y_0,\ \left.y'\right|_{x=x_0}=y'_0,\]
+其中 $x_0,y_0$ 和 $y'_0$ 都是给定的值．上述这种条件叫做\CJKunderwave{初值条件}．
+
+确定了通解中的任意常数以后，就得到\CJKunderwave{微分方程的特解}．例如 \eqref{u_c7s1_eq04} 式是方程 \eqref{u_c7s1_eq01} 满足条件 \eqref{u_c7s1_eq02} 的特解，\eqref{u_c7s1_eq10} 式是方程 \eqref{u_c7s1_eq05} 满足条件 \eqref{u_c7s1_eq06} 的特解．
+
+求微分方程 $y'=f(x,y)$ 满足初值条件 $\left.y\right|_{x=x_0}=y_0$ 的特解这样一个问题，叫做一阶微分方程的\CJKunderwave{初值问题}，记作
+\begin{equation}
+\begin{cases}y'=f(x,y),\\ \left.y\right|_{x=x_0}=y_0.\end{cases}
+\tag{1-13}\label{u_c7s1_eq13}
+\end{equation}
+微分方程的解的图形是一条曲线，叫做\CJKunderwave{微分方程的积分曲线}．初值问题 \eqref{u_c7s1_eq13} 的几何意义，就是求微分方程的通过点 $(x_0,y_0)$ 的那条积分曲线．二阶微分方程的初值问题
+\[\begin{cases}y''=f(x,y,y'),\\ \left.y\right|_{x=x_0}=y_0,\ \left.y'\right|_{x=x_0}=y'_0\end{cases}\]
+的几何意义，是求微分方程的通过点 $(x_0,y_0)$ 且在该点处的切线斜率为 $y'_0$ 的那条积分曲线．
+\begin{example}\label{u_c7s1_ex03}
+验证：函数
+\begin{equation}x=C_1\cos kt+C_2\sin kt\tag{1-14}\label{u_c7s1_eq14}\end{equation}
+是微分方程
+\begin{equation}\frac{\mathrm d^2x}{\mathrm dt^2}+k^2x=0\tag{1-15}\label{u_c7s1_eq15}\end{equation}
+的解．
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+求出所给函数 \eqref{u_c7s1_eq14} 的导数
+\begin{equation}\frac{\mathrm dx}{\mathrm dt}=-kC_1\sin kt+kC_2\cos kt,\tag{1-16}\label{u_c7s1_eq16}\end{equation}
+\[\frac{\mathrm d^2x}{\mathrm dt^2}=-k^2C_1\cos kt-k^2C_2\sin kt=-k^2(C_1\cos kt+C_2\sin kt).\]
+把 $\dfrac{\mathrm d^2x}{\mathrm dt^2}$ 及 $x$ 的表达式代入方程 \eqref{u_c7s1_eq15}，得
+\[-k^2(C_1\cos kt+C_2\sin kt)+k^2(C_1\cos kt+C_2\sin kt)\equiv0.\]
+函数 \eqref{u_c7s1_eq14} 及其二阶导数代入方程 \eqref{u_c7s1_eq15} 后成为一个恒等式，因此函数 \eqref{u_c7s1_eq14} 是微分方程 \eqref{u_c7s1_eq15} 的解．
+\end{proof}\end{example}

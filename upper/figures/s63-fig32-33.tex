@@ -1,0 +1,36 @@
+% 原印294两图依源码分别真实计数，可从题7/8独立跳转。
+\begin{center}
+\begin{minipage}[b]{.39\linewidth}\centering
+\begin{tikzpicture}[x=.73cm,y=.73cm,>=stealth,line cap=round,font=\small]
+\draw (-.58,4.44)--(3.30,4.44);
+\draw (.60,4.73)--(.72,4.44)--(.84,4.73)--cycle;
+\draw (.57,4.37)--(.87,4.37) (.62,4.31)--(.82,4.31) (.66,4.25)--(.78,4.25);
+\filldraw[fill=black!44,thick] (.09,0) rectangle (1.81,2.58);
+\draw (1.94,0)--(2.62,0) (1.94,2.58)--(2.62,2.58);
+\draw[<->] (2.36,0)--(2.36,2.58) node[midway,fill=white,inner sep=1.25pt] {$3\,\mathrm m$};
+\draw[<->] (2.36,2.58)--(2.36,4.44) node[midway,fill=white,inner sep=1.25pt] {$2\,\mathrm m$};
+\draw (.09,-.10)--(.09,-.89) (1.81,-.10)--(1.81,-.89);
+\draw[<->] (.09,-.58)--(1.81,-.58) node[midway,fill=white,inner sep=.6pt] {$2\,\mathrm m$};
+\end{tikzpicture}\captionsetup{hypcap=false}\captionof{figure}{}\label{u_c6s3_fig32}
+\end{minipage}\hfill
+\begin{minipage}[b]{.58\linewidth}\centering
+\begin{tikzpicture}[x=.83cm,y=.83cm,>=stealth,line cap=round,line join=round,font=\small]
+% 透视轴向位移(2.15,1.55)；两端为同一截面椭圆，不把原半调套入。
+\shade[shading angle=38,top color=black!20,bottom color=black!85]
+(.28,.84) .. controls (.64,1.05) and (.88,1.19) .. (1.22,1.44)
+ -- (2.43,2.39) .. controls (2.92,2.76) and (3.78,2.71) .. (4.09,2.23)
+ .. controls (4.39,1.74) and (4.29,1.55) .. (3.90,1.24)
+ -- (2.03,-.14) .. controls (1.72,-.36) and (1.37,-.33) .. (.97,-.32) -- cycle;
+\shade[shading angle=42,top color=black!5,bottom color=black!82] (1.12,.35) ellipse[x radius=1.11,y radius=.72];
+\draw[thick] (1.12,.35) ellipse[x radius=1.11,y radius=.72];
+\draw[thick] (.41,.91)--(2.48,2.41) .. controls (3.17,2.97) and (4.14,2.66) .. (4.27,2.05)
+ .. controls (4.40,1.71) and (4.15,1.45) .. (3.90,1.24)--(1.87,-.18);
+\draw[dashed] (2.55,2.43) .. controls (2.12,2.09) and (2.16,1.65) .. (2.57,1.35);
+\draw[dashed] (0,.35)--(0,-.89) (2.23,.35)--(2.23,-.89) (4.27,1.99)--(4.27,.60);
+\draw[dashed] (-.57,-.37)--(.46,-.37) (-.57,1.07)--(.61,1.07);
+\draw[<->] (-.50,-.37)--(-.50,1.07) node[midway,fill=white,inner sep=.4pt] {$1.5\,\mathrm m$};
+\draw[<->] (0,-.74)--(2.23,-.74) node[midway,fill=white,inner sep=.4pt] {$2\,\mathrm m$};
+\draw[<->] (2.23,-.74)--(4.27,.74) node[midway,fill=white,inner sep=.5pt] {$4\,\mathrm m$};
+\end{tikzpicture}\captionsetup{hypcap=false}\captionof{figure}{}\label{u_c6s3_fig33}
+\end{minipage}
+\end{center}

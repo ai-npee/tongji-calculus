@@ -1,0 +1,87 @@
+% Original printed folio 107; native LaTeX. No forced page break.
+% 原印107；图2-9。例9公式续于108。
+
+\begin{proof}[解]
+先求速度的大小．
+
+\par 由于速度的水平分量为\par
+
+
+\[\frac{\mathrm dx}{\mathrm dt}=v_1,\]
+
+
+\par\noindent 铅直分量为\par
+
+
+\[\frac{\mathrm dy}{\mathrm dt}=v_2-gt,\]
+
+
+\par\noindent 所以抛射体运动速度的大小为\par
+
+
+\[v=\sqrt{\left(\frac{\mathrm dx}{\mathrm dt}\right)^2+\left(\frac{\mathrm dy}{\mathrm dt}\right)^2}=\sqrt{v_1^2+(v_2-gt)^2}.\]
+
+
+\par 再求速度的方向，也就是轨迹的切线方向．\par
+
+
+\par 设 $\alpha$ 是切线的倾角，则根据导数的几何意义，得\par
+
+
+\[\tan\alpha=\frac{\mathrm dy}{\mathrm dx}=\frac{\dfrac{\mathrm dy}{\mathrm dt}}{\dfrac{\mathrm dx}{\mathrm dt}}=\frac{v_2-gt}{v_1}.\]
+
+
+\par\noindent 在抛射体刚射出（即 $t=0$）时，\par
+
+
+\[\left.\tan\alpha\right|_{t=0}=\left.\frac{\mathrm dy}{\mathrm dx}\right|_{t=0}=\frac{v_2}{v_1};\]
+
+
+\par\noindent 当 $t=\dfrac{v_2}{g}$ 时，\par
+
+
+\[\left.\tan\alpha\right|_{t=\frac{v_2}{g}}=\left.\frac{\mathrm dy}{\mathrm dx}\right|_{t=\frac{v_2}{g}}=0,\]
+
+
+\par\noindent 这时，运动方向是水平的，即抛射体达到最高点（\hyperref[u_c2s4_fig07]{图 2-7}）．\par
+
+\end{proof}
+
+\end{example}
+
+\setcounter{example}{8}
+\begin{example}
+\label{u_c2s4_ex09}计算由摆线（\hyperref[u_c2s4_fig09]{图 2-9}）的参数方程
+
+\par\noindent \begin{minipage}[c]{.53\linewidth}
+%
+
+
+\[\begin{cases}x=a(t-\sin t),\\ y=a(1-\cos t)\end{cases}\]
+
+
+\par\noindent 所确定的函数 $y=y(x)$ 的二阶导数．\par
+
+
+\end{minipage}\hfill\begin{minipage}[c]{.44\linewidth}
+
+\centering
+\setcounter{figure}{8}
+
+\begin{adjustbox}{max width=\linewidth}
+\input{figures/cycloid-derivative.tex}
+\end{adjustbox}
+
+\captionof{figure}{}\label{u_c2s4_fig09}
+
+\end{minipage}\par
+
+
+\begin{proof}[解]
+$\begin{aligned}[t]
+\frac{\mathrm dy}{\mathrm dx}&=\frac{\dfrac{\mathrm dy}{\mathrm dt}}{\dfrac{\mathrm dx}{\mathrm dt}}=\frac{a\sin t}{a(1-\cos t)}=\frac{\sin t}{1-\cos t}=\cot\frac t2\quad(t\ne2n\pi,n\in\mathbf Z).
+\end{aligned}$
+
+\[\begin{aligned}
+\frac{\mathrm d^2y}{\mathrm dx^2}&=\frac{\mathrm d}{\mathrm dt}\left(\cot\frac t2\right)\cdot\frac1{\dfrac{\mathrm dx}{\mathrm dt}}
+=-\frac1{2\sin^2\frac t2}\cdot\frac1{a(1-\cos t)}

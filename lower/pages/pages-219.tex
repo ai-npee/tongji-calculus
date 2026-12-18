@@ -1,0 +1,30 @@
+% 原印219：定义续，第一类曲面积分的可加性，公式(4–1)，图11–19。
+如果当各小块曲面的直径的最大值 $\lambda\to0$ 时，这和的极限总存在，且与曲面 $\Sigma$ 的分法及点 $(\xi_i,\eta_i,\zeta_i)$ 的取法无关，那么称此极限为函数 $f(x,y,z)$ 在曲面 $\Sigma$ 上\CJKunderwave{对面积的曲面积分}或\CJKunderwave{第一类曲面积分}，记作 $\displaystyle\iint_\Sigma f(x,y,z)\,\mathrm dS$，即
+\[\iint_\Sigma f(x,y,z)\,\mathrm dS=\lim_{\lambda\to0}\sum_{i=1}^n f(\xi_i,\eta_i,\zeta_i)\Delta S_i,\]
+其中 $f(x,y,z)$ 叫做\CJKunderwave{被积函数}，$\Sigma$ 叫做\CJKunderwave{积分曲面}．
+\end{definition*}
+
+我们指出，当 $f(x,y,z)$ 在光滑曲面 $\Sigma$ 上连续时，对面积的曲面积分是存在的．今后总假定 $f(x,y,z)$ 在 $\Sigma$ 上连续．
+
+根据上述定义，面密度为连续函数 $\mu(x,y,z)$ 的光滑曲面 $\Sigma$ 的质量 $m$，\hfil\break 可表示为 $\mu(x,y,z)$ 在 $\Sigma$ 上对面积的曲面积分：
+\[m=\iint_\Sigma\mu(x,y,z)\,\mathrm dS.\]
+如果 $\Sigma$ 是分片光滑的%
+{\renewcommand{\thefootnote}{\ding{172}}\footnote{\label{l_n114_219}分片光滑的曲面是指由有限个光滑曲面所组成的曲面．以后我们总假定曲面是光滑的或分片光滑的．}}，我们规定函数在 $\Sigma$ 上对面积的曲面积分等于函数在光滑的各片曲面上对面积的曲面积分之和．例如，设 $\Sigma$ 可分成两片光滑曲面 $\Sigma_1$ 及 $\Sigma_2$（记作 $\Sigma=\Sigma_1+\Sigma_2$），就规定
+\[\iint_{\Sigma_1+\Sigma_2}f(x,y,z)\,\mathrm dS
+=\iint_{\Sigma_1}f(x,y,z)\,\mathrm dS+\iint_{\Sigma_2}f(x,y,z)\,\mathrm dS.\]
+由对面积的曲面积分的定义可知，它具有与对弧长的曲线积分相类似的性质，这里不再赘述．
+\subsection{对面积的曲面积分的计算法}\label{l_s114_2}
+\noindent\begin{minipage}[t]{.64\linewidth}\vspace{0pt}\setlength{\parindent}{2em}\indent
+设积分曲面 $\Sigma$ 由方程 $z=z(x,y)$ 给出，$\Sigma$ 在 $xOy$ 面上的投影区域为 $D_{xy}$（\hyperref[l_f11_19]{\mbox{图\,11--19}}），函数 $z=z(x,y)$ 在 $D_{xy}$ 上具有连续偏导数，被积函数 $f(x,y,z)$ 在 $\Sigma$ 上连续．
+
+按对面积的曲面积分的定义，有
+\begin{equation}
+ \iint_\Sigma f(x,y,z)\,\mathrm dS
+ =\lim_{\lambda\to0}\sum_{i=1}^n f(\xi_i,\eta_i,\zeta_i)\Delta S_i.
+ \tag{4-1}\label{l_e114_1}
+\end{equation}
+\end{minipage}\hfill
+\begin{minipage}[t]{.33\linewidth}\vspace{0pt}\captionsetup{type=figure}\centering
+\adjustbox{max width=\linewidth}{\input{figures/figure-11-19.tex}}
+\caption{}\label{l_f11_19}
+\end{minipage}\par

@@ -1,0 +1,51 @@
+% 原书印页 138
+\[
+ V=\iint\limits_D f(x,y)\,\mathrm d\sigma,
+\]
+\noindent 平面薄片的质量是它的面密度 $\mu(x,y)$ 在薄片所占闭区域 $D$ 上的二重积分
+\[
+ m=\iint\limits_D \mu(x,y)\,\mathrm d\sigma.
+\]
+
+一般地，如果 $f(x,y)\geqslant0$，被积函数 $f(x,y)$ 可以解释为曲顶柱体的顶在点 $(x,y)$ 处的竖坐标，所以二重积分的几何意义就是柱体的体积．如果 $f(x,y)$ 是负的，柱体就在 $xOy$ 面的下方，二重积分的绝对值仍等于柱体的体积，但二重积分的值是负的．如果 $f(x,y)$ 在 $D$ 的若干部分区域上是正的，而在其他的部分区域上是负的，那么 $f(x,y)$ 在 $D$ 上的二重积分就等于 $xOy$ 面上方的柱体体积减去 $xOy$ 面下方的柱体体积所得之差．
+
+\subsection[二重积分的性质]{\hyperref[toc]{二重积分的性质}}\label{l_c10s1b}
+
+比较定积分与二重积分的定义可以想到，二重积分与定积分有类似的性质，现叙述于下．
+
+\begin{property}\label{l_p101_1}
+设 $\alpha$ 与 $\beta$ 为常数，则
+\[
+ \iint\limits_D \bigl[\alpha f(x,y)+\beta g(x,y)\bigr]\,\mathrm d\sigma
+ =\alpha\iint\limits_D f(x,y)\,\mathrm d\sigma
+ +\beta\iint\limits_D g(x,y)\,\mathrm d\sigma.
+\]
+\end{property}
+
+\begin{property}\label{l_p101_2}
+如果闭区域 $D$ 被有限条曲线分为有限个部分闭区域，那么在 $D$ 上的二重积分等于在各部分闭区域上的二重积分的和．
+\end{property}
+例如 $D$ 分为两个闭区域 $D_1$ 与 $D_2$，则
+\[
+ \iint\limits_D f(x,y)\,\mathrm d\sigma
+ =\iint\limits_{D_1} f(x,y)\,\mathrm d\sigma+\iint\limits_{D_2} f(x,y)\,\mathrm d\sigma.
+\]
+\noindent 这个性质表示二重积分对于积分区域具有\CJKunderwave{可加性}．
+
+\begin{property}\label{l_p101_3}
+如果在 $D$ 上，$f(x,y)=1$，$\sigma$ 为 $D$ 的面积，那么
+\[
+ \sigma=\iint\limits_D 1\cdot\mathrm d\sigma=\iint\limits_D\mathrm d\sigma.
+\]
+\end{property}
+这性质的几何意义是很明显的，因为高为 $1$ 的平顶柱体的体积在数值上就等于柱体的底面积．
+
+\begin{property}\label{l_p101_4}
+如果在 $D$ 上，$f(x,y)\leqslant g(x,y)$，那么有
+\[
+ \iint\limits_D f(x,y)\,\mathrm d\sigma\leqslant\iint\limits_D g(x,y)\,\mathrm d\sigma.
+\]
+特别地，由于
+\[
+ -|f(x,y)|\leqslant f(x,y)\leqslant|f(x,y)|,
+\]

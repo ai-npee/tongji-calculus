@@ -1,0 +1,45 @@
+% 原印221：例1解，例2起，图11–20和11–21，闭曲面记号脚注①。
+\begin{proof}[解]\renewcommand{\qed}{}
+$\Sigma$ 的方程为
+\[z=\sqrt{a^2-x^2-y^2},\]
+$\Sigma$ 在 $xOy$ 面上的投影区域 $D_{xy}$ 为圆形闭区域 $\{(x,y)\mid x^2+y^2\leqslant a^2-h^2\}$．又
+\[\sqrt{1+z_x^2+z_y^2}=\frac a{\sqrt{a^2-x^2-y^2}}.\]
+根据公式\eqref{l_e114_2}，有
+\[\iint_\Sigma\frac{\mathrm dS}{z}=\iint_{D_{xy}}\frac{a\,\mathrm dx\mathrm dy}{a^2-x^2-y^2}.\]
+利用极坐标，得
+\begin{align*}
+\iint_\Sigma\frac{\mathrm dS}{z}
+&=\iint_{D_{xy}}\frac{a\rho\,\mathrm d\rho\mathrm d\theta}{a^2-\rho^2}
+=a\int_0^{2\pi}\mathrm d\theta\int_0^{\sqrt{a^2-h^2}}\frac{\rho\,\mathrm d\rho}{a^2-\rho^2}\\
+&=2\pi a\left[-\frac12\ln(a^2-\rho^2)\right]_0^{\sqrt{a^2-h^2}}
+=2\pi a\ln\frac ah .
+\end{align*}
+\end{proof}
+
+\providecommand{\TongjiClosedSurfaceStyle}[1]{\ooalign{\hfil$#1\iint$\hfil\cr\hfil\raisebox{.35ex}{\scalebox{.56}[.48]{$#1\bigcirc$}}\hfil\cr}}
+\providecommand{\TongjiClosedSurface}{\mathop{\mathchoice
+{\TongjiClosedSurfaceStyle{\displaystyle}}{\TongjiClosedSurfaceStyle{\textstyle}}
+{\TongjiClosedSurfaceStyle{\scriptstyle}}{\TongjiClosedSurfaceStyle{\scriptscriptstyle}}}\displaylimits}
+\begin{example}\label{l_ex114_2}
+计算 $\displaystyle\TongjiClosedSurface_\Sigma xyz\,\mathrm dS$%
+{\renewcommand{\thefootnote}{\ding{172}}\footnote{\label{l_n114_221}记号 $\TongjiClosedSurface_\Sigma$ 表示在闭曲面 $\Sigma$ 上积分．}}，其中 $\Sigma$ 是由平面 $x=0,y=0,z=0$ 及 $x+y+z=1$ 所围成的四面体的整个边界曲面（\hyperref[l_f11_21]{\mbox{图\,11--21}}）．
+\end{example}
+\begin{figure}[H]
+\centering
+\begin{minipage}[b]{.46\linewidth}\centering
+\adjustbox{max width=\linewidth}{\input{figures/figure-11-20.tex}}
+\caption{}\phantomsection\label{l_f11_20}
+\end{minipage}\hfill
+\begin{minipage}[b]{.46\linewidth}\centering
+\adjustbox{max width=\linewidth}{\input{figures/figure-11-21.tex}}
+\caption{}\phantomsection\label{l_f11_21}
+\end{minipage}
+\end{figure}
+\begin{proof}[解]\renewcommand{\qed}{}
+整个边界曲面 $\Sigma$ 在平面 $x=0,y=0,z=0$ 及 $x+y+z=1$ 上的部分依次记为 $\Sigma_1,\Sigma_2,\Sigma_3$ 及 $\Sigma_4$，于是
+\[\TongjiClosedSurface_\Sigma xyz\,\mathrm dS
+=\iint_{\Sigma_1}xyz\,\mathrm dS+\iint_{\Sigma_2}xyz\,\mathrm dS
++\iint_{\Sigma_3}xyz\,\mathrm dS+\iint_{\Sigma_4}xyz\,\mathrm dS.\]
+因为在 $\Sigma_1,\Sigma_2,\Sigma_3$ 上，被积函数 $f(x,y,z)=xyz$ 均为零，所以
+\[\iint_{\Sigma_1}xyz\,\mathrm dS=\iint_{\Sigma_2}xyz\,\mathrm dS
+=\iint_{\Sigma_3}xyz\,\mathrm dS=0.\]

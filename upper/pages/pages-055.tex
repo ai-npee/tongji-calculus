@@ -1,0 +1,104 @@
+% Original printed folio 055; native LaTeX. No forced page break.
+% 原印055；原PDF物理070；须按印号拼流，不单独编译。
+% 原印 55 首公式，承原印 54 定理 2。
+
+\[\lim\frac{\beta}{\alpha}=\lim\frac{\widetilde\beta}{\widetilde\alpha}.\]
+
+
+\endgroup
+\end{trivlist}
+
+% 原印 55，PDF 物理 70；首公式在 replacement_eq.tex。
+
+\begin{proof}[证]
+\(\displaystyle
+\lim\frac{\beta}{\alpha}
+=\lim\left(\frac{\beta}{\widetilde\beta}\cdot\frac{\widetilde\beta}{\widetilde\alpha}\cdot\frac{\widetilde\alpha}{\alpha}\right)
+=\lim\frac{\beta}{\widetilde\beta}\cdot\lim\frac{\widetilde\beta}{\widetilde\alpha}\cdot\lim\frac{\widetilde\alpha}{\alpha}
+=\lim\frac{\widetilde\beta}{\widetilde\alpha}\)．
+\end{proof}
+
+
+\par \hyperref[u_c1s7_replacement]{定理 2}表明，求两个无穷小之比的极限时，分子及分母都可用等价无穷小来代替．因此，如果用来代替的无穷小选得适当的话，就可以使计算简化．\par
+
+\setcounter{example}{2}
+\begin{example}
+\label{u_c1s7_q_ex3}求 $\displaystyle\lim_{x\to0}\frac{\tan2x}{\sin5x}$．
+
+\begin{proof}[解]
+当 $x\to0$ 时，$\tan2x\sim2x$，$\sin5x\sim5x$，所以
+
+\[\lim_{x\to0}\frac{\tan2x}{\sin5x}=\lim_{x\to0}\frac{2x}{5x}=\frac25.\]
+
+\end{proof}
+
+\end{example}
+
+\setcounter{example}{3}
+\begin{example}
+\label{u_c1s7_q_ex4}求 $\displaystyle\lim_{x\to0}\frac{\sin x}{x^3+3x}$．
+
+\begin{proof}[解]
+当 $x\to0$ 时，$\sin x\sim x$，无穷小 $x^3+3x$ 与它本身显然是等价的，所以
+
+\[\lim_{x\to0}\frac{\sin x}{x^3+3x}=\lim_{x\to0}\frac{x}{x(x^2+3)}
+=\lim_{x\to0}\frac{1}{x^2+3}=\frac13.\]
+
+\end{proof}
+
+\end{example}
+
+\setcounter{example}{4}
+\begin{example}
+\label{u_c1s7_q_ex5}求 $\displaystyle\lim_{x\to0}\frac{(1+x^2)^{\frac13}-1}{\cos x-1}$．
+
+\begin{proof}[解]
+当 $x\to0$ 时，$(1+x^2)^{\frac13}-1\sim\dfrac13x^2$，$\cos x-1\sim-\dfrac12x^2$，所以
+
+\[\lim_{x\to0}\frac{(1+x^2)^{\frac13}-1}{\cos x-1}=\lim_{x\to0}\frac{\dfrac13x^2}{-\dfrac12x^2}=-\frac23.\]
+
+\end{proof}
+
+\end{example}
+
+
+\subsection*{习题 1-7}\phantomsection\label{u_c1s7_exercises}\addcontentsline{toc}{subsection}{习题 1-7}
+
+
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,start=1]
+\ifcsname r@answer:u_c1s7_q01\endcsname\item[{\hyperref[answer:u_c1s7_q01]{1.}}]\refstepcounter{enumi}\leavevmode\phantomsection\label{u_c1s7_q01}\else\item\leavevmode\phantomsection\label{u_c1s7_q01}\fi{} 当 $x\to0$ 时，$2x-x^2$ 与 $x^2-x^3$ 相比，哪一个是高阶无穷小？
+\end{enumerate}
+
+
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,start=2]
+\ifcsname r@answer:u_c1s7_q02\endcsname\item[{\hyperref[answer:u_c1s7_q02]{2.}}]\refstepcounter{enumi}\leavevmode\phantomsection\label{u_c1s7_q02}\else\item\leavevmode\phantomsection\label{u_c1s7_q02}\fi{} 当 $x\to0$ 时，$(1-\cos x)^2$ 与 $\sin^2x$ 相比，哪一个是高阶无穷小？
+\end{enumerate}
+
+
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,start=3]
+\ifcsname r@answer:u_c1s7_q03\endcsname\item[{\hyperref[answer:u_c1s7_q03]{3.}}]\refstepcounter{enumi}\leavevmode\phantomsection\label{u_c1s7_q03}\else\item\leavevmode\phantomsection\label{u_c1s7_q03}\fi{} 当 $x\to1$ 时，无穷小 $1-x$ 和（1）$1-x^3$，（2）$\dfrac12(1-x^2)$ 是否同阶，是否等价？
+\end{enumerate}
+
+
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,start=4]
+\ifcsname r@answer:u_c1s7_q04\endcsname\item[{\hyperref[answer:u_c1s7_q04]{4.}}]\refstepcounter{enumi}\leavevmode\phantomsection\label{u_c1s7_q04}\else\item\leavevmode\phantomsection\label{u_c1s7_q04}\fi{} 证明：当 $x\to0$ 时，有
+
+
+\par\noindent \begin{minipage}[t]{.49\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=1,leftmargin=*,nosep,topsep=0pt]
+
+\item $\arctan x\sim x$；
+\end{enumerate}
+\end{minipage}\unskip\hfill\begin{minipage}[t]{.49\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=2,leftmargin=*,nosep,topsep=0pt]
+
+\item $\sec x-1\sim\dfrac{x^2}2$．
+\end{enumerate}
+\end{minipage}\par
+
+
+\end{enumerate}
+
+
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,start=5]
+\ifcsname r@answer:u_c1s7_q05\endcsname\item[{\hyperref[answer:u_c1s7_q05]{5.}}]\refstepcounter{enumi}\leavevmode\phantomsection\label{u_c1s7_q05}\else\item\leavevmode\phantomsection\label{u_c1s7_q05}\fi{} 利用等价无穷小的性质，求下列极限：

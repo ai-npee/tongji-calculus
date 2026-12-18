@@ -1,0 +1,33 @@
+% 原印296：例7续及结束。
+\[y'=a_1+2a_2x+3a_3x^2+\cdots+na_nx^{n-1}+\cdots=\sum_{n=1}^\infty na_nx^{n-1},\]
+由条件 $\left.y'\right|_{x=0}=1$，得 $a_1=1$。于是所求特解 $y$ 及 $y'$ 的展开式成为
+\begin{equation}\label{l_e125_5}y=x+a_2x^2+a_3x^3+\cdots+a_nx^n+\cdots=x+\sum_{n=2}^\infty a_nx^n,\tag{5-5}\end{equation}
+\begin{equation}\label{l_e125_6}y'=1+2a_2x+3a_3x^2+\cdots+na_nx^{n-1}+\cdots=1+\sum_{n=2}^\infty na_nx^{n-1}.\tag{5-6}\end{equation}
+对级数 \eqref{l_e125_6} 逐项求导，得
+\begin{equation}\label{l_e125_7}y''=2a_2+3\cdot2a_3x+\cdots+n(n-1)a_nx^{n-2}+\cdots=\sum_{n=2}^\infty n(n-1)a_nx^{n-2}.\tag{5-7}\end{equation}
+把 \eqref{l_e125_5} 和 \eqref{l_e125_7} 代入所给方程，并按 $x$ 的升幂集项，得
+\[\begin{gathered}
+2a_2+3\cdot2a_3x+(4\cdot3a_4-1)x^2+(5\cdot4a_5-a_2)x^3+{}\\
+(6\cdot5a_6-a_3)x^4+\cdots+[(n+2)(n+1)a_{n+2}-a_{n-1}]x^n+\cdots=0.
+\end{gathered}\]
+因为上式是恒等式，所以上式左端各项的系数必全为零，于是有
+\[a_2=0,\quad a_3=0,\quad a_4=\frac1{4\cdot3},\quad a_5=0,\quad a_6=0,\ \cdots,\]
+一般地
+\[a_{n+2}=\frac{a_{n-1}}{(n+2)(n+1)}\quad(n=3,4,\cdots).\]
+从这递推公式可以推得
+\[\begin{gathered}
+a_7=\frac{a_4}{7\cdot6}=\frac1{7\cdot6\cdot4\cdot3},\quad
+a_8=\frac{a_5}{8\cdot7}=0,\quad a_9=\frac{a_6}{9\cdot8}=0,\\
+a_{10}=\frac{a_7}{10\cdot9}=\frac1{10\cdot9\cdot7\cdot6\cdot4\cdot3},\ \cdots.
+\end{gathered}\]
+一般地
+\[\begin{gathered}
+a_{3m-1}=a_{3m}=0,\\
+a_{3m+1}=\frac1{(3m+1)3m\cdots7\cdot6\cdot4\cdot3}\quad(m=1,2,\cdots).
+\end{gathered}\]
+于是所求的特解为
+\[\begin{aligned}
+y={}&x+\frac{x^4}{4\cdot3}+\frac{x^7}{7\cdot6\cdot4\cdot3}+\frac{x^{10}}{10\cdot9\cdot7\cdot6\cdot4\cdot3}+\cdots+{}\\
+&\frac{x^{3m+1}}{(3m+1)3m\cdots10\cdot9\cdot7\cdot6\cdot4\cdot3}+\cdots.
+\end{aligned}\]
+\par

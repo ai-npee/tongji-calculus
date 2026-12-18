@@ -1,0 +1,49 @@
+% Original printed folio 073; native LaTeX. No forced page break.
+% 原印73，物理88；新一章第一行。
+
+\chapter{导数与微分}\label{u_c2}
+
+
+\par 微分学是微积分的重要组成部分，它的基本概念是导数与微分．\par
+
+
+\par 本章中，我们主要讨论导数和微分的概念以及它们的计算方法．至于导数的应用，将在第三章讨论．\par
+
+
+\section{导数概念}\label{u_c2s1}
+
+
+\subsection{引例}\label{u_c2s1_intro}
+
+
+\par 为了说明微分学的基本概念——导数，我们先讨论两个问题：速度问题和切线问题．这两个问题在历史上都与导数概念的形成有密切的关系．\par
+
+
+\subsubsection{直线运动的速度}\label{u_c2s1_speed}
+
+
+\par 设某质点沿直线运动．在直线上规定了原点、正方向和单位长度，使直线成为数轴．此外，再取定一个时刻作为测量时间的零点．设质点于时刻 $t$ 在直线上的位置的坐标为 $s$（简称位置 $s$）．这样，该质点的运动完全由某个函数\par
+
+
+\[s=f(t)\]
+
+
+\par\noindent 所确定．此函数对运动过程中所出现的 $t$ 值有定义，称为\CJKunderwave{位置函数}．在最简单的情形，该质点所经过的路程与所花的时间成正比．就是说，无论取哪一段时间间隔，比值\par
+
+
+\begin{equation}
+\frac{\text{经过的路程}}{\text{所花的时间}}
+\tag{1-1}\label{u_c2s1_speed_ratio}
+\end{equation}
+
+
+\par\noindent 总是相同的．这个比值就称为该质点的\CJKunderwave{速度}，并说该质点做\CJKunderwave{匀速运动}．如果运动不是匀速的，那么在运动的不同时间间隔内，比值\hyperref[u_c2s1_speed_ratio]{(1-1)}会有不同的值．这样，把比值\hyperref[u_c2s1_speed_ratio]{(1-1)}笼统地称为该质点的速度就不合适了，而需要按不同时刻来考虑．那么，这种非匀速运动的质点在某一时刻（设为 $t_0$）的速度应如何理解而又如何求得呢？\par
+
+
+\par 首先取从时刻 $t_0$ 到 $t$ 这样一个时间间隔，在这段时间内，质点从位置 $s_0=f(t_0)$ 移动到 $s=f(t)$．这时由\hyperref[u_c2s1_speed_ratio]{(1-1)}式算得的比值\par
+
+
+\begin{equation}
+\frac{s-s_0}{t-t_0}=\frac{f(t)-f(t_0)}{t-t_0}
+\tag{1-2}\label{u_c2s1_average_speed}
+\end{equation}

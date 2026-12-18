@@ -1,0 +1,25 @@
+\[\bm A(x,y,z)=P(x,y,z)\bm i+Q(x,y,z)\bm j+R(x,y,z)\bm k,\]
+$\dfrac{\partial P}{\partial x}+\dfrac{\partial Q}{\partial y}+\dfrac{\partial R}{\partial z}$ 叫做向量场 $\bm A$ 的\CJKunderwave{散度}，记作 $\operatorname{div}\bm A$，即
+\[\operatorname{div}\bm A=\frac{\partial P}{\partial x}+\frac{\partial Q}{\partial y}+\frac{\partial R}{\partial z}.\]
+利用向量微分算子 $\nabla$，$\bm A$ 的散度 $\operatorname{div}\bm A$ 也可表达为 $\nabla\cdot\bm A$，即
+\[\operatorname{div}\bm A=\nabla\cdot\bm A.\]
+如果向量场 $\bm A$ 的散度 $\operatorname{div}\bm A$ 处处为零，那么称向量场 $\bm A$ 为\CJKunderwave{无源场}．
+\begin{example}\label{l_ex116_5}求\hyperref[l_ex116_4]{例4}中的向量场 $\bm A$ 的散度．\end{example}
+\noindent\textbf{解}\quad $\operatorname{div}\bm A=\nabla\cdot\bm A=\dfrac{\partial}{\partial y}(yz)+\dfrac{\partial}{\partial z}(z^2)=z+2z=3z$．
+
+利用向量场的通量和散度，高斯公式可以写成下面的向量形式
+\begin{equation}\label{l_e116_5}\iiint_\Omega\operatorname{div}\bm A\,\mathrm dv=\iint_\Sigma A_n\,\mathrm dS\tag{6-5}\end{equation}
+或
+\begin{equation}\label{l_e116_5p}\iiint_\Omega\nabla\cdot\bm A\,\mathrm dv=\iint_\Sigma A_n\,\mathrm dS.\tag{6-5\ensuremath{^{\prime}}}\end{equation}
+高斯公式 \eqref{l_e116_5} 表示：向量场 $\bm A$ 通过闭曲面 $\Sigma$ 流向外侧的通量等于向量场 $\bm A$ 的散度在闭曲面 $\Sigma$ 所围闭区域 $\Omega$ 上的积分．
+\Needspace{5\baselineskip}
+\subsection*{\hyperref[toc]{习题11-6}}\phantomsection\label{l_c11s6ex}
+\addcontentsline{toc}{subsection}{习题11-6}
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,leftmargin=*]
+\item\label{l_q116_1} 利用高斯公式计算曲面积分：
+\begin{enumerate}[label=(\arabic*),leftmargin=*]
+\item $\TongjiGaussClosedSurface_\Sigma x^2\,\mathrm dy\mathrm dz+y^2\,\mathrm dz\mathrm dx+z^2\,\mathrm dx\mathrm dy$，其中 $\Sigma$ 为平面 $x=0,y=0,z=0,x=a,y=a,z=a$ 所围成的立体的表面的外侧；
+\refstepcounter{enumii}\item[\textsuperscript{*}(\arabic{enumii})] $\TongjiGaussClosedSurface_\Sigma x^3\,\mathrm dy\mathrm dz+y^3\,\mathrm dz\mathrm dx+z^3\,\mathrm dx\mathrm dy$，其中 $\Sigma$ 为球面 $x^2+y^2+z^2=a^2$ 的外侧；
+\refstepcounter{enumii}\item[\textsuperscript{*}(\arabic{enumii})] $\TongjiGaussClosedSurface_\Sigma xz^2\,\mathrm dy\mathrm dz+(x^2y-z^3)\,\mathrm dz\mathrm dx+(2xy+y^2z)\,\mathrm dx\mathrm dy$，其中 $\Sigma$ 为上半球体 $0\leqslant z\leqslant\sqrt{a^2-x^2-y^2},x^2+y^2\leqslant a^2$ 的表面的外侧；
+\item $\TongjiGaussClosedSurface_\Sigma x\,\mathrm dy\mathrm dz+y\,\mathrm dz\mathrm dx+z\,\mathrm dx\mathrm dy$，其中 $\Sigma$ 是界于 $z=0$ 和 $z=3$ 之间的圆柱体 $x^2+y^2\leqslant9$ 的整个表面的外侧；
+\item $\TongjiGaussClosedSurface_\Sigma 4xz\,\mathrm dy\mathrm dz-y^2\,\mathrm dz\mathrm dx+yz\,\mathrm dx\mathrm dy$，其中 $\Sigma$ 是平面 $x=0,y=0,z=0,x=1,y=1,z=1$ 所围成

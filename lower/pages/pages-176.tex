@@ -1,0 +1,23 @@
+{\renewcommand{\theexample}{\texorpdfstring{\optionalmark}{*}\arabic{example}}
+\begin{example}\label{l_ex104_6}求密度为 $\rho$ 的均匀球对于过球心的一条轴 $l$ 的转动惯量．\end{example}}
+\noindent\textbf{解}\quad 取球心为坐标原点，$z$ 轴与轴 $l$ 重合，又设球的半径为 $a$，则球所占空间闭区域
+\[\Omega=\{(x,y,z)\mid x^2+y^2+z^2\leqslant a^2\}.\]
+所求转动惯量即球对于 $z$ 轴的转动惯量为
+\[\begin{aligned}I_z&=\iiint_\Omega (x^2+y^2)\rho\,\mathrm dv\\
+&=\rho\iiint_\Omega (r^2\sin^2\varphi\cos^2\theta+r^2\sin^2\varphi\sin^2\theta)r^2\sin\varphi\,\mathrm dr\mathrm d\varphi\mathrm d\theta\\
+&=\rho\iiint_\Omega r^4\sin^3\varphi\,\mathrm dr\mathrm d\varphi\mathrm d\theta
+=\rho\int_0^{2\pi}\mathrm d\theta\int_0^\pi\sin^3\varphi\,\mathrm d\varphi\int_0^a r^4\,\mathrm dr\\
+&=\rho\cdot2\pi\cdot\frac{a^5}{5}\int_0^\pi\sin^3\varphi\,\mathrm d\varphi
+=\frac25\pi a^5\rho\cdot\frac43=\frac25a^2M,\end{aligned}\]
+其中 $M=\dfrac43\pi a^3\rho$ 为球的质量．
+\subsection[引力]{\hyperref[toc]{引力}}\label{l_c10s4d}
+下面讨论空间一物体对于物体外一点 $P_0(x_0,y_0,z_0)$ 处单位质量的质点的引力问题．
+
+设物体占有空间有界闭区域 $\Omega$，它在点 $(x,y,z)$ 处的密度为 $\rho(x,y,z)$，并假定 $\rho(x,y,z)$ 在 $\Omega$ 上连续．在物体内任取一直径很小的闭区域 $\mathrm dv$（这闭区域的体积也记作 $\mathrm dv$），$(x,y,z)$ 为这一小块中的一点．把这一小块物体的质量 $\rho\,\mathrm dv$ 近似地看做集中在点 $(x,y,z)$ 处．于是按两质点间的引力公式，可得这一小块物体对位于 $P_0(x_0,y_0,z_0)$ 处的单位质量的质点的引力近似地为
+\[\begin{aligned}\mathrm d\bm F&=(\mathrm dF_x,\mathrm dF_y,\mathrm dF_z)\\ &=
+\left(G\frac{\rho(x,y,z)(x-x_0)}{r^3}\mathrm dv,\ G\frac{\rho(x,y,z)(y-y_0)}{r^3}\mathrm dv,\ G\frac{\rho(x,y,z)(z-z_0)}{r^3}\mathrm dv\right),\end{aligned}\]
+其中 $\mathrm dF_x,\mathrm dF_y,\mathrm dF_z$ 为引力元素 $\mathrm d\bm F$ 在三个坐标轴上的分量，
+\[r=\sqrt{(x-x_0)^2+(y-y_0)^2+(z-z_0)^2},\]
+$G$ 为引力常数．将 $\mathrm dF_x,\mathrm dF_y,\mathrm dF_z$ 在 $\Omega$ 上分别积分，即得
+\[\begin{aligned}\bm F&=(F_x,F_y,F_z)\\
+&=\Biggl(\iiint_\Omega\frac{G\rho(x,y,z)(x-x_0)}{r^3}\,\mathrm dv,\ \iiint_\Omega\frac{G\rho(x,y,z)(y-y_0)}{r^3}\,\mathrm dv,\\

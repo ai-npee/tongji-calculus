@@ -1,0 +1,49 @@
+% 原书印页 80
+
+\par\indent 事实上，这里求 $\dfrac{\partial z}{\partial x}$ 时，将 $y$ 看做常量，因此 $u=\varphi(x,y)$ 及 $v=\psi(x,y)$ 仍可看做一元函数而应用\hyperref[l_th94_1]{定理\,1}．但由于复合函数 $z=f[\varphi(x,y),\psi(x,y)]$ 以及 $u=\varphi(x,y)$ 和 $v=\psi(x,y)$ 都是 $x,y$ 的二元函数，所以应把\hyperref[l_e94_1]{(4-1)}式中的 $\mathrm d$ 改为 $\partial$，再把 $t$ 换成 $x$，这样便由\hyperref[l_e94_1]{(4-1)}式得\hyperref[l_e94_3]{(4-3)}式．同理由\hyperref[l_e94_1]{(4-1)}式可得\hyperref[l_e94_4]{(4-4)}式．\par
+
+
+\par\indent 类似地，设 $u=\varphi(x,y),v=\psi(x,y)$ 及 $w=\omega(x,y)$ 都在点 $(x,y)$ 具有对 $x$ 及对 $y$ 的偏导数，函数 $z=f(u,v,w)$ 在对应点 $(u,v,w)$ 具有连续偏导数，则复合函数
+ 
+\[z=f[\varphi(x,y),\psi(x,y),\omega(x,y)]\]
+
+ 
+\par\noindent 在点 $(x,y)$ 的两个偏导数都存在，且可用下列公式计算：\par
+
+ 
+\begin{equation}
+\frac{\partial z}{\partial x}=\frac{\partial z}{\partial u}\frac{\partial u}{\partial x}+\frac{\partial z}{\partial v}\frac{\partial v}{\partial x}+\frac{\partial z}{\partial w}\frac{\partial w}{\partial x},\tag{4-5}\label{l_e94_5}
+\end{equation}
+
+ 
+\begin{equation}
+\frac{\partial z}{\partial y}=\frac{\partial z}{\partial u}\frac{\partial u}{\partial y}+\frac{\partial z}{\partial v}\frac{\partial v}{\partial y}+\frac{\partial z}{\partial w}\frac{\partial w}{\partial y}.\tag{4-6}\label{l_e94_6}
+\end{equation}\par
+
+
+\Needspace{4\baselineskip}\subsection*{3. 其他情形}\label{l_c9s4c}\pdfbookmark[2]{其他情形}{case.l_c9s4c}
+
+
+\begin{theorem}
+\label{l_th94_3}如果函数 $u=\varphi(x,y)$ 在点 $(x,y)$ 具有对 $x$ 及对 $y$ 的偏导数，函数 $v=\psi(y)$ 在点 $y$ 可导，函数 $z=f(u,v)$ 在对应点 $(u,v)$ 具有连续偏导数，那么复合函数 $z=f[\varphi(x,y),\psi(y)]$ 在点 $(x,y)$ 的两个偏导数都存在，且有
+ 
+\begin{equation}
+\frac{\partial z}{\partial x}=\frac{\partial z}{\partial u}\frac{\partial u}{\partial x},\tag{4-7}\label{l_e94_7}
+\end{equation}
+
+ 
+\begin{equation}
+\frac{\partial z}{\partial y}=\frac{\partial z}{\partial u}\frac{\partial u}{\partial y}+\frac{\partial z}{\partial v}\frac{\mathrm dv}{\mathrm dy}.\tag{4-8}\label{l_e94_8}
+\end{equation}
+\end{theorem}
+
+
+\par\indent 上述情形实际上是\hyperref[l_c9s4b]{情形 2} 的一种特例，即在\hyperref[l_c9s4b]{情形 2} 中，如变量 $v$ 与 $x$ 无关，从而 $\dfrac{\partial v}{\partial x}=0$；在 $v$ 对 $y$ 求导时，由于 $v=\psi(y)$ 是一元函数，故 $\dfrac{\partial v}{\partial y}$ 换成了 $\dfrac{\mathrm dv}{\mathrm dy}$，这就得上述结果．\par
+
+
+\par\indent 在\hyperref[l_c9s4c]{情形 3}中，还会遇到这样的情形：复合函数的某些中间变量本身又是复合函数的自变量．例如，设 $z=f(u,x,y)$ 具有连续偏导数，而 $u=\varphi(x,y)$ 具有偏导数，则复合函数 $z=f[\varphi(x,y),x,y]$ 可看做\hyperref[l_c9s4b]{情形 2} 中当 $v=x,w=y$ 的特殊情形．因此
+ 
+\[\begin{aligned}
+ \frac{\partial v}{\partial x}&=1,&\frac{\partial w}{\partial x}&=0,\\
+ \frac{\partial v}{\partial y}&=0,&\frac{\partial w}{\partial y}&=1.
+ \end{aligned}\]

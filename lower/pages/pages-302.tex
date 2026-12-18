@@ -1,0 +1,30 @@
+可是对于任意正数 \(r<1\)，这级数在 \([0,r]\) 上一致收敛．这是因为当 \(x=0\) 时，显然
+\[|r_n(x)|=x^n<\varepsilon;\]
+当 \(0<x\leq r\) 时，要使 \(x^n<\varepsilon\)（不妨设 \(\varepsilon<1\)），只要 \(n\ln x<\ln\varepsilon\) 或 \(n>\dfrac{\ln\varepsilon}{\ln x}\)，而 \(\dfrac{\ln\varepsilon}{\ln x}\) 在 \((0,r]\) 上的最大值为 \(\dfrac{\ln\varepsilon}{\ln r}\)，故取正整数 \(N\geq\dfrac{\ln\varepsilon}{\ln r}\)，则当 \(n>N\) 时，对 \([0,r]\) 上的一切 \(x\) 都有 \(x^n<\varepsilon\)．
+\end{proof}\end{example}
+
+上述例子也说明了一致收敛性与所讨论的区间有关．以上两例都是直接根据定义来判定级数的一致收敛性的，现在介绍一个在实用上较方便的判别法．
+
+\begin{theorem*}[魏尔斯特拉斯（Weierstrass）判别法]\phantomsection\label{l_c12s6_mtest}
+如果函数项级数 \(\displaystyle\sum_{n=1}^{\infty}u_n(x)\) 在区间 \(I\) 上满足条件：
+\begin{enumerate}[label=（\arabic*）,leftmargin=2.5em]
+\item \(|u_n(x)|\leq a_n\quad(n=1,2,3,\ldots)\)；
+\item 正项级数 \(\displaystyle\sum_{n=1}^{\infty}a_n\) 收敛，
+\end{enumerate}
+那么函数项级数 \(\displaystyle\sum_{n=1}^{\infty}u_n(x)\) 在区间 \(I\) 上一致收敛．
+\end{theorem*}
+\begin{proof} 由条件（2），对任意给定的 \(\varepsilon>0\)，根据\hyperref[l_t121_cauchy]{柯西审敛原理（第一节第三目）}存在正整数 \(N\)，使得当 \(n>N\) 时，对任意的正整数 \(p\)，都有
+\[a_{n+1}+a_{n+2}+\cdots+a_{n+p}<\frac{\varepsilon}2.\]
+由条件（1），对任何 \(x\in I\)，都有
+\begin{align*}
+&\phantom{\leq{}}\left|u_{n+1}(x)+u_{n+2}(x)+\cdots+u_{n+p}(x)\right|\\
+&\leq |u_{n+1}(x)|+|u_{n+2}(x)|+\cdots+|u_{n+p}(x)|\\
+&\leq a_{n+1}+a_{n+2}+\cdots+a_{n+p}<\frac{\varepsilon}2,
+\end{align*}
+令 \(p\to\infty\)，则由上式得
+\[|r_n(x)|\leq\frac{\varepsilon}2<\varepsilon.\]
+因此函数项级数 \(\displaystyle\sum_{n=1}^{\infty}u_n(x)\) 在区间 \(I\) 上一致收敛．
+\end{proof}
+\begin{example}\label{l_c12s6_ex04} 证明级数
+\[\frac{\sin x}{1^2}+\frac{\sin 2^2x}{2^2}+\cdots+\frac{\sin n^2x}{n^2}+\cdots\]
+在 \((-\infty,+\infty)\) 内一致收敛．

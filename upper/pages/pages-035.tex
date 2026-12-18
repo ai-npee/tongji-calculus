@@ -1,0 +1,68 @@
+% Original printed folio 035; native LaTeX. No forced page break.
+% 原印035；原PDF物理050；须按印号拼流，不单独编译。
+% pages-035
+
+\par 下面的定理说明无穷小与函数极限的关系．\par
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{定理 1}]\phantomsection\label{u_c1s4_small_relation}
+\begingroup\bfseries 在自变量的同一变化过程 $x\to x_0$（或 $x\to\infty$）中，函数 $f(x)$ 具有极限 $A$ 的充分必要条件是 $f(x)=A+\alpha$，其中 $\alpha$ 是无穷小．
+\endgroup
+\end{trivlist}
+
+
+\begin{proof}[证]
+先证必要性．设 $\displaystyle\lim_{x\to x_0}f(x)=A$，则 $\forall\,\varepsilon>0$，$\exists\,\delta>0$，使当 $0<|x-x_0|<\delta$ 时，有
+
+\[|f(x)-A|<\varepsilon.\]
+
+
+\par 令 $\alpha=f(x)-A$，则 $\alpha$ 是当 $x\to x_0$ 时的无穷小，且
+
+\[f(x)=A+\alpha.\]
+
+这就证明了 $f(x)$ 等于它的极限 $A$ 与一个无穷小 $\alpha$ 之和．\par
+
+
+\par 再证充分性．设 $f(x)=A+\alpha$，其中 $A$ 是常数，$\alpha$ 是当 $x\to x_0$ 时的无穷小，于是
+
+\[|f(x)-A|=|\alpha|.\]
+
+因 $\alpha$ 是当 $x\to x_0$ 时的无穷小，所以 $\forall\,\varepsilon>0$，$\exists\,\delta>0$，使当 $0<|x-x_0|<\delta$ 时，有
+
+\[|\alpha|<\varepsilon,\]
+
+即
+
+\[|f(x)-A|<\varepsilon.\]
+
+这就证明了 $A$ 是 $f(x)$ 当 $x\to x_0$ 时的极限．\par
+
+
+\par 类似地可证明当 $x\to\infty$ 时的情形．\par
+
+\end{proof}
+
+
+\subsection{无穷大}\label{u_c1s4_large}
+
+
+\par 如果当 $x\to x_0$（或 $x\to\infty$）时，对应的函数值的绝对值 $|f(x)|$ 可以大于预先指定的任何很大的正数 $M$，那么就称函数 $f(x)$ 是当 $x\to x_0$（或 $x\to\infty$）时的\CJKunderwave{无穷大}．精确地说，就是\par
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{定义 2}]\phantomsection\label{u_c1s4_large_def}
+\begingroup\bfseries 设函数 $f(x)$ 在 $x_0$ 的某一去心邻域内有定义（或 $|x|$ 大于某一正数时有定义）．如果对于任意给定的正数 $M$（不论它多么大），总存在正数 $\delta$（或正数 $X$），只要 $x$ 适合不等式 $0<|x-x_0|<\delta$（或 $|x|>X$），对应的函数值 $f(x)$ 总满足不等式
+
+\[|f(x)|>M,\]
+
+那么称函数 $f(x)$ 是当 $x\to x_0$（或 $x\to\infty$）时的无穷大．
+\endgroup
+\end{trivlist}
+
+
+\par 按函数极限的定义来说，当 $x\to x_0$（或 $x\to\infty$）时的无穷大的函数 $f(x)$ 的极限是不存在的．但为了便于叙述函数的这一性态，我们也说“函数的极限是无穷大”，并记作
+
+\[\lim_{x\to x_0} f(x)=\infty\quad\text{（或 }\lim_{x\to\infty}f(x)=\infty\text{）}.\]
+\par

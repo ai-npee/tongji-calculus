@@ -1,0 +1,34 @@
+% 原印143：先x后y的等价写法，X/Y型区域、图10-7/10-8。
+\begin{equation}
+ \iint\limits_D f(x,y)\,\mathrm d\sigma
+ =\int_c^d\mathrm dy\int_{\psi_1(y)}^{\psi_2(y)}f(x,y)\,\mathrm dx,
+ \tag{2-2$'$}\label{l_e102_2p}
+\end{equation}
+这就是把二重积分化为先对 $x$、后对 $y$ 的二次积分的公式．
+
+以后我们称\hyperref[l_f10_4]{图\,10--4}所示的积分区域为 $X$ 型区域，\hyperref[l_f10_6]{图\,10--6}所示的积分区域为 $Y$ 型区域．应用公式\eqref{l_e102_1}时，积分区域 $D$ 必须是 $X$ 型区域，$X$ 型区域 $D$ 的特点是：穿过 $D$ 内部且平行于 $y$ 轴的直线与 $D$ 的边界相交不多于两点；而用公式\eqref{l_e102_2}时，积分区域必须是 $Y$ 型区域，$Y$ 型区域 $D$ 的特点是：穿过 $D$ 内部且平行于 $x$ 轴的直线与 $D$ 的边界相交不多于两点．如果积分区域 $D$ 如\hyperref[l_f10_7]{图\,10--7}那样，既有一部分使穿过 $D$ 内部且平行于 $y$ 轴的直线与 $D$ 的边界相交多于两点，又有一部分使穿过 $D$ 内部且平行于 $x$ 轴的直线与 $D$ 的边界相交多于两点，那么 $D$ 既不是 $X$ 型区域，又不是 $Y$ 型区域．对于这种情形，可以把 $D$ 分成几部分，使每个部分是 $X$ 型区域或是 $Y$ 型区域．例如，在\hyperref[l_f10_7]{图\,10--7}中，把 $D$ 分成三部分，它们都是 $X$ 型区域，从而在这三部分上的二重积分都可应用公式\eqref{l_e102_1}．各部分上的二重积分求得后，根据二重积分的性质\,2，它们的和就是在 $D$ 上的二重积分．
+
+如果积分区域 $D$ 既是 $X$ 型的，可用不等式 $\varphi_1(x)\leqslant y\leqslant\varphi_2(x),a\leqslant x\leqslant b$ 表示，又是 $Y$ 型的，可用不等式 $\psi_1(y)\leqslant x\leqslant\psi_2(y),c\leqslant y\leqslant d$ 表示（\hyperref[l_f10_8]{图\,10--8}），那么由公式\eqref{l_e102_1p}及\eqref{l_e102_2p}就得
+\begin{equation}
+ \int_a^b\mathrm dx\int_{\varphi_1(x)}^{\varphi_2(x)}f(x,y)\,\mathrm dy
+ =\int_c^d\mathrm dy\int_{\psi_1(y)}^{\psi_2(y)}f(x,y)\,\mathrm dx.
+ \tag{2-3}\label{l_e102_3}
+\end{equation}
+上式表明，这两个不同次序的二次积分相等，因为它们都等于同一个二重积分
+\[
+ \iint\limits_D f(x,y)\,\mathrm d\sigma.
+\]
+
+\begin{figure}[H]
+\centering
+\begin{minipage}[b]{.4\linewidth}
+ \centering\adjustbox{max width=\linewidth}{\input{figures/figure-10-07.tex}}
+ \caption{}\label{l_f10_7}
+\end{minipage}\hspace{.06\linewidth}
+\begin{minipage}[b]{.4\linewidth}
+ \centering\adjustbox{max width=\linewidth}{\input{figures/figure-10-08.tex}}
+ \caption{}\label{l_f10_8}
+\end{minipage}
+\end{figure}
+
+将二重积分化为二次积分时，确定积分限是一个关键．积分限是根据积分区域 $D$ 来确定的，先画出积分区域 $D$ 的图形．假如积分区域 $D$ 是 $X$ 型的，如图\,10--9 所示，在区间 $[a,b]$ 上任意取定一个 $x$ 值，积分区域上以这个 $x$ 值为横坐标%

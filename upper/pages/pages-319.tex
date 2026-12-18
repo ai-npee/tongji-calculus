@@ -1,0 +1,30 @@
+\[\frac u{u+1}\,\mathrm{d}u=\mathrm{d} x,\]
+两端积分得
+\[u-\ln|u+1|=x+C.\]
+以 $u=x+y$ 代入上式，即得
+\[y-\ln|x+y+1|=C,\]
+或
+\[x=C_1\mathrm{e}^y-y-1\quad(C_1=\pm\mathrm{e}^{-C}).\]
+\end{proof}
+\begingroup
+\ctexset{subsection={name={\texorpdfstring{\optionalmark}{},、}}}
+\subsection{伯努利方程}\label{u_c7s4_bernoulli}
+\endgroup
+方程
+\begin{equation}\frac{\mathrm{d} y}{\mathrm{d} x}+P(x)y=Q(x)y^n\quad(n\ne0,1)\tag{4-10}\label{u_c7s4_eq10}\end{equation}
+叫做\CJKunderwave{伯努利}（Bernoulli）\CJKunderwave{方程}．当 $n=0$ 或 $n=1$ 时，这是线性微分方程．当 $n\ne0,n\ne1$ 时，这方程不是线性的，但是通过变量的代换，便可把它化为线性的．事实上，以 $y^n$ 除方程\eqref{u_c7s4_eq10}的两端，得
+\begin{equation}y^{-n}\frac{\mathrm{d} y}{\mathrm{d} x}+P(x)y^{1-n}=Q(x).\tag{4-11}\label{u_c7s4_eq11}\end{equation}
+容易看出，上式左端第一项与 $\dfrac{\mathrm{d}}{\mathrm{d} x}(y^{1-n})$ 只差一个常数因子 $1-n$，因此我们引入新的因变量
+\[z=y^{1-n},\]
+那么
+\[\frac{\mathrm{d} z}{\mathrm{d} x}=(1-n)y^{-n}\frac{\mathrm{d} y}{\mathrm{d} x}.\]
+用 $(1-n)$ 乘方程\eqref{u_c7s4_eq11}的两端，再通过上述代换便得线性方程
+\[\frac{\mathrm{d} z}{\mathrm{d} x}+(1-n)P(x)z=(1-n)Q(x).\]
+求出这方程的通解后，以 $y^{1-n}$ 代 $z$ 便得到伯努利方程的通解．
+\begin{example}\label{u_c7s4_ex04}
+求方程
+\[\frac{\mathrm{d} y}{\mathrm{d} x}+\frac yx=a(\ln x)y^2\]
+的通解．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+以 $y^2$ 除方程的两端，得

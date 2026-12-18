@@ -1,0 +1,31 @@
+% 原印342，例3续、例4无阻尼；图7-10为343页图，正文至“周”跨叶。
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+所给方程的特征方程为
+\[r^2-2r+5=0,\]
+其根 $r_{1,2}=1\pm2\mathrm i$ 为一对共轭复根．因此所求通解为
+\[y=\mathrm e^x(C_1\cos2x+C_2\sin2x).\]
+\end{proof}\end{example}
+\begin{example}\label{u_c7s7_ex04}
+在\ifcsname r@u_c7s6_ex01\endcsname\hyperref[u_c7s6_ex01]{第六节例1}\else 第六节例1\fi 中，设物体只受弹性恢复力 $f$ 的作用，且在初始时刻 $t=0$ 的位置为 $x=x_0$，初始速度为 $\left.\dfrac{\mathrm dx}{\mathrm dt}\right|_{t=0}=v_0$．求反映物体运动规律的函数 $x=x(t)$．
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+由于不计阻力 $R$，即假设 $-\mu\dfrac{\mathrm dx}{\mathrm dt}=0$，所以方程\ifcsname r@u_c7s6_eq01\endcsname\eqref{u_c7s6_eq01}\else（6-1）\fi 成为
+\begin{equation}\frac{\mathrm d^2x}{\mathrm dt^2}+k^2x=0,\tag{7-4}\label{u_c7s7_eq04}\end{equation}
+方程 \eqref{u_c7s7_eq04} 叫做\CJKunderwave{无阻尼自由振动的微分方程}．
+
+反映物体运动规律的函数 $x=x(t)$ 是满足微分方程 \eqref{u_c7s7_eq04} 及初值条件
+\[\left.x\right|_{t=0}=x_0,\ \left.\frac{\mathrm dx}{\mathrm dt}\right|_{t=0}=v_0\]
+的特解．
+
+方程 \eqref{u_c7s7_eq04} 的特征方程为 $r^2+k^2=0$，其根 $r=\pm k\mathrm i$ 是一对共轭复根，所以方程 \eqref{u_c7s7_eq04} 的通解为
+\[x=C_1\cos kt+C_2\sin kt.\]
+应用初值条件，定出 $C_1=x_0,C_2=\dfrac{v_0}{k}$．因此，所求的特解为
+\begin{equation}x=x_0\cos kt+\frac{v_0}{k}\sin kt.\tag{7-5}\label{u_c7s7_eq05}\end{equation}
+为了便于说明特解所反映的振动现象，我们令
+\[x_0=A\sin\varphi,\quad\frac{v_0}{k}=A\cos\varphi\quad(0\leqslant\varphi<2\pi),\]
+于是 \eqref{u_c7s7_eq05} 式成为
+\begin{equation}x=A\sin(kt+\varphi),\tag{7-6}\label{u_c7s7_eq06}\end{equation}
+其中
+\[A=\sqrt{x_0^2+\frac{v_0^2}{k^2}},\quad\tan\varphi=\frac{kx_0}{v_0}.\]
+函数 \eqref{u_c7s7_eq06} 的图形如\hyperref[u_c7s7_fig10]{图7-10}所示（图中假定 $x_0>0,v_0>0$）．
+
+函数 \eqref{u_c7s7_eq06} 所反映的运动就是\CJKunderwave{简谐振动}．这个振动的振幅为 $A$，初相为 $\varphi$，周%

@@ -1,0 +1,66 @@
+% Original printed folio 024; native LaTeX. No forced page break.
+% 原印024；原PDF物理039；须按印号拼流，不单独编译。
+% pages-024
+\setcounter{example}{3}
+\begin{example}
+\label{u_c1s2_q_ex4}证明数列 $x_n=(-1)^{n+1}\ (n=1,2,\ldots)$ 是发散的．
+
+\begin{proof}[证]
+如果这数列收敛，根据\hyperref[u_c1s2_unique]{定理 1}它有唯一的极限，设极限为 $a$，即 $\displaystyle\lim_{n\to\infty}x_n=a$．按数列极限的定义，对于 $\varepsilon=\dfrac12$，$\exists$ 正整数 $N$，当 $n>N$ 时，$|x_n-a|<\dfrac12$ 成立；即当 $n>N$ 时，$x_n$ 都在开区间 $\left(a-\dfrac12,a+\dfrac12\right)$ 内．但这是不可能的，因为 $n\to\infty$ 时，$x_n$ 无休止地一再重复取得 $1$ 和 $-1$ 这两个数，而这两个数不可能同时属于长度为 $1$ 的开区间 $\left(a-\dfrac12,a+\dfrac12\right)$ 内．因此这数列发散．
+\end{proof}
+
+\end{example}
+
+
+\par 由函数有界性的概念可得以下的数列有界性概念．\par
+
+
+\par 对于数列 $\{x_n\}$，如果存在正数 $M$，使得对于一切 $x_n$ 都满足不等式
+
+\[|x_n|\leqslant M,\]
+
+那么称数列 $\{x_n\}$ 是\CJKunderwave{有界的}；如果这样的正数 $M$ 不存在，就说数列 $\{x_n\}$ 是\CJKunderwave{无界的}．\par
+
+
+\par 例如，数列 $x_n=\dfrac n{n+1}\ (n=1,2,\ldots)$ 是有界的，因为可取 $M=1$，而使
+
+\[\left|\frac{n}{n+1}\right|\leqslant1\]
+
+对于一切正整数 $n$ 都成立．\par
+
+
+\par 数列 $x_n=2^n\ (n=1,2,\ldots)$ 是无界的，因为当 $n$ 无限增加时，$2^n$ 可超过任何正数．\par
+
+
+\par 数轴上对应于有界数列的点 $x_n$ 都落在某个闭区间 $[-M,M]$ 上．\par
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{定理（收敛数列的有界性） 2}]\phantomsection\label{u_c1s2_bounded}
+\begingroup\bfseries 如果数列 $\{x_n\}$ 收敛，那么数列 $\{x_n\}$ 一定有界．
+\endgroup
+\end{trivlist}
+
+
+\begin{proof}[证]
+因为数列 $\{x_n\}$ 收敛，设 $\displaystyle\lim_{n\to\infty}x_n=a$．根据数列极限的定义，对于 $\varepsilon=1$，$\exists$ 正整数 $N$，当 $n>N$ 时，不等式
+
+\[|x_n-a|<1\]
+
+都成立．于是，当 $n>N$ 时，
+
+\[|x_n|=|(x_n-a)+a|\leqslant |x_n-a|+|a|<1+|a|.\]
+
+取 $M=\max\{|x_1|,|x_2|,\ldots,|x_N|,1+|a|\}$，那么数列 $\{x_n\}$ 中的一切 $x_n$ 都满足不等式
+
+\[|x_n|\leqslant M.\]
+
+这就证明了数列 $\{x_n\}$ 是有界的．
+\end{proof}
+
+
+\par 根据上述定理，如果数列 $\{x_n\}$ 无界，那么数列 $\{x_n\}$ 一定发散．但是，如果数列 $\{x_n\}$ 有界，却不能断定数列 $\{x_n\}$ 一定收敛，例如数列
+
+\[1,-1,1,\ldots,(-1)^{n+1},\ldots\]
+
+有界，但\hyperref[u_c1s2_q_ex4]{例 4}证明了这数列是发散的．所以数列有界是数列收敛的必要条件，但%

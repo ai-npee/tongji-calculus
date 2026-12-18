@@ -1,0 +1,43 @@
+% 上册原印356整叶：例题续、原页注①、带星习题7-9共8题。
+即
+\[\mathrm D^3y-2\mathrm D^2y-3\mathrm Dy=3\mathrm e^{2t},\]
+或
+\begin{equation}\label{u_e79_2}
+\frac{\mathrm d^3y}{\mathrm dt^3}-2\frac{\mathrm d^2y}{\mathrm dt^2}-3\frac{\mathrm dy}{\mathrm dt}=3\mathrm e^{2t}.\tag{9-2}
+\end{equation}
+方程 \eqref{u_e79_2} 所对应的齐次方程为
+\begin{equation}\label{u_e79_3}
+\frac{\mathrm d^3y}{\mathrm dt^3}-2\frac{\mathrm d^2y}{\mathrm dt^2}-3\frac{\mathrm dy}{\mathrm dt}=0,\tag{9-3}
+\end{equation}
+其特征方程为
+\[r^3-2r^2-3r=0,\]
+它有三个根：$r_1=0,r_2=-1,r_3=3$。于是方程 \eqref{u_e79_3} 的通解为
+\[Y=C_1+C_2\mathrm e^{-t}+C_3\mathrm e^{3t}=C_1+\frac{C_2}{x}+C_3x^3.\]
+根据\ifcsname r@u_s78_1\endcsname\hyperref[u_s78_1]{上节第一目}\else 上节第一目\fi，特解的形式为
+\[y^*=b\mathrm e^{2t}=bx^2,\]
+代入原方程，求得 $b=-\dfrac12$，即
+\[y^*=-\frac{x^2}2.\]
+于是，所给欧拉方程的通解为%
+{\renewcommand{\thefootnote}{\ding{172}}\footnote{\label{u_fn79_356}
+这是在 $x>0$ 内所求得的通解。容易验证，在 $x<0$ 内，它也是所给方程的通解。}}
+\[y=C_1+\frac{C_2}{x}+C_3x^3-\frac12x^2.\]
+
+\Needspace{5\baselineskip}
+\phantomsection\label{u_exercises79}
+\addcontentsline{toc}{subsection}{* 习题7-9}
+\begin{center}\sffamily\bfseries \textsuperscript{*}习\quad 题\quad 7-9\end{center}
+求下列欧拉方程的通解：
+\newcounter{tongjiEulerExercises}
+\newcommand{\TongjiEulerExercise}[2]{\refstepcounter{tongjiEulerExercises}\label{#1}\arabic{tongjiEulerExercises}.\enspace#2}
+\par\noindent
+{\renewcommand{\arraystretch}{1.40}%
+\begin{tabular}{@{}p{.475\linewidth}@{\hspace{.04\linewidth}}p{.475\linewidth}@{}}
+\TongjiEulerExercise{u_q79_1}{$x^2y''+xy'-y=0$；}&
+\TongjiEulerExercise{u_q79_2}{$y''-\dfrac{y'}x+\dfrac y{x^2}=\dfrac2x$；}\\
+\TongjiEulerExercise{u_q79_3}{$x^3y'''+3x^2y''-2xy'+2y=0$；}&
+\TongjiEulerExercise{u_q79_4}{$x^2y''-2xy'+2y=\ln^2x-2\ln x$；}\\
+\TongjiEulerExercise{u_q79_5}{$x^2y''+xy'-4y=x^3$；}&
+\TongjiEulerExercise{u_q79_6}{$x^2y''-xy'+4y=x\sin(\ln x)$；}\\
+\TongjiEulerExercise{u_q79_7}{$x^2y''-3xy'+4y=x+x^2\ln x$；}&
+\TongjiEulerExercise{u_q79_8}{$x^3y'''+2xy'-2y=x^2\ln x+3x$。}
+\end{tabular}\par}

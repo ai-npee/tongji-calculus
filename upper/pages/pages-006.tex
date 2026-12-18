@@ -1,0 +1,49 @@
+% Original printed folio 006; native LaTeX. No forced page break.
+% 原印006；原PDF物理021；须按印号拼流，不单独编译。
+% pages-006: continuation of the same example.
+$f(x)=2\sqrt x$；当 $x\in(1,+\infty)$ 时，对应的函数值 $f(x)=1+x$．例如，$\dfrac12\in[0,1]$，所以 $f\left(\dfrac12\right)=2\sqrt{\dfrac12}=\sqrt2$；$1\in[0,1]$，所以 $f(1)=2\sqrt1=2$；$3\in(1,+\infty)$，所以 $f(3)=1+3=4$．这函数的图形如\hyperref[u_c1s1_pieceplot]{图 1-6}所示．%
+
+\end{example}
+
+% pages-006: initial continuation in piecewise.tex
+
+\par\noindent \begin{minipage}[t]{0.4700\linewidth}
+
+\centering
+\setcounter{figure}{4}
+\input{figures/floor.tex}
+\captionof{figure}{}\label{u_c1s1_floorplot}
+
+\end{minipage}\hfill\begin{minipage}[t]{0.4700\linewidth}
+
+\centering
+\setcounter{figure}{5}
+\input{figures/piecewise.tex}
+\captionof{figure}{}\label{u_c1s1_pieceplot}
+
+\end{minipage}\hfill\par
+
+
+
+
+
+\par 用几个式子来表示一个（不是几个！）函数，不仅与函数定义并无矛盾，而且有现实意义．在自然科学和工程技术中，经常会遇到分段函数的情形．例如在等温过程中，气体压强 $p$ 与体积 $V$ 的函数关系，当 $V$ 不太小时依从玻意耳（Boyle）定律；当 $V$ 相当小时，函数关系就要用范德瓦耳斯（van der Waals）方程来表示，即
+
+\[p=\begin{cases}\dfrac{\gamma}{V-\beta}-\dfrac{\alpha}{V^2},&\beta<V<V_0,\\
+\dfrac{k}{V},&V\geqslant V_0,\end{cases}\]
+
+其中 $k,\alpha,\beta,\gamma$ 都是常量．\par
+
+
+\subsubsection{函数的几种特性}\label{u_c1s1_properties}
+
+
+\par \phantomsection\label{u_c1s1_bounded}\textbf{函数的有界性}设函数 $f(x)$ 的定义域为 $D$，数集 $X\subset D$．如果存在数 $K_1$，使得
+
+\[f(x)\leqslant K_1\]
+
+对任一 $x\in X$ 都成立，那么称函数 $f(x)$ 在 $X$ 上有\CJKunderwave{上界}，而 $K_1$ 称为函数 $f(x)$ 在 $X$ 上的一个上界．如果存在数 $K_2$，使得
+
+\[f(x)\geqslant K_2\]
+
+对任一 $x\in X$ 都成立，那么称函数 $f(x)$ 在 $X$ 上有\CJKunderwave{下界}，而 $K_2$ 称为函数 $f(x)$ 在 $X$%

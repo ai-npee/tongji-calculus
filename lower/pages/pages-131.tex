@@ -1,0 +1,41 @@
+% 原书印页 131：例2解答接续；下表在印页132续。
+通的直角坐标纸相同，而纵轴上各点处所标明的数字是这样的，它的常用对数就是该点到原点的距离），如图~\ref{l_f9_13} 所示．从图上看出，这些点的连线非常接近于一条直线，这说明 $y=f(\tau)$ 确实可以认为是指数函数．
+\begin{figure}[H]
+\centering
+\input{figures/figure-09-13.tex}%
+\caption{}\label{l_f9_13}
+\end{figure}
+
+下面来具体定出 $k$ 与 $m$ 的值．由于
+\[
+\lg y=a\tau+b,
+\]
+\noindent 所以可仿照\hyperref[l_ex910_1]{例\ref*{l_ex910_1}}中的讨论，通过求方程组
+\begin{equation}\label{l_e910_3}
+\left\{
+\begin{aligned}
+a\sum_{i=1}^{8}\tau_i^2+b\sum_{i=1}^{8}\tau_i&=\sum_{i=1}^{8}\tau_i\lg y_i,\\
+a\sum_{i=1}^{8}\tau_i+8b&=\sum_{i=1}^{8}\lg y_i
+\end{aligned}
+\right.
+\end{equation}
+\noindent 的解，把 $a$ 与 $b$ 确定出来．
+
+下面通过列表来计算 $\displaystyle\sum_{i=1}^{8}\tau_i,\ \sum_{i=1}^{8}\tau_i^2,\ \sum_{i=1}^{8}\lg y_i$ 及 $\displaystyle\sum_{i=1}^{8}\tau_i\lg y_i$．
+{\small\renewcommand{\arraystretch}{1.24}\setlength{\tabcolsep}{3pt}%
+\begin{longtable}{@{}*{5}{>{\centering\arraybackslash}p{\dimexpr(\linewidth-30pt-5\arrayrulewidth)/6\relax}|}>{\centering\arraybackslash}p{\dimexpr(\linewidth-30pt-5\arrayrulewidth)/6\relax}@{}}
+\hline
+ & $\tau_i$ & $\tau_i^2$ & $y_i$ & $\lg y_i$ & $\tau_i\lg y_i$\\ \hline
+\endfirsthead
+\multicolumn{6}{r@{}}{续表}\\[.6ex]\hline
+ & $\tau_i$ & $\tau_i^2$ & $y_i$ & $\lg y_i$ & $\tau_i\lg y_i$\\ \hline
+\endhead
+\hline
+\endfoot
+\endlastfoot
+ & 3  & 9   & 57.6 & $1.760\,4$ & $5.281\,2$\\
+ & 6  & 36  & 41.9 & $1.622\,2$ & $9.733\,2$\\
+ & 9  & 81  & 31.0 & $1.491\,4$ & $13.422\,6$\\
+ & 12 & 144 & 22.7 & $1.356\,0$ & $16.272\,0$\\
+ & 15 & 225 & 16.6 & $1.220\,1$ & $18.301\,5$\\
+ & 18 & 324 & 12.2 & $1.086\,4$ & $19.555\,2$\\

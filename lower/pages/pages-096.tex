@@ -1,0 +1,81 @@
+% 原书印页 96
+ 
+\[\bm{r}=\bm{f}(t)=(t^2+1,4t-3,2t^2-6t),\quad t\in\mathbf R,\]
+
+ 
+\par\noindent 求曲线 $\Gamma$ 在与 $t=2$ 相应的点处的单位切向量．\par
+\end{example}
+
+
+\begin{proof}[解]
+%
+ 
+\[\begin{gathered}
+ \bm{f}'(t)=(2t,4,4t-6),\quad t\in\mathbf R,\\
+ \bm{f}'(2)=(4,4,2),\\
+ |\bm{f}'(2)|=\sqrt{4^2+4^2+2^2}=6.
+ \end{gathered}\]
+
+ 
+\par\indent 由导向量的几何意义知，曲线 $\Gamma$ 在与 $t=2$ 相应的点处的一个单位切向量是 $\left(\dfrac23,\dfrac23,\dfrac13\right)$，其指向与 $t$ 的增长方向一致；另一个单位切向量是 $\left(-\dfrac23,-\dfrac23,-\dfrac13\right)$，其指向与 $t$ 的增长方向相反．\par
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\begin{example}
+\label{l_ex96_3}一个人在悬挂式滑翔机上由于快速上升气流而沿位置向量为 $\bm{r}=\bm{f}(t)=(3\cos t)\bm{i}+(3\sin t)\bm{j}+t^2\bm{k}$ 的路径螺旋式向上．求
+ 
+\begin{enumerate}[label={(\arabic*)},ref=\arabic*,leftmargin=*]
+%
+ 
+\item 滑翔机在任意时刻 $t$ 的速度向量和加速度向量；
+
+ 
+\item 滑翔机在任意时刻 $t$ 的速率；
+
+ 
+\item 滑翔机的加速度与速度正交的时刻．
+\end{enumerate}
+\end{example}
+
+
+\begin{proof}[解]
+
+\begin{enumerate}[label={(\arabic*)},ref=\arabic*,leftmargin=*]
+%
+ 
+\item \[\begin{aligned}
+ \bm{r}&=\bm{f}(t)=(3\cos t)\bm{i}+(3\sin t)\bm{j}+t^2\bm{k},\\
+ \bm{v}&=\frac{\mathrm d\bm{r}}{\mathrm dt}=(-3\sin t)\bm{i}+(3\cos t)\bm{j}+2t\bm{k},\\
+ \bm{a}&=\frac{\mathrm d^2\bm{r}}{\mathrm dt^2}=(-3\cos t)\bm{i}-(3\sin t)\bm{j}+2\bm{k}.
+ \end{aligned}\]
+
+ 
+\item 速率是速度 $\bm{v}$ 的大小，即
+  
+\[|\bm{v}|=\sqrt{(-3\sin t)^2+(3\cos t)^2+(2t)^2}=\sqrt{9+4t^2}.\]
+
+  
+\par\noindent 这一结果表明：滑翔机沿其路径升高时，运动得越来越快．\par
+
+ 
+\item 由 $\bm{v}\cdot\bm{a}=9\sin t\cos t-9\sin t\cos t+4t=0$，得 $t=0$．这表明：加速度与速度正交的唯一时刻是在 $t=0$．
+\end{enumerate}
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\subsection[空间曲线的切线与法平面]{\hyperref[toc]{空间曲线的切线与法平面}}\label{l_c9s6b}
+
+
+\par\indent 设空间曲线 $\Gamma$ 的参数方程为
+ 
+\begin{equation}
+\left\{\begin{aligned}x&=\varphi(t),\\y&=\psi(t),\\z&=\omega(t),\end{aligned}\right.\quad t\in[\alpha,\beta].\tag{6-7}\label{l_e96_7}
+\end{equation}
+
+ 
+\par\noindent 这里假定\hyperref[l_e96_7]{(6-7)}式的三个函数都在 $[\alpha,\beta]$ 上可导，且三个导数不同时为零．\par\par
+
+
+\par\indent 现在要求曲线 $\Gamma$ 在其上一点 $M(x_0,y_0,z_0)$ 处的切线及法平面方程．\par

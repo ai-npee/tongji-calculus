@@ -1,0 +1,27 @@
+% 原印313，例3跨314。
+以上所介绍的方法可以应用于更一般的方程
+\[\frac{\mathrm dy}{\mathrm dx}=f\left(\frac{ax+by+c}{a_1x+b_1y+c_1}\right).\]
+\begin{example}\label{u_c7s3_ex03}
+解方程
+\[(2x+y-4)\,\mathrm dx+(x+y-1)\,\mathrm dy=0.\]
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+所给方程属方程 \eqref{u_c7s3_eq03} 的类型．令 $x=X+h,y=Y+k$，则 $\mathrm dx=\mathrm dX,\mathrm dy=\mathrm dY$，代入原方程得
+\[(2X+Y+2h+k-4)\,\mathrm dX+(X+Y+h+k-1)\,\mathrm dY=0.\]
+解方程组
+\[\begin{cases}2h+k-4=0,\\ h+k-1=0\end{cases}\]
+得 $h=3,k=-2$．令 $x=X+3,y=Y-2$，原方程成为
+\[(2X+Y)\,\mathrm dX+(X+Y)\,\mathrm dY=0,\]
+或
+\[\frac{\mathrm dY}{\mathrm dX}=-\frac{2X+Y}{X+Y}=-\frac{2+\dfrac YX}{1+\dfrac YX},\]
+这是齐次方程．
+
+令 $\dfrac YX=u$，则 $Y=Xu$，$\dfrac{\mathrm dY}{\mathrm dX}=u+X\dfrac{\mathrm du}{\mathrm dX}$，于是方程变为
+\[u+X\frac{\mathrm du}{\mathrm dX}=-\frac{2+u}{1+u},\]
+或
+\[X\frac{\mathrm du}{\mathrm dX}=-\frac{2+2u+u^2}{1+u}.\]
+分离变量得
+\[-\frac{u+1}{u^2+2u+2}\,\mathrm du=\frac{\mathrm dX}{X}.\]
+积分得
+\[\ln C_1-\frac12\ln(u^2+2u+2)=\ln|X|,\]
+于是
+\[\frac{C_1}{\sqrt{u^2+2u+2}}=|X|,\]

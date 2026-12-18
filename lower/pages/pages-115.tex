@@ -1,0 +1,52 @@
+% 原书印页 115
+为\allowbreak\ $A=2\left(xy+y\cdot\dfrac2{xy}+x\cdot\dfrac2{xy}\right)$，即\par\endgroup
+ 
+\[A=2\left(xy+\frac2x+\frac2y\right)\quad(x>0,y>0).\]
+
+ 
+\par\noindent 可见材料面积 $A=A(x,y)$ 是 $x$ 和 $y$ 的二元函数，这就是目标函数，下面求使这函数取得最小值的点 $(x,y)$．\par
+
+ 
+\par\indent 令\par
+
+ 
+\[A_x=2\left(y-\frac2{x^2}\right)=0,\quad A_y=2\left(x-\frac2{y^2}\right)=0.\]
+
+ 
+\par\noindent 解这方程组，得\par
+
+ 
+\[x=\sqrt[3]2,\quad y=\sqrt[3]2.\]
+
+ 
+\par\indent 根据题意可以知道，水箱所用材料面积的最小值一定存在，并在开区域 $D=\{(x,y)\mid x>0,y>0\}$ 内取得．又函数在 $D$ 内只有唯一的驻点 $(\sqrt[3]2,\sqrt[3]2)$，因此可断定当 $x=\sqrt[3]2,y=\sqrt[3]2$ 时，$A$ 取得最小值．就是说，当水箱的长为 $\sqrt[3]2\,\mathrm m$、宽为 $\sqrt[3]2\,\mathrm m$、高为 $\dfrac2{\sqrt[3]2\cdot\sqrt[3]2}=\sqrt[3]2\,\mathrm m$ 时，水箱所用的材料最省．\par
+
+ 
+\par\indent 从这个例子还可看出，在体积一定的长方体中，以立方体的表面积为最小．\par
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\begin{example}
+\label{l_ex98_6}有一宽为 $24\,\mathrm{cm}$ 的长方形铁板，把它两边折起来做成一断面为等腰梯形的水槽．问怎样折法才能使断面的面积最大？
+\end{example}
+
+
+\begin{figure}[H]
+\centering
+\adjustbox{max width=\linewidth}{\input{figures/ch09s08-fig-11.tex}}
+\caption{}\label{l_f9_11}
+\end{figure}
+
+
+\begin{proof}[解]
+设折起来的边长为 $x\,\mathrm{cm}$，倾角为 $\alpha$（\hyperref[l_f9_11]{图\,9-11}），则梯形断面的下底长为 $(24-2x)\,\mathrm{cm}$，上底长为 $(24-2x+2x\cos\alpha)\,\mathrm{cm}$，高为 $(x\sin\alpha)\,\mathrm{cm}$，所以断面面积
+ 
+\[A=\frac12(24-2x+2x\cos\alpha+24-2x)\cdot x\sin\alpha,\]
+
+ 
+\par\noindent 即\par
+
+ 
+\[A=24x\sin\alpha-2x^2\sin\alpha+x^2\sin\alpha\cos\alpha\quad
+ \left(0<x<12,\ 0<\alpha\leqslant\frac\pi2\right).\]

@@ -1,0 +1,13 @@
+\begin{tikzpicture}[>={Stealth[length=6.5pt,width=3.3pt,inset=.8pt]},line cap=round,line join=round,inner sep=1.3pt,line width=.86pt]
+\coordinate (O) at (0,0); \coordinate (P) at (1.51,0); \coordinate (M) at (2.14,1.59);
+\draw[->,line width=.57pt] (-.6,0) -- (2.94,0) node[below] {$u$};
+\draw (1.17,-.36) -- (2.41,.92) -- (2.41,2.84) -- (1.17,1.56) -- cycle;
+\draw[->] (O) -- (.79,0) node[below] {$\bm{e}$};
+\draw[line width=.56pt] (O) -- (1.17,.869) (P) -- (M);
+\draw[dashed,->,line width=.62pt] (1.17,.869) -- (M);
+\draw[dashed,line width=.56pt] (1.17,0) -- (P);
+\draw[line width=.5pt] (.36,0) arc (0:36.61:.36);
+\node at (23:.58) {$\varphi$};
+\fill (O) circle (1.7pt) node[below=2pt] {$O$} (P) circle (1.7pt) node[below right] {$M'$}
+ (M) circle (1.7pt) node[above left] {$M$};
+\end{tikzpicture}

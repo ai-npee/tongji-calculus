@@ -1,0 +1,18 @@
+\begin{tikzpicture}[>={Stealth[length=6.7pt,width=3.45pt,inset=.7pt]},line cap=round,line join=round,inner sep=1.15pt,line width=.85pt,x=.83cm,y=.83cm]
+\coordinate (O) at (0,0); \coordinate (T) at (0,1.72);
+\draw[->,thin] (O)--(0,4.19) node[left] {$z$};
+\draw[->,thin] (-2.69,0)--(3.02,0) node[below left] {$y$};
+\draw[->,thin] (O)--(-1.65,-1.66) node[right] {$x$};
+\shade[draw=black,inner color=white,outer color=black!67] (O) ellipse [x radius=1.78,y radius=.86];
+\draw[thin] (-1.78,0)--(-1.78,1.72) (1.78,0)--(1.78,1.72);
+\shade[draw=black,inner color=white,outer color=black!90,line width=.81pt]
+ (-1.78,1.72) -- (O) -- (1.78,1.72) arc (0:180:1.78 and .47)--cycle;
+\shade[draw=black,top color=black!86,bottom color=white,shading angle=-12,line width=.85pt]
+ (-1.78,1.72).. controls (-1.40,2.28) and (-.47,2.52)..(0,2.55)
+ .. controls (.47,2.52) and (1.40,2.28)..(1.78,1.72) arc (0:-180:1.78 and .46)--cycle;
+\draw[dashed,thin] (-1.78,1.72) arc (180:0:1.78 and .46)
+ (0,0)--(0,2.55);
+\draw[thin] (-1.65,-1.66)--(O);
+\node[below right] at (O) {$O$};
+\node[below] at (1.39,-.76) {$x^2+y^2\leqslant1$};
+\end{tikzpicture}

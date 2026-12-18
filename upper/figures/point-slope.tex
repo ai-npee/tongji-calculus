@@ -1,0 +1,18 @@
+% 图2-3（原印80）：在M处的切线及倾角 alpha。
+\begin{tikzpicture}[x=8.7mm,y=8.7mm,>=Latex,inner sep=1.1pt,font=\small]
+  \coordinate (M) at (2.15,.98);
+  \coordinate (T0) at ({2.15-.98/.52},0);
+  \draw[->] (-.31,0)--(4.23,0) node[below]{$x$};
+  \draw[->] (0,-.32)--(0,3.06) node[left]{$y$};
+  \draw[dashed] (2.15,0)--(M);
+  \draw (T0)--(3.85,{.98+.52*(3.85-2.15)}) node[right]{$T$};
+  \draw[thick] (.92,.73) .. controls (1.35,.67) and (1.70,.746) .. (M)
+      .. controls (2.57,1.1984) and (3.12,1.86) .. (3.26,2.53);
+  \pgfmathsetmacro{\tangle}{atan(.52)}
+  \draw ($(T0)+(.49,0)$) arc(0:\tangle:.49);
+  \node at (1.00,.12){$\alpha$};
+  \node[above left] at (M){$M$};
+  \node[above left] at (3.22,2.33){$y=f(x)$};
+  \node[below left] at (0,0){$O$};
+  \node[below] at (2.15,0){$x_0$};
+\end{tikzpicture}

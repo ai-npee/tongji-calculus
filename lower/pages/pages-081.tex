@@ -1,0 +1,79 @@
+% 原书印页 81
+ 
+\par\noindent 从而复合函数 $z=f[\varphi(x,y),x,y]$ 具有对自变量 $x$ 及 $y$ 的偏导数，且由公式\hyperref[l_e94_5]{(4-5)}、\hyperref[l_e94_6]{(4-6)}得\par
+
+ 
+\[\begin{aligned}
+ \frac{\partial z}{\partial x}&=\frac{\partial f}{\partial u}\frac{\partial u}{\partial x}+\frac{\partial f}{\partial x},\\
+ \frac{\partial z}{\partial y}&=\frac{\partial f}{\partial u}\frac{\partial u}{\partial y}+\frac{\partial f}{\partial y}.
+ \end{aligned}\]\par
+
+\par\noindent\textbf{注意}\quad 这里 $\dfrac{\partial z}{\partial x}$ 与 $\dfrac{\partial f}{\partial x}$ 是不同的，$\dfrac{\partial z}{\partial x}$ 是把复合函数 $z=f[\varphi(x,y),x,y]$ 中的 $y$ 看做不变而对 $x$ 的偏导数，$\dfrac{\partial f}{\partial x}$ 是把 $f(u,x,y)$ 中的 $u$ 及 $y$ 看做不变而对 $x$ 的偏导数．$\dfrac{\partial z}{\partial y}$ 与 $\dfrac{\partial f}{\partial y}$ 也有类似的区别．\par
+
+
+\begin{example}
+\label{l_ex94_1}设 $z=\mathrm e^u\sin v$，而 $u=xy,v=x+y$．求 $\dfrac{\partial z}{\partial x}$ 和 $\dfrac{\partial z}{\partial y}$．
+\end{example}
+
+
+\begin{proof}[解]
+%
+ 
+\[\begin{aligned}
+ \frac{\partial z}{\partial x}
+ &=\frac{\partial z}{\partial u}\frac{\partial u}{\partial x}+\frac{\partial z}{\partial v}\frac{\partial v}{\partial x}=\mathrm e^u\sin v\cdot y+\mathrm e^u\cos v\cdot1\\
+ &=\mathrm e^{xy}[y\sin(x+y)+\cos(x+y)],\\
+ \frac{\partial z}{\partial y}
+ &=\frac{\partial z}{\partial u}\frac{\partial u}{\partial y}+\frac{\partial z}{\partial v}\frac{\partial v}{\partial y}=\mathrm e^u\sin v\cdot x+\mathrm e^u\cos v\cdot1\\
+ &=\mathrm e^{xy}[x\sin(x+y)+\cos(x+y)].
+ \end{aligned}\]
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\begin{example}
+\label{l_ex94_2}\nopagebreak 设 $u=f(x,y,z)=\mathrm e^{x^2+y^2+z^2}$，而 $z=x^2\sin y$．求 $\dfrac{\partial u}{\partial x}$ 和 $\dfrac{\partial u}{\partial y}$．
+\end{example}
+
+
+\begin{proof}[解]
+%
+ 
+\[\begin{aligned}
+ \frac{\partial u}{\partial x}
+ &=\frac{\partial f}{\partial x}+\frac{\partial f}{\partial z}\frac{\partial z}{\partial x}=2x\mathrm e^{x^2+y^2+z^2}+2z\mathrm e^{x^2+y^2+z^2}\cdot2x\sin y\\
+ &=2x(1+2x^2\sin^2y)\mathrm e^{x^2+y^2+x^4\sin^2y},\\
+ \frac{\partial u}{\partial y}
+ &=\frac{\partial f}{\partial y}+\frac{\partial f}{\partial z}\frac{\partial z}{\partial y}=2y\mathrm e^{x^2+y^2+z^2}+2z\mathrm e^{x^2+y^2+z^2}\cdot x^2\cos y\\
+ &=2(y+x^4\sin y\cos y)\mathrm e^{x^2+y^2+x^4\sin^2y}.
+ \end{aligned}\]
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\begin{example}
+\label{l_ex94_3}设 $z=f(u,v,t)=uv+\sin t$，而 $u=\mathrm e^t,v=\cos t$．求全导数 $\dfrac{\mathrm dz}{\mathrm dt}$．
+\end{example}
+
+
+\begin{proof}[解]
+%
+ 
+\[\begin{aligned}
+ \frac{\mathrm dz}{\mathrm dt}
+ &=\frac{\partial f}{\partial u}\frac{\mathrm du}{\mathrm dt}+\frac{\partial f}{\partial v}\frac{\mathrm dv}{\mathrm dt}+\frac{\partial f}{\partial t}=v\mathrm e^t-u\sin t+\cos t\\
+ &=\mathrm e^t\cos t-\mathrm e^t\sin t+\cos t=\mathrm e^t(\cos t-\sin t)+\cos t.
+ \end{aligned}\]
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\begin{example}
+\label{l_ex94_4}设 $w=f(x+y+z,xyz)$，$f$ 具有二阶连续偏导数，求 $\dfrac{\partial w}{\partial x}$ 及 $\dfrac{\partial^2w}{\partial x\partial z}$．
+\end{example}
+
+
+\begin{proof}[解]
+令 $u=x+y+z,v=xyz$，则 $w=f(u,v)$．
+ 
+\par\indent 因所给函数由 $w=f(u,v)$ 及 $u=x+y+z,v=xyz$ 复合而成，根据复合函数求导法则，有\par

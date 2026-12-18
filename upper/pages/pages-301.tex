@@ -1,0 +1,48 @@
+% 原印301，例4及习题7-1第1–6题。
+\begin{example}\label{u_c7s1_ex04}
+已知函数 \eqref{u_c7s1_eq14} 当 $k\ne0$ 时是微分方程 \eqref{u_c7s1_eq15} 的通解，求满足初值条件
+\[\left.x\right|_{t=0}=A,\ \left.\frac{\mathrm dx}{\mathrm dt}\right|_{t=0}=0\]
+的特解．
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+将条件“$t=0$ 时，$x=A$”代入 \eqref{u_c7s1_eq14} 式得
+\[C_1=A.\]
+将条件“$t=0$ 时，$\dfrac{\mathrm dx}{\mathrm dt}=0$”代入 \eqref{u_c7s1_eq16} 式，得
+\[C_2=0.\]
+把 $C_1,C_2$ 的值代入 \eqref{u_c7s1_eq14} 式，就得所求的特解
+\[x=A\cos kt.\]
+\end{proof}\end{example}
+\phantomsection\addcontentsline{toc}{subsection}{习题 7-1}\label{u_c7s1_exercises}
+\begin{center}\bfseries\large 习\quad 题\quad 7-1\end{center}
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,leftmargin=2em,itemsep=.35em]
+\item\label{u_c7s1_q01} 试说出下列各微分方程的阶数：
+\begingroup\setcounter{enumii}{0}\renewcommand{\theenumii}{\arabic{enumii}}
+\def\TJSSevenOnePart#1#2{\refstepcounter{enumii}\label{#1}(\arabic{enumii})\enspace$\displaystyle #2$}
+\def\TJSSevenOneRow#1#2{\par\noindent\begin{tabular}{@{}p{.48\linewidth}@{\hspace{.02\linewidth}}p{.49\linewidth}@{}}#1&#2\end{tabular}\par\smallskip}
+\TJSSevenOneRow{\TJSSevenOnePart{u_c7s1_q01a}{x(y')^2-2yy'+x=0\,;}}{\TJSSevenOnePart{u_c7s1_q01b}{x^2y''-xy'+y=0\,;}}
+\TJSSevenOneRow{\TJSSevenOnePart{u_c7s1_q01c}{xy'''+2y''+x^2y=0\,;}}{\TJSSevenOnePart{u_c7s1_q01d}{(7x-6y)\,\mathrm dx+(x+y)\,\mathrm dy=0\,;}}
+\TJSSevenOneRow{\TJSSevenOnePart{u_c7s1_q01e}{L\frac{\mathrm d^2Q}{\mathrm dt^2}+R\frac{\mathrm dQ}{\mathrm dt}+\frac QC=0\,;}}{\TJSSevenOnePart{u_c7s1_q01f}{\frac{\mathrm d\rho}{\mathrm d\theta}+\rho=\sin^2\theta.}}
+\endgroup
+\item\label{u_c7s1_q02} 指出下列各题中的函数是否为所给微分方程的解：
+\begin{enumerate}[label=(\arabic*),ref=\arabic*]
+\item\label{u_c7s1_q02a} $xy'=2y,y=5x^2$；
+\item\label{u_c7s1_q02b} $y''+y=0,y=3\sin x-4\cos x$；
+\item\label{u_c7s1_q02c} $y''-2y'+y=0,y=x^2\mathrm e^x$；
+\item\label{u_c7s1_q02d} $y''-(\lambda_1+\lambda_2)y'+\lambda_1\lambda_2y=0,y=C_1\mathrm e^{\lambda_1x}+C_2\mathrm e^{\lambda_2x}$．
+\end{enumerate}
+\item\label{u_c7s1_q03} 在下列各题中，验证所给二元方程所确定的函数为所给微分方程的解：
+\begin{enumerate}[label=(\arabic*),ref=\arabic*]
+\item\label{u_c7s1_q03a} $(x-2y)y'=2x-y,x^2-xy+y^2=C$；
+\item\label{u_c7s1_q03b} $(xy-x)y''+xy'^2+yy'-2y'=0,y=\ln(xy)$．
+\end{enumerate}
+\item\label{u_c7s1_q04} 在下列各题中，确定函数关系式中所含的参数，使函数满足所给的初值条件：
+\begin{enumerate}[label=(\arabic*),ref=\arabic*]
+\item\label{u_c7s1_q04a} $x^2-y^2=C,\left.y\right|_{x=0}=5$；
+\item\label{u_c7s1_q04b} $y=(C_1+C_2x)\mathrm e^{2x},\left.y\right|_{x=0}=0,\left.y'\right|_{x=0}=1$；
+\item\label{u_c7s1_q04c} $y=C_1\sin(x-C_2),\left.y\right|_{x=\pi}=1,\left.y'\right|_{x=\pi}=0$．
+\end{enumerate}
+\item\label{u_c7s1_q05} 写出由下列条件确定的曲线所满足的微分方程：
+\begin{enumerate}[label=(\arabic*),ref=\arabic*]
+\item\label{u_c7s1_q05a} 曲线在点 $(x,y)$ 处的切线的斜率等于该点横坐标的平方；
+\item\label{u_c7s1_q05b} 曲线上点 $P(x,y)$ 处的法线与 $x$ 轴的交点为 $Q$，且线段 $PQ$ 被 $y$ 轴平分．
+\end{enumerate}
+\item\label{u_c7s1_q06} 用微分方程表示一物理命题：某种气体的压强 $p$ 对于温度 $T$ 的变化率与压强成正比，与温度的平方成反比．

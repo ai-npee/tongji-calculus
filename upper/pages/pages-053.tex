@@ -1,0 +1,62 @@
+% Original printed folio 053; native LaTeX. No forced page break.
+% 原印053；原PDF物理068；须按印号拼流，不单独编译。
+% 原印 53，PDF 物理 68。
+
+\[\lim_{x\to0}\frac{x^2}{3x}=0,\qquad
+\lim_{x\to0}\frac{3x}{x^2}=\infty,\qquad
+\lim_{x\to0}\frac{\sin x}{3x}=\frac13.\]
+
+
+\par\noindent 两个无穷小之比的极限的各种不同情况，反映了不同的无穷小趋于零的“快慢”程度．就上面几个例子来说，在 $x\to0$ 的过程中，$x^2\to0$ 比 $3x\to0$ “快些”，反过来 $3x\to0$ 比 $x^2\to0$ “慢些”，而 $\sin x\to0$ 与 $x\to0$ “快慢相仿”．\par
+
+
+\par 下面，我们就无穷小之比的极限存在或为无穷大时，来说明两个无穷小之间的比较．应当注意，下面的 $\alpha$ 及 $\beta$ 都是在同一个自变量的变化过程中的无穷小，且 $\alpha\ne0$，$\lim\dfrac{\beta}{\alpha}$ 也是在这个变化过程中的极限．\par
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{定义}]\phantomsection\label{u_c1s7_order_def}
+\begingroup\bfseries 
+
+\par 如果 $\lim\dfrac{\beta}{\alpha}=0$，那么就说 $\beta$ 是比 $\alpha$ \CJKunderwave{高阶的无穷小}，记作 $\beta=o(\alpha)$；\par
+
+
+\par 如果 $\lim\dfrac{\beta}{\alpha}=\infty$，那么就说 $\beta$ 是比 $\alpha$ \CJKunderwave{低阶的无穷小}；\par
+
+
+\par 如果 $\lim\dfrac{\beta}{\alpha}=c\ne0$，那么就说 $\beta$ 与 $\alpha$ 是\CJKunderwave{同阶无穷小}；\par
+
+
+\par 如果 $\lim\dfrac{\beta}{\alpha^k}=c\ne0$，$k>0$，那么就说 $\beta$ 是关于 $\alpha$ 的 \CJKunderwave{$k$ 阶无穷小}；\par
+
+
+\par 如果 $\lim\dfrac{\beta}{\alpha}=1$，那么就说 $\beta$ 与 $\alpha$ 是\CJKunderwave{等价无穷小}，记作 $\alpha\sim\beta$．\par
+
+\endgroup
+\end{trivlist}
+
+
+\par 显然，等价无穷小是同阶无穷小的特殊情形，即 $c=1$ 的情形．\par
+
+
+\par 下面举一些例子：\par
+
+
+\par 因为 $\displaystyle\lim_{x\to0}\frac{3x^2}{x}=0$，所以当 $x\to0$ 时，$3x^2$ 是比 $x$ 高阶的无穷小，即\par
+
+
+\[3x^2=o(x)\quad(x\to0).\]
+
+
+\par 因为 $\displaystyle\lim_{n\to\infty}\dfrac{\dfrac1n}{\dfrac1{n^2}}=\infty$，所以当 $n\to\infty$ 时，$\dfrac1n$ 是比 $\dfrac1{n^2}$ 低阶的无穷小．\par
+
+
+\par 因为 $\displaystyle\lim_{x\to3}\frac{x^2-9}{x-3}=6$，所以当 $x\to3$ 时，$x^2-9$ 与 $x-3$ 是同阶无穷小．\par
+
+
+\par 因为 $\displaystyle\lim_{x\to0}\frac{1-\cos x}{x^2}=\frac12$，所以当 $x\to0$ 时，$1-\cos x$ 是关于 $x$ 的二阶无穷小．\par
+
+
+\par 因为 $\displaystyle\lim_{x\to0}\frac{\sin x}{x}=1$，所以当 $x\to0$ 时，$\sin x$ 与 $x$ 是等价无穷小，即\par
+
+
+\[\sin x\sim x\quad(x\to0).\]

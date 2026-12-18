@@ -1,0 +1,31 @@
+差，即 $A=3\pi$．再利用极坐标计算积分
+\[\begin{aligned}\iint_D y\,\mathrm d\sigma&=\iint_D\rho^2\sin\theta\,\mathrm d\rho\mathrm d\theta
+=\int_0^\pi\sin\theta\,\mathrm d\theta\int_{2\sin\theta}^{4\sin\theta}\rho^2\,\mathrm d\rho\\
+&=\frac{56}{3}\int_0^\pi\sin^4\theta\,\mathrm d\theta=7\pi.\end{aligned}\]
+因此 $\bar y=\dfrac{7\pi}{3\pi}=\dfrac73$，所求质心是 $C\left(0,\dfrac73\right)$．
+
+类似地，占有空间有界闭区域 $\Omega$、在点 $(x,y,z)$ 处的密度为 $\rho(x,y,z)$（假定 $\rho(x,y,z)$ 在 $\Omega$ 上连续）的物体的质心坐标是
+\[\begin{aligned}
+\bar x&=\frac1M\iiint_\Omega x\rho(x,y,z)\,\mathrm dv,\quad
+\bar y=\frac1M\iiint_\Omega y\rho(x,y,z)\,\mathrm dv,\quad
+\bar z=\frac1M\iiint_\Omega z\rho(x,y,z)\,\mathrm dv,
+\end{aligned}\]
+其中 $M=\iiint_\Omega\rho(x,y,z)\,\mathrm dv$．
+{\renewcommand{\theexample}{\texorpdfstring{\optionalmark}{*}\arabic{example}}
+\begin{example}\label{l_ex104_4}求均匀半球体的质心．\end{example}}
+\noindent\textbf{解}\quad 取半球体的对称轴为 $z$ 轴，原点取在球心上，又设球半径为 $a$，则半球体所占空间闭区域
+\[\Omega=\{(x,y,z)\mid x^2+y^2+z^2\leqslant a^2,z\geqslant0\}.\]
+显然，质心在 $z$ 轴上，故 $\bar x=\bar y=0$．
+\[\bar z=\frac1M\iiint_\Omega z\rho\,\mathrm dv=\frac1V\iiint_\Omega z\,\mathrm dv,\]
+其中 $V=\dfrac23\pi a^3$ 为半球体的体积．
+\[\begin{aligned}
+\iiint_\Omega z\,\mathrm dv&=\iiint_\Omega r\cos\varphi\cdot r^2\sin\varphi\,\mathrm dr\mathrm d\varphi\mathrm d\theta
+=\int_0^{2\pi}\mathrm d\theta\int_0^{\pi/2}\cos\varphi\sin\varphi\,\mathrm d\varphi\int_0^a r^3\,\mathrm dr\\
+&=2\pi\cdot\left[\frac{\sin^2\varphi}{2}\right]_0^{\pi/2}\cdot\frac{a^4}4=\frac{\pi a^4}{4}.\end{aligned}\]
+因此，$\bar z=\dfrac38a$，质心为 $\left(0,0,\dfrac38a\right)$．
+\subsection[转动惯量]{\hyperref[toc]{转动惯量}}\label{l_c10s4c}
+先讨论平面薄片的转动惯量．
+
+设在 $xOy$ 平面上有 $n$ 个质点，它们分别位于点
+\[(x_1,y_1),\quad(x_2,y_2),\quad\cdots,\quad(x_n,y_n)\]
+处，质量分别为 $m_1,m_2,\cdots,m_n$．由力学知道，该质点系对于 $x$ 轴以及对于 $y$ 轴的

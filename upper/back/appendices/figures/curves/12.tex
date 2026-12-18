@@ -1,0 +1,7 @@
+\begin{scope}[shift={(-.85,-.32)},x=.63cm,y=.78cm]
+ \AtlasAxes{-1.06}{4.65}{-.94}{1.06}
+ \draw[atlas detail] (-.75,1)--(4.36,1);
+ \draw[atlas curve,atlas near start] plot[domain=.241:18.7,samples=615]
+    ({cos(deg(\t))/\t},{sin(deg(\t))/\t});
+ \node[right] at (0,.56) {$a$};
+\end{scope}

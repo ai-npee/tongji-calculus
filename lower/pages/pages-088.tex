@@ -1,0 +1,56 @@
+% 原书印页 88
+域内 $F_z\ne0$，于是得\par
+
+ 
+\[\frac{\partial z}{\partial x}=-\frac{F_x}{F_z},\qquad \frac{\partial z}{\partial y}=-\frac{F_y}{F_z}.\]\par
+
+
+\begin{example}
+\label{l_ex95_2}设 $x^2+y^2+z^2-4z=0$，求 $\dfrac{\partial^2z}{\partial x^2}$．
+\end{example}
+
+
+\begin{proof}[解]
+设 $F(x,y,z)=x^2+y^2+z^2-4z$，则 $F_x=2x,F_z=2z-4$．当 $z\ne2$ 时，应用公式\hyperref[l_e95_4]{(5-4)}，得
+ 
+\[\frac{\partial z}{\partial x}=\frac{x}{2-z}.\]
+
+ 
+\par\noindent 再一次对 $x$ 求偏导数，得\par
+
+ 
+\[\frac{\partial^2z}{\partial x^2}
+ =\frac{(2-z)+x\dfrac{\partial z}{\partial x}}{(2-z)^2}
+ =\frac{(2-z)+x\left(\dfrac{x}{2-z}\right)}{(2-z)^2}
+ =\frac{(2-z)^2+x^2}{(2-z)^3}.\]
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\subsection[方程组的情形]{\hyperref[toc]{方程组的情形}}\label{l_c9s5b}
+
+
+\par\indent 下面我们将隐函数存在定理作另一方面的推广．我们不仅增加方程中变量的个数，而且增加方程的个数．例如，考虑方程组
+ 
+\begin{equation}
+\begin{cases}F(x,y,u,v)=0,\\G(x,y,u,v)=0.\end{cases}\tag{5-5}\label{l_e95_5}
+\end{equation}
+
+ 
+\par\noindent 这时，在四个变量中，一般只能有两个变量独立变化，因此方程组\hyperref[l_e95_5]{(5-5)}就有可能确定两个二元函数．在这种情况下，我们可以由函数 $F,G$ 的性质来断定由方程组\hyperref[l_e95_5]{(5-5)}所确定的两个二元函数的存在以及它们的性质．我们有下面的定理．\par\par
+
+
+\begin{implicitfunctiontheorem}
+\label{l_th95_3}设 $F(x,y,u,v)$、$G(x,y,u,v)$ 在点 $P(x_0,y_0,u_0,v_0)$ 的某一邻域内具有对各个变量的连续偏导数，又
+ 
+\[F(x_0,y_0,u_0,v_0)=0,\qquad G(x_0,y_0,u_0,v_0)=0,\]
+
+ 
+\par\noindent 且偏导数所组成的函数行列式（或称雅可比（Jacobi）式）\par
+
+ 
+\[J=\frac{\partial(F,G)}{\partial(u,v)}
+ =\begin{vmatrix}\dfrac{\partial F}{\partial u}&\dfrac{\partial F}{\partial v}\\[.65em]\dfrac{\partial G}{\partial u}&\dfrac{\partial G}{\partial v}\end{vmatrix}\]
+
+ 
+\par\begingroup\setlength{\emergencystretch}{3em}\noindent 在点 $P(x_0,y_0,u_0,v_0)$ 不等于零，则方程组 $F(x,y,u,v)=0,\allowbreak G(x,y,u,v)=0$ 在点 $(x_0,y_0,u_0,v_0)$ 的某一邻域内恒能唯一确定一组连续且具有连续偏导数的函数 $u=u(x,y),\allowbreak v=v(x,y)$，它们满足条件 $u_0=u(x_0,y_0),\allowbreak v_0=v(x_0,y_0)$，并有\par\par\endgroup

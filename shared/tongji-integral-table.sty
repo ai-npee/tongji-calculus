@@ -1,0 +1,41 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{tongji-integral-table}[2026/12/18 Native Tongji appendix IV]
+\newcounter{TongjiIVEntry}
+\newcounter{TongjiIVGroupCounter}
+\newif\ifTongjiIVLast
+\fancypagestyle{TongjiIVRunning}{%
+  \fancyhf{}\fancyhead[LE,RO]{\small 附录Ⅳ\quad 积分表}%
+  \fancyfoot[LE,RO]{\small\textperiodcentered\ \textit{\thepage}\ \textperiodcentered}%
+  \renewcommand{\headrulewidth}{.4pt}}
+\fancypagestyle{TongjiIVFirst}{%
+  \fancyhf{}\fancyfoot[LE,RO]{\small\textperiodcentered\ \textit{\thepage}\ \textperiodcentered}%
+  \renewcommand{\headrulewidth}{0pt}}
+\newcommand{\TongjiIVTitle}{%
+  \vskip 18bp
+  \phantomsection\label{u_appendix_iv}\addcontentsline{toc}{chapter}{附录Ⅳ\texorpdfstring{\quad}{ }积分表}%
+  \noindent\hbox to\hsize{\hfil{\sffamily\bfseries\fontsize{15}{21}\selectfont 附录{\rmfamily IV}\hspace{1.05em}积\hspace{1.55em}分\hspace{1.55em}表}\hfil}\par
+  \vskip 24bp}
+\newcommand{\TongjiIVPad}{\ifodd\value{page}\hspace*{1.28em}\else\hspace*{.35em}\fi}
+\newcommand{\TongjiIVGroup}[1]{%
+  \refstepcounter{TongjiIVGroupCounter}%
+  \vskip 5bp plus 1fil\relax
+  \noindent\TongjiIVPad\hspace*{.75em}{\sffamily\bfseries（\chinese{TongjiIVGroupCounter}）#1}\par
+  \vskip 2.5bp\relax}
+\newcommand{\TongjiIVThreeDigits}[4]{#2#3#4}
+\newcommand{\TongjiIV}[1]{%
+  \ifTongjiIVLast\vskip 4bp\else\vskip 2bp plus 1fil\fi
+  \noindent\TongjiIVPad\ifTongjiIVLast\hspace*{1.2em}\fi
+  \makebox[2.15em][r]{\refstepcounter{TongjiIVEntry}\edef\TongjiIVTarget{u_app_iv_eq\expandafter\TongjiIVThreeDigits\number\numexpr1000+\value{TongjiIVEntry}\relax}\label{\TongjiIVTarget}\arabic{TongjiIVEntry}.}\enspace
+  \adjustbox{max width=\dimexpr\linewidth-4.4em\ifTongjiIVLast-1.2em\fi\relax}{\(\displaystyle#1\)}\par}
+\newcommand{\TongjiIVPrintLeaf}[3]{%
+  \clearpage\thispdfpagelabel{Appendix-\arabic{page}}\thispagestyle{#2}%
+  \begingroup
+  \parindent=0pt\relax\parskip=0pt\relax
+  \ifnum#3=1\relax\TongjiIVLasttrue\else\TongjiIVLastfalse\fi
+  \providecommand{\dd}{\mathop{}\!\mathrm d}%
+  \vbox to\dimexpr\textheight-4pt\relax\bgroup
+    \hsize=\linewidth\normalfont\fontsize{10}{12}\selectfont
+    \input{#1}%
+    \vfil
+  \egroup\par
+  \endgroup}

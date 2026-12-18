@@ -1,0 +1,25 @@
+\[\lim_{n\to\infty}\sqrt[n]{u_n}=\rho,\]
+那么当 $\rho<1$ 时级数收敛，$\rho>1$（或 $\lim_{n\to\infty}\sqrt[n]{u_n}=+\infty$）时级数发散，$\rho=1$ 时级数可能收敛也可能发散．\end{theorem}}
+\hyperref[l_t122_5]{定理5}的证明与\hyperref[l_t122_4]{定理4}相仿，这里从略．
+\begin{example}\label{l_ex122_6}判定级数 $\sum_{n=1}^\infty\dfrac{2+(-1)^n}{2^n}$ 的收敛性．\end{example}
+\begin{proof}
+\[\lim_{n\to\infty}\sqrt[n]{u_n}=\lim_{n\to\infty}\frac12\sqrt[n]{2+(-1)^n}=\lim_{n\to\infty}\frac12e^{\frac1n\ln[2+(-1)^n]},\]
+因 $\ln[2+(-1)^n]$ 有界，故 $\lim_{n\to\infty}\frac1n\ln[2+(-1)^n]=0$，从而
+\[\lim_{n\to\infty}\sqrt[n]{u_n}=\frac12.\]
+因此，根据\hyperref[l_t122_5]{根值审敛法}知所给级数收敛．\renewcommand{\qedsymbol}{}\end{proof}
+将所给正项级数与 $p$ 级数作比较，可得在实用上较方便的极限审敛法．
+\begin{theorem}[极限审敛法]\label{l_t122_6}
+设 $\sum_{n=1}^\infty u_n$ 为正项级数，
+\begin{enumerate}[label=(\arabic*),leftmargin=*]
+\item 如果 $\lim_{n\to\infty}nu_n=l>0$（或 $\lim_{n\to\infty}nu_n=+\infty$），那么级数 $\sum_{n=1}^\infty u_n$ 发散；
+\item 如果 $p>1$，而 $\lim_{n\to\infty}n^pu_n=l\ (0\leqslant l<+\infty)$，那么级数 $\sum_{n=1}^\infty u_n$ 收敛．
+\end{enumerate}\end{theorem}
+\begin{proof}\begin{enumerate}[label=(\arabic*),leftmargin=*]
+\item 在极限形式的比较审敛法中，取 $v_n=\dfrac1n$，由调和级数 $\sum_{n=1}^\infty\dfrac1n$ 发散，知结论成立．
+\item 在极限形式的比较审敛法中，取 $v_n=\dfrac1{n^p}$，当 $p>1$ 时，$p$ 级数 $\sum_{n=1}^\infty\dfrac1{n^p}$ 收敛，故结论成立．
+\end{enumerate}\renewcommand{\qedsymbol}{}\end{proof}
+\begin{example}\label{l_ex122_7}判定级数 $\sum_{n=1}^\infty\ln\left(1+\dfrac1{n^2}\right)$ 的收敛性．\end{example}
+\noindent\textbf{解}\quad 因 $\ln\left(1+\dfrac1{n^2}\right)\sim\dfrac1{n^2}\ (n\to\infty)$，故
+\[\lim_{n\to\infty}n^2u_n=\lim_{n\to\infty}n^2\ln\left(1+\frac1{n^2}\right)=\lim_{n\to\infty}n^2\cdot\frac1{n^2}=1,\]
+根据\hyperref[l_t122_6]{极限审敛法}，知所给级数收敛．
+\begin{example}\label{l_ex122_8}判定级数 $\sum_{n=1}^\infty\sqrt{n+1}\left(1-\cos\dfrac{\pi}{n}\right)$ 的收敛性．\end{example}

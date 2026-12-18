@@ -1,0 +1,61 @@
+% 原书印页 47
+上动点的坐标 $x$、$y$ 和 $z$ 表示为参数 $t$ 的函数：\par
+
+
+\begin{equation}
+\begin{cases}x=x(t),\\y=y(t),\\z=z(t).\end{cases}\tag{6-2}\label{l_e86_2}
+\end{equation}
+
+
+\par\noindent 当给定 $t=t_1$ 时，就得到 $C$ 上的一个点 $(x_1,y_1,z_1)$；随着 $t$ 的变动便可得曲线 $C$ 上的全部点．方程组\hyperref[l_e86_2]{(6-2)}叫做\CJKunderwave{空间曲线的参数方程}．\par
+
+
+\begin{example}
+\label{l_ex86_3}如果空间一点 $M$ 在圆柱面 $x^2+y^2=a^2$ 上以角速度 $\omega$ 绕 $z$ 轴旋转，同时又以线速度 $v$ 沿平行于 $z$ 轴的正方向上升（其中 $\omega$ 和 $v$ 都是常数），那么点 $M$ 构成的图形叫做\CJKunderwave{螺旋线}．试建立其参数方程．
+\end{example}
+
+
+\begin{proof}[解]
+取时间 $t$ 为参数．
+  
+\par\noindent\begin{minipage}[t]{.56\linewidth}\vspace{0pt}
+%
+    
+\par\noindent 设当 $t=0$ 时，动点位于 $x$ 轴上的一点 $A(a,0,0)$ 处．经过时间 $t$，动点由 $A$ 运动到 $M(x,y,z)$（\hyperref[l_f8_54]{图\,8-54}）．记 $M$ 在 $xOy$ 面上的投影为 $M'$，$M'$ 的坐标为 $x,y,0$．由于动点在圆柱面上以角速度 $\omega$ 绕 $z$ 轴旋转，所以经过时间 $t$，$\angle AOM'=\omega t$．从而\par
+\end{minipage}\hfill\begin{minipage}[t]{.40\linewidth}\vspace{0pt}
+\captionsetup{type=figure}\centering
+\adjustbox{max width=\linewidth}{\input{figures/ch08s06-fig-54.tex}}
+\caption{}\label{l_f8_54}
+\end{minipage}\par
+
+  
+\[\begin{aligned}x&=|OM'|\cos\angle AOM'=a\cos\omega t,\\ y&=|OM'|\sin\angle AOM'=a\sin\omega t.\end{aligned}\]
+
+  
+\par\noindent 由于动点同时以线速度 $v$ 沿平行于 $z$ 轴的正方向上升，所以\par
+
+  
+\[z=M'M=vt.\]
+
+  
+\par\noindent 因此螺旋线的参数方程为\par
+
+  
+\[\begin{cases}x=a\cos\omega t,\\y=a\sin\omega t,\\z=vt.\end{cases}\]
+
+  
+\par\indent 也可以用其他变量作参数．例如令 $\theta=\omega t$，则螺旋线的参数方程可写为\par
+
+  
+\[\begin{cases}x=a\cos\theta,\\y=a\sin\theta,\\z=b\theta.\end{cases}\]
+
+  
+\par\noindent 这里 $b=\dfrac v\omega$，而参数为 $\theta$．\par
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\par\indent 螺旋线是实践中常用的曲线．例如，平头螺丝钉的外缘曲线就是螺旋线．当我们拧紧平头螺丝钉时，它的外缘曲线上的任一点 $M$，一方面绕螺丝钉的轴旋转，另一方面又沿平行于轴线的方向前进，点 $M$ 就走出一段螺旋线．\par
+
+
+\par\indent 螺旋线有一个重要性质：当 $\theta$ 从 $\theta_0$ 变到 $\theta_0+\alpha$ 时，$z$ 由 $b\theta_0$ 变到 $b\theta_0+b\alpha$．这%

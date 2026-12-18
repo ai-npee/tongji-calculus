@@ -1,0 +1,23 @@
+% 原印283，斜截圆柱体：灰面为斜平面、深灰三角为垂直截面。
+\begin{tikzpicture}[x=.82cm,y=.82cm,>=stealth,line cap=round,line join=round,font=\small]
+\coordinate (L) at (-1.38,1.56);\coordinate (R) at (.50,-.58);
+\path[fill=black!40] (L) .. controls (-.58,2.24) and (1.48,3.10) .. (2.30,2.59)
+ .. controls (3.22,1.97) and (2.38,.78) .. (R)--cycle;
+\shade[top color=black!27,bottom color=black!75] (R) .. controls (1.50,.06) and (2.92,1.13) .. (2.70,2.01)
+ --(2.70,.20) .. controls (2.61,-.21) and (1.28,-.63) .. (R)--cycle;
+\draw[thick] (L) .. controls (-.58,2.24) and (1.48,3.10) .. (2.30,2.59)
+ .. controls (3.22,1.97) and (2.38,.78) .. (R)--cycle;
+\draw[thick] (2.70,2.03)--(2.70,.20) .. controls (2.61,-.21) and (1.28,-.63) .. (R);
+\draw[dashed] (L) .. controls (-.74,1.45) and (1.48,1.36) .. (2.32,.74)
+ .. controls (2.56,.60) and (2.70,.45) .. (2.70,.20);
+\draw[->] (-1.74,1.98)--(1.26,-1.48) node[below left,inner sep=1pt] {$x$};
+\draw[->] (-.37,.40)--(3.86,.40) node[below left,inner sep=1pt] {$y$};
+\filldraw[thick,fill=black!64,fill opacity=.73] (.29,-.34)--(2.24,.83)--(2.24,-.31)--cycle;
+\draw[thin] (-.37,.40)--(2.52,2.46);
+\draw[thin] (-.03,.40) arc[start angle=0,end angle=37,radius=.35];
+\node[right,inner sep=1pt] at (.0,.60) {$\alpha$};\node[left,inner sep=2pt] at (-.37,.40) {$O$};
+\node[left,inner sep=2pt] at (L) {$-R$};\node[below left,inner sep=1.8pt] at (R) {$R$};
+\node[left,inner sep=1.3pt] at (.31,-.30) {$x$};
+\node[right,inner sep=1pt] at (2.24,-.31) {$y$};
+\node[below right,inner sep=1.3pt] at (1.14,-.58) {$x^2+y^2=R^2$};
+\end{tikzpicture}

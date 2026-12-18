@@ -1,0 +1,1036 @@
+\WorkbookChapter{7}{微分方程}\label{u_c7}
+
+\WorkbookSection[2]{1}{微分方程的基本概念}\label{u_c7s1}
+
+\WorkbookStart[2]
+\setcounter{example}{0}
+\begin{example}\WorkbookItemBookmark{例 1}{wb-u_c7s1_ex01}
+\label{u_c7s1_ex01}
+一曲线通过点 $(1,2)$，且在该曲线上任一点 $M(x,y)$ 处的切线的斜率为 $2x$，求这曲线的方程．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{1}
+\begin{example}\WorkbookItemBookmark{例 2}{wb-u_c7s1_ex02}
+\label{u_c7s1_ex02}
+列车在平直铁路上以 $20\ \mathrm{m/s}$（相当于 $72\ \mathrm{km/h}$）的速度行驶，当制动时列车获得加速度 $-0.4\ \mathrm{m/s^2}$．问开始制动后多少时间列车才能停住以及列车在这段时间里行驶了多少路程？
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[3]
+\setcounter{example}{2}
+\begin{example}\WorkbookItemBookmark{例 3}{wb-u_c7s1_ex03}
+\label{u_c7s1_ex03}
+验证：函数
+\begin{equation}x=C_1\cos kt+C_2\sin kt\tag{1-14}\label{u_c7s1_eq14}\end{equation}
+是微分方程
+\begin{equation}\frac{\mathrm d^2x}{\mathrm dt^2}+k^2x=0\tag{1-15}\label{u_c7s1_eq15}\end{equation}
+的解．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[3]
+\setcounter{example}{3}
+\begin{example}\WorkbookItemBookmark{例 4}{wb-u_c7s1_ex04}
+\label{u_c7s1_ex04}
+已知函数 \eqref{u_c7s1_eq14} 当 $k\ne0$ 时是微分方程 \eqref{u_c7s1_eq15} 的通解，求满足初值条件
+\[\left.x\right|_{t=0}=A,\ \left.\frac{\mathrm dx}{\mathrm dt}\right|_{t=0}=0\]
+的特解．
+\end{example}
+\WorkbookSpace
+
+\WorkbookExercises[6]{习题 7-1}\phantomsection\label{u_c7s1_exercises}
+
+
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,leftmargin=2em,itemsep=.35em]
+\WorkbookStart[6]
+\item\WorkbookItemBookmark{练习 1}{wb-u_c7s1_q01}\label{u_c7s1_q01} 试说出下列各微分方程的阶数：
+\begingroup\setcounter{enumii}{0}\renewcommand{\theenumii}{\arabic{enumii}}
+\def\TJSSevenOnePart#1#2{\refstepcounter{enumii}\label{#1}(\arabic{enumii})\enspace$\displaystyle #2$}
+\def\TJSSevenOneRow#1#2{\par\noindent\begin{tabular}{@{}p{.48\linewidth}@{\hspace{.02\linewidth}}p{.49\linewidth}@{}}#1&#2\end{tabular}\par\smallskip}
+\TJSSevenOneRow{\TJSSevenOnePart{u_c7s1_q01a}{x(y')^2-2yy'+x=0\,;}}{\TJSSevenOnePart{u_c7s1_q01b}{x^2y''-xy'+y=0\,;}}
+\TJSSevenOneRow{\TJSSevenOnePart{u_c7s1_q01c}{xy'''+2y''+x^2y=0\,;}}{\TJSSevenOnePart{u_c7s1_q01d}{(7x-6y)\,\mathrm dx+(x+y)\,\mathrm dy=0\,;}}
+\TJSSevenOneRow{\TJSSevenOnePart{u_c7s1_q01e}{L\frac{\mathrm d^2Q}{\mathrm dt^2}+R\frac{\mathrm dQ}{\mathrm dt}+\frac QC=0\,;}}{\TJSSevenOnePart{u_c7s1_q01f}{\frac{\mathrm d\rho}{\mathrm d\theta}+\rho=\sin^2\theta.}}
+\endgroup
+
+
+\WorkbookSpace
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 2}{wb-u_c7s1_q02}\label{u_c7s1_q02} 指出下列各题中的函数是否为所给微分方程的解：
+\begin{enumerate}[label=(\arabic*),ref=\arabic*]
+\item\label{u_c7s1_q02a} $xy'=2y,y=5x^2$；
+\item\label{u_c7s1_q02b} $y''+y=0,y=3\sin x-4\cos x$；
+\item\label{u_c7s1_q02c} $y''-2y'+y=0,y=x^2\mathrm e^x$；
+\item\label{u_c7s1_q02d} $y''-(\lambda_1+\lambda_2)y'+\lambda_1\lambda_2y=0,y=C_1\mathrm e^{\lambda_1x}+C_2\mathrm e^{\lambda_2x}$．
+\end{enumerate}
+
+
+\WorkbookSpace
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 3}{wb-u_c7s1_q03}\label{u_c7s1_q03} 在下列各题中，验证所给二元方程所确定的函数为所给微分方程的解：
+\begin{enumerate}[label=(\arabic*),ref=\arabic*]
+\item\label{u_c7s1_q03a} $(x-2y)y'=2x-y,x^2-xy+y^2=C$；
+\item\label{u_c7s1_q03b} $(xy-x)y''+xy'^2+yy'-2y'=0,y=\ln(xy)$．
+\end{enumerate}
+
+
+\WorkbookSpace
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 4}{wb-u_c7s1_q04}\label{u_c7s1_q04} 在下列各题中，确定函数关系式中所含的参数，使函数满足所给的初值条件：
+\begin{enumerate}[label=(\arabic*),ref=\arabic*]
+\item\label{u_c7s1_q04a} $x^2-y^2=C,\left.y\right|_{x=0}=5$；
+\item\label{u_c7s1_q04b} $y=(C_1+C_2x)\mathrm e^{2x},\left.y\right|_{x=0}=0,\left.y'\right|_{x=0}=1$；
+\item\label{u_c7s1_q04c} $y=C_1\sin(x-C_2),\left.y\right|_{x=\pi}=1,\left.y'\right|_{x=\pi}=0$．
+\end{enumerate}
+
+
+\WorkbookSpace
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 5}{wb-u_c7s1_q05}\label{u_c7s1_q05} 写出由下列条件确定的曲线所满足的微分方程：
+\begin{enumerate}[label=(\arabic*),ref=\arabic*]
+\item\label{u_c7s1_q05a} 曲线在点 $(x,y)$ 处的切线的斜率等于该点横坐标的平方；
+\item\label{u_c7s1_q05b} 曲线上点 $P(x,y)$ 处的法线与 $x$ 轴的交点为 $Q$，且线段 $PQ$ 被 $y$ 轴平分．
+\end{enumerate}
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 6}{wb-u_c7s1_q06}\label{u_c7s1_q06} 用微分方程表示一物理命题：某种气体的压强 $p$ 对于温度 $T$ 的变化率与压强成正比，与温度的平方成反比．
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 7}{wb-u_c7s1_q07}\label{u_c7s1_q07} 一个半球体形状的雪堆，其体积融化率与半球面面积 $A$ 成正比，比例系数 $k>0$．假设在融化过程中雪堆始终保持半球体状，已知半径为 $r_0$ 的雪堆在开始融化的 $3$ 小时内，融化了其体积的 $\dfrac78$，问雪堆全部融化需要多少小时？
+
+
+\WorkbookSpace
+\end{enumerate}
+
+\WorkbookSection[2]{2}{可分离变量的微分方程}\label{u_c7s2}
+
+\WorkbookStart[2]
+\setcounter{example}{0}
+\begin{example}\WorkbookItemBookmark{例 1}{wb-u_c7s2_ex01}
+\label{u_c7s2_ex01}
+求微分方程
+\begin{equation}\frac{\mathrm{d} y}{\mathrm{d} x}=2xy\tag{2-7}\label{u_c7s2_eq07}\end{equation}
+的通解．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{1}
+\begin{example}\WorkbookItemBookmark{例 2}{wb-u_c7s2_ex02}
+\label{u_c7s2_ex02}
+放射性元素铀由于不断地有原子放射出微粒子而变成其他元素，铀的含量就不断减少，这种现象叫做\CJKunderwave{衰变}．由原子物理学知道，铀的衰变速度与当时未衰变的铀原子的含量 $M$ 成正比．已知 $t=0$ 时铀的含量为 $M_0$，求在衰变过程中铀含量 $M(t)$ 随时间 $t$ 变化的规律．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{2}
+\begin{example}\WorkbookItemBookmark{例 3}{wb-u_c7s2_ex03}
+\label{u_c7s2_ex03}
+设降落伞从跳伞塔下落后，所受空气阻力与速度成正比，并设降落伞离开跳伞塔时（$t=0$）速度为零，求降落伞下落速度与时间的函数关系．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[3]
+\setcounter{example}{3}
+\begin{example}\WorkbookItemBookmark{例 4}{wb-u_c7s2_ex04}
+\label{u_c7s2_ex04}
+有高为 $1\,\mathrm{m}$ 的半球形容器，水从它的底部小孔流出，小孔横截面面积为 $1\,\mathrm{cm}^2$（\hyperref[u_c7s2_fig03]{图 7-3}）．开始时容器内盛满了水，求水从小孔流出过程中容器里水面的高度 $h$（水面与孔口中心间的距离）随时间 $t$ 变化的规律，并求水流完所需的时间．
+\begin{center}
+\adjustbox{max width=\linewidth,max height=.25\textheight}{\input{figures/figure-7-03.tex}}
+\captionsetup{hypcap=false,labelsep=space,font={small,bf}}\setcounter{figure}{2}\captionof{figure}{}\label{u_c7s2_fig03}
+\end{center}
+\end{example}
+\WorkbookSpace
+
+\WorkbookExercises[6]{习题 7-2}\phantomsection\label{u_c7s2_exercises}
+
+\begin{enumerate}[label=\arabic*.,ref=\arabic*]
+\WorkbookStart[6]
+\item\WorkbookItemBookmark{练习 1}{wb-u_c7s2_q01}\label{u_c7s2_q01} 求下列微分方程的通解：
+\setcounter{enumii}{0}
+\par\noindent \begin{minipage}[c]{.495\linewidth}\refstepcounter{enumii}\label{u_c7s2_q01_p01}(\arabic{enumii})\enspace $\displaystyle xy'-y\ln y=0;$\end{minipage}\hfill \begin{minipage}[c]{.495\linewidth}\refstepcounter{enumii}\label{u_c7s2_q01_p02}(\arabic{enumii})\enspace $\displaystyle 3x^2+5x-5y'=0;$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.495\linewidth}\refstepcounter{enumii}\label{u_c7s2_q01_p03}(\arabic{enumii})\enspace $\displaystyle \sqrt{1-x^2}\,y'=\sqrt{1-y^2};$\end{minipage}\hfill \begin{minipage}[c]{.495\linewidth}\refstepcounter{enumii}\label{u_c7s2_q01_p04}(\arabic{enumii})\enspace $\displaystyle y'-xy'=a(y^2+y');$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.495\linewidth}\refstepcounter{enumii}\label{u_c7s2_q01_p05}(\arabic{enumii})\enspace $\displaystyle \sec^2 x\tan y\,\mathrm{d}x+\sec^2 y\tan x\,\mathrm{d}y=0;$\end{minipage}\hfill \begin{minipage}[c]{.495\linewidth}\refstepcounter{enumii}\label{u_c7s2_q01_p06}(\arabic{enumii})\enspace $\displaystyle \frac{\mathrm{d} y}{\mathrm{d} x}=10^{x+y};$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.495\linewidth}\refstepcounter{enumii}\label{u_c7s2_q01_p07}(\arabic{enumii})\enspace $\displaystyle (\mathrm{e}^{x+y}-\mathrm{e}^{x})\,\mathrm{d}x+(\mathrm{e}^{x+y}+\mathrm{e}^{y})\,\mathrm{d}y=0;$\end{minipage}\hfill \begin{minipage}[c]{.495\linewidth}\refstepcounter{enumii}\label{u_c7s2_q01_p08}(\arabic{enumii})\enspace $\displaystyle \cos x\sin y\,\mathrm{d}x+\sin x\cos y\,\mathrm{d}y=0;$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.495\linewidth}\refstepcounter{enumii}\label{u_c7s2_q01_p09}(\arabic{enumii})\enspace $\displaystyle (y+1)^2\frac{\mathrm{d} y}{\mathrm{d} x}+x^3=0;$\end{minipage}\hfill \begin{minipage}[c]{.495\linewidth}\refstepcounter{enumii}\label{u_c7s2_q01_p10}(\arabic{enumii})\enspace $\displaystyle y\,\mathrm{d}x+(x^2-4x)\,\mathrm{d}y=0.$\end{minipage}\par\smallskip
+
+
+\WorkbookSpace
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 2}{wb-u_c7s2_q02}\label{u_c7s2_q02} 求下列微分方程满足所给初值条件的特解：
+\begin{enumerate}[label=(\arabic*),ref=\arabic*]
+\item\label{u_c7s2_q02_p01} $y'=\mathrm{e}^{2x-y}$，$y\big|_{x=0}=0$；
+\item\label{u_c7s2_q02_p02} $\cos x\sin y\,\mathrm{d}y=\cos y\sin x\,\mathrm{d}x$，$y\big|_{x=0}=\dfrac\pi4$；
+\item\label{u_c7s2_q02_p03} $y'\sin x=y\ln y$，$y\big|_{x=\frac\pi2}=\mathrm{e}$；
+\item\label{u_c7s2_q02_p04} $\cos y\,\mathrm{d}x+(1+\mathrm{e}^{-x})\sin y\,\mathrm{d}y=0$，$y\big|_{x=0}=\dfrac\pi4$；
+\item\label{u_c7s2_q02_p05} $x\,\mathrm{d}y+2y\,\mathrm{d}x=0$，$y\big|_{x=2}=1$．
+\end{enumerate}
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 3}{wb-u_c7s2_q03}\label{u_c7s2_q03} 有一盛满了水的圆锥形漏斗，高为 $10\,\mathrm{cm}$，顶角为 $60^\circ$，漏斗下面有面积为 $0.5\,\mathrm{cm}^2$ 的孔，求水面高度变化的规律及水流完所需的时间．
+
+
+\WorkbookSpace
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 4}{wb-u_c7s2_q04}\label{u_c7s2_q04} 质量为 $1\,\mathrm{g}$ 的质点受外力作用做直线运动，这外力和时间成正比，和质点运动的速度成反比．在 $t=10\,\mathrm{s}$ 时，速度等于 $50\,\mathrm{cm/s}$，外力为 $4\,\mathrm{g}\cdot\mathrm{cm/s^2}$，问从运动开始经过了 $1\,\mathrm{min}$ 后的速度是多少？
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 5}{wb-u_c7s2_q05}\label{u_c7s2_q05} 镭的衰变有如下的规律：镭的衰变速度与它的现存量 $R$ 成正比．由经验材料得知，镭经过 $1\,600$ 年后，只余原始量 $R_0$ 的一半．试求镭的现存量 $R$ 与时间 $t$ 的函数关系．
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 6}{wb-u_c7s2_q06}\label{u_c7s2_q06} 一曲线通过点 $(2,3)$，它在两坐标轴间的任一切线线段均被切点所平分，求这曲线方程．
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 7}{wb-u_c7s2_q07}\label{u_c7s2_q07} 小船从河边点 $O$ 处出发驶向对岸（两岸为平行直线）．设船速为 $a$，船行方向始终与河岸垂直，又设河宽为 $h$，河中任一点处的水流速度与该点到两岸距离的乘积成正比（比例系数为 $k$）．求小船的航行路线．
+
+
+\WorkbookSpace
+\end{enumerate}
+
+\WorkbookSection[2]{3}{齐次方程}\label{u_c7s3}
+
+\WorkbookStart[2]
+\setcounter{example}{0}
+\begin{example}\WorkbookItemBookmark{例 1}{wb-u_c7s3_ex01}
+\label{u_c7s3_ex01}
+解方程
+\[y^2+x^2\frac{\mathrm dy}{\mathrm dx}=xy\frac{\mathrm dy}{\mathrm dx}.\]
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[3]
+\setcounter{example}{1}
+\begin{example}\WorkbookItemBookmark{例 2}{wb-u_c7s3_ex02}
+\label{u_c7s3_ex02}
+探照灯的聚光镜的镜面是一张旋转曲面，它的形状由 $xOy$ 坐标面上的一条曲线 $L$ 绕 $x$ 轴旋转而成．按聚光镜性能的要求，在其旋转轴（$x$ 轴）上一点 $O$ 处发出的一切光线，经它反射后都与旋转轴平行．求曲线 $L$ 的方程．
+\begin{figure}[H]\centering
+\input{figures/figure-7-04.tex}\setcounter{figure}{3}\caption{}\label{u_c7s3_fig04}
+\end{figure}
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{2}
+\begin{example}\WorkbookItemBookmark{例 3}{wb-u_c7s3_ex03}
+\label{u_c7s3_ex03}
+解方程
+\[(2x+y-4)\,\mathrm dx+(x+y-1)\,\mathrm dy=0.\]
+\end{example}
+\WorkbookSpace
+
+\WorkbookExercises[6]{习题 7-3}\phantomsection\label{u_c7s3_exercises}
+
+
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,leftmargin=2em,itemsep=.35em]
+\WorkbookStart[6]
+\item\WorkbookItemBookmark{练习 1}{wb-u_c7s3_q01}\label{u_c7s3_q01} 求下列齐次方程的通解：
+\begingroup\setcounter{enumii}{0}\renewcommand{\theenumii}{\arabic{enumii}}
+\def\TJSSevenThreePart#1#2{\refstepcounter{enumii}\label{#1}(\arabic{enumii})\enspace$\displaystyle #2$}
+\def\TJSSevenThreeRow#1#2{\par\noindent\begin{tabular}{@{}p{.48\linewidth}@{\hspace{.02\linewidth}}p{.49\linewidth}@{}}#1&#2\end{tabular}\par\smallskip}
+\TJSSevenThreeRow{\TJSSevenThreePart{u_c7s3_q01a}{xy'-y-\sqrt{y^2-x^2}=0\,;}}{\TJSSevenThreePart{u_c7s3_q01b}{x\frac{\mathrm dy}{\mathrm dx}=y\ln\frac yx\,;}}
+\TJSSevenThreeRow{\TJSSevenThreePart{u_c7s3_q01c}{(x^2+y^2)\,\mathrm dx-xy\,\mathrm dy=0\,;}}{\TJSSevenThreePart{u_c7s3_q01d}{(x^3+y^3)\,\mathrm dx-3xy^2\,\mathrm dy=0\,;}}
+\TJSSevenThreePart{u_c7s3_q01e}{\left(2x\sin\frac yx+3y\cos\frac yx\right)\,\mathrm dx-3x\cos\frac yx\,\mathrm dy=0\,;}\par\smallskip
+\TJSSevenThreePart{u_c7s3_q01f}{(1+2\mathrm e^{x/y})\,\mathrm dx+2\mathrm e^{x/y}\left(1-\frac xy\right)\,\mathrm dy=0.}
+\endgroup
+
+
+\WorkbookSpace
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 2}{wb-u_c7s3_q02}\label{u_c7s3_q02} 求下列齐次方程满足所给初值条件的特解：
+\begin{enumerate}[label=(\arabic*),ref=\arabic*]
+\item\label{u_c7s3_q02a} $(y^2-3x^2)\,\mathrm dy+2xy\,\mathrm dx=0,\left.y\right|_{x=0}=1$；
+\item\label{u_c7s3_q02b} $y'=\dfrac{x}{y}+\dfrac{y}{x},\left.y\right|_{x=1}=2$；
+\item\label{u_c7s3_q02c} $(x^2+2xy-y^2)\,\mathrm dx+(y^2+2xy-x^2)\,\mathrm dy=0,\left.y\right|_{x=1}=1$．
+\end{enumerate}
+
+
+\WorkbookSpace
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 3}{wb-u_c7s3_q03}\label{u_c7s3_q03} 设有联结点 $O(0,0)$ 和 $A(1,1)$ 的一段向上凸的曲线弧 $\overset{\frown}{OA}$，对于 $\overset{\frown}{OA}$ 上任一点 $P(x,y)$，曲线弧 $\overset{\frown}{OP}$ 与直线段 $\overline{OP}$ 所围图形的面积为 $x^2$，求曲线弧 $\overset{\frown}{OA}$ 的方程．
+\def\labelenumi{\textsuperscript{*}\arabic{enumi}.}
+
+
+\WorkbookSpace
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{* 练习 4}{wb-u_c7s3_q04}\label{u_c7s3_q04} 化下列方程为齐次方程，并求出通解：
+\begin{enumerate}[label=(\arabic*),ref=\arabic*]
+\item\label{u_c7s3_q04a} $(2x-5y+3)\,\mathrm dx-(2x+4y-6)\,\mathrm dy=0$；
+\item\label{u_c7s3_q04b} $(x-y-1)\,\mathrm dx+(4y+x-1)\,\mathrm dy=0$；
+\item\label{u_c7s3_q04c} $(3y-7x+7)\,\mathrm dx+(7y-3x+3)\,\mathrm dy=0$；
+\item\label{u_c7s3_q04d} $(x+y)\,\mathrm dx+(3x+3y-4)\,\mathrm dy=0$．
+\end{enumerate}
+
+
+\WorkbookSpace
+\end{enumerate}
+
+\WorkbookSection[2]{4}{一阶线性微分方程}\label{u_c7s4}
+
+\WorkbookStart[2]
+\setcounter{example}{0}
+\begin{example}\WorkbookItemBookmark{例 1}{wb-u_c7s4_ex01}
+\label{u_c7s4_ex01}
+求方程
+\[\frac{\mathrm{d} y}{\mathrm{d} x}-\frac{2y}{x+1}=(x+1)^{\frac52}\]
+的通解．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[3]
+\setcounter{example}{1}
+\begin{example}\WorkbookItemBookmark{例 2}{wb-u_c7s4_ex02}
+\label{u_c7s4_ex02}
+有一个电路如\hyperref[u_c7s4_fig05]{图 7-5}所示，其中电源电动势为 $E=E_{\mathrm{m}}\sin\omega t$（$E_{\mathrm{m}}$、$\omega$ 都是常量），电阻 $R$ 和电感 $L$ 都是常量．求电流 $i(t)$．
+\begin{center}
+\input{figures/figure-7-05.tex}\captionsetup{hypcap=false,labelsep=space,font={small,bf}}\setcounter{figure}{4}\captionof{figure}{}\label{u_c7s4_fig05}
+\end{center}
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{2}
+\begin{example}\WorkbookItemBookmark{例 3}{wb-u_c7s4_ex03}
+\label{u_c7s4_ex03}
+解方程 $\dfrac{\mathrm{d} y}{\mathrm{d} x}=\dfrac1{x+y}$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{3}
+\begin{example}\WorkbookItemBookmark{例 4}{wb-u_c7s4_ex04}
+\label{u_c7s4_ex04}
+求方程
+\[\frac{\mathrm{d} y}{\mathrm{d} x}+\frac yx=a(\ln x)y^2\]
+的通解．
+\end{example}
+\WorkbookSpace
+
+\WorkbookExercises[6]{习题 7-4}\phantomsection\label{u_c7s4_exercises}
+
+\begin{enumerate}[label=\arabic*.,ref=\arabic*]
+\WorkbookStart[6]
+\item\WorkbookItemBookmark{练习 1}{wb-u_c7s4_q01}\label{u_c7s4_q01} 求下列微分方程的通解：
+\setcounter{enumii}{0}
+\par\noindent \begin{minipage}[c]{.495\linewidth}\refstepcounter{enumii}\label{u_c7s4_q01_p01}(\arabic{enumii})\enspace $\displaystyle \frac{\mathrm{d} y}{\mathrm{d} x}+y=\mathrm{e}^{-x};$\end{minipage}\hfill \begin{minipage}[c]{.495\linewidth}\refstepcounter{enumii}\label{u_c7s4_q01_p02}(\arabic{enumii})\enspace $\displaystyle xy'+y=x^2+3x+2;$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.495\linewidth}\refstepcounter{enumii}\label{u_c7s4_q01_p03}(\arabic{enumii})\enspace $\displaystyle y'+y\cos x=\mathrm{e}^{-\sin x};$\end{minipage}\hfill \begin{minipage}[c]{.495\linewidth}\refstepcounter{enumii}\label{u_c7s4_q01_p04}(\arabic{enumii})\enspace $\displaystyle y'+y\tan x=\sin 2x;$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.495\linewidth}\refstepcounter{enumii}\label{u_c7s4_q01_p05}(\arabic{enumii})\enspace $\displaystyle (x^2-1)y'+2xy-\cos x=0;$\end{minipage}\hfill \begin{minipage}[c]{.495\linewidth}\refstepcounter{enumii}\label{u_c7s4_q01_p06}(\arabic{enumii})\enspace $\displaystyle \frac{\mathrm{d}\rho}{\mathrm{d}\theta}+3\rho=2;$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.495\linewidth}\refstepcounter{enumii}\label{u_c7s4_q01_p07}(\arabic{enumii})\enspace $\displaystyle \frac{\mathrm{d} y}{\mathrm{d} x}+2xy=4x;$\end{minipage}\hfill \begin{minipage}[c]{.495\linewidth}\refstepcounter{enumii}\label{u_c7s4_q01_p08}(\arabic{enumii})\enspace $\displaystyle y\ln y\,\mathrm{d}x+(x-\ln y)\,\mathrm{d}y=0;$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.495\linewidth}\refstepcounter{enumii}\label{u_c7s4_q01_p09}(\arabic{enumii})\enspace $\displaystyle (x-2)\frac{\mathrm{d} y}{\mathrm{d} x}=y+2(x-2)^3;$\end{minipage}\hfill \begin{minipage}[c]{.495\linewidth}\refstepcounter{enumii}\label{u_c7s4_q01_p10}(\arabic{enumii})\enspace $\displaystyle (y^2-6x)\frac{\mathrm{d} y}{\mathrm{d} x}+2y=0.$\end{minipage}\par\smallskip
+
+
+\WorkbookSpace
+\WorkbookStart[6]
+\item\WorkbookItemBookmark{练习 2}{wb-u_c7s4_q02}\label{u_c7s4_q02} 求下列微分方程满足所给初值条件的特解：
+\setcounter{enumii}{0}
+\par\noindent \begin{minipage}[c]{.495\linewidth}\refstepcounter{enumii}\label{u_c7s4_q02_p01}(\arabic{enumii})\enspace $\displaystyle \frac{\mathrm{d} y}{\mathrm{d} x}-y\tan x=\sec x,\ y\big|_{x=0}=0;$\end{minipage}\hfill \begin{minipage}[c]{.495\linewidth}\refstepcounter{enumii}\label{u_c7s4_q02_p02}(\arabic{enumii})\enspace $\displaystyle \frac{\mathrm{d} y}{\mathrm{d} x}+\frac yx=\frac{\sin x}{x},\ y\big|_{x=\pi}=1;$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.495\linewidth}\refstepcounter{enumii}\label{u_c7s4_q02_p03}(\arabic{enumii})\enspace $\displaystyle \frac{\mathrm{d} y}{\mathrm{d} x}+y\cot x=5\mathrm{e}^{\cos x},\ y\big|_{x=\frac\pi2}=-4;$\end{minipage}\hfill \begin{minipage}[c]{.495\linewidth}\refstepcounter{enumii}\label{u_c7s4_q02_p04}(\arabic{enumii})\enspace $\displaystyle \frac{\mathrm{d} y}{\mathrm{d} x}+3y=8,\ y\big|_{x=0}=2;$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{1.0\linewidth}\refstepcounter{enumii}\label{u_c7s4_q02_p05}(\arabic{enumii})\enspace $\displaystyle \frac{\mathrm{d} y}{\mathrm{d} x}+\frac{2-3x^2}{x^3}y=1,\ y\big|_{x=1}=0.$\end{minipage}\par\smallskip
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 3}{wb-u_c7s4_q03}\label{u_c7s4_q03} 求一曲线的方程，这曲线通过原点，并且它在点 $(x,y)$ 处的切线斜率等于 $2x+y$．
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 4}{wb-u_c7s4_q04}\label{u_c7s4_q04} 设有一质量为 $m$ 的质点做直线运动．从速度等于零的时刻起，有一个与运动方向一致、大小与时间成正比（比例系数为 $k_1$）的力作用于它，此外还受一与速度成正比（比例系数为 $k_2$）的阻力作用．求质点运动的速度与时间的函数关系．
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 5}{wb-u_c7s4_q05}\label{u_c7s4_q05} 设有一个由电阻 $R=10\,\Omega$、电感 $L=2\,\mathrm{H}$ 和电源电压 $E=20\sin 5t\,\mathrm{V}$ 串联组成的电路．开
+
+关 S 合上后，电路中有电流通过．求电流 $i$ 与时间 $t$ 的函数关系．
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 6}{wb-u_c7s4_q06}\label{u_c7s4_q06} 验证形如 $yf(xy)\,\mathrm{d}x+xg(xy)\,\mathrm{d}y=0$ 的微分方程可经变量代换 $v=xy$ 化为可分离变量的方程，并求其通解．
+
+
+\WorkbookSpace
+\WorkbookStart[6]
+\item\WorkbookItemBookmark{练习 7}{wb-u_c7s4_q07}\label{u_c7s4_q07} 用适当的变量代换将下列方程化为可分离变量的方程，然后求出通解：
+\setcounter{enumii}{0}
+\par\noindent \begin{minipage}[c]{.495\linewidth}\refstepcounter{enumii}\label{u_c7s4_q07_p01}(\arabic{enumii})\enspace $\displaystyle \frac{\mathrm{d} y}{\mathrm{d} x}=(x+y)^2;$\end{minipage}\hfill \begin{minipage}[c]{.495\linewidth}\refstepcounter{enumii}\label{u_c7s4_q07_p02}(\arabic{enumii})\enspace $\displaystyle \frac{\mathrm{d} y}{\mathrm{d} x}=\frac1{x-y}+1;$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{1.0\linewidth}\refstepcounter{enumii}\label{u_c7s4_q07_p03}(\arabic{enumii})\enspace $\displaystyle xy'+y=y(\ln x+\ln y);$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{1.0\linewidth}\refstepcounter{enumii}\label{u_c7s4_q07_p04}(\arabic{enumii})\enspace $\displaystyle y'=y^2+2(\sin x-1)y+\sin^2x-2\sin x-\cos x+1;$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{1.0\linewidth}\refstepcounter{enumii}\label{u_c7s4_q07_p05}(\arabic{enumii})\enspace $\displaystyle y(xy+1)\,\mathrm{d}x+x(1+xy+x^2y^2)\,\mathrm{d}y=0.$\end{minipage}\par\smallskip
+
+
+\WorkbookSpace
+\WorkbookStart[6]
+\item\WorkbookItemBookmark{练习 8}{wb-u_c7s4_q08}\label{u_c7s4_q08}\makebox[0pt][r]{\raisebox{.45ex}{\scriptsize *}\hspace{2.0em}} 求下列伯努利方程的通解：
+\setcounter{enumii}{0}
+\par\noindent \begin{minipage}[c]{.495\linewidth}\refstepcounter{enumii}\label{u_c7s4_q08_p01}(\arabic{enumii})\enspace $\displaystyle \frac{\mathrm{d} y}{\mathrm{d} x}+y=y^2(\cos x-\sin x);$\end{minipage}\hfill \begin{minipage}[c]{.495\linewidth}\refstepcounter{enumii}\label{u_c7s4_q08_p02}(\arabic{enumii})\enspace $\displaystyle \frac{\mathrm{d} y}{\mathrm{d} x}-3xy=xy^2;$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.495\linewidth}\refstepcounter{enumii}\label{u_c7s4_q08_p03}(\arabic{enumii})\enspace $\displaystyle \frac{\mathrm{d} y}{\mathrm{d} x}+\frac13y=\frac13(1-2x)y^4;$\end{minipage}\hfill \begin{minipage}[c]{.495\linewidth}\refstepcounter{enumii}\label{u_c7s4_q08_p04}(\arabic{enumii})\enspace $\displaystyle \frac{\mathrm{d} y}{\mathrm{d} x}-y=xy^5;$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{1.0\linewidth}\refstepcounter{enumii}\label{u_c7s4_q08_p05}(\arabic{enumii})\enspace $\displaystyle x\,\mathrm{d}y-[y+xy^3(1+\ln x)]\,\mathrm{d}x=0.$\end{minipage}\par\smallskip
+
+
+\WorkbookSpace
+\end{enumerate}
+
+\WorkbookSection[2]{5}{可降阶的高阶微分方程}\label{u_c7s5}
+
+\WorkbookStart[2]
+\setcounter{example}{0}
+\begin{example}\WorkbookItemBookmark{例 1}{wb-u_c7s5_ex01}
+\label{u_c7s5_ex01}
+求微分方程
+\[y'''=\mathrm e^{2x}-\cos x\]
+的通解．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{1}
+\begin{example}\WorkbookItemBookmark{例 2}{wb-u_c7s5_ex02}
+\label{u_c7s5_ex02}
+质量为 $m$ 的质点受力 $F$ 的作用沿 $Ox$ 轴做直线运动．设力 $F=F(t)$ 在开始时刻 $t=0$ 时 $F(0)=F_0$，随着时间 $t$ 的增大，力 $F$ 均匀地减小，直到 $t=T$ 时，$F(T)=0$．如果开始时质点位于原点，且初速度为零，求这质点的运动规律．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{2}
+\begin{example}\WorkbookItemBookmark{例 3}{wb-u_c7s5_ex03}
+\label{u_c7s5_ex03}
+求微分方程
+\[(1+x^2)y''=2xy'\]
+满足初值条件
+\[\left.y\right|_{x=0}=1,\quad\left.y'\right|_{x=0}=3\]
+的特解．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{3}
+\begin{example}\WorkbookItemBookmark{例 4}{wb-u_c7s5_ex04}
+\label{u_c7s5_ex04}
+设有一均匀、柔软的绳索，两端固定，绳索仅受重力的作用而下垂．试问该绳索在平衡状态时是怎样的曲线？
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{4}
+\begin{example}\WorkbookItemBookmark{例 5}{wb-u_c7s5_ex05}
+\label{u_c7s5_ex05}
+求微分方程
+\begin{equation}yy''-y'^2=0\tag{5-12}\label{u_c7s5_eq12}\end{equation}
+的通解．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{5}
+\begin{example}\WorkbookItemBookmark{例 6}{wb-u_c7s5_ex06}
+\label{u_c7s5_ex06}
+一个离地面很高的物体，受地球引力的作用由静止开始落向地面．求它落到地面时的速度和所需的时间（不计空气阻力）．
+\end{example}
+\WorkbookSpace
+
+\WorkbookExercises[6]{习题 7-5}\phantomsection\label{u_c7s5_exercises}
+
+
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,leftmargin=2em,itemsep=.35em]
+\WorkbookStart[6]
+\item\WorkbookItemBookmark{练习 1}{wb-u_c7s5_q01}\label{u_c7s5_q01} 求下列各微分方程的通解：
+\begingroup\setcounter{enumii}{0}\renewcommand{\theenumii}{\arabic{enumii}}
+\def\TJSSevenFivePart#1#2{\refstepcounter{enumii}\label{#1}(\arabic{enumii})\enspace$\displaystyle #2$}
+\def\TJSSevenFiveRow#1#2{\par\noindent\begin{tabular}{@{}p{.48\linewidth}@{\hspace{.02\linewidth}}p{.49\linewidth}@{}}#1&#2\end{tabular}\par\smallskip}
+\TJSSevenFiveRow{\TJSSevenFivePart{u_c7s5_q01a}{y''=x+\sin x\,;}}{\TJSSevenFivePart{u_c7s5_q01b}{y'''=x\mathrm e^x\,;}}
+\TJSSevenFiveRow{\TJSSevenFivePart{u_c7s5_q01c}{y''=\frac{1}{1+x^2}\,;}}{\TJSSevenFivePart{u_c7s5_q01d}{y''=1+y'^2\,;}}
+\TJSSevenFiveRow{\TJSSevenFivePart{u_c7s5_q01e}{y''=y'+x\,;}}{\TJSSevenFivePart{u_c7s5_q01f}{xy''+y'=0\,;}}
+\TJSSevenFiveRow{\TJSSevenFivePart{u_c7s5_q01g}{yy''+2y'^2=0\,;}}{\TJSSevenFivePart{u_c7s5_q01h}{y^3y''-1=0\,;}}
+\TJSSevenFiveRow{\TJSSevenFivePart{u_c7s5_q01i}{y''=\frac1{\sqrt y}\,;}}{\TJSSevenFivePart{u_c7s5_q01j}{y''=(y')^3+y'.}}
+\endgroup
+
+
+\WorkbookSpace
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 2}{wb-u_c7s5_q02}\label{u_c7s5_q02} 求下列各微分方程满足所给初值条件的特解：
+\begin{enumerate}[label=(\arabic*),ref=\arabic*]
+\item\label{u_c7s5_q02a} $y^3y''+1=0,\left.y\right|_{x=1}=1,\left.y'\right|_{x=1}=0$；
+\item\label{u_c7s5_q02b} $y''-ay'^2=0,\left.y\right|_{x=0}=0,\left.y'\right|_{x=0}=-1$；
+\item\label{u_c7s5_q02c} $y'''=\mathrm e^{ax},\left.y\right|_{x=1}=\left.y'\right|_{x=1}=\left.y''\right|_{x=1}=0$；
+\item\label{u_c7s5_q02d} $y''=\mathrm e^{2y},\left.y\right|_{x=0}=\left.y'\right|_{x=0}=0$；
+\item\label{u_c7s5_q02e} $y''=3\sqrt y,\left.y\right|_{x=0}=1,\left.y'\right|_{x=0}=2$；
+\item\label{u_c7s5_q02f} $y''+(y')^2=1,\left.y\right|_{x=0}=0,\left.y'\right|_{x=0}=0$．
+\end{enumerate}
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 3}{wb-u_c7s5_q03}\label{u_c7s5_q03} 试求 $y''=x$ 的经过点 $M(0,1)$ 且在此点与直线 $y=\dfrac x2+1$ 相切的积分曲线．
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 4}{wb-u_c7s5_q04}\label{u_c7s5_q04} 设有一质量为 $m$ 的物体在空中由静止开始下落，如果空气阻力 $R=cv$（其中 $c$ 为常数，$v$ 为物体运动的速度），试求物体下落的距离 $s$ 与时间 $t$ 的函数关系．
+
+
+\WorkbookSpace
+\end{enumerate}
+
+\WorkbookSection[3]{6}{高阶线性微分方程}\label{u_c7s6}
+
+\WorkbookStart[3]
+\setcounter{example}{0}
+\begin{example}\WorkbookItemBookmark{例 1}{wb-u_c7s6_ex01}
+\label{u_c7s6_ex01}
+设有一个弹簧，它的上端固定，下端挂一个质量为 $m$ 的物体．当物体处于静止状态时，作用在物体上的重力与弹性力大小相等、方向相反．这个位置就是物体的平衡位置．如\hyperref[u_c7s6_fig08]{图 7-8}，取 $x$ 轴铅直向下，并取物体的平衡位置为坐标原点．
+\begin{center}
+\adjustbox{max height=.25\textheight,max width=.82\linewidth}{\input{figures/figure-7-08.tex}}\captionsetup{hypcap=false,labelsep=space,font={small,bf}}\setcounter{figure}{7}\captionof{figure}{}\label{u_c7s6_fig08}
+\end{center}
+如果使物体具有一个初始速度 $v_0\ne0$，那么物体便离开平衡位置，并在平衡位置附近做上下振动．在振动过程中，物体的位置 $x$ 随时间 $t$ 变化，即 $x$ 与 $t$ 之间存在函数关系：$x=x(t)$．要确定物体的振动规律，就要求出函数 $x=x(t)$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[3]
+\setcounter{example}{1}
+\begin{example}\WorkbookItemBookmark{例 2}{wb-u_c7s6_ex02}
+\label{u_c7s6_ex02}
+设有一个由电阻 $R$、自感 $L$、电容 $C$ 和电源 $E$ 串联组成的电路，其中 $R,L$ 及 $C$ 为常数，$E=E_{\mathrm m}\sin\omega t$，这里 $E_{\mathrm m}$ 及 $\omega$ 也是常数（\hyperref[u_c7s6_fig09]{图 7-9}）．
+\begin{center}
+\adjustbox{max height=.25\textheight,max width=.82\linewidth}{\input{figures/figure-7-09.tex}}\captionsetup{hypcap=false,labelsep=space,font={small,bf}}\setcounter{figure}{8}\captionof{figure}{}\label{u_c7s6_fig09}
+\end{center}
+设电路中的电流为 $i(t)$，电容器极板上的电荷量为 $q(t)$，两极板间的电压为 $u_c$，自感电动势为 $E_L$。
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{2}
+\begin{example}\WorkbookItemBookmark{例 3}{wb-u_c7s6_ex03}
+\label{u_c7s6_ex03}
+已知齐次方程 $(x-1)y''-xy'+y=0$ 的通解为 $Y(x)=C_1x+C_2\mathrm{e}^x$，求非齐次方程 $(x-1)y''-xy'+y=(x-1)^2$ 的通解．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{3}
+\begin{example}\WorkbookItemBookmark{例 4}{wb-u_c7s6_ex04}
+\label{u_c7s6_ex04}
+已知 $y_1(x)=\mathrm{e}^x$ 是齐次方程 $y''-2y'+y=0$ 的解，求非齐次方程 $y''-2y'+y=\dfrac1x\mathrm{e}^x$ 的通解．
+\end{example}
+\WorkbookSpace
+
+\WorkbookExercises[6]{习题 7-6}\phantomsection\label{u_c7s6_exercises}
+
+\begin{enumerate}[label=\arabic*.,ref=\arabic*]
+\WorkbookStart[6]
+\item\WorkbookItemBookmark{练习 1}{wb-u_c7s6_q01}\label{u_c7s6_q01} 下列函数组在其定义区间内哪些是线性无关的？
+\setcounter{enumii}{0}
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c7s6_q01_p01}(\arabic{enumii})\enspace $ x,x^2;$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c7s6_q01_p02}(\arabic{enumii})\enspace $ x,2x;$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c7s6_q01_p03}(\arabic{enumii})\enspace $ \mathrm{e}^{2x},3\mathrm{e}^{2x};$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c7s6_q01_p04}(\arabic{enumii})\enspace $ \mathrm{e}^{-x},\mathrm{e}^{x};$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c7s6_q01_p05}(\arabic{enumii})\enspace $ \cos 2x,\sin 2x;$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c7s6_q01_p06}(\arabic{enumii})\enspace $ \mathrm{e}^{x^2},x\mathrm{e}^{x^2};$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c7s6_q01_p07}(\arabic{enumii})\enspace $ \sin 2x,\cos x\sin x;$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c7s6_q01_p08}(\arabic{enumii})\enspace $ \mathrm{e}^{x}\cos 2x,\mathrm{e}^{x}\sin 2x;$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c7s6_q01_p09}(\arabic{enumii})\enspace $ \ln x,x\ln x;$\end{minipage}\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c7s6_q01_p10}(\arabic{enumii})\enspace $ \mathrm{e}^{ax},\mathrm{e}^{bx}\ (a\ne b).$\end{minipage}\par\smallskip
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 2}{wb-u_c7s6_q02}\label{u_c7s6_q02} 验证 $y_1=\cos\omega x$ 及 $y_2=\sin\omega x$ 都是方程 $y''+\omega^2y=0$ 的解，并写出该方程的通解．
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 3}{wb-u_c7s6_q03}\label{u_c7s6_q03} 验证 $y_1=\mathrm{e}^{x^2}$ 及 $y_2=x\mathrm{e}^{x^2}$ 都是方程 $y''-4xy'+(4x^2-2)y=0$ 的解，并写出该方程的通解．
+
+
+\WorkbookSpace
+\WorkbookStart[6]
+\item\WorkbookItemBookmark{练习 4}{wb-u_c7s6_q04}\label{u_c7s6_q04} 验证：
+\begin{enumerate}[label=(\arabic*),ref=\arabic*]
+\item\label{u_c7s6_q04_p01} $y=C_1\mathrm{e}^x+C_2\mathrm{e}^{2x}+\dfrac1{12}\mathrm{e}^{5x}$（$C_1,C_2$ 是任意常数）是方程 $y''-3y'+2y=\mathrm{e}^{5x}$ 的通解；
+\item\label{u_c7s6_q04_p02} $y=C_1\cos3x+C_2\sin3x+\dfrac1{32}(4x\cos x+\sin x)$（$C_1,C_2$ 是任意常数）是方程 $y''+9y=x\cos x$ 的通解；
+\item\label{u_c7s6_q04_p03} $y=C_1x^2+C_2x^2\ln x$（$C_1,C_2$ 是任意常数）是方程 $x^2y''-3xy'+4y=0$ 的通解；
+\item\label{u_c7s6_q04_p04} $y=C_1x^5+\dfrac{C_2}{x}-\dfrac{x^2}{9}\ln x$（$C_1,C_2$ 是任意常数）是方程 $x^2y''-3xy'-5y=x^2\ln x$ 的通解；
+\item\label{u_c7s6_q04_p05} $y=\dfrac1x(C_1\mathrm{e}^x+C_2\mathrm{e}^{-x})+\dfrac{\mathrm{e}^x}{2}$（$C_1,C_2$ 是任意常数）是方程 $xy''+2y'-xy=\mathrm{e}^x$ 的通解；
+
+\item\label{u_c7s6_q04_p06} $y=C_1\mathrm{e}^x+C_2\mathrm{e}^{-x}+C_3\cos x+C_4\sin x-x^2$（$C_1,C_2,C_3,C_4$ 是任意常数）是方程 $y^{(4)}-y=x^2$ 的通解．
+\end{enumerate}
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 5}{wb-u_c7s6_q05}\label{u_c7s6_q05}\makebox[0pt][r]{\raisebox{.45ex}{\scriptsize *}\hspace{2.0em}} 已知 $y_1(x)=\mathrm{e}^x$ 是齐次线性方程
+\[(2x-1)y''-(2x+1)y'+2y=0\]
+的一个解，求此方程的通解．
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 6}{wb-u_c7s6_q06}\label{u_c7s6_q06}\makebox[0pt][r]{\raisebox{.45ex}{\scriptsize *}\hspace{2.0em}} 已知 $y_1(x)=x$ 是齐次线性方程 $x^2y''-2xy'+2y=0$ 的一个解，求非齐次线性方程 $x^2y''-2xy'+2y=2x^3$ 的通解．
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 7}{wb-u_c7s6_q07}\label{u_c7s6_q07}\makebox[0pt][r]{\raisebox{.45ex}{\scriptsize *}\hspace{2.0em}} 已知齐次线性方程 $y''+y=0$ 的通解为 $Y(x)=C_1\cos x+C_2\sin x$，求非齐次线性方程 $y''+y=\sec x$ 的通解．
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 8}{wb-u_c7s6_q08}\label{u_c7s6_q08}\makebox[0pt][r]{\raisebox{.45ex}{\scriptsize *}\hspace{2.0em}} 已知齐次线性方程 $x^2y''-xy'+y=0$ 的通解为 $Y(x)=C_1x+C_2x\ln|x|$，求非齐次线性方程 $x^2y''-xy'+y=x$ 的通解．
+
+
+\WorkbookSpace
+\end{enumerate}
+
+\WorkbookSection[2]{7}{常系数齐次线性微分方程}\label{u_c7s7}
+
+\WorkbookStart[2]
+\setcounter{example}{0}
+\begin{example}\WorkbookItemBookmark{例 1}{wb-u_c7s7_ex01}
+\label{u_c7s7_ex01}
+求微分方程 $y''-2y'-3y=0$ 的通解．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{1}
+\begin{example}\WorkbookItemBookmark{例 2}{wb-u_c7s7_ex02}
+\label{u_c7s7_ex02}
+求方程 $\dfrac{\mathrm d^2s}{\mathrm dt^2}+2\dfrac{\mathrm ds}{\mathrm dt}+s=0$ 满足初值条件 $\left.s\right|_{t=0}=4,\left.s'\right|_{t=0}=-2$ 的特解．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{2}
+\begin{example}\WorkbookItemBookmark{例 3}{wb-u_c7s7_ex03}
+\label{u_c7s7_ex03}
+求微分方程 $y''-2y'+5y=0$ 的通解．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[3]
+\setcounter{example}{3}
+\begin{example}\WorkbookItemBookmark{例 4}{wb-u_c7s7_ex04}
+\label{u_c7s7_ex04}
+在\ifcsname r@u_c7s6_ex01\endcsname\hyperref[u_c7s6_ex01]{第六节例1}\else 第六节例1\fi 中，设物体只受弹性恢复力 $f$ 的作用，且在初始时刻 $t=0$ 的位置为 $x=x_0$，初始速度为 $\left.\dfrac{\mathrm dx}{\mathrm dt}\right|_{t=0}=v_0$．求反映物体运动规律的函数 $x=x(t)$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[3]
+\setcounter{example}{4}
+\begin{example}\WorkbookItemBookmark{例 5}{wb-u_c7s7_ex05}
+\label{u_c7s7_ex05}
+在\ifcsname r@u_c7s6_ex01\endcsname\hyperref[u_c7s6_ex01]{第六节例1}\else 第六节例1\fi 中，设物体受弹簧的恢复力 $f$ 和阻力 $R$ 的作用，且在初始时刻 $t=0$ 的位置 $x=x_0$，初始速度 $\left.\dfrac{\mathrm dx}{\mathrm dt}\right|_{t=0}=v_0$，求反映物体运动规律的函数 $x=x(t)$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{5}
+\begin{example}\WorkbookItemBookmark{例 6}{wb-u_c7s7_ex06}
+\label{u_c7s7_ex06}
+求方程 $y^{(4)}-2y'''+5y''=0$ 的通解．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{6}
+\begin{example}\WorkbookItemBookmark{例 7}{wb-u_c7s7_ex07}
+\label{u_c7s7_ex07}
+求方程 $\dfrac{\mathrm d^4w}{\mathrm dx^4}+\beta^4w=0$ 的通解，其中 $\beta>0$．
+\end{example}
+\WorkbookSpace
+
+\WorkbookExercises[6]{习题 7-7}\phantomsection\label{u_c7s7_exercises}
+
+
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,leftmargin=2em,itemsep=.35em]
+\WorkbookStart[6]
+\item\WorkbookItemBookmark{练习 1}{wb-u_c7s7_q01}\label{u_c7s7_q01} 求下列微分方程的通解：
+\begingroup\setcounter{enumii}{0}\renewcommand{\theenumii}{\arabic{enumii}}
+\def\TJSSevenSevenPart#1#2{\refstepcounter{enumii}\label{#1}(\arabic{enumii})\enspace$\displaystyle #2$}
+\def\TJSSevenSevenRow#1#2{\par\noindent\begin{tabular}{@{}p{.48\linewidth}@{\hspace{.02\linewidth}}p{.49\linewidth}@{}}#1&#2\end{tabular}\par\smallskip}
+\TJSSevenSevenRow{\TJSSevenSevenPart{u_c7s7_q01a}{y''+y'-2y=0\,;}}{\TJSSevenSevenPart{u_c7s7_q01b}{y''-4y'=0\,;}}
+\TJSSevenSevenRow{\TJSSevenSevenPart{u_c7s7_q01c}{y''+y=0\,;}}{\TJSSevenSevenPart{u_c7s7_q01d}{y''+6y'+13y=0\,;}}
+\TJSSevenSevenRow{\TJSSevenSevenPart{u_c7s7_q01e}{4\frac{\mathrm d^2x}{\mathrm dt^2}-20\frac{\mathrm dx}{\mathrm dt}+25x=0\,;}}{\TJSSevenSevenPart{u_c7s7_q01f}{y''-4y'+5y=0\,;}}
+\TJSSevenSevenRow{\TJSSevenSevenPart{u_c7s7_q01g}{y^{(4)}-y=0\,;}}{\TJSSevenSevenPart{u_c7s7_q01h}{y^{(4)}+2y''+y=0\,;}}
+\TJSSevenSevenRow{\TJSSevenSevenPart{u_c7s7_q01i}{y^{(4)}-2y'''+y''=0\,;}}{\TJSSevenSevenPart{u_c7s7_q01j}{y^{(4)}+5y''-36y=0.}}
+\endgroup
+
+
+\WorkbookSpace
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 2}{wb-u_c7s7_q02}\label{u_c7s7_q02} 求下列微分方程满足所给初值条件的特解：
+\begin{enumerate}[label=(\arabic*),ref=\arabic*]
+\item\label{u_c7s7_q02a} $y''-4y'+3y=0,\left.y\right|_{x=0}=6,\left.y'\right|_{x=0}=10$；
+\item\label{u_c7s7_q02b} $4y''+4y'+y=0,\left.y\right|_{x=0}=2,\left.y'\right|_{x=0}=0$；
+\item\label{u_c7s7_q02c} $y''-3y'-4y=0,\left.y\right|_{x=0}=0,\left.y'\right|_{x=0}=-5$；
+\item\label{u_c7s7_q02d} $y''+4y'+29y=0,\left.y\right|_{x=0}=0,\left.y'\right|_{x=0}=15$；
+\item\label{u_c7s7_q02e} $y''+25y=0,\left.y\right|_{x=0}=2,\left.y'\right|_{x=0}=5$；
+\item\label{u_c7s7_q02f} $y''-4y'+13y=0,\left.y\right|_{x=0}=0,\left.y'\right|_{x=0}=3$．
+\end{enumerate}
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 3}{wb-u_c7s7_q03}\label{u_c7s7_q03} 一个单位质量的质点在数轴上运动，开始时质点在原点 $O$ 处且速度为 $v_0$，在运动过程中，它受到一个力的作用，这个力的大小与质点到原点的距离成正比（比例系数 $k_1>0$）而方向与初速度一致．又介质的阻力与速度成正比（比例系数 $k_2>0$）．求反映这质点的运动规律的函数．
+
+
+\WorkbookSpace
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 4}{wb-u_c7s7_q04}\label{u_c7s7_q04}
+在\hyperref[u_c7s7_fig13]{图7-13}所示的电路中先将开关 $S$ 拨向 $A$，达到稳定状态后再将开关 $S$ 拨向 $B$，求电压 $u_c(t)$ 及电流 $i(t)$．已知 $E=20\ \mathrm V$，$C=0.5\times10^{-6}\ \mathrm F$，$L=0.1\ \mathrm H$，$R=2\,000\ \Omega$．
+\begin{figure}[H]\centering
+\input{figures/figure-7-13.tex}\setcounter{figure}{12}\caption{}\label{u_c7s7_fig13}
+\end{figure}
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 5}{wb-u_c7s7_q05}\label{u_c7s7_q05} 设圆柱形浮筒的底面直径为 $0.5\ \mathrm m$，将它铅直放在水中，当稍向下压后突然放开，浮筒在水中上下振动的周期为 $2\ \mathrm s$，求浮筒的质量．
+
+
+\WorkbookSpace
+\end{enumerate}
+
+\WorkbookSection[2]{8}{常系数非齐次线性微分方程}\label{u_c7s8}
+
+\WorkbookStart[2]
+\setcounter{example}{0}
+\begin{example}\WorkbookItemBookmark{例 1}{wb-u_ex78_1}
+\label{u_ex78_1}
+求微分方程 $y''-2y'-3y=3x+1$ 的一个特解．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{1}
+\begin{example}\WorkbookItemBookmark{例 2}{wb-u_ex78_2}
+\label{u_ex78_2}
+求微分方程 $y''-5y'+6y=x\mathrm e^{2x}$ 的通解．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{2}
+\begin{example}\WorkbookItemBookmark{例 3}{wb-u_ex78_3}
+\label{u_ex78_3}
+求微分方程 $y''+y=x\cos2x$ 的一个特解．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{3}
+\begin{example}\WorkbookItemBookmark{例 4}{wb-u_ex78_4}
+\label{u_ex78_4}
+求微分方程 $y''-y=\mathrm e^x\cos2x$ 的一个特解．
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[2]
+\setcounter{example}{4}
+\begin{example}\WorkbookItemBookmark{例 5}{wb-u_ex78_5}
+\label{u_ex78_5}
+在\ifcsname r@u_c7s6_ex01\endcsname\hyperref[u_c7s6_ex01]{第六节例1}\else 第六节例1\fi{}中，设物体受弹性恢复力 $f$ 和铅直干扰力 $F$ 的作用．试求物体的运动规律．
+\end{example}
+\WorkbookSpace
+
+\WorkbookExercises[6]{习题 7-8}\phantomsection\label{u_x78}
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,leftmargin=*]
+\WorkbookStart[6]
+\item\WorkbookItemBookmark{练习 1}{wb-u_q78_1}\label{u_q78_1} 求下列各微分方程的通解：
+\par\smallskip
+\begingroup\setcounter{enumii}{0}
+\makeatletter\def\p@enumii{}\makeatother
+\renewcommand{\theenumii}{\arabic{enumii}}
+\def\TongjiUpperEightPair#1#2#3#4{ \noindent\begin{minipage}[t]{.49\linewidth}\refstepcounter{enumii}\label{#1}（\arabic{enumii}）#2\end{minipage}\hfill \begin{minipage}[t]{.49\linewidth}\refstepcounter{enumii}\label{#3}（\arabic{enumii}）#4\end{minipage}\par\smallskip}
+\TongjiUpperEightPair{u_q78_1_1}{$2y''+y'-y=2\mathrm e^x$；}
+ {u_q78_1_2}{$y''+a^2y=\mathrm e^x$；}
+\TongjiUpperEightPair{u_q78_1_3}{$2y''+5y'=5x^2-2x-1$；}
+ {u_q78_1_4}{$y''+3y'+2y=3x\mathrm e^{-x}$；}
+\TongjiUpperEightPair{u_q78_1_5}{$y''-2y'+5y=\mathrm e^x\sin2x$；}
+ {u_q78_1_6}{$y''-6y'+9y=(x+1)\mathrm e^{3x}$；}
+\TongjiUpperEightPair{u_q78_1_7}{$y''+5y'+4y=3-2x$；}
+ {u_q78_1_8}{$y''+4y=x\cos x$；}
+\TongjiUpperEightPair{u_q78_1_9}{$y''+y=\mathrm e^x+\cos x$；}
+ {u_q78_1_10}{$y''-y=\sin^2x$．}
+\endgroup
+
+
+\WorkbookSpace
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 2}{wb-u_q78_2}\label{u_q78_2} 求下列各微分方程满足已给初值条件的特解：
+\begin{enumerate}[label=（\arabic*）,leftmargin=*]
+\item\label{u_q78_2_1} $y''+y+\sin2x=0,\ y|_{x=\pi}=1,\ y'|_{x=\pi}=1$；
+\item\label{u_q78_2_2} $y''-3y'+2y=5,\ y|_{x=0}=1,\ y'|_{x=0}=2$；
+\item\label{u_q78_2_3} $y''-10y'+9y=\mathrm e^{2x},\ y|_{x=0}=\dfrac67,\ y'|_{x=0}=\dfrac{33}7$；
+\item\label{u_q78_2_4} $y''-y=4x\mathrm e^x,\ y|_{x=0}=0,\ y'|_{x=0}=1$；
+\item\label{u_q78_2_5} $y''-4y'=5,\ y|_{x=0}=1,\ y'|_{x=0}=0$．
+\end{enumerate}
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 3}{wb-u_q78_3}\label{u_q78_3} 大炮以仰角 $\alpha$、初速度 $v_0$ 发射炮弹，若不计空气阻力，求弹道曲线．
+
+
+\WorkbookSpace
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 4}{wb-u_q78_4}\label{u_q78_4} 在 $RLC$ 含源串联电路中，电动势为 $E$ 的电源对电容器 $C$ 充电．已知 $E=20\;\mathrm V$，$C=0.2\;\mu\mathrm F$，$L=0.1\;\mathrm H$，$R=1\,000\;\Omega$，试求合上开关 $S$ 后的电流 $i(t)$ 及电压 $u_c(t)$．
+
+
+\WorkbookSpace
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 5}{wb-u_q78_5}\label{u_q78_5} 一链条悬挂在一钉子上，起动时一端离开钉子 $8\;\mathrm m$，另一端离开钉子 $12\;\mathrm m$，分别在以下两种情况下求链条滑下来所需要的时间：
+\begin{enumerate}[label=（\arabic*）,leftmargin=*]
+\item\label{u_q78_5_1} 若不计钉子对链条所产生的摩擦力；
+\item\label{u_q78_5_2} 若摩擦力的大小等于 $1\;\mathrm m$ 长的链条所受重力的大小．
+\end{enumerate}
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 6}{wb-u_q78_6}\label{u_q78_6} 设函数 $\varphi(x)$ 连续，且满足
+\[\varphi(x)=\mathrm e^x+\int_0^x t\varphi(t)\,\mathrm dt-x\int_0^x\varphi(t)\,\mathrm dt,\]
+求 $\varphi(x)$．
+
+
+\WorkbookSpace
+\end{enumerate}
+
+\WorkbookSection[2]{9}{\optionalmark 欧拉方程}\label{u_c7s9}
+
+\WorkbookStart[2]
+\begin{example*}\WorkbookItemBookmark{例}{wb-u_ex79}
+\phantomsection\label{u_ex79}求欧拉方程 $x^3y'''+x^2y''-4xy'=3x^2$ 的通解。
+\end{example*}
+\WorkbookSpace
+
+\WorkbookExercises[2]{\texorpdfstring{\textsuperscript{*}}{*}习题 7-9}\phantomsection\label{u_exercises79}
+求下列欧拉方程的通解：
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_q79_1}\WorkbookItemBookmark{练习 1}{wb-u_q79_1}1.\enspace $x^2y''+xy'-y=0$；
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_q79_2}\WorkbookItemBookmark{练习 2}{wb-u_q79_2}2.\enspace $y''-\dfrac{y'}x+\dfrac y{x^2}=\dfrac2x$；
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_q79_3}\WorkbookItemBookmark{练习 3}{wb-u_q79_3}3.\enspace $x^3y'''+3x^2y''-2xy'+2y=0$；
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_q79_4}\WorkbookItemBookmark{练习 4}{wb-u_q79_4}4.\enspace $x^2y''-2xy'+2y=\ln^2x-2\ln x$；
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_q79_5}\WorkbookItemBookmark{练习 5}{wb-u_q79_5}5.\enspace $x^2y''+xy'-4y=x^3$；
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_q79_6}\WorkbookItemBookmark{练习 6}{wb-u_q79_6}6.\enspace $x^2y''-xy'+4y=x\sin(\ln x)$；
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_q79_7}\WorkbookItemBookmark{练习 7}{wb-u_q79_7}7.\enspace $x^2y''-3xy'+4y=x+x^2\ln x$；
+\WorkbookSpace
+\WorkbookStart[2]
+\noindent\phantomsection\label{u_q79_8}\WorkbookItemBookmark{练习 8}{wb-u_q79_8}8.\enspace $x^3y'''+2xy'-2y=x^2\ln x+3x$。
+\WorkbookSpace
+
+\WorkbookSection[3]{10}{\optionalmark 常系数线性微分方程组解法举例}\label{u_c7s10}
+
+\WorkbookStart[3]
+\setcounter{example}{0}
+\begin{example}\WorkbookItemBookmark{例 1}{wb-u_c7s10_ex01}
+\label{u_c7s10_ex01}
+解微分方程组
+\begin{empheq}[left=\empheqlbrace]{align}
+\frac{\mathrm{d} y}{\mathrm{d} x}&=3y-2z,\tag{10-1}\label{u_c7s10_eq01}\\
+\frac{\mathrm{d} z}{\mathrm{d} x}&=2y-z.\tag{10-2}\label{u_c7s10_eq02}
+\end{empheq}
+\end{example}
+\WorkbookSpace
+
+\WorkbookStart[3]
+\setcounter{example}{1}
+\begin{example}\WorkbookItemBookmark{例 2}{wb-u_c7s10_ex02}
+\label{u_c7s10_ex02}
+解微分方程组
+\[\begin{cases}
+\dfrac{\mathrm{d}^2x}{\mathrm{d} t^2}+\dfrac{\mathrm{d} y}{\mathrm{d} t}-x=\mathrm{e}^t,\\[.65em]
+\dfrac{\mathrm{d}^2y}{\mathrm{d} t^2}+\dfrac{\mathrm{d} x}{\mathrm{d} t}+y=0.
+\end{cases}\]
+\end{example}
+\WorkbookSpace
+
+\WorkbookExercises[6]{\texorpdfstring{\textsuperscript{*}}{*}习题 7-10}\phantomsection\label{u_c7s10_exercises}
+
+\begin{enumerate}[label=\arabic*.,ref=\arabic*]
+\WorkbookStart[6]
+\item\WorkbookItemBookmark{练习 1}{wb-u_c7s10_q01}\label{u_c7s10_q01} 求下列微分方程组的通解：
+\setcounter{enumii}{0}
+
+\par\noindent \begin{minipage}[c]{0.44\linewidth}\refstepcounter{enumii}\label{u_c7s10_q01_p01}(\arabic{enumii})\enspace $\begin{cases}\dfrac{\mathrm{d} y}{\mathrm{d} x}=z,\\[.4em]\dfrac{\mathrm{d} z}{\mathrm{d} x}=y;\end{cases}$\end{minipage}\hfill \begin{minipage}[c]{0.55\linewidth}\refstepcounter{enumii}\label{u_c7s10_q01_p02}(\arabic{enumii})\enspace $\begin{cases}\dfrac{\mathrm{d}^2x}{\mathrm{d} t^2}=y,\\[.4em]\dfrac{\mathrm{d}^2y}{\mathrm{d} t^2}=x;\end{cases}$\end{minipage}\par\medskip
+\par\noindent \begin{minipage}[c]{0.44\linewidth}\refstepcounter{enumii}\label{u_c7s10_q01_p03}(\arabic{enumii})\enspace $\begin{cases}\dfrac{\mathrm{d} x}{\mathrm{d} t}+\dfrac{\mathrm{d} y}{\mathrm{d} t}=-x+y+3,\\[.4em]\dfrac{\mathrm{d} x}{\mathrm{d} t}-\dfrac{\mathrm{d} y}{\mathrm{d} t}=x+y-3;\end{cases}$\end{minipage}\hfill \begin{minipage}[c]{0.55\linewidth}\refstepcounter{enumii}\label{u_c7s10_q01_p04}(\arabic{enumii})\enspace $\begin{cases}\dfrac{\mathrm{d} x}{\mathrm{d} t}+5x+y=\mathrm{e}^t,\\[.4em]\dfrac{\mathrm{d} y}{\mathrm{d} t}-x-3y=\mathrm{e}^{2t};\end{cases}$\end{minipage}\par\medskip
+\par\noindent \begin{minipage}[c]{0.44\linewidth}\refstepcounter{enumii}\label{u_c7s10_q01_p05}(\arabic{enumii})\enspace $\begin{cases}\dfrac{\mathrm{d} x}{\mathrm{d} t}+2x+\dfrac{\mathrm{d} y}{\mathrm{d} t}+y=t,\\[.4em]5x+\dfrac{\mathrm{d} y}{\mathrm{d} t}+3y=t^2;\end{cases}$\end{minipage}\hfill \begin{minipage}[c]{0.55\linewidth}\refstepcounter{enumii}\label{u_c7s10_q01_p06}(\arabic{enumii})\enspace $\begin{cases}\dfrac{\mathrm{d} x}{\mathrm{d} t}-3x+2\dfrac{\mathrm{d} y}{\mathrm{d} t}+4y=2\sin t,\\[.4em]2\dfrac{\mathrm{d} x}{\mathrm{d} t}+2x+\dfrac{\mathrm{d} y}{\mathrm{d} t}-y=\cos t.\end{cases}$\end{minipage}\par\medskip
+
+
+\WorkbookSpace
+\WorkbookStart[6]
+\item\WorkbookItemBookmark{练习 2}{wb-u_c7s10_q02}\label{u_c7s10_q02} 求下列微分方程组满足所给初值条件的特解：
+\setcounter{enumii}{0}
+\par\noindent \begin{minipage}[c]{0.41\linewidth}\refstepcounter{enumii}\label{u_c7s10_q02_p01}(\arabic{enumii})\enspace $\begin{cases}\dfrac{\mathrm{d} x}{\mathrm{d} t}=y,\ x\big|_{t=0}=0,\\[.4em]\dfrac{\mathrm{d} y}{\mathrm{d} t}=-x,\ y\big|_{t=0}=1;\end{cases}$\end{minipage}\hfill \begin{minipage}[c]{0.58\linewidth}\refstepcounter{enumii}\label{u_c7s10_q02_p02}(\arabic{enumii})\enspace $\begin{cases}\dfrac{\mathrm{d}^2x}{\mathrm{d} t^2}+2\dfrac{\mathrm{d} y}{\mathrm{d} t}-x=0,\ x\big|_{t=0}=1,\\[.4em]\dfrac{\mathrm{d} x}{\mathrm{d} t}+y=0,\ y\big|_{t=0}=0;\end{cases}$\end{minipage}\par\medskip
+\par\noindent \begin{minipage}[c]{0.445\linewidth}\small\refstepcounter{enumii}\label{u_c7s10_q02_p03}(\arabic{enumii})\enspace $\begin{cases}\dfrac{\mathrm{d} x}{\mathrm{d} t}+3x-y=0,\ x\big|_{t=0}=1,\\[.4em]\dfrac{\mathrm{d} y}{\mathrm{d} t}-8x+y=0,\ y\big|_{t=0}=4;\end{cases}$\end{minipage}\hfill \begin{minipage}[c]{0.545\linewidth}\small\refstepcounter{enumii}\label{u_c7s10_q02_p04}(\arabic{enumii})\enspace $\begin{cases}2\dfrac{\mathrm{d} x}{\mathrm{d} t}-4x+\dfrac{\mathrm{d} y}{\mathrm{d} t}-y=\mathrm{e}^{t},\ x\big|_{t=0}=\dfrac32,\\[.4em]\dfrac{\mathrm{d} x}{\mathrm{d} t}+3x+y=0,\ y\big|_{t=0}=0;\end{cases}$\end{minipage}\par\medskip
+\par\noindent \begin{minipage}[c]{1\linewidth}\refstepcounter{enumii}\label{u_c7s10_q02_p05}(\arabic{enumii})\enspace $\begin{cases}\dfrac{\mathrm{d} x}{\mathrm{d} t}+2x-\dfrac{\mathrm{d} y}{\mathrm{d} t}=10\cos t,\ x\big|_{t=0}=2,\\[.4em]\dfrac{\mathrm{d} x}{\mathrm{d} t}+\dfrac{\mathrm{d} y}{\mathrm{d} t}+2y=4\mathrm{e}^{-2t},\ y\big|_{t=0}=0;\end{cases}$\end{minipage}\par\medskip
+\par\noindent \begin{minipage}[c]{1\linewidth}\refstepcounter{enumii}\label{u_c7s10_q02_p06}(\arabic{enumii})\enspace $\begin{cases}\dfrac{\mathrm{d} x}{\mathrm{d} t}-x+\dfrac{\mathrm{d} y}{\mathrm{d} t}+3y=\mathrm{e}^{-t}-1,\ x\big|_{t=0}=\dfrac{48}{49},\\[.4em]\dfrac{\mathrm{d} x}{\mathrm{d} t}+2x+\dfrac{\mathrm{d} y}{\mathrm{d} t}+y=\mathrm{e}^{2t}+t,\ y\big|_{t=0}=\dfrac{95}{98}.\end{cases}$\end{minipage}\par\medskip
+
+
+\WorkbookSpace
+\end{enumerate}
+
+\WorkbookExercises[3]{总习题七}\phantomsection\label{u_c7ex}
+
+
+\markright{\protect\hyperref[u_c7ex]{总习题七}}
+\newcounter{tongjiReviewSevenSub}
+\newcommand{\TongjiReviewSevenSubquestion}[3]{\refstepcounter{tongjiReviewSevenSub}\label{#2}#1(\arabic{tongjiReviewSevenSub})\enspace#3}
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,leftmargin=*]
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 1}{wb-u_q7z_1}\label{u_q7z_1} 填空：
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,leftmargin=*]
+\item\label{u_q7z_1_p1} $xy'''+2x^2y'^2+x^3y=x^4+1$ 是\answerblank[2.2em]阶微分方程；
+\item\label{u_q7z_1_p2} 一阶线性微分方程 $y'+P(x)y=Q(x)$ 的通解为\answerblank[4em]。
+\item\label{u_q7z_1_p3} 与积分方程 $y=\displaystyle\int_{x_0}^x f(x,y)\,\mathrm dx$ 等价的微分方程初值问题是\answerblank[5.5em]。
+\item\label{u_q7z_1_p4} 已知 $y=1,y=x,y=x^2$ 是某二阶非齐次线性微分方程的三个解，则该方程的通解为\answerblank[7em]。
+\end{enumerate}
+
+
+\WorkbookSpace
+\WorkbookStart[6]
+\item\WorkbookItemBookmark{练习 2}{wb-u_q7z_2}\label{u_q7z_2} 以下两题中给出了四个结论，从中选出一个正确的结论：
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,leftmargin=*]
+\item\label{u_q7z_2_p1} 设非齐次线性微分方程 $y'+P(x)y=Q(x)$ 有两个不同的解：$y_1(x)$ 与 $y_2(x)$，$C$ 为任意
+常数，则该方程的通解是（\makebox[1.8em]{}）：
+\par\noindent\begin{tabularx}{\linewidth}{@{}XX@{}}
+\phantomsection\label{u_q7z_2_p1_a}(A) $C[y_1(x)-y_2(x)]$ &
+\phantomsection\label{u_q7z_2_p1_b}(B) $y_1(x)+C[y_1(x)-y_2(x)]$\\
+\phantomsection\label{u_q7z_2_p1_c}(C) $C[y_1(x)+y_2(x)]$ &
+\phantomsection\label{u_q7z_2_p1_d}(D) $y_1(x)+C[y_1(x)+y_2(x)]$
+\end{tabularx}
+
+\item\label{u_q7z_2_p2} 具有特解 $y_1=\mathrm e^{-x},y_2=2x\mathrm e^{-x},y_3=3\mathrm e^x$ 的三阶常系数齐次线性微分方程是（\makebox[1.8em]{}）。
+\par\noindent\begin{tabularx}{\linewidth}{@{}XX@{}}
+\phantomsection\label{u_q7z_2_p2_a}(A) $y'''-y''-y'+y=0$ &
+\phantomsection\label{u_q7z_2_p2_b}(B) $y'''+y''-y'-y=0$\\
+\phantomsection\label{u_q7z_2_p2_c}(C) $y'''-6y''+11y'-6y=0$ &
+\phantomsection\label{u_q7z_2_p2_d}(D) $y'''-2y''-y'+2y=0$
+\end{tabularx}
+\end{enumerate}
+
+
+\WorkbookSpace
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 3}{wb-u_q7z_3}\label{u_q7z_3} 求以下列各式所表示的函数为通解的微分方程：
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,leftmargin=*]
+\item\label{u_q7z_3_p1} $(x+C)^2+y^2=1$（其中 $C$ 为任意常数）；
+\item\label{u_q7z_3_p2} $y=C_1\mathrm e^x+C_2\mathrm e^{2x}$（其中 $C_1,C_2$ 为任意常数）。
+\end{enumerate}
+\Needspace{8\baselineskip}
+
+
+\WorkbookSpace
+\WorkbookStart[6]
+\item\WorkbookItemBookmark{练习 4}{wb-u_q7z_4}\label{u_q7z_4} 求下列微分方程的通解：
+\setcounter{tongjiReviewSevenSub}{0}
+\par\noindent
+{\renewcommand{\arraystretch}{1.35}\begin{tabular}{@{}p{.475\linewidth}@{\hspace{.04\linewidth}}p{.475\linewidth}@{}}
+\TongjiReviewSevenSubquestion{}{u_q7z_4_p1}{$xy'+y=2\sqrt{xy}$；}&
+\TongjiReviewSevenSubquestion{}{u_q7z_4_p2}{$xy'\ln x+y=ax(\ln x+1)$；}\\
+\TongjiReviewSevenSubquestion{}{u_q7z_4_p3}{$\dfrac{\mathrm dy}{\mathrm dx}=\dfrac y{2(\ln y-x)}$；}&
+\TongjiReviewSevenSubquestion{\textsuperscript{*}}{u_q7z_4_p4}{$\dfrac{\mathrm dy}{\mathrm dx}+xy-x^3y^3=0$；}\\
+\TongjiReviewSevenSubquestion{}{u_q7z_4_p5}{$y''+y'^2+1=0$；}&
+\TongjiReviewSevenSubquestion{}{u_q7z_4_p6}{$yy''-y'^2-1=0$；}\\
+\TongjiReviewSevenSubquestion{}{u_q7z_4_p7}{$y''+2y'+5y=\sin2x$；}&
+\TongjiReviewSevenSubquestion{}{u_q7z_4_p8}{$y'''+y''-2y'=x(\mathrm e^x+4)$；}\\
+\TongjiReviewSevenSubquestion{\textsuperscript{*}}{u_q7z_4_p9}{$(y^4-3x^2)\,\mathrm dy+xy\,\mathrm dx=0$；}&
+\TongjiReviewSevenSubquestion{}{u_q7z_4_p10}{$y'+x=\sqrt{x^2+y}$。}
+\end{tabular}\par}
+
+
+\WorkbookSpace
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 5}{wb-u_q7z_5}\label{u_q7z_5} 求下列微分方程满足所给初值条件的特解：
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,leftmargin=*]
+\refstepcounter{enumii}\item[\textsuperscript{*}(\arabic{enumii})]\label{u_q7z_5_p1} $y^3\mathrm dx+2(x^2-xy^2)\,\mathrm dy=0,x=1$ 时 $y=1$；
+\item\label{u_q7z_5_p2} $y''-ay'^2=0,x=0$ 时 $y=0,y'=-1$；
+\item\label{u_q7z_5_p3} $2y''-\sin2y=0,x=0$ 时 $y=\dfrac\pi2,y'=1$；
+\item\label{u_q7z_5_p4} $y''+2y'+y=\cos x,x=0$ 时 $y=0,y'=\dfrac32$。
+\end{enumerate}
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 6}{wb-u_q7z_6}\label{u_q7z_6} 已知某曲线经过点 $(1,1)$，它的切线在纵轴上的截距等于切点的横坐标。求它的方程。
+
+
+\WorkbookSpace
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 7}{wb-u_q7z_7}\label{u_q7z_7} 已知某车间的体积为 $30\times30\times6\,\mathrm m^3$，其中的空气含 $0.12\%$ 的 $\mathrm{CO}_2$（以体积计算）。现以含 $\mathrm{CO}_2\ 0.04\%$ 的新鲜空气输入，问每分钟应输入多少，才能在 $30$ min 后使车间空气中 $\mathrm{CO}_2$ 的含量不超过 $0.06\%$？（假定输入的新鲜空气与原有空气很快混合均匀后，以相同的流量排出。）
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 8}{wb-u_q7z_8}\label{u_q7z_8} 设可导函数 $\varphi(x)$ 满足
+\[\varphi(x)\cos x+2\int_0^x\varphi(t)\sin t\,\mathrm dt=x+1,\]
+求 $\varphi(x)$。
+
+
+\WorkbookSpace
+\WorkbookStart[2]
+\item\WorkbookItemBookmark{练习 9}{wb-u_q7z_9}\label{u_q7z_9} 设光滑曲线 $y=\varphi(x)$ 过原点，且当 $x>0$ 时 $\varphi(x)>0$。对应于 $[0,x]$ 一段曲线的弧长为 $\mathrm e^x-1$，求 $\varphi(x)$。
+
+
+\WorkbookSpace
+\WorkbookStart[3]
+\item\WorkbookItemBookmark{练习 10}{wb-u_q7z_10}\label{u_q7z_10} 设 $y_1(x),y_2(x)$ 是二阶齐次线性方程 $y''+p(x)y'+q(x)y=0$ 的两个解，令
+\[W(x)=
+\begin{vmatrix}y_1(x)&y_2(x)\\y'_1(x)&y'_2(x)\end{vmatrix}
+=y_1(x)y'_2(x)-y'_1(x)y_2(x),\]
+证明：
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,leftmargin=*]
+\item\label{u_q7z_10_p1} $W(x)$ 满足方程 $W'+p(x)W=0$；
+
+\item\label{u_q7z_10_p2} $W(x)=W(x_0)\mathrm e^{-\int_{x_0}^x p(t)\,\mathrm dt}$。
+\end{enumerate}
+
+
+\WorkbookSpace
+\refstepcounter{enumi}\WorkbookStart[3]
+\item[\textsuperscript{*}\arabic{enumi}.]\WorkbookItemBookmark{* 练习 11}{wb-u_q7z_11}\label{u_q7z_11} 求下列欧拉方程的通解：
+\setcounter{tongjiReviewSevenSub}{0}
+\par\noindent\begin{tabular}{@{}p{.475\linewidth}@{\hspace{.04\linewidth}}p{.475\linewidth}@{}}
+\TongjiReviewSevenSubquestion{}{u_q7z_11_p1}{$x^2y''+3xy'+y=0$；}&
+\TongjiReviewSevenSubquestion{}{u_q7z_11_p2}{$x^2y''-4xy'+6y=x$。}
+\end{tabular}\par
+
+
+\WorkbookSpace
+\refstepcounter{enumi}\WorkbookStart[6]
+\item[\textsuperscript{*}\arabic{enumi}.]\WorkbookItemBookmark{* 练习 12}{wb-u_q7z_12}\label{u_q7z_12} 求下列常系数线性微分方程组的通解：
+\setcounter{tongjiReviewSevenSub}{0}
+\par\noindent\begin{tabular}{@{}p{.445\linewidth}@{\hspace{.03\linewidth}}p{.52\linewidth}@{}}
+\TongjiReviewSevenSubquestion{}{u_q7z_12_p1}{$\begin{cases}
+\dfrac{\mathrm dx}{\mathrm dt}+2\dfrac{\mathrm dy}{\mathrm dt}+y=0,\\[4pt]
+3\dfrac{\mathrm dx}{\mathrm dt}+2x+4\dfrac{\mathrm dy}{\mathrm dt}+3y=t
+\end{cases}$；}&
+\TongjiReviewSevenSubquestion{}{u_q7z_12_p2}{$\begin{cases}
+\dfrac{\mathrm d^2 x}{\mathrm dt^2}+2\dfrac{\mathrm dx}{\mathrm dt}+x+\dfrac{\mathrm dy}{\mathrm dt}+y=0,\\[4pt]
+\dfrac{\mathrm dx}{\mathrm dt}+x+\dfrac{\mathrm d^2 y}{\mathrm dt^2}+2\dfrac{\mathrm dy}{\mathrm dt}+y=\mathrm e^t
+\end{cases}$。}
+\end{tabular}\par
+
+
+\WorkbookSpace
+\end{enumerate}

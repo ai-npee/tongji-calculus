@@ -1,0 +1,15 @@
+% 图3-14，原印157，铁路、公路、距离和工厂轮廓均为矢量。
+\begin{tikzpicture}[x=8mm,y=7mm,>=Stealth,font=\footnotesize,line cap=round]
+\draw[line width=2.7pt,line cap=butt] (0,0)--(5.3,0);
+\draw[white,line width=1.25pt,line cap=butt,dash pattern=on 2.8mm off 4.5mm] (.1,0)--(5.25,0);
+\draw[double,double distance=.8pt,line width=.35pt] (0,-1.95)--(1.25,0);
+\draw[<->,thin] (0,-.10)--(0,-1.88);
+\fill (-.31,-2.16)--(-.31,-1.67)--(-.23,-1.67)--(-.23,-1.94)--(-.04,-1.81)--(-.04,-1.97)--(.09,-1.86)--(.09,-2.01)--(.25,-1.93)--(.25,-2.16)--cycle;
+\foreach \x in {-.16,-.02,.13}\fill[white] (\x,-2.07) circle[radius=.30mm];
+\node[left,inner sep=2pt] at (0,0) {$A$};
+\node[right,inner sep=2pt] at (5.3,0) {$B$};
+\node[below right,inner sep=2pt] at (1.24,0) {$D$};
+\node[below,inner sep=3pt] at (-.03,-2.16) {$C$};
+\node[below,inner sep=3pt] at (2.78,0) {$100\,\mathrm{km}$};
+\node[fill=white,inner sep=.55pt] at (-.02,-.97) {$20\,\mathrm{km}$};
+\end{tikzpicture}

@@ -1,0 +1,25 @@
+% 原印283，非旋转的轴向立体、两端面、变化的截面与薄片；真矢量。
+\begin{tikzpicture}[x=.81cm,y=.89cm,>=stealth,line cap=round,line join=round,font=\small]
+\draw[thick] (.48,.65) .. controls (1.04,.78) and (1.41,.80) .. (1.82,1.03)
+ .. controls (2.24,1.28) and (2.76,1.40) .. (3.21,1.29)
+ .. controls (3.65,1.20) and (4.13,.80) .. (4.57,.79);
+\draw[thick] (.48,-.65) .. controls (.90,-.83) and (1.40,-.77) .. (1.94,-.98)
+ .. controls (2.38,-1.20) and (2.98,-1.36) .. (3.35,-1.24)
+ .. controls (3.86,-1.05) and (4.02,-.80) .. (4.57,-.79);
+\draw[thick] (.48,.65) .. controls (.16,.36) and (.19,-.48) .. (.48,-.65);
+\draw[dashed] (.48,.65) .. controls (.92,.32) and (.91,-.44) .. (.48,-.65);
+\draw[thick] (4.57,.79) .. controls (4.13,.78) and (4.05,-.65) .. (4.57,-.79)
+ .. controls (4.94,-.68) and (5.01,.56) .. (4.57,.79);
+\filldraw[fill=black!73,thick] (2.05,1.14) .. controls (2.06,.79) and (1.66,.26) .. (1.68,-.12)
+ .. controls (1.67,-.51) and (1.95,-1.15) .. (2.16,-1.07)
+ --(2.53,-1.12) .. controls (2.24,-.78) and (2.06,-.37) .. (2.09,.02)
+ .. controls (2.12,.49) and (2.35,.92) .. (2.36,1.15)--cycle;
+\filldraw[fill=black!39,thick] (2.37,1.15) .. controls (2.68,1.04) and (2.67,.47) .. (2.72,.22)
+ .. controls (2.92,-.45) and (2.82,-1.15) .. (2.53,-1.12)
+ .. controls (2.21,-.94) and (2.06,-.50) .. (2.09,.02)
+ .. controls (2.13,.56) and (2.31,.90) .. (2.37,1.15);
+\draw[dashed] (2.73,1.32) .. controls (3.09,1.02) and (3.05,.35) .. (3.12,.12)
+ .. controls (3.36,-.70) and (2.98,-1.12) .. (2.75,-1.31);
+\draw[->] (-.31,0)--(5.48,0) node[below left] {$x$};
+\foreach \xx/\tag in {-.28/O,.49/a,1.94/x,2.75/{x+\mathrm dx},4.65/b}{\node[below,inner sep=1.3pt,fill=white,fill opacity=.65,text opacity=1] at (\xx,0) {$\tag$};}
+\end{tikzpicture}

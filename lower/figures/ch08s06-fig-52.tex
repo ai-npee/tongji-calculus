@@ -1,0 +1,14 @@
+\begin{tikzpicture}[>={Stealth[length=6.7pt,width=3.45pt,inset=.7pt]},line cap=round,line join=round,inner sep=1.15pt,line width=.85pt,x=.79cm,y=.79cm]
+\coordinate (O) at (0,0);
+\draw[->,thin] (O)--(0,4.8) node[left] {$z$};
+\draw[->,thin] (O)--(-1.35,-1.20) node[right] {$x$};
+\draw[->,thin] (O)--(2.28,0) node[below left] {$y$};
+\shade[inner color=white,outer color=black!87,draw=black] (-.99,2.30)--(-.99,.04)
+  arc (180:360:.99 and .68)--(.99,2.30)--cycle;
+\draw[dashed,thin] (-.99,.04) arc (180:0:.99 and .68) (0,0)--(-.77,-.68) (0,0)--(.99,0);
+\shade[inner color=white,outer color=black!60,rotate around={-22:(0,2.42)},draw=black]
+  (0,2.42) ellipse [x radius=.96,y radius=1.27];
+\draw[thin] (-1.54,2.33)--(1.52,2.33) (-.83,.65)--(.84,4.18) (0,2.33)--(0,4.8);
+\draw[dashed,thin] (0,0)--(0,2.33);
+\node[below right] at (O) {$O$};
+\end{tikzpicture}

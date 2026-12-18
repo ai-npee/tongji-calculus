@@ -1,0 +1,15 @@
+% 图3-21，原印162。扁杆、支点、配重与力。
+\begin{tikzpicture}[x=8mm,y=7mm,>=Stealth,font=\scriptsize,line cap=round]
+\draw[semithick] (0,0) rectangle (4.46,.117);
+\draw[thin] (0,0)--(-.23,-.30)--(.26,-.30)--cycle;
+\foreach \s in {-.20,0,.20}{\draw[thin] (\s,-.30)--({\s-.16},-.48);}
+\node[left] at (0,.04) {支点};
+\draw[thin] (.39,0)--(.39,-1.0);
+\draw[pattern=north east lines,semithick] (-.04,-1.0) rectangle (.82,-1.84);
+\node[below] at (.39,-1.84) {$49\,\mathrm{kg}$};
+\draw[->,semithick] (4.46,0)--(4.46,1.57) node[below right] {$F$};
+\draw[thin] (0,.29)--(0,.67) (.39,.29)--(.39,.67);
+\draw[->,thin] (-.61,.50)--(0,.50);
+\draw[<-,thin] (.39,.50)--(1.03,.50);
+\node[above] at (.19,.64) {$0.1\,\mathrm m$};
+\end{tikzpicture}

@@ -1,0 +1,34 @@
+% 原印329上，习题7-5到第4题；稍后同叶开始第六节。
+\begingroup\setcounter{enumii}{0}\renewcommand{\theenumii}{\arabic{enumii}}
+\def\TJSSevenFivePart#1#2{\refstepcounter{enumii}\label{#1}(\arabic{enumii})\enspace$\displaystyle #2$}
+\def\TJSSevenFiveRow#1#2{\par\noindent\begin{tabular}{@{}p{.48\linewidth}@{\hspace{.02\linewidth}}p{.49\linewidth}@{}}#1&#2\end{tabular}\par\smallskip}
+\TJSSevenFiveRow{\TJSSevenFivePart{u_c7s5_q01a}{y''=x+\sin x\,;}}{\TJSSevenFivePart{u_c7s5_q01b}{y'''=x\mathrm e^x\,;}}
+\TJSSevenFiveRow{\TJSSevenFivePart{u_c7s5_q01c}{y''=\frac{1}{1+x^2}\,;}}{\TJSSevenFivePart{u_c7s5_q01d}{y''=1+y'^2\,;}}
+\TJSSevenFiveRow{\TJSSevenFivePart{u_c7s5_q01e}{y''=y'+x\,;}}{\TJSSevenFivePart{u_c7s5_q01f}{xy''+y'=0\,;}}
+\TJSSevenFiveRow{\TJSSevenFivePart{u_c7s5_q01g}{yy''+2y'^2=0\,;}}{\TJSSevenFivePart{u_c7s5_q01h}{y^3y''-1=0\,;}}
+\TJSSevenFiveRow{\TJSSevenFivePart{u_c7s5_q01i}{y''=\frac1{\sqrt y}\,;}}{\TJSSevenFivePart{u_c7s5_q01j}{y''=(y')^3+y'.}}
+\endgroup
+\item\label{u_c7s5_q02} 求下列各微分方程满足所给初值条件的特解：
+\begin{enumerate}[label=(\arabic*),ref=\arabic*]
+\item\label{u_c7s5_q02a} $y^3y''+1=0,\left.y\right|_{x=1}=1,\left.y'\right|_{x=1}=0$；
+\item\label{u_c7s5_q02b} $y''-ay'^2=0,\left.y\right|_{x=0}=0,\left.y'\right|_{x=0}=-1$；
+\item\label{u_c7s5_q02c} $y'''=\mathrm e^{ax},\left.y\right|_{x=1}=\left.y'\right|_{x=1}=\left.y''\right|_{x=1}=0$；
+\item\label{u_c7s5_q02d} $y''=\mathrm e^{2y},\left.y\right|_{x=0}=\left.y'\right|_{x=0}=0$；
+\item\label{u_c7s5_q02e} $y''=3\sqrt y,\left.y\right|_{x=0}=1,\left.y'\right|_{x=0}=2$；
+\item\label{u_c7s5_q02f} $y''+(y')^2=1,\left.y\right|_{x=0}=0,\left.y'\right|_{x=0}=0$．
+\end{enumerate}
+\item\label{u_c7s5_q03} 试求 $y''=x$ 的经过点 $M(0,1)$ 且在此点与直线 $y=\dfrac x2+1$ 相切的积分曲线．
+\item\label{u_c7s5_q04} 设有一质量为 $m$ 的物体在空中由静止开始下落，如果空气阻力 $R=cv$（其中 $c$ 为常数，$v$ 为物体运动的速度），试求物体下落的距离 $s$ 与时间 $t$ 的函数关系．
+\end{enumerate}
+\section{高阶线性微分方程}\label{u_c7s6}
+本节和以下两节，我们将讨论在实际问题中应用得较多的所谓\CJKunderwave{高阶线性微分方程}．讨论时以二阶线性微分方程为主．
+\subsection{二阶线性微分方程举例}\label{u_c7s6_intro}
+\begin{example}\label{u_c7s6_ex01}
+设有一个弹簧，它的上端固定，下端挂一个质量为 $m$ 的物体．当物体处于静止状态时，作用在物体上的重力与弹性力大小相等、方向相反．这个位置就是物体的平衡位置．如\hyperref[u_c7s6_fig08]{图 7-8}，取 $x$ 轴铅直向下，并取物体的平衡位置为坐标原点．
+\begin{center}
+\adjustbox{max height=.25\textheight,max width=.82\linewidth}{\input{figures/figure-7-08.tex}}%
+\captionsetup{hypcap=false,labelsep=space,font={small,bf}}\captionof{figure}{}\label{u_c7s6_fig08}
+\end{center}
+如果使物体具有一个初始速度 $v_0\ne0$，那么物体便离开平衡位置，并在平衡位置附近做上下振动．在振动过程中，物体的位置 $x$ 随时间 $t$ 变化，即 $x$ 与 $t$ 之间存在函数关系：$x=x(t)$．要确定物体的振动规律，就要求出函数 $x=x(t)$．
+
+由力学知道，弹簧使物体回到平衡位置的弹性恢复力 $f$（它不包括在平衡位置时和重力 $mg$ 相平衡的那一部分弹性力）和物体离开平

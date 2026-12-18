@@ -1,0 +1,39 @@
+若利用公式\eqref{l_e102_1}来计算，则由于在区间 $[0,1]$ 及 $[1,4]$ 上表示 $\varphi_1(x)$ 的式子不同，所以要用经过交点 $(1,-1)$ 且平行于 $y$ 轴的直线 $x=1$ 把区域 $D$ 分成 $D_1$ 和 $D_2$ 两部分（\hyperref[l_f10_15]{图\,10--15}），其中
+\begin{align*}
+D_1&=\{(x,y)\mid-\sqrt{x}\leqslant y\leqslant\sqrt{x},\,0\leqslant x\leqslant1\},\\
+D_2&=\{(x,y)\mid x-2\leqslant y\leqslant\sqrt{x},\,1\leqslant x\leqslant4\}.
+\end{align*}
+\begin{figure}[H]
+\centering
+\begin{minipage}[b]{.46\linewidth}\centering\adjustbox{max width=\linewidth}{\input{figures/figure-10-14.tex}}\caption{}\label{l_f10_14}\end{minipage}\hfill
+\begin{minipage}[b]{.46\linewidth}\centering\adjustbox{max width=\linewidth}{\input{figures/figure-10-15.tex}}\caption{}\label{l_f10_15}\end{minipage}
+\end{figure}
+因此，根据二重积分的性质\,2，就有
+\begin{align*}
+\iint\limits_D xy\,\mathrm d\sigma
+&=\iint\limits_{D_1}xy\,\mathrm d\sigma+\iint\limits_{D_2}xy\,\mathrm d\sigma\\
+&=\int_0^1\left[\int_{-\sqrt{x}}^{\sqrt{x}}xy\,\mathrm dy\right]\mathrm dx
++\int_1^4\left[\int_{x-2}^{\sqrt{x}}xy\,\mathrm dy\right]\mathrm dx .
+\end{align*}
+由此可见，这里用公式\eqref{l_e102_1}来计算需要化为两个二次积分．
+\end{proof}
+上述几个例子说明，在化二重积分为二次积分时，为了计算简便，需要选择恰当的二次积分的次序．这时，既要考虑积分区域 $D$ 的形状，又要考虑被积函数 $f(x,y)$ 的特性．
+\begin{example}\label{l_ex102_4}
+求两个底圆半径都等于 $R$ 的直交圆柱面所围成的立体的体积．
+\end{example}
+\begin{proof}[解]
+设这两个圆柱面的方程分别为
+\[
+x^2+y^2=R^2\qquad\text{及}\qquad x^2+z^2=R^2.
+\]
+利用立体关于坐标平面的对称性，只要算出它在第一卦限部分（\hyperref[l_f10_16a]{图\,10--16(a)}）的体积 $V_1$，然后再乘 8 就行了．
+
+所求立体在第一卦限部分可以看成是一个曲顶柱体，它的底为
+\[
+D=\{(x,y)\mid0\leqslant y\leqslant\sqrt{R^2-x^2},\,0\leqslant x\leqslant R\},
+\]
+如\hyperref[l_f10_16b]{图\,10--16(b)}所示．它的顶是柱面 $z=\sqrt{R^2-x^2}$．于是，
+\[
+V_1=\iint\limits_D\sqrt{R^2-x^2}\,\mathrm d\sigma .
+\]
+利用公式\eqref{l_e102_1}，得

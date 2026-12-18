@@ -1,0 +1,72 @@
+% Original printed folio 131; native LaTeX. No forced page break.
+% 原印131，柯西中值定理证明终结。
+
+\par 因为\par
+
+
+\[\varphi(x)=f(x)-\frac{f(b)-f(a)}{F(b)-F(a)}F(x)=\frac{[F(b)-F(a)]f(x)-[f(b)-f(a)]F(x)}{F(b)-F(a)},\]
+
+
+\[\varphi(a)=\frac{[F(b)-F(a)]f(a)-[f(b)-f(a)]F(a)}{F(b)-F(a)}=\frac{F(b)f(a)-F(a)f(b)}{F(b)-F(a)},\]
+
+
+\[\varphi(b)=\frac{[F(b)-F(a)]f(b)-[f(b)-f(a)]F(b)}{F(b)-F(a)}=\frac{F(b)f(a)-F(a)f(b)}{F(b)-F(a)},\]
+
+
+\par\noindent 所以\par
+
+
+\[\varphi(a)=\varphi(b)=\frac{F(b)f(a)-F(a)f(b)}{F(b)-F(a)}.\]
+
+
+\par 由以上分析可知，可以通过引入辅助函数 $\varphi(x)$，对 $\varphi(x)$ 应用\hyperref[u_c3s1_rolle]{罗尔定理}来证明本定理．\par
+
+
+\begin{proof}[证]
+首先注意到 $F(b)-F(a)\ne0$．这是由于
+
+\[F(b)-F(a)=F'(\eta)(b-a),\]
+
+
+\par\noindent 其中 $a<\eta<b$，根据假定 $F'(\eta)\ne0$，又 $b-a\ne0$，所以\par
+
+
+\[F(b)-F(a)\ne0.\]
+
+
+\par 设辅助函数\par
+
+
+\[\varphi(x)=f(x)-\frac{f(b)-f(a)}{F(b)-F(a)}F(x),\]
+
+
+\par\noindent 显然，$\varphi(x)$ 在闭区间 $[a,b]$ 上连续，在开区间 $(a,b)$ 内可导，且\par
+
+
+\[\varphi(a)=\varphi(b)=\frac{F(b)f(a)-F(a)f(b)}{F(b)-F(a)},\]
+
+
+\par\noindent 故 $\varphi(x)$ 适合\hyperref[u_c3s1_rolle]{罗尔定理}的条件，因此在 $(a,b)$ 内至少有一点 $\xi$，使\par
+
+
+\[\varphi'(\xi)=f'(\xi)-\frac{f(b)-f(a)}{F(b)-F(a)}F'(\xi)=0,\]
+
+
+\par\noindent 由此得\par
+
+
+\[\frac{f(b)-f(a)}{F(b)-F(a)}=\frac{f'(\xi)}{F'(\xi)}.\]
+
+
+\par\noindent 定理证毕．\par
+
+\end{proof}
+
+
+\par 很明显，如果取 $F(x)=x$，那么 $F(b)-F(a)=b-a,F'(x)=1$，因而公式\hyperref[u_c3s1_form04]{(1-4)}就可以写成：\par
+
+
+\[f(b)-f(a)=f'(\xi)(b-a)\quad(a<\xi<b),\]
+
+
+\par\noindent 这样就变成\hyperref[u_c3s1_form01]{拉格朗日中值公式}了．\par

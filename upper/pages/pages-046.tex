@@ -1,0 +1,111 @@
+% Original printed folio 046; native LaTeX. No forced page break.
+% 原印046；原PDF物理061；须按印号拼流，不单独编译。
+% 原印 46 首行；承原印 45。
+极限：$\displaystyle\lim_{x\to0}\frac{\sin x}{x}=1$ 及 $\displaystyle\lim_{x\to\infty}\left(1+\frac1x\right)^x=\mathrm e$．
+\par
+
+% 原印 46，PDF 物理 61；首句尾在 limits_open.tex。
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{判别法 I}]\phantomsection\label{u_c1s6_squeeze_sequence}
+\begingroup\bfseries 如果数列 $\{x_n\}$，$\{y_n\}$ 及 $\{z_n\}$ 满足下列条件：
+
+\begin{enumerate}[label=(\arabic*)]
+
+
+\item 从某项起，即 $\exists\,n_0\in\mathbf N_+$，当 $n>n_0$ 时，有
+
+\[y_n\leqslant x_n\leqslant z_n;\]
+
+
+\item $\displaystyle\lim_{n\to\infty}y_n=a$，$\displaystyle\lim_{n\to\infty}z_n=a$，
+\end{enumerate}
+
+
+\par\noindent 那么数列 $\{x_n\}$ 的极限存在，且 $\displaystyle\lim_{n\to\infty}x_n=a$．\par
+
+\endgroup
+\end{trivlist}
+
+
+\begin{proof}[证]
+因 $y_n\to a$，$z_n\to a$，所以根据数列极限的定义，$\forall\,\varepsilon>0$，$\exists$ 正整数 $N_1$，当 $n>N_1$ 时，有 $|y_n-a|<\varepsilon$；又 $\exists$ 正整数 $N_2$，当 $n>N_2$ 时，有 $|z_n-a|<\varepsilon$．现在取 $N=\max\{n_0,N_1,N_2\}$，则当 $n>N$ 时，有
+
+\[|y_n-a|<\varepsilon,\qquad |z_n-a|<\varepsilon\]
+
+
+\par\noindent 同时成立，即\par
+
+
+\[a-\varepsilon<y_n<a+\varepsilon,\qquad a-\varepsilon<z_n<a+\varepsilon\]
+
+
+\par\noindent 同时成立．又因当 $n>N$ 时，$x_n$ 介于 $y_n$ 和 $z_n$ 之间，从而有\par
+
+
+\[a-\varepsilon<y_n\leqslant x_n\leqslant z_n<a+\varepsilon,\]
+
+
+\par\noindent 即\par
+
+
+\[|x_n-a|<\varepsilon\]
+
+
+\par\noindent 成立．这就证明了 $\displaystyle\lim_{n\to\infty}x_n=a$．\par
+
+\end{proof}
+
+
+\par 上述数列极限存在准则可以推广到函数的极限：\par
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{判别法}]\phantomsection\label{u_c1s6_squeeze_function}
+\begingroup\bfseries 如果
+
+\begin{enumerate}[label=(\arabic*)]
+
+
+\item 当 $x\in\mathring U(x_0,r)$（或 $|x|>M$）时，
+
+\[g(x)\leqslant f(x)\leqslant h(x);\]
+
+
+\item $\displaystyle\lim_{\substack{x\to x_0\\(x\to\infty)}}g(x)=A$，$\displaystyle\lim_{\substack{x\to x_0\\(x\to\infty)}}h(x)=A$，
+\end{enumerate}
+
+
+\par\noindent 那么 $\displaystyle\lim_{\substack{x\to x_0\\(x\to\infty)}}f(x)$ 存在，且等于 $A$．\par
+
+\endgroup
+\end{trivlist}
+
+
+\par\noindent \begin{minipage}[c]{.53\linewidth}
+%
+
+
+\par \hyperref[u_c1s6_squeeze_sequence]{I}及\hyperref[u_c1s6_squeeze_function]{I′}称为\CJKunderwave{夹逼准则}．\par
+
+
+\par 作为\hyperref[u_c1s6_squeeze_function]{I′}的应用，下面证明一个重要的极限\par
+
+
+\[\lim_{x\to0}\frac{\sin x}{x}=1.\]
+
+
+\par 首先注意到，函数 $\dfrac{\sin x}{x}$ 对于一切 $x\ne0$ 都有定义．\par
+
+
+\end{minipage}\hfill\begin{minipage}[c]{.44\linewidth}
+
+\centering
+\setcounter{figure}{29}
+\input{figures/quarter-circle.tex}
+\captionof{figure}{}\label{u_c1s6_circle_figure}
+
+\end{minipage}\par
+
+
+\par 在\hyperref[u_c1s6_circle_figure]{图 1-30}所示的四分之一的单位圆中，设圆心%

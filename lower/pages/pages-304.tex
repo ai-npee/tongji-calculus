@@ -1,0 +1,25 @@
+\begin{equation}\tag{6-4}\label{l_c12s6_eq04}
+\int_{x_0}^{x}s(x)\,\mathrm dx=\int_{x_0}^{x}u_1(x)\,\mathrm dx+\int_{x_0}^{x}u_2(x)\,\mathrm dx+\cdots+\int_{x_0}^{x}u_n(x)\,\mathrm dx+\cdots,
+\end{equation}
+其中 \(a\leq x_0<x\leq b\)，并且上式右端的级数在 \([a,b]\) 上也一致收敛．
+\end{theorem}
+\begin{proof} 因为级数 \(\displaystyle\sum_{n=1}^{\infty}u_n(x)\) 在 \([a,b]\) 上一致收敛，由\hyperref[l_c12s6_thm01]{定理 1}，\(s(x),r_n(x)\) 都在 \([a,b]\) 上连续，所以积分 \(\displaystyle\int_{x_0}^{x}s(x)\,\mathrm dx\)，\(\displaystyle\int_{x_0}^{x}r_n(x)\,\mathrm dx\) 存在，从而有
+\[\left|\int_{x_0}^{x}s(x)\,\mathrm dx-\int_{x_0}^{x}s_n(x)\,\mathrm dx\right|
+=\left|\int_{x_0}^{x}r_n(x)\,\mathrm dx\right|\leq\int_{x_0}^{x}|r_n(x)|\,\mathrm dx.\]
+又由级数的一致收敛性，对任给正数 \(\varepsilon\)，必有 \(N=N(\varepsilon)\)，使得当 \(n>N\) 时，对 \([a,b]\) 上的一切 \(x\)，都有
+\[|r_n(x)|<\frac{\varepsilon}{b-a}.\]
+于是，当 \(n>N\) 时有
+\[\left|\int_{x_0}^{x}s(x)\,\mathrm dx-\int_{x_0}^{x}s_n(x)\,\mathrm dx\right|
+\leq\int_{x_0}^{x}|r_n(x)|\,\mathrm dx<\frac{\varepsilon}{b-a}(x-x_0)\leq\varepsilon.\]
+根据极限的定义，有
+\[\int_{x_0}^{x}s(x)\,\mathrm dx
+=\lim_{n\to\infty}\int_{x_0}^{x}s_n(x)\,\mathrm dx
+=\lim_{n\to\infty}\sum_{i=1}^{n}\int_{x_0}^{x}u_i(x)\,\mathrm dx,\]
+即
+\[\int_{x_0}^{x}s(x)\,\mathrm dx=\sum_{i=1}^{\infty}\int_{x_0}^{x}u_i(x)\,\mathrm dx.\]
+由于 \(N\) 只依赖于 \(\varepsilon\) 而与 \(x_0,x\) 无关，所以级数 \(\displaystyle\sum_{i=1}^{\infty}\int_{x_0}^{x}u_i(x)\,\mathrm dx\) 在 \([a,b]\) 上一致收敛．
+\end{proof}
+\begin{theorem}\label{l_c12s6_thm03} 如果级数 \(\displaystyle\sum_{n=1}^{\infty}u_n(x)\) 在区间 \([a,b]\) 上收敛于和 \(s(x)\)，它的各项 \(u_n(x)\) 都具有连续导数 \(u_n'(x)\)，并且级数 \(\displaystyle\sum_{n=1}^{\infty}u_n'(x)\) 在 \([a,b]\) 上一致收敛，那么级数 \(\displaystyle\sum_{n=1}^{\infty}u_n(x)\) 在 \([a,b]\) 上也一致收敛，且可逐项求导，即
+\begin{equation}\tag{6-5}\label{l_c12s6_eq05}s'(x)=u_1'(x)+u_2'(x)+\cdots+u_n'(x)+\cdots.\end{equation}
+\end{theorem}
+\begin{proof} 先证等式 \eqref{l_c12s6_eq05}．由于 \(\displaystyle\sum_{n=1}^{\infty}u_n'(x)\) 在 \([a,b]\) 上一致收敛，设其和为 \(\varphi(x)\)，即 \(\displaystyle\sum_{n=1}^{\infty}u_n'(x)=\varphi(x)\)，欲证 \eqref{l_c12s6_eq05} 只需证 \(\varphi(x)=s'(x)\) 就可以了．

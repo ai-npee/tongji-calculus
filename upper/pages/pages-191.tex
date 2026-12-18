@@ -1,0 +1,28 @@
+\begin{example}\label{u_c4s1_ex10} 求 \(\displaystyle\int(\mathrm e^x-3\cos x)\,\mathrm dx\)．
+\begin{proof}[解]\(\displaystyle\int(\mathrm e^x-3\cos x)\,\mathrm dx=\int\mathrm e^x\,\mathrm dx-3\int\cos x\,\mathrm dx=\mathrm e^x-3\sin x+C.\)\end{proof}\end{example}
+\begin{example}\label{u_c4s1_ex11} 求 \(\displaystyle\int2^x\mathrm e^x\,\mathrm dx\)．
+\begin{proof}[解] 因为
+\[2^x\mathrm e^x=(2\mathrm e)^x,\]
+所以可把 \(2\mathrm e\) 看作 \(a\)，并利用积分公式\hyperref[u_c4s1_table13]{\TongjiPrimitiveCircle{13}}，便得
+\[\int2^x\mathrm e^x\,\mathrm dx=\int(2\mathrm e)^x\,\mathrm dx=\frac{(2\mathrm e)^x}{\ln(2\mathrm e)}+C=\frac{2^x\mathrm e^x}{1+\ln2}+C.\]
+\end{proof}\end{example}
+\begin{example}\label{u_c4s1_ex12} 求 \(\displaystyle\int\tan^2x\,\mathrm dx\)．
+\begin{proof}[解] \hyperref[u_c4s1_table]{基本积分表}中没有这种类型的积分，先利用三角恒等式化成表中所列类型的积分，然后再逐项求积分．
+\[\int\tan^2x\,\mathrm dx=\int(\sec^2x-1)\,\mathrm dx=\int\sec^2x\,\mathrm dx-\int\mathrm dx=\tan x-x+C.\]
+\end{proof}\end{example}
+\begin{example}\label{u_c4s1_ex13} 求 \(\displaystyle\int\sin^2\frac x2\,\mathrm dx\)．
+\begin{proof}[解] \hyperref[u_c4s1_table]{基本积分表}中也没有这种类型的积分，同\hyperref[u_c4s1_ex12]{上例}一样，可以先利用三角恒等式变形，然后再逐项求积分．
+\begin{align*}
+\int\sin^2\frac x2\,\mathrm dx&=\int\frac12(1-\cos x)\,\mathrm dx=\frac12\int(1-\cos x)\,\mathrm dx\\
+&=\frac12\left(\int\mathrm dx-\int\cos x\,\mathrm dx\right)=\frac12(x-\sin x)+C.
+\end{align*}
+\end{proof}\end{example}
+\begin{example}\label{u_c4s1_ex14} 求 \(\displaystyle\int\frac1{\sin^2\frac x2\cos^2\frac x2}\,\mathrm dx\)．
+\begin{proof}[解] 同\hyperref[u_c4s1_ex13]{上例}一样，先利用三角恒等式变形，然后再求积分．
+\begin{align*}
+\int\frac1{\sin^2\frac x2\cos^2\frac x2}\,\mathrm dx&=\int\frac1{\left(\frac{\sin x}2\right)^2}\,\mathrm dx\\
+&=4\int\csc^2x\,\mathrm dx=-4\cot x+C.
+\end{align*}
+\end{proof}\end{example}
+\begin{example}\label{u_c4s1_ex15} 求 \(\displaystyle\int\frac{2x^4+x^2+3}{x^2+1}\,\mathrm dx\)．
+\begin{proof}[解] 被积函数的分子和分母都是多项式，通过多项式的除法，可以把它化成基本积分表中所列类型的积分，然后再逐项求积分．

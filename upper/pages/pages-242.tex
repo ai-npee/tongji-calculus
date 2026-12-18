@@ -1,0 +1,32 @@
+% 原印242。
+\[A=\int_0^\pi\sin x\,\mathrm dx=[-\cos x]_0^\pi=-(-1)-(-1)=2.\]
+\end{proof}\end{example}
+\begin{example}\label{u_c5s2_ex05}
+汽车以每小时 $36\ \mathrm{km}$ 速度在直道上行驶．到某处需要减速停车，设汽车以等加速度 $a=-5\ \mathrm{m/s^2}$ 刹车．问从开始刹车到停车，汽车驶过了多少距离？
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+首先要算出从开始刹车到停车经过的时间．设开始刹车的时刻为 $t=0$，此时汽车速度
+\[v_0=36\ \mathrm{km/h}=\frac{36\times1\,000}{3\,600}\ \mathrm{m/s}=10\ \mathrm{m/s}.\]
+刹车后汽车减速行驶，其速度为
+\[v(t)=v_0+at=10-5t.\]
+当汽车停住时，速度 $v(t)=0$，故从
+\[v(t)=10-5t=0\]
+解得
+\[t=\frac{10}{5}=2\ (\mathrm s).\]
+于是在这段时间内，汽车所驶过的距离为
+\[s=\int_0^2v(t)\,\mathrm dt=\int_0^2(10-5t)\,\mathrm dt=\left[10t-5\times\frac{t^2}{2}\right]_0^2=10\ (\mathrm m),\]
+即在刹车后，汽车需驶过 $10\ \mathrm m$ 才能停住．
+\end{proof}\end{example}
+\begin{example}\label{u_c5s2_ex06}
+证明积分中值定理：若函数 $f(x)$ 在闭区间 $[a,b]$ 上连续，则在开区间 $(a,b)$ 内至少存在一点 $\xi$，使
+\[\int_a^b f(x)\,\mathrm dx=f(\xi)(b-a)\quad (a<\xi<b).\]
+\begin{proof}[证]\renewcommand{\qedsymbol}{}
+因 $f(x)$ 连续，故它的原函数存在，设为 $F(x)$，即设在 $[a,b]$ 上 $F'(x)=f(x)$．根据牛顿–莱布尼茨公式，有
+\[\int_a^b f(x)\,\mathrm dx=F(b)-F(a).\]
+显然函数 $F(x)$ 在区间 $[a,b]$ 上满足微分中值定理的条件，因此按微分中值定理，在开区间 $(a,b)$ 内至少存在一点 $\xi$，使
+\[F(b)-F(a)=F'(\xi)(b-a),\ \xi\in(a,b),\]
+故
+\[\int_a^b f(x)\,\mathrm dx=f(\xi)(b-a),\ \xi\in(a,b).\]
+\end{proof}\end{example}
+本例的结论是上一节所述积分中值定理的改进．从本例的证明中不难看出积分中值定理与微分中值定理的联系．
+
+下面再举几个应用公式 \eqref{u_c5s2_eq02} 的例子．

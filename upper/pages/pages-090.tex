@@ -1,0 +1,74 @@
+% Original printed folio 090; native LaTeX. No forced page break.
+% 原印90，物理105；续定理3证明。
+
+\par\noindent 于是\par
+
+
+\[\lim_{\Delta x\to0}\frac{\Delta y}{\Delta x}=\lim_{\Delta x\to0}\left[f'(u)\frac{\Delta u}{\Delta x}+\alpha(\Delta u)\cdot\frac{\Delta u}{\Delta x}\right].\]
+
+
+\par\noindent 根据函数在某点可导必在该点连续的性质知道，当 $\Delta x\to0$ 时，$\Delta u\to0$，从而可以推知\par
+
+
+\[\lim_{\Delta x\to0}\alpha(\Delta u)=\lim_{\Delta u\to0}\alpha(\Delta u)=0.\]
+
+
+\par\noindent 又因 $u=g(x)$ 在点 $x$ 处可导，有\par
+
+
+\[\lim_{\Delta x\to0}\frac{\Delta u}{\Delta x}=g'(x),\]
+
+
+\par\noindent 故\par
+
+
+\[\lim_{\Delta x\to0}\frac{\Delta y}{\Delta x}=f'(u)\cdot\lim_{\Delta x\to0}\frac{\Delta u}{\Delta x},\]
+
+
+\par\noindent 即\par
+
+
+\[\frac{\mathrm dy}{\mathrm dx}=f'(u)\cdot g'(x).\]
+
+
+\par\noindent 这就是公式\hyperref[u_c2s2_chain_eq]{(2-6)}．\par
+
+\end{proof}
+
+\setcounter{example}{8}
+\begin{example}
+\label{u_c2s2_q_ex9}设 $y=\mathrm e^{x^3}$，求 $\dfrac{\mathrm dy}{\mathrm dx}$．
+
+\begin{proof}[解]
+$y=\mathrm e^{x^3}$ 可看作由 $y=\mathrm e^u,u=x^3$ 复合而成，因此
+
+\[\frac{\mathrm dy}{\mathrm dx}=\frac{\mathrm dy}{\mathrm du}\cdot\frac{\mathrm du}{\mathrm dx}=\mathrm e^u\cdot3x^2=3x^2\mathrm e^{x^3}.\]
+
+\end{proof}
+
+\end{example}
+
+\setcounter{example}{9}
+\begin{example}
+\label{u_c2s2_q_ex10}设 $y=\sin\dfrac{2x}{1+x^2}$，求 $\dfrac{\mathrm dy}{\mathrm dx}$．
+
+\begin{proof}[解]
+$y=\sin\dfrac{2x}{1+x^2}$ 可看作由 $y=\sin u,u=\dfrac{2x}{1+x^2}$ 复合而成．因
+
+\[\begin{aligned}
+\frac{\mathrm dy}{\mathrm du}&=\cos u,\\
+\frac{\mathrm du}{\mathrm dx}&=\frac{2(1+x^2)-(2x)^2}{(1+x^2)^2}=\frac{2(1-x^2)}{(1+x^2)^2},
+\end{aligned}\]
+
+
+\par\noindent 所以\par
+
+
+\[\frac{\mathrm dy}{\mathrm dx}=\cos u\cdot\frac{2(1-x^2)}{(1+x^2)^2}=\frac{2(1-x^2)}{(1+x^2)^2}\cdot\cos\frac{2x}{1+x^2}.\]
+
+\end{proof}
+
+\end{example}
+
+
+\par 从以上例子看出，应用复合函数求导法则时，首先要分析所给函数可看作由哪些函数复合而成，或者说，所给函数能分解成哪些函数的复合．如果所给函数能分解成比较简单的函数的复合，而这些简单函数的导数我们已经会求，那么应用复合函数求导法则就可以求所给函数的导数了．\par

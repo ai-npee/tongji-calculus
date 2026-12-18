@@ -1,0 +1,46 @@
+% Original printed folio 007; native LaTeX. No forced page break.
+% 原印007；原PDF物理022；须按印号拼流，不单独编译。
+% pages-007: lower bound, boundedness, negation.
+上的一个下界．如果存在正数 $M$，使得
+
+\[|f(x)|\leqslant M\]
+
+对任一 $x\in X$ 都成立，那么称函数 $f(x)$ 在 $X$ 上\CJKunderwave{有界}．如果这样的 $M$ 不存在，就称函数 $f(x)$ 在 $X$ 上\CJKunderwave{无界}；这就是说，如果对于任何正数 $M$，总存在 $x_1\in X$，使 $|f(x_1)|>M$，那么函数 $f(x)$ 在 $X$ 上无界．%
+\par
+
+% pages-007: initial continuation in bounds.tex
+
+\par 例如，就函数 $f(x)=\sin x$ 在 $(-\infty,+\infty)$ 内来说，数 $1$ 是它的一个上界，数 $-1$ 是它的一个下界（当然，大于 $1$ 的任何数也是它的上界，小于 $-1$ 的任何数也是它的下界）．又
+
+\[|\sin x|\leqslant 1\]
+
+对任一实数 $x$ 都成立，故函数 $f(x)=\sin x$ 在 $(-\infty,+\infty)$ 内是有界的．这里 $M=1$（当然也可取大于 $1$ 的任何数作为 $M$ 而使 $|f(x)|\leqslant M$ 对任一实数 $x$ 都成立）．\par
+
+
+\par 又如函数 $f(x)=\dfrac1x$ 在开区间 $(0,1)$ 内没有上界，但有下界，例如 $1$ 就是它的一个下界．函数 $f(x)=\dfrac1x$ 在开区间 $(0,1)$ 内是无界的，因为不存在这样的正数 $M$，使 $\left|\dfrac1x\right|\leqslant M$ 对于 $(0,1)$ 内的一切 $x$ 都成立．但是 $f(x)=\dfrac1x$ 在区间 $(1,2)$ 内是有界的，例如可取 $M=1$ 而使 $\left|\dfrac1x\right|\leqslant 1$ 对于一切 $x\in(1,2)$ 都成立．\par
+
+
+\par 容易证明，函数 $f(x)$ 在 $X$ 上有界的充分必要条件是它在 $X$ 上既有上界又有下界．\par
+
+
+\par \phantomsection\label{u_c1s1_order}\textbf{函数的单调性}设函数 $f(x)$ 的定义域为 $D$，区间 $I\subset D$．如果对于区间 $I$ 上任意两点 $x_1$ 及 $x_2$，当 $x_1<x_2$ 时，恒有
+
+\[f(x_1)<f(x_2),\]
+
+那么称函数 $f(x)$ 在区间 $I$ 上是\CJKunderwave{单调增加}的（\hyperref[u_c1s1_increasing]{图 1-7}）；如果对于区间 $I$ 上任意两点 $x_1$ 及 $x_2$，当 $x_1<x_2$ 时，恒有
+
+\[f(x_1)>f(x_2),\]
+
+那么称函数 $f(x)$ 在区间 $I$ 上是\CJKunderwave{单调减少}的（\hyperref[u_c1s1_decreasing]{图 1-8}）．单调增加和单调减少的函数统称为\CJKunderwave{单调函数}．\par
+
+
+\par 例如，函数 $f(x)=x^2$ 在区间 $[0,+\infty)$ 上是单调增加的，在区间 $(-\infty,0]$ 上是单调减少的；在区间 $(-\infty,+\infty)$ 内函数 $f(x)=x^2$ 不是单调的（\hyperref[u_c1s1_squareplot]{图 1-9}）．\par
+
+
+\par 又例如，函数 $f(x)=x^3$ 在区间 $(-\infty,+\infty)$ 内是单调增加的（\hyperref[u_c1s1_cubicplot]{图 1-10}）．\par
+
+
+\par \phantomsection\label{u_c1s1_parity}\textbf{函数的奇偶性}设函数 $f(x)$ 的定义域 $D$ 关于原点对称．如果对于任一 $x\in D$，
+
+\[f(-x)=f(x)\]
+\par

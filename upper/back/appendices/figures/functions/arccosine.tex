@@ -1,0 +1,7 @@
+\begin{scope}[shift={(0,-.52)},x=.83cm,y=.625cm]
+ \AtlasAxes{-1.69}{2.29}{-1.30}{3.39}
+ \FnTickX{-1}{-1}\FnTickX{1}{1}\FnTickY{1}{\frac\pi2}\FnTickY{2}{\pi}
+ \draw[atlas curve] plot[domain=0:180,samples=140] ({cos(\t)},{\t/90});
+ \draw[atlas detail,dashed] plot[domain=-90:0,samples=85] ({cos(\t)},{\t/90});
+ \draw[atlas detail,dashed] plot[domain=180:270,samples=85] ({cos(\t)},{\t/90});
+\end{scope}

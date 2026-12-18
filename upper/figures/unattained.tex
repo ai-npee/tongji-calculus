@@ -1,0 +1,11 @@
+% 图1-41，原印67。保留半闭区间的边界和三个 x=1 标记。
+\begin{tikzpicture}[x=13.1mm,y=10.8mm,>=Latex,inner sep=1.25pt,font=\small]
+  \draw[->] (0,0)--(2.55,0) node[below]{$x$};
+  \draw[->] (0,0)--(0,2.49) node[left]{$y$};
+  \draw[dashed] (1,0)--(1,2) (2,0)--(2,1);
+  \draw[thick] (0,1)--(1,0) (1,2)--(2,1);
+  \draw[fill=white] (1,0) circle[radius=.70mm] (1,2) circle[radius=.70mm];
+  \fill (1,1) circle[radius=.77mm];
+  \foreach \p in {1,2}{\node[below] at (\p,0){$\p$};\node[left] at (0,\p){$\p$};}
+  \node[below left] at (0,0){$O$};
+\end{tikzpicture}

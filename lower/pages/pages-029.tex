@@ -1,0 +1,99 @@
+% 原书印页 29
+
+\begin{example}
+\label{l_ex83_7}设 $P_0(x_0,y_0,z_0)$ 是平面 $Ax+By+Cz+D=0$ 外一点，求 $P_0$ 到这平面的距离（\hyperref[l_f8_33]{图\,8-33}）．
+\end{example}
+
+
+\begin{proof}[解]
+在平面上任取一点 $P_1(x_1,y_1,z_1)$，并作一法线向量 $\bm{n}$，由\hyperref[l_f8_33]{图\,8-33}，并考虑到 $\overrightarrow{P_1P_0}$ 与 $\bm{n}$ 的夹角 $\theta$ 也可能是钝角，得所求的距离
+  
+\par\noindent\begin{minipage}[t]{.56\linewidth}\vspace{0pt}
+%
+    
+\[d=|\overrightarrow{P_1P_0}|\,|\cos\theta|=\frac{|\overrightarrow{P_1P_0}\cdot \bm{n}|}{|\bm{n}|}.\]
+
+    
+\par\noindent 而\par
+
+    
+\[\begin{aligned}
+      \bm{n}&=(A,B,C),\\
+      \overrightarrow{P_1P_0}&=(x_0-x_1,y_0-y_1,z_0-z_1),
+    \end{aligned}\]
+
+    
+\par\noindent 得\par
+\end{minipage}\hfill\begin{minipage}[t]{.40\linewidth}\vspace{0pt}
+\captionsetup{type=figure}\centering
+\adjustbox{max width=\linewidth}{\input{figures/ch08s03-fig-33.tex}}
+\caption{}\label{l_f8_33}
+\end{minipage}\par
+
+  
+\[\begin{aligned}
+  \frac{\overrightarrow{P_1P_0}\cdot \bm{n}}{|\bm{n}|}&=\frac{A(x_0-x_1)+B(y_0-y_1)+C(z_0-z_1)}{\sqrt{A^2+B^2+C^2}}\\
+  &=\frac{Ax_0+By_0+Cz_0-(Ax_1+By_1+Cz_1)}{\sqrt{A^2+B^2+C^2}}.
+  \end{aligned}\]
+
+  
+\par\noindent 因为 $Ax_1+By_1+Cz_1+D=0$，所以\par
+
+  
+\[\frac{\overrightarrow{P_1P_0}\cdot \bm{n}}{|\bm{n}|}=\frac{Ax_0+By_0+Cz_0+D}{\sqrt{A^2+B^2+C^2}}.\]
+
+  
+\par\indent 由此得点 $P_0(x_0,y_0,z_0)$ 到平面 $Ax+By+Cz+D=0$ 的距离公式\par
+
+  
+\begin{equation}
+d=\frac{|Ax_0+By_0+Cz_0+D|}{\sqrt{A^2+B^2+C^2}}.\tag{3-11}\label{l_e83_11}
+\end{equation}
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\par\indent 例如，求点 $(2,1,1)$ 到平面 $x+y-z+1=0$ 的距离，可利用公式\hyperref[l_e83_11]{(3-11)}，便得\par
+
+
+\[d=\frac{|1\times 2+1\times 1-1\times 1+1|}{\sqrt{1^2+1^2+(-1)^2}}=\frac{3}{\sqrt3}=\sqrt3.\]
+
+
+\Needspace{5\baselineskip}\subsection*{\hyperref[toc]{习题8-3}}\label{l_c8s3ex}\addcontentsline{toc}{subsection}{习题8-3}
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,leftmargin=*]
+
+
+\item\label{l_q83_1} 求过点 $(3,0,-1)$ 且与平面 $3x-7y+5z-12=0$ 平行的平面方程．
+
+
+\item\label{l_q83_2} 求过点 $M_0(2,9,-6)$ 且与连接坐标原点及点 $M_0$ 的线段 $OM_0$ 垂直的平面方程．
+
+
+\item\label{l_q83_3} 求过 $M_1(1,1,-1)$、$M_2(-2,-2,2)$ 和 $M_3(1,-1,2)$ 三点的平面方程．
+
+
+\item\label{l_q83_4} 指出下列各平面的特殊位置，并画出各平面：
+  
+\begin{enumerate}[label={(\arabic*)},ref=\arabic*,leftmargin=*]
+%
+  
+\item $x=0$；
+
+  
+\item $3y-1=0$；
+
+  
+\item $2x-3y-6=0$；
+
+  
+\item $x-\sqrt3 y=0$；
+
+  
+\item $y+z=1$；
+
+  
+\item $x-2z=0$；
+
+  
+\item $6x+5y-z=0$．
+\end{enumerate}

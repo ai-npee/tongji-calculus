@@ -1,0 +1,8 @@
+% 原书图10-31，可编辑几何图，不载入扫描位图。
+\begin{tikzpicture}[x=.88cm,y=.88cm,>=Stealth,line cap=round,line join=round,inner sep=.6pt,every node/.style={font=\scriptsize}]
+\draw[->](0,0)--(2.89,0)node[right]{$y$};\draw[->](0,0)--(0,3.22)node[above]{$z$};\draw[->](0,0)--(-1.04,-1.08)node[below]{$x$};\node[below right]at(0,0){$O$};
+\draw(1.52,1.58)ellipse(.67 and 1.04);\path[fill=black!26] (1.52,1.58)ellipse(.67 and .23);
+\draw(.85,1.58)arc[start angle=180,end angle=360,x radius=.67,y radius=.23];\draw[dashed](.85,1.58)arc[start angle=180,end angle=0,x radius=.67,y radius=.23];
+\draw[dashed](0,.54)--(1.52,.54) (0,1.58)--(.85,1.58) (0,2.62)--(1.52,2.62);
+\node at(1.55,1.57){$D_z$};\node at(1.52,2.17){$\Omega$};\node[left]at(0,.54){$c_1$};\node[left]at(0,1.58){$z$};\node[left]at(0,2.62){$c_2$};
+\end{tikzpicture}

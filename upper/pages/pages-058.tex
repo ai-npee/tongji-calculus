@@ -1,0 +1,65 @@
+% Original printed folio 058; native LaTeX. No forced page break.
+% 原印58，物理73，首词承57的强调术语。
+\CJKunderwave{该区间上连续}．如果区间包括端点，那么函数在右端点连续是指左连续，在左端点连续是指右连续．\par
+
+
+\par 连续函数的图形是一条连续而不间断的曲线．\par
+
+
+\par 在\hyperref[u_c1s5]{第五节}中，我们曾经证明：如果 $f(x)$ 是有理整函数（多项式），那么对于任意的实数 $x_0$，都有 $\displaystyle\lim_{x\to x_0}f(x)=f(x_0)$，因此有理整函数在区间 $(-\infty,+\infty)$ 内是连续的．对于有理分式函数 $F(x)=\dfrac{P(x)}{Q(x)}$，只要 $Q(x_0)\ne0$，就有 $\displaystyle\lim_{x\to x_0}F(x)=F(x_0)$，因此有理分式函数在其定义域内的每一点都是连续的．\par
+
+
+\par 由\hyperref[u_c1s3]{第三节}\hyperref[u_c1s3_x5]{例 5}可知，函数 $f(x)=\sqrt x$ 在 $(0,+\infty)$ 内是连续的．\par
+
+
+\par 作为例子，我们来证明，函数 $y=\sin x$ 在区间 $(-\infty,+\infty)$ 内是连续的．\par
+
+
+\par 设 $x$ 是区间 $(-\infty,+\infty)$ 内任意取定的一点．当 $x$ 有增量 $\Delta x$ 时，对应的函数的增量为\par
+
+
+\[\Delta y=\sin(x+\Delta x)-\sin x,\]
+
+
+\par\noindent 由三角公式有\par
+
+
+\[\sin(x+\Delta x)-\sin x=2\sin\frac{\Delta x}{2}\cos\left(x+\frac{\Delta x}{2}\right),\]
+
+
+\par\noindent 注意到\par
+
+
+\[\left|\cos\left(x+\frac{\Delta x}{2}\right)\right|\leqslant1,\]
+
+
+\par\noindent 就推得\par
+
+
+\[|\Delta y|=|\sin(x+\Delta x)-\sin x|\leqslant2\left|\sin\frac{\Delta x}{2}\right|.\]
+
+
+\par\noindent 因为对于任意的角度 $\alpha$，当 $\alpha\ne0$ 时有 $|\sin\alpha|<|\alpha|$，所以\par
+
+
+\[0\leqslant|\Delta y|=|\sin(x+\Delta x)-\sin x|<|\Delta x|.\]
+
+
+\par\noindent 因此，当 $\Delta x\to0$ 时，由\hyperref[u_c1s6_squeeze_function]{夹逼准则}得 $|\Delta y|\to0$，这就证明了 $y=\sin x$ 对于任一 $x\in(-\infty,+\infty)$ 是连续的．\par
+
+
+\par 类似地可以证明，函数 $y=\cos x$ 在区间 $(-\infty,+\infty)$ 内是连续的．\par
+
+
+\subsection{函数的间断点}\label{u_c1s8_discontinuity}
+
+
+\par 设函数 $f(x)$ 在点 $x_0$ 的某去心邻域内有定义．在此前提下，如果函数 $f(x)$ 有下列三种情形之一：\par
+
+
+\begin{enumerate}[label=(\arabic*)]
+
+
+\item 在 $x=x_0$ 没有定义；
+
+\item 虽在 $x=x_0$ 有定义，但 $\displaystyle\lim_{x\to x_0}f(x)$ 不存在；

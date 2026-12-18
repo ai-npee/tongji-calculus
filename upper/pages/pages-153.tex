@@ -1,0 +1,32 @@
+% 原印153；定义、图3-11、定理1正文。末句自然过渡至154。
+\begin{definition*}\phantomsection\label{u_c3s5_extremum}
+\bfseries 设函数 $f(x)$ 在点 $x_0$ 的某邻域 $U(x_0)$ 内有定义，如果对于去心邻域 $\mathring U(x_0)$ 内的任一 $x$，有
+\[
+ f(x)<f(x_0)\qquad \bigl(\text{或 }f(x)>f(x_0)\bigr),
+\]
+那么就称 $f(x_0)$ 是函数 $f(x)$ 的一个\CJKunderwave{极大值}（或\CJKunderwave{极小值}）．
+\end{definition*}
+
+函数的极大值与极小值统称为函数的\CJKunderwave{极值}，使函数取得极值的点称为\CJKunderwave{极值点}．例如，上节\ifcsname r@u_c3s4_ex04\endcsname\hyperref[u_c3s4_ex04]{例 4}\else 例 4\fi{}中的函数
+\[
+ f(x)=2x^3-9x^2+12x-3
+\]
+有极大值 $f(1)=2$ 和极小值 $f(2)=1$，点 $x=1$ 和 $x=2$ 是函数 $f(x)$ 的极值点．
+
+函数的极大值和极小值概念是局部性的．如果 $f(x_0)$ 是函数 $f(x)$ 的一个极大值，那只是就 $x_0$ 附近的一个局部范围来说，$f(x_0)$ 是 $f(x)$ 的一个最大值；如果就 $f(x)$ 的整个定义域来说，$f(x_0)$ 不见得是最大值．关于极小值也类似．
+
+在\hyperref[u_c3s5_fig11]{图 3-11}中，函数 $f(x)$ 有两个极大值：$f(x_2)$、$f(x_5)$，三个极小值：$f(x_1)$、$f(x_4)$、$f(x_6)$，其中极大值 $f(x_2)$ 比极小值 $f(x_6)$ 还小．就整个区间 $[a,b]$ 来说，只有一个极小值 $f(x_1)$ 同时也是最小值，而没有一个极大值是最大值．
+\begin{figure}[H]\centering
+\setcounter{figure}{10}
+\input{figures/sec35-fig-3-11.tex}
+\caption{}\label{u_c3s5_fig11}
+\end{figure}
+
+从图中还可看到，在函数取得极值处，曲线的切线是水平的．但曲线上有水平切线的地方，函数不一定取得极值．例如图中 $x=x_3$ 处，曲线上有水平切线，但 $f(x_3)$ 不是极值．
+
+由本章第一节\ifcsname r@u_c3s1_fermat\endcsname\hyperref[u_c3s1_fermat]{费马引理}\else 费马引理\fi{}可知，如果函数 $f(x)$ 在 $x_0$ 处可导，且 $f(x)$ 在 $x_0$ 处取得极值，那么 $f'(x_0)=0$．这就是可导函数取得极值的必要条件．现将此结论叙述成如下定理：
+\begin{theorem}[必要条件]\label{u_c3s5_thm01}
+\upshape\bfseries 设函数 $f(x)$ 在 $x_0$ 处可导，且在 $x_0$ 处取得极值，则 $f'(x_0)=0$．
+\end{theorem}
+
+\hyperref[u_c3s5_thm01]{定理 1}就是说：可导函数 $f(x)$ 的极值点必定是它的驻点．但反过来，函数的驻点却不一定是极值点．例如，$f(x)=x^3$ 的导数 $f'(x)=3x^2$，$f'(0)=0$，因此 $x=0$ 是这可导函数的驻点，但 $x=0$ 却不是这函数的极值点．所以，函数的驻点只是可能的极值点．此外，函数在它的导数不存在的点处也可能取得极值．例如，函数

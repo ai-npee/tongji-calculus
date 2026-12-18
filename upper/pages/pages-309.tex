@@ -1,0 +1,26 @@
+% 原印309。两个编号公式与下一叶例1保持顺排。
+\begin{equation}\frac{\mathrm dy}{\mathrm dx}=\varphi\!\left(\frac yx\right)\tag{3-1}\label{u_c7s3_eq01}\end{equation}
+的形式，那么就称这方程为\CJKunderwave{齐次方程}，例如
+\[(xy-y^2)\,\mathrm dx-(x^2-2xy)\,\mathrm dy=0\]
+是齐次方程，因为它可化成
+\[\frac{\mathrm dy}{\mathrm dx}=\frac{xy-y^2}{x^2-2xy},\]
+即
+\[\frac{\mathrm dy}{\mathrm dx}=\frac{\dfrac yx-\left(\dfrac yx\right)^2}{1-2\left(\dfrac yx\right)}.\]
+在齐次方程
+\[\frac{\mathrm dy}{\mathrm dx}=\varphi\!\left(\frac yx\right)\]
+中，引进新的未知函数
+\begin{equation}u=\frac yx,\tag{3-2}\label{u_c7s3_eq02}\end{equation}
+就可把它化为可分离变量的方程．因为由 \eqref{u_c7s3_eq02} 有
+\[y=ux,\quad \frac{\mathrm dy}{\mathrm dx}=u+x\frac{\mathrm du}{\mathrm dx},\]
+代入方程 \eqref{u_c7s3_eq01}，便得方程
+\[u+x\frac{\mathrm du}{\mathrm dx}=\varphi(u),\]
+即
+\[x\frac{\mathrm du}{\mathrm dx}=\varphi(u)-u.\]
+分离变量，得
+\[\frac{\mathrm du}{\varphi(u)-u}=\frac{\mathrm dx}{x}.\]
+两端积分，得
+\[\int\frac{\mathrm du}{\varphi(u)-u}=\int\frac{\mathrm dx}{x}.\]
+求出积分后，再以 $\dfrac yx$ 代替 $u$，便得所给齐次方程的通解．
+
+\begin{example}\label{u_c7s3_ex01}
+解方程

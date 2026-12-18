@@ -1,0 +1,35 @@
+故幂级数 \(\displaystyle\sum_{n=1}^{\infty}a_nx^n\) 在 \([a,b]\) 上适合\hyperref[l_c12s6_thm03]{定理 3} 的条件，从而可逐项求导．再由 \([a,b]\) 在 \((-R,R)\) 内的任意性，即得幂级数 \(\displaystyle\sum_{n=1}^{\infty}a_nx^n\) 在 \((-R,R)\) 内可逐项求导．
+
+设幂级数 \(\displaystyle\sum_{n=1}^{\infty}na_nx^{n-1}\) 的收敛半径为 \(R'\)，上面已证得 \(R\leq R'\)．将此幂级数在 \([0,x]\)（\(|x|<R'\)）上逐项积分即得 \(\displaystyle\sum_{n=1}^{\infty}a_nx^n\)，因逐项积分所得级数的收敛半径不会缩小，所以 \(R'\leq R\)，于是 \(R'=R\)．定理 5 证毕．
+\end{proof}
+
+\subsection*{\texorpdfstring{\optionalmark}{}习题 12-6}\phantomsection\label{l_c12s6_exercises}\addcontentsline{toc}{subsection}{习题 12-6}
+\newcounter{tjLowerTwelveSixPart}
+\providecommand{\TongjiTwelveSixPart}[2]{\refstepcounter{tjLowerTwelveSixPart}\label{#1}（\arabic{tjLowerTwelveSixPart}）#2}
+\providecommand{\TongjiTwelveSixPair}[4]{\par\noindent\begin{minipage}[t]{.48\linewidth}\TongjiTwelveSixPart{#1}{#2}\end{minipage}\hfill\begin{minipage}[t]{.48\linewidth}\TongjiTwelveSixPart{#3}{#4}\end{minipage}\par\smallskip}
+\begin{enumerate}[label=\arabic*.,leftmargin=2em]
+\item\label{l_c12s6_q01} 已知函数序列 \(s_n(x)=\sin\dfrac{x}{n}\)（\(n=1,2,3,\ldots\)）在 \((-\infty,+\infty)\) 上收敛于 \(0\)，
+\begin{enumerate}[label=（\arabic*）,leftmargin=2em]
+\item\label{l_c12s6_q01a01} 问 \(N(\varepsilon,x)\) 取多大，能使当 \(n>N\) 时，\(s_n(x)\) 与其极限之差的绝对值小于正数 \(\varepsilon\)；
+\item\label{l_c12s6_q01a02} 证明 \(s_n(x)\) 在任一有限区间 \([a,b]\) 上一致收敛．
+\end{enumerate}
+\item\label{l_c12s6_q02} 已知级数 \(x^2+\dfrac{x^2}{1+x^2}+\dfrac{x^2}{(1+x^2)^2}+\cdots\) 在 \((-\infty,+\infty)\) 上收敛．
+\begin{enumerate}[label=（\arabic*）,leftmargin=2em]
+\item\label{l_c12s6_q02a01} 求出该级数的和；
+\item\label{l_c12s6_q02a02} 问 \(N(\varepsilon,x)\) 取多大，能使当 \(n>N\) 时，级数的余项 \(r_n\) 的绝对值小于正数 \(\varepsilon\)；
+\item\label{l_c12s6_q02a03} 分别讨论级数在区间 \([0,1]\)，\(\left[\dfrac12,1\right]\) 上的一致收敛性．
+\end{enumerate}
+\item\label{l_c12s6_q03} 按定义讨论下列级数在所给区间上的一致收敛性：
+\setcounter{tjLowerTwelveSixPart}{0}
+\TongjiTwelveSixPair{l_c12s6_q03a01}{\(\displaystyle\sum_{n=1}^{\infty}(-1)^{n-1}\frac{x^2}{(1+x^2)^n}\)，\(-\infty<x<+\infty\)；}{l_c12s6_q03a02}{\(\displaystyle\sum_{n=0}^{\infty}(1-x)x^n\)，\(0<x<1\)．}
+\item\label{l_c12s6_q04} 利用\hyperref[l_c12s6_mtest]{魏尔斯特拉斯判别法}证明下列级数在所给区间上的一致收敛性：
+\setcounter{tjLowerTwelveSixPart}{0}
+\TongjiTwelveSixPair{l_c12s6_q04a01}{\(\displaystyle\sum_{n=1}^{\infty}\frac{\cos nx}{2^n}\)，\(-\infty<x<+\infty\)；}{l_c12s6_q04a02}{\(\displaystyle\sum_{n=1}^{\infty}\frac{\sin nx}{\sqrt[3]{n^4+x^4}}\)，\(-\infty<x<+\infty\)；}
+\TongjiTwelveSixPair{l_c12s6_q04a03}{\(\displaystyle\sum_{n=1}^{\infty}x^2\mathrm e^{-nx}\)，\(0\leq x<+\infty\)；}{l_c12s6_q04a04}{\(\displaystyle\sum_{n=0}^{\infty}\frac{\mathrm e^{-nx}}{n!}\)，\(|x|<10\)；}
+\noindent\TongjiTwelveSixPart{l_c12s6_q04a05}{\(\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^n(1-\mathrm e^{-nx})}{n^2+x^2}\)，\(0\leq x<+\infty\)．}
+\end{enumerate}
+% 原印307下：从第七节标题起，前为习题12–6第4(5)。
+\Needspace{5\baselineskip}
+\section[傅里叶级数]{\hyperref[toc]{傅里叶级数}}\label{l_c12s7}
+\markright{\protect\hyperref[l_c12s7]{第七节\quad 傅里叶级数}}
+从本节开始，我们讨论由三角函数组成的函数项级数，即所谓\CJKunderwave{三角级数}，着重研究如何把函数展开成三角级数．

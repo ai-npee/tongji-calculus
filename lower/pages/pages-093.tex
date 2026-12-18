@@ -1,0 +1,71 @@
+% 原书印页 93
+
+\par\indent 方程\hyperref[l_e96_2]{(6-2)}确定了一个映射 $\bm{f}:[\alpha,\beta]\to\mathbf R^3$．由于这个映射将每一个 $t\in[\alpha,\beta]$，映成一个向量 $\bm{f}(t)\in\mathbf R^3$，故称这映射为一元向量值函数．一般地，有如下定义．\par
+
+
+\begin{definition}
+\label{l_def96_1}设数集 $D\subset\mathbf R$，则称映射 $\bm{f}:D\to\mathbf R^n$ 为\CJKunderwave{一元向量值函数}，通常记为
+ 
+\[\bm{r}=\bm{f}(t),\quad t\in D,\]
+
+ 
+\par\noindent 其中数集 $D$ 称为函数的定义域，$t$ 称为自变量，$\bm{r}$ 称为因变量．\par
+\end{definition}
+
+
+\par\indent 一元向量值函数是普通一元函数的推广．现在，自变量 $t$ 依然取实数值，但因变量 $\bm{r}$ 不取实数值，而取值为 $n$ 维向量．\par
+
+
+\par\indent 在本教材中，只讨论一元向量值函数，并对因变量的取值以 $n=3$ 的情形作为代表，即 $\bm{r}$ 的取值为 $3$ 维向量．为简单起见，以下将一元向量值函数简称为向量值函数，并把普通的实值函数称为数量函数．\par
+
+
+\par\indent 在 $\mathbf R^3$ 中，若向量值函数 $\bm{f}(t),t\in D$ 的三个分量函数依次为 $f_1(t)$, $f_2(t)$, $f_3(t)$, $t\in D$，则向量值函数 $\bm{f}$ 可表示为
+ 
+\begin{equation}
+\bm{f}(t)=f_1(t)\bm{i}+f_2(t)\bm{j}+f_3(t)\bm{k},\quad t\in D\tag{6-3}\label{l_e96_3}
+\end{equation}
+
+ 
+\par\noindent 或\par
+
+ 
+\begin{equation}
+\bm{f}(t)=(f_1(t),f_2(t),f_3(t)),\quad t\in D.\tag{6-3′}\label{l_e96_3p}
+\end{equation}\par
+
+
+\par\noindent\begin{minipage}[t]{.56\linewidth}\vspace{0pt}
+%
+ 
+\par\indent 设（变）向量 $\bm{r}$ 的起点取在坐标系的原点 $O$ 处，终点在 $M$ 处，即 $\bm{r}=\overrightarrow{OM}$（\hyperref[l_f9_6]{图\,9-6}）．当 $t$ 改变时，$\bm{r}$ 跟着改变，从而终点 $M$ 也随之改变．终点 $M$ 的轨迹（记作曲线 $\Gamma$）称为向量值函数 $\bm{r}=\bm{f}(t)\ (t\in D)$ 的终端曲线，曲线 $\Gamma$ 也称为向量值函数 $\bm{r}=\bm{f}(t)\ (t\in D)$ 的图形．\par
+
+ 
+\par\indent 由于向量值函数 $\bm{r}=\bm{f}(t)\ (t\in D)$ 与空间曲线 $\Gamma$ 是一一对应的，因此
+  
+\begin{equation}
+\bm{r}=\bm{f}(t)=(f_1(t),f_2(t),f_3(t)),\quad t\in D\tag{6-4}\label{l_e96_4}
+\end{equation}
+
+  
+\par\noindent 称为曲线 $\Gamma$ 的向量方程．\par\par
+\end{minipage}\hfill\begin{minipage}[t]{.40\linewidth}\vspace{0pt}
+\captionsetup{type=figure}\centering
+\adjustbox{max width=\linewidth}{\input{figures/ch09s06-fig-06.tex}}
+\caption{}\label{l_f9_6}
+\end{minipage}\par
+
+
+\par\indent 根据 $\mathbf R^3$ 中的向量的线性运算及向量的模的概念，可以类似于定义数量函数的极限、连续、导数等概念的形式来定义向量值函数的相应概念．现简述如下：\par
+
+
+\begin{definition}
+\label{l_def96_2}设向量值函数 $\bm{f}(t)$ 在点 $t_0$ 的某一去心邻域内有定义，如果存在一个常向量 $\bm{r}_0$，对于任意给定的正数 $\varepsilon$，总存在正数 $\delta$，使得当 $t$ 满足 $0<|t-t_0|<\delta$ 时，对应的函数值 $\bm{f}(t)$ 都满足不等式
+ 
+\[|\bm{f}(t)-\bm{r}_0|<\varepsilon,\]
+
+ 
+\par\noindent 那么，常向量 $\bm{r}_0$ 就叫做\CJKunderwave{向量值函数 $\bm{f}(t)$ 当 $t\to t_0$ 时的极限}，记作\par
+
+ 
+\[\lim_{t\to t_0}\bm{f}(t)=\bm{r}_0\quad\text{或}\quad\bm{f}(t)\to\bm{r}_0,\ t\to t_0.\]
+\end{definition}

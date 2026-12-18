@@ -1,0 +1,31 @@
+关 S 合上后，电路中有电流通过．求电流 $i$ 与时间 $t$ 的函数关系．
+\item\label{u_c7s4_q06} 验证形如 $yf(xy)\,\mathrm{d}x+xg(xy)\,\mathrm{d}y=0$ 的微分方程可经变量代换 $v=xy$ 化为可分离变量的方程，并求其通解．
+\item\label{u_c7s4_q07} 用适当的变量代换将下列方程化为可分离变量的方程，然后求出通解：
+\setcounter{enumii}{0}
+\par\noindent \begin{minipage}[c]{.495\linewidth}\refstepcounter{enumii}\label{u_c7s4_q07_p01}(\arabic{enumii})\enspace $\displaystyle \frac{\mathrm{d} y}{\mathrm{d} x}=(x+y)^2;$\end{minipage}%
+\hfill \begin{minipage}[c]{.495\linewidth}\refstepcounter{enumii}\label{u_c7s4_q07_p02}(\arabic{enumii})\enspace $\displaystyle \frac{\mathrm{d} y}{\mathrm{d} x}=\frac1{x-y}+1;$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{1.0\linewidth}\refstepcounter{enumii}\label{u_c7s4_q07_p03}(\arabic{enumii})\enspace $\displaystyle xy'+y=y(\ln x+\ln y);$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{1.0\linewidth}\refstepcounter{enumii}\label{u_c7s4_q07_p04}(\arabic{enumii})\enspace $\displaystyle y'=y^2+2(\sin x-1)y+\sin^2x-2\sin x-\cos x+1;$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{1.0\linewidth}\refstepcounter{enumii}\label{u_c7s4_q07_p05}(\arabic{enumii})\enspace $\displaystyle y(xy+1)\,\mathrm{d}x+x(1+xy+x^2y^2)\,\mathrm{d}y=0.$\end{minipage}\par\smallskip
+\item\label{u_c7s4_q08}\makebox[0pt][r]{\raisebox{.45ex}{\scriptsize *}\hspace{2.0em}} 求下列伯努利方程的通解：
+\setcounter{enumii}{0}
+\par\noindent \begin{minipage}[c]{.495\linewidth}\refstepcounter{enumii}\label{u_c7s4_q08_p01}(\arabic{enumii})\enspace $\displaystyle \frac{\mathrm{d} y}{\mathrm{d} x}+y=y^2(\cos x-\sin x);$\end{minipage}%
+\hfill \begin{minipage}[c]{.495\linewidth}\refstepcounter{enumii}\label{u_c7s4_q08_p02}(\arabic{enumii})\enspace $\displaystyle \frac{\mathrm{d} y}{\mathrm{d} x}-3xy=xy^2;$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.495\linewidth}\refstepcounter{enumii}\label{u_c7s4_q08_p03}(\arabic{enumii})\enspace $\displaystyle \frac{\mathrm{d} y}{\mathrm{d} x}+\frac13y=\frac13(1-2x)y^4;$\end{minipage}%
+\hfill \begin{minipage}[c]{.495\linewidth}\refstepcounter{enumii}\label{u_c7s4_q08_p04}(\arabic{enumii})\enspace $\displaystyle \frac{\mathrm{d} y}{\mathrm{d} x}-y=xy^5;$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{1.0\linewidth}\refstepcounter{enumii}\label{u_c7s4_q08_p05}(\arabic{enumii})\enspace $\displaystyle x\,\mathrm{d}y-[y+xy^3(1+\ln x)]\,\mathrm{d}x=0.$\end{minipage}\par\smallskip
+\end{enumerate}
+% 原印321下：接习题7-4带星第8(5)后，起第五节。
+\section{可降阶的高阶微分方程}\label{u_c7s5}
+从这一节起我们将讨论二阶及二阶以上的微分方程，即所谓\CJKunderwave{高阶微分方程}．对于有些高阶微分方程，我们可以通过代换将它化成较低阶的方程来求解．以二阶微分方程
+\begin{equation}y''=f(x,y,y')\tag{5-1}\label{u_c7s5_eq01}\end{equation}
+而论，如果我们能设法作代换把它从二阶降至一阶，那么就有可能应用前面几节中所讲的方法来求出它的解了．
+
+下面介绍三种容易降阶的高阶微分方程的求解方法．
+\subsection{\texorpdfstring{$y^{(n)}=f(x)$}{y⁽ⁿ⁾=f(x)} 型的微分方程}\label{u_c7s5_type1}
+微分方程
+\begin{equation}y^{(n)}=f(x)\tag{5-2}\label{u_c7s5_eq02}\end{equation}
+的右端仅含有自变量 $x$．容易看出，只要把 $y^{(n-1)}$ 作为新的未知函数，那么 \eqref{u_c7s5_eq02} 式就是新未知函数的一阶微分方程．两边积分，就得到一个 $n-1$ 阶的微分方程
+\[y^{(n-1)}=\int f(x)\,\mathrm dx+C_1.\]
+同理可得
+\[y^{(n-2)}=\int\left[\int f(x)\,\mathrm dx+C_1\right]\mathrm dx+C_2.\]

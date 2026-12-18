@@ -1,0 +1,88 @@
+% Original printed folio 039; native LaTeX. No forced page break.
+% 原印039；原PDF物理054；须按印号拼流，不单独编译。
+% pages-039: completes the proof begun on pages-038.
+
+\[|\alpha|<\frac{\varepsilon}2\]
+
+成立．又因 $\beta$ 是当 $x\to x_0$ 时的无穷小，对于 $\dfrac{\varepsilon}2>0$，$\exists\,\delta_2>0$，当 $0<|x-x_0|<\delta_2$ 时，不等式
+
+\[|\beta|<\frac{\varepsilon}2\]
+
+成立．取 $\delta=\min\{\delta_1,\delta_2\}$，则当 $0<|x-x_0|<\delta$ 时，
+
+\[|\alpha|<\frac{\varepsilon}2\quad\text{及}\quad|\beta|<\frac{\varepsilon}2\]
+
+同时成立，从而 $|\gamma|=|\alpha+\beta|\leqslant|\alpha|+|\beta|<\dfrac{\varepsilon}2+\dfrac{\varepsilon}2=\varepsilon$．这就证明了 $\gamma$ 也是当 $x\to x_0$ 时的无穷小．%
+\par
+
+\end{proof}
+
+% pages-039: opens with sum_proof.tex.
+
+\par 用数学归纳法可证：
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{结论}]
+\begingroup\bfseries 有限个无穷小之和也是无穷小．
+\endgroup
+\end{trivlist}
+\par
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{定理 2}]\phantomsection\label{u_c1s5_prod}
+\begingroup\bfseries 有界函数与无穷小的乘积是无穷小．
+\endgroup
+\end{trivlist}
+
+
+\begin{proof}[证]
+设函数 $u$ 在 $x_0$ 的某一去心邻域 $\mathring U(x_0,\delta_1)$ 内是有界的，即 $\exists\,M>0$ 使 $|u|\leqslant M$ 对一切 $x\in\mathring U(x_0,\delta_1)$ 成立．又设 $\alpha$ 是当 $x\to x_0$ 时的无穷小，即 $\forall\,\varepsilon>0$，$\exists\,\delta_2>0$，当 $x\in\mathring U(x_0,\delta_2)$ 时，有
+
+\[|\alpha|<\frac{\varepsilon}M.\]
+
+取 $\delta=\min\{\delta_1,\delta_2\}$，则当 $x\in\mathring U(x_0,\delta)$ 时，
+
+\[|u|\leqslant M\quad\text{及}\quad|\alpha|<\frac{\varepsilon}M\]
+
+同时成立．从而
+
+\[|u\alpha|=|u|\cdot|\alpha|<M\cdot\frac{\varepsilon}M=\varepsilon,\]
+
+这就证明了 $u\alpha$ 是当 $x\to x_0$ 时的无穷小．
+\end{proof}
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{推论 1}]\phantomsection\label{u_c1s5_const_inf}
+\begingroup\bfseries 常数与无穷小的乘积是无穷小．
+\endgroup
+\end{trivlist}
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{推论 2}]\phantomsection\label{u_c1s5_prod_inf}
+\begingroup\bfseries 有限个无穷小的乘积是无穷小．
+\endgroup
+\end{trivlist}
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{定理 3}]\phantomsection\label{u_c1s5_rules}
+\begingroup\bfseries 如果 $\lim f(x)=A,\lim g(x)=B$，那么
+
+\begin{enumerate}[label=(\arabic*)]
+
+
+\item\label{u_c1s5_rule_sum} $\lim[f(x)\pm g(x)]=\lim f(x)\pm\lim g(x)=A\pm B$；
+
+\item\label{u_c1s5_rule_product} $\lim[f(x)\cdot g(x)]=\lim f(x)\cdot\lim g(x)=A\cdot B$；
+
+\item\label{u_c1s5_rule_quotient} 若又有 $B\ne0$，则
+
+\[\lim\frac{f(x)}{g(x)}=\frac{\lim f(x)}{\lim g(x)}=\frac AB.\]
+
+
+\end{enumerate}
+
+\endgroup
+\end{trivlist}

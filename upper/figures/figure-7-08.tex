@@ -1,0 +1,16 @@
+\begin{tikzpicture}[x=1.22cm,y=1.00cm,>=Latex,font=\small]
+ \filldraw[fill=black!45] (-.53,4.38) rectangle (.51,4.51);
+ \draw[thick] (0,4.38)--(0,4.27)
+  plot[domain=0:4320,samples=300,variable=\u] ({.205*sin(\u)},{4.27-.000761*\u})
+  --(0,.80);
+ \draw[thin] plot[domain=0:4320,samples=290,variable=\u] ({.205*sin(\u)},{4.22-.000761*\u});
+ \filldraw[fill=black!60] (0,.91) circle[radius=.060];
+ \draw[->] (0,.78)--(0,-.77) node[right,inner sep=1pt] {$x$};
+ \draw[thick,fill=white] (-.17,.44) rectangle (.17,.76);
+ \fill (0,.6) circle[radius=.055];
+ \node[left] at (-.16,.60) {$O$};
+ \draw[dashed] (-.17,-.18) rectangle (.17,.14);
+ \fill (0,-.02) circle[radius=.055];
+ \draw[dashed] (.17,.60)--(.72,.60) (.17,-.02)--(.72,-.02);
+ \draw[<->] (.58,.59)--(.58,-.01) node[midway,right,inner sep=2pt] {$x$};
+\end{tikzpicture}

@@ -1,0 +1,29 @@
+衡位置的位移 $x$ 成正比：
+\[f=-cx,\]
+其中 $c$ 为弹簧的劲度系数，负号表示弹性恢复力的方向和物体位移的方向相反．
+
+另外，物体在运动过程中还受到阻尼介质（如空气、油等）的阻力的作用，使得振动逐渐趋向停止．由实验知道，阻力 $R$ 的方向总与运动方向相反，当运动速度不大时，其大小与物体运动的速度成正比，设比例系数为 $\mu$，则有
+\[R=-\mu\frac{\mathrm{d} x}{\mathrm{d} t}.\]
+根据上述关于物体受力情况的分析，由牛顿第二定律得
+\[m\frac{\mathrm{d}^2x}{\mathrm{d} t^2}=-cx-\mu\frac{\mathrm{d} x}{\mathrm{d} t}.\]
+移项，并记
+\[2n=\frac{\mu}{m},\quad k^2=\frac cm,\]
+则上式化为
+\begin{equation}\frac{\mathrm{d}^2x}{\mathrm{d} t^2}+2n\frac{\mathrm{d} x}{\mathrm{d} t}+k^2x=0.\tag{6-1}\label{u_c7s6_eq01}\end{equation}
+这就是在有阻尼的情况下，物体\CJKunderwave{自由振动的微分方程}．
+
+如果物体在振动过程中，还受到铅直干扰力
+\[F=H\sin pt\]
+的作用，则有
+\begin{equation}\frac{\mathrm{d}^2x}{\mathrm{d} t^2}+2n\frac{\mathrm{d} x}{\mathrm{d} t}+k^2x=h\sin pt,\tag{6-2}\label{u_c7s6_eq02}\end{equation}
+其中 $h=\dfrac Hm$．这就是\CJKunderwave{强迫振动的微分方程}．
+\end{example}
+\begin{example}\label{u_c7s6_ex02}
+设有一个由电阻 $R$、自感 $L$、电容 $C$ 和电源 $E$ 串联组成的电路，其中 $R,L$ 及 $C$ 为常数，$E=E_{\mathrm m}\sin\omega t$，这里 $E_{\mathrm m}$ 及 $\omega$ 也是常数（\hyperref[u_c7s6_fig09]{图 7-9}）．
+\begin{center}
+\adjustbox{max height=.25\textheight,max width=.82\linewidth}{\input{figures/figure-7-09.tex}}%
+\captionsetup{hypcap=false,labelsep=space,font={small,bf}}\captionof{figure}{}\label{u_c7s6_fig09}
+\end{center}
+设电路中的电流为 $i(t)$，电容器极板上的电荷量为 $q(t)$，两极板间的电压为 $u_c$，自感电动势为 $E_L$．由电学知道
+\[i=\frac{\mathrm{d} q}{\mathrm{d} t},\quad u_c=\frac qC,\quad E_L=-L\frac{\mathrm{d} i}{\mathrm{d} t},\]
+根据回路电压定律，得

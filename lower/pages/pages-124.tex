@@ -1,0 +1,60 @@
+% 原书印页 124
+\begin{equation}
+ R_n=\frac1{(n+1)!}\left(h\frac{\partial}{\partial x}
+          +k\frac{\partial}{\partial y}\right)^{n+1}
+ f(x_0+\theta h,y_0+\theta k)\quad(0<\theta<1).
+ \tag{9-2}\label{l_e99_2}
+\end{equation}
+\noindent 定理证毕．\renewcommand{\qedsymbol}{}
+\end{proof}
+
+公式\eqref{l_e99_1}称为二元函数 $f(x,y)$ 在点 $(x_0,y_0)$ 的 $n$ 阶\CJKunderwave{泰勒公式}，而 $R_n$ 的表达式\eqref{l_e99_2}称为\CJKunderwave{拉格朗日余项}．
+
+由二元函数的泰勒公式可知，以\eqref{l_e99_1}式右端 $h$ 及 $k$ 的 $n$ 次多项式近似表达函数 $f(x_0+h,y_0+k)$ 时，其误差为 $|R_n|$．由假设，函数的各 $(n+1)$ 阶偏导数都连续，故它们的绝对值在点 $(x_0,y_0)$ 的某一邻域内都不超过某一正常数 $M$．于是，有下面的误差估计式：
+\newsavebox{\TongjiLowerTaylorNote}
+\begingroup\renewcommand{\thefootnote}{\ding{172}}%
+\sbox{\TongjiLowerTaylorNote}{\footnotemark}%
+\begin{equation}
+\begin{aligned}
+|R_n|&\leqslant \frac{M}{(n+1)!}(|h|+|k|)^{n+1}
+ =\frac{M}{(n+1)!}\rho^{n+1}
+     \left(\frac{|h|}{\rho}+\frac{|k|}{\rho}\right)^{n+1}\\
+ &\leqslant \frac{M}{(n+1)!}(\sqrt2)^{n+1}\rho^{n+1}
+    \text{\usebox{\TongjiLowerTaylorNote}},
+\end{aligned}\tag{9-3}\label{l_e99_3}
+\end{equation}
+\footnotetext{\label{l_n99_1}令 $\dfrac{|h|}{\rho}=\cos\alpha$，
+$\dfrac{|k|}{\rho}=\sin\alpha$，则 $\cos\alpha+\sin\alpha
+=\sqrt2\sin\left(\alpha+\dfrac\pi4\right)\leqslant\sqrt2$．}
+\endgroup
+\noindent 其中 $\rho=\sqrt{h^2+k^2}$．
+
+由\eqref{l_e99_3}式可知，误差 $|R_n|$ 是当 $\rho\to0$ 时比 $\rho^n$ 高阶的无穷小．
+
+当 $n=0$ 时，公式\eqref{l_e99_1}成为
+\begin{equation}
+\begin{aligned}
+&f(x_0+h,y_0+k)\\
+&\quad =f(x_0,y_0)+hf_x(x_0+\theta h,y_0+\theta k)
+                  +kf_y(x_0+\theta h,y_0+\theta k).
+\end{aligned}\tag{9-4}\label{l_e99_4}
+\end{equation}
+\noindent 公式\eqref{l_e99_4}称为\CJKunderwave{二元函数的拉格朗日中值公式}．由\eqref{l_e99_4}式即可推得下述结论：
+
+\begin{corollary*}\label{l_pr99_1}
+如果函数 $f(x,y)$ 的偏导数 $f_x(x,y),f_y(x,y)$ 在某一区域内都恒等于零，那么函数 $f(x,y)$ 在该区域内为一常数．
+\end{corollary*}
+
+\begin{example}\label{l_ex99_1}
+求函数 $f(x,y)=\ln(1+x+y)$ 在点 $(0,0)$ 的三阶泰勒公式．
+\end{example}
+\begin{proof}[解]
+因为
+\begin{align*}
+f_x(x,y)&=f_y(x,y)=\frac1{1+x+y},\\
+f_{xx}(x,y)&=f_{xy}(x,y)=f_{yy}(x,y)=-\frac1{(1+x+y)^2},\\
+\frac{\partial^3f}{\partial x^p\partial y^{3-p}}
+  &=\frac{2!}{(1+x+y)^3}\quad(p=0,1,2,3),\\
+\frac{\partial^4f}{\partial x^p\partial y^{4-p}}
+  &=-\frac{3!}{(1+x+y)^4}\quad(p=0,1,2,3,4),
+\end{align*}

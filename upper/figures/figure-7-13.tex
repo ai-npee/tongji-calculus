@@ -1,0 +1,17 @@
+% 原印347：SPDT双接点列 A/B，保持C、R串联、左源右电感的真实连接拓扑。
+\begin{tikzpicture}[x=1.00cm,y=1.00cm,line cap=round,line join=round,font=\small]
+\coordinate (A) at (1.60,2.70);\coordinate (B) at (2.31,2.70);\coordinate (S) at (1.96,2.09);
+\draw (A)--(0,2.70)--(0,1.40) (0,1.22)--(0,0)--(3.91,0)--(3.91,.80);
+\draw[thick] (-.26,1.40)--(.26,1.40) (-.14,1.22)--(.14,1.22);
+\node[left,inner sep=1.3pt] at (-.25,1.31) {$E$};
+\draw (B)--(3.91,2.70)--(3.91,2.16);
+\foreach \yy in {.80,1.14,1.48,1.82}{\draw[semithick] (3.91,\yy) arc[start angle=-90,end angle=90,radius=.17];}
+\node[right] at (4.02,1.48) {$L$};
+\draw[semithick] (S)--(A) (S)--(1.96,1.73) (1.96,1.55)--(1.96,1.33) (1.96,.50)--(1.96,0);
+\draw[thick] (1.70,1.73)--(2.22,1.73) (1.70,1.55)--(2.22,1.55) (1.82,.50) rectangle (2.10,1.33);
+\fill (1.96,0) circle(1.7pt);
+\foreach \p in {A,B,S}{\filldraw[fill=white] (\p) circle(2.15pt);}
+\node[above,inner sep=2pt] at (A) {$A$};\node[above,inner sep=2pt] at (B) {$B$};
+\node[right,inner sep=2pt] at (2.03,2.30) {$S$};\node[right,inner sep=2pt] at (2.29,1.64) {$C$};
+\node[right,inner sep=2pt] at (2.13,.93) {$R$};
+\end{tikzpicture}

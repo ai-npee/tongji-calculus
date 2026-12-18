@@ -1,0 +1,89 @@
+% Original printed folio 102; native LaTeX. No forced page break.
+% 原印102；图2-6在本叶。例3的解续至103。
+
+\par\noindent 由于等式两边对 $x$ 的导数相等，所以\par
+
+
+\[\mathrm e^y\frac{\mathrm dy}{\mathrm dx}+y+x\frac{\mathrm dy}{\mathrm dx}=0,\]
+
+
+\par\noindent 从而\par
+
+
+\[\frac{\mathrm dy}{\mathrm dx}=-\frac{y}{x+\mathrm e^y}\quad(x+\mathrm e^y\ne0).\]
+
+
+\par\noindent 在这个结果中，分式中的 $y=y(x)$ 是由方程 $\mathrm e^y+xy-\mathrm e=0$ 所确定的隐函数．\par
+
+\end{proof}
+
+\end{example}
+
+\setcounter{example}{1}
+\begin{example}
+\label{u_c2s4_ex02}求由方程 $y^5+2y-x-3x^7=0$ 所确定的隐函数在 $x=0$ 处的导数 $\left.\dfrac{\mathrm dy}{\mathrm dx}\right|_{x=0}$．
+
+\begin{proof}[解]
+把方程两边分别对 $x$ 求导，由于方程两边的导数相等，所以
+
+\[5y^4\frac{\mathrm dy}{\mathrm dx}+2\frac{\mathrm dy}{\mathrm dx}-1-21x^6=0.\]
+
+
+\par\noindent 由此得\par
+
+
+\[\frac{\mathrm dy}{\mathrm dx}=\frac{1+21x^6}{5y^4+2}.\]
+
+
+\par 因为当 $x=0$ 时，从原方程得 $y=0$，所以\par
+
+
+\[\left.\frac{\mathrm dy}{\mathrm dx}\right|_{x=0}=\frac12.\]
+
+\end{proof}
+
+\end{example}
+
+\setcounter{example}{2}
+\begin{example}
+\label{u_c2s4_ex03}求椭圆 $\dfrac{x^2}{16}+\dfrac{y^2}{9}=1$ 在点 $\left(2,\dfrac32\sqrt3\right)$ 处的切线方程（\hyperref[u_c2s4_fig06]{图 2-6}）．
+
+\begin{proof}[解]
+由导数的几何意义知道，所求切线的斜率为
+
+\par\noindent \begin{minipage}[c]{.53\linewidth}
+%
+
+
+\[k=\left.y'\right|_{x=2}.\]
+
+
+\par 椭圆方程的两边分别对 $x$ 求导，有\par
+
+
+\[\frac{x}{8}+\frac29 y\cdot\frac{\mathrm dy}{\mathrm dx}=0.\]
+
+
+\end{minipage}\hfill\begin{minipage}[c]{.44\linewidth}
+
+\centering
+\setcounter{figure}{5}
+\input{figures/ellipse-tangent.tex}
+\captionof{figure}{}\label{u_c2s4_fig06}
+
+\end{minipage}\par
+
+
+\par\noindent 从而\par
+
+
+\[\frac{\mathrm dy}{\mathrm dx}=-\frac{9x}{16y}.\]
+
+
+\par 当 $x=2$ 时，$y=\dfrac32\sqrt3$，代入上式得\par
+
+
+\[\left.\frac{\mathrm dy}{\mathrm dx}\right|_{x=2}=-\frac{\sqrt3}{4}.\]
+
+
+\par\noindent 于是所求的切线方程为\par

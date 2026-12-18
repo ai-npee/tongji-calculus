@@ -1,0 +1,65 @@
+% 原书印页 119
+ 
+\[\frac xy=\frac{x+z}{y+z},\qquad \frac yz=\frac{x+y}{x+z}.\]
+
+ 
+\par\noindent 由以上两式解得\par
+
+ 
+\[x=y=z.\]
+
+ 
+\par\noindent 将此代入\hyperref[l_e98_10]{(8-10)}式，便得\par
+
+ 
+\[x=y=z=\frac{\sqrt6}{6}a,\]
+
+ 
+\par\noindent 这是唯一可能的极值点．因为由问题本身可知最大值一定存在，所以最大值就在这个可能的极值点处取得．也就是说，表面积为 $a^2$ 的长方体中，以棱长为 $\dfrac{\sqrt6}{6}a$ 的正方体的体积为最大，最大体积 $V=\dfrac{\sqrt6}{36}a^3$．\par
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\begin{example}
+\label{l_ex98_8}求函数 $u=xyz$ 在附加条件
+ 
+\begin{equation}
+\frac1x+\frac1y+\frac1z=\frac1a\quad(x>0,y>0,z>0,a>0)\tag{8-12}\label{l_e98_12}
+\end{equation}
+
+ 
+\par\noindent 下的极值．\par
+\end{example}
+
+
+\begin{proof}[解]
+作拉格朗日函数
+ 
+\[L(x,y,z)=xyz+\lambda\left(\frac1x+\frac1y+\frac1z-\frac1a\right).\]
+
+ 
+\par\noindent 令\par
+
+ 
+\begin{equation}
+\begin{cases}
+ L_x=yz-\dfrac{\lambda}{x^2}=0,\\[.45em]
+ L_y=xz-\dfrac{\lambda}{y^2}=0,\\[.45em]
+ L_z=xy-\dfrac{\lambda}{z^2}=0.
+ \end{cases}\tag{8-13}\label{l_e98_13}
+\end{equation}
+
+ 
+\par\noindent 注意到以上三个方程左端的第一项都是三个变量 $x,y$ 与 $z$ 中某两个变量的乘积，将各方程两端同乘相应缺少的那个变量，使各方程左端的第一项都成为 $xyz$，然后将所得的三个方程左、右两端相加，得\par
+
+ 
+\[3xyz-\lambda\left(\frac1x+\frac1y+\frac1z\right)=0,\]
+
+ 
+\par\noindent 把\hyperref[l_e98_12]{(8-12)}代入上式，得\par
+
+ 
+\[xyz=\frac{\lambda}{3a}.\]
+
+ 
+\par\noindent 再把这个结果分别代入\hyperref[l_e98_13]{(8-13)}中各式，便得 $x=y=z=3a$．由此得到点 $(3a,3a,3a)$ 是函数 $u=xyz$ 在条件\hyperref[l_e98_12]{(8-12)}下唯一可能的极值点．把条件\hyperref[l_e98_12]{(8-12)}确定的% 接原印120

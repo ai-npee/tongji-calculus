@@ -1,0 +1,74 @@
+% Original printed folio 079; native LaTeX. No forced page break.
+% 原印79，物理94；首句延续印78例5。
+数的一个重要特性．\par
+
+\end{proof}
+
+\end{example}
+
+\setcounter{example}{5}
+\begin{example}
+\label{u_c2s1_q_ex6}求函数 $f(x)=\log_a x$（$a>0,a\ne1$）的导数．
+
+\begin{proof}[解]
+\(\displaystyle\begin{aligned}[t]
+f'(x)&=\lim_{h\to0}\frac{f(x+h)-f(x)}h=\lim_{h\to0}\frac{\log_a(x+h)-\log_a x}h\\
+&=\lim_{h\to0}\frac1h\log_a\frac{x+h}x=\lim_{h\to0}\frac1x\cdot\frac{x}h\log_a\left(1+\frac hx\right)\\
+&=\frac1x\lim_{h\to0}\frac{\log_a\left(1+\dfrac hx\right)}{\dfrac hx}.
+\end{aligned}\)
+
+\par\noindent 作代换 $u=\dfrac hx$ 并利用\hyperref[u_c1]{第一章}\hyperref[u_c1s9]{第九节}\hyperref[u_c1s9_q_ex5]{例 5}的结果得\par
+
+
+\[f'(x)=\frac1{x\ln a},\]
+
+
+\par\noindent 即\par
+
+
+\[(\log_a x)'=\frac1{x\ln a}.\]
+
+
+\par 这就是对数函数的导数公式．特殊地，当 $a=\mathrm e$ 时，由上式得自然对数函数的导数公式\par
+
+
+\[(\ln x)'=\frac1x.\]
+
+\end{proof}
+
+\end{example}
+
+\setcounter{example}{6}
+\begin{example}
+\label{u_c2s1_q_ex7}求函数 $f(x)=|x|$ 在 $x=0$ 处的导数．
+
+\begin{proof}[解]
+$\displaystyle\lim_{h\to0}\frac{f(0+h)-f(0)}h=\lim_{h\to0}\frac{|h|-0}h=\lim_{h\to0}\frac{|h|}h$．
+
+\par 当 $h<0$ 时，$\dfrac{|h|}h=-1$，故 $\displaystyle\lim_{h\to0^-}\frac{|h|}h=-1$；\par
+
+
+\par 当 $h>0$ 时，$\dfrac{|h|}h=1$，故 $\displaystyle\lim_{h\to0^+}\frac{|h|}h=1$．\par
+
+
+\par\noindent 所以，$\displaystyle\lim_{h\to0}\frac{f(0+h)-f(0)}h$ 不存在，即函数 $f(x)=|x|$ 在 $x=0$ 处不可导．\par
+
+\end{proof}
+
+\end{example}
+
+
+\subsubsection{单侧导数}\label{u_c2s1_one_sided}
+
+
+\par 根据函数 $f(x)$ 在点 $x_0$ 处的导数 $f'(x_0)$ 的定义，导数\par
+
+
+\[f'(x_0)=\lim_{h\to0}\frac{f(x_0+h)-f(x_0)}h\]
+
+
+\par\noindent 是一个极限，而极限存在的充分必要条件是左、右极限都存在且相等，因此 $f'(x_0)$ 存在即 $f(x)$ 在点 $x_0$ 处可导的充分必要条件是左、右极限\par
+
+
+\[\lim_{h\to0^-}\frac{f(x_0+h)-f(x_0)}h\quad\text{及}\quad
+\lim_{h\to0^+}\frac{f(x_0+h)-f(x_0)}h\]

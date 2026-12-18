@@ -1,0 +1,8 @@
+\begin{scope}[shift={(0,-.30)},x=.48cm,y=.48cm]
+ \AtlasAxes{-4.38}{4.51}{-.46}{2.34}
+ \draw[atlas curve] plot[domain=-4.29:4.29,samples=150] (\t,{8/((\t)^2+4)});
+ \draw[atlas detail] (0,1) circle[radius=1];
+ \draw[atlas detail] (0,1)--(.16,1);
+ \node[right] at (0,.50) {$a$};
+ \node[right] at (0,1.50) {$a$};
+\end{scope}

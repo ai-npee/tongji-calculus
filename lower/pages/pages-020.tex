@@ -1,0 +1,66 @@
+% 原书印页 20
+
+\par\noindent 由于 $\overrightarrow{AB}=(2,2,2),\overrightarrow{AC}=(1,2,4)$，因此\par
+
+
+\[\overrightarrow{AB}\times \overrightarrow{AC}=\begin{vmatrix} \bm{i}&\bm{j}&\bm{k}\\2&2&2\\1&2&4\end{vmatrix}=4\bm{i}-6\bm{j}+2\bm{k},\]
+
+
+\par\noindent 于是\par
+
+
+\[S_{\triangle ABC}=\frac12|4\bm{i}-6\bm{j}+2\bm{k}|=\frac12\sqrt{4^2+(-6)^2+2^2}=\sqrt{14}.\]
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\par\noindent\begin{minipage}[t]{.56\linewidth}\vspace{0pt}
+%
+  
+\begin{example}
+\label{l_ex82_6}设刚体以等角速度 $\bm{\omega}$ 绕 $l$ 轴旋转，计算刚体上一点 $M$ 的线速度．
+\end{example}
+
+  
+\begin{proof}[解]
+刚体绕 $l$ 轴旋转时，我们可以用在 $l$ 轴上的一个向量 $\bm{\omega}$ 表示角速度，它的大小等于角速度的大小，它的方向由右手规则定出：即以右手握住 $l$ 轴，当右手的四个手指的转向与刚体的旋转方向一致时，大拇指的指向就是 $\bm{\omega}$ 的方向（\hyperref[l_f8_25]{图\,8-25}）．
+    
+\par\indent 设点 $M$ 到旋转轴 $l$ 的距离为 $a$，再在 $l$ 轴上任取一点 $O$ 作向量 $\bm{r}=\overrightarrow{OM}$，并以 $\theta$ 表示 $\bm{\omega}$ 与 $\bm{r}$ 的夹角，则\par
+
+    
+\[a=|\bm{r}|\sin\theta,\]
+
+    
+\par\noindent 设点 $M$ 的线速度为 $\bm{v}$，由物理学上线速度与角速度间的关系可知，$\bm{v}$ 的大小为\par
+
+    
+\[|\bm{v}|=|\bm{\omega}|a=|\bm{\omega}|\,|\bm{r}|\sin\theta;\]
+
+    
+\par\noindent $\bm{v}$ 的方向垂直于通过 $M$ 点与 $l$ 轴的平面，即 $\bm{v}$ 垂直于 $\bm{\omega}$ 与 $\bm{r}$；又 $\bm{v}$ 的指向是使 $\bm{\omega}$、$\bm{r}$、$\bm{v}$ 符合右手规则．因此有\par
+
+    
+\[\bm{v}=\bm{\omega}\times \bm{r}.\]
+\renewcommand{\qedsymbol}{}
+\end{proof}
+\end{minipage}\hfill\begin{minipage}[t]{.40\linewidth}\vspace{0pt}
+\captionsetup{type=figure}\centering
+\adjustbox{max width=\linewidth}{\input{figures/ch08s02-fig-25.tex}}
+\caption{}\label{l_f8_25}
+\end{minipage}\par
+
+
+\subsection[\texorpdfstring{\textsuperscript{*}}{*}向量的混合积]{\hyperref[toc]{\texorpdfstring{\textsuperscript{*}}{*}向量的混合积}}\label{l_c8s2c}
+
+
+\par\indent 设已知三个向量 $\bm{a},\bm{b}$ 和 $\bm{c}$．先作两向量 $\bm{a}$ 和 $\bm{b}$ 的向量积 $\bm{a}\times \bm{b}$，把所得到的向量与第三个向量 $\bm{c}$ 再作数量积 $(\bm{a}\times \bm{b})\cdot \bm{c}$，这样得到的数量叫做三向量 $\bm{a},\bm{b},\bm{c}$ 的混合积，记作 $[\bm{a}\,\bm{b}\,\bm{c}]$．\par
+
+
+\par\indent 下面我们来推出三向量的混合积的坐标表示式．\par
+
+
+\par\indent 设 $\bm{a}=(a_x,a_y,a_z),\bm{b}=(b_x,b_y,b_z),\bm{c}=(c_x,c_y,c_z)$，因为\par
+
+
+\[\begin{aligned}
+  \bm{a}\times \bm{b}&=\begin{vmatrix} \bm{i}&\bm{j}&\bm{k}\\a_x&a_y&a_z\\b_x&b_y&b_z \end{vmatrix}\\

@@ -1,0 +1,30 @@
+% 原印320：例6末及级数和的应用；习题12–7第1题开头，子问在321上。
+以上计算对 $n=1$ 不适合，$a_1$ 需另行计算：
+\[a_1=\frac2\pi\int_0^{\frac\pi2}\cos^2x\,\mathrm dx=
+ \frac1\pi\int_0^{\frac\pi2}(1+\cos2x)\,\mathrm dx=\frac12.\]
+将求得的 $a_n$ 代入\eqref{l_e127_11}式，得 $f(x)$ 的余弦级数展开式为
+\[f(x)=\frac1\pi+\frac12\cos x+\frac2\pi\sum_{k=1}^\infty\frac{(-1)^{k-1}}{4k^2-1}\cos2kx\quad(0\leqslant x\leqslant\pi).\]
+\end{proof}
+利用函数的傅里叶级数展开式，有时可得一些特殊级数的和，例如按\hyperref[l_ex127_5]{例5}的结果，有
+\[|x|=\frac\pi2-\frac4\pi\sum_{k=1}^\infty\frac1{(2k-1)^2}\cos(2k-1)x\quad(-\pi\leqslant x\leqslant\pi),\]
+在上式中令 $x=0$，便得
+\[\sum_{k=1}^\infty\frac1{(2k-1)^2}=\frac{\pi^2}{8}.\]
+设
+\begin{align*}
+ \sigma &=1+\frac1{2^2}+\frac1{3^2}+\frac1{4^2}+\cdots+\frac1{n^2}+\cdots,\\
+ \sigma_1 &=1+\frac1{3^2}+\frac1{5^2}+\cdots+\frac1{(2n-1)^2}+\cdots\left(=\frac{\pi^2}{8}\right),\\
+ \sigma_2 &=\frac1{2^2}+\frac1{4^2}+\frac1{6^2}+\cdots+\frac1{(2n)^2}+\cdots,\\
+ \sigma_3 &=1-\frac1{2^2}+\frac1{3^2}-\frac1{4^2}+\cdots+(-1)^{n-1}\frac1{n^2}+\cdots.
+\end{align*}
+因为
+\[\sigma_2=\frac{\sigma}{4}=\frac{\sigma_1+\sigma_2}{4},\]
+所以
+\[\sigma_2=\frac{\sigma_1}{3}=\frac{\pi^2}{24},\quad
+ \sigma=\sigma_1+\sigma_2=\frac{\pi^2}{8}+\frac{\pi^2}{24}=\frac{\pi^2}{6},\]
+又
+\[\sigma_3=2\sigma_1-\sigma=\frac{\pi^2}4-\frac{\pi^2}6=\frac{\pi^2}{12}.\]
+\Needspace{5\baselineskip}
+\begin{center}\phantomsection\label{l_x127}\textbf{习\quad 题\quad 12--7}\end{center}
+\addcontentsline{toc}{subsection}{习题 12--7}
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,leftmargin=*]
+\item\label{l_q127_1} 下列周期函数 $f(x)$ 的周期为 $2\pi$，试将 $f(x)$ 展开成傅里叶级数．如果 $f(x)$ 在 $[-\pi,\pi)$%

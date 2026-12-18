@@ -1,0 +1,7 @@
+\begin{tikzpicture}[x=1cm,y=1.18cm,>=Stealth,font=\footnotesize,inner sep=1pt]
+\draw[->](-1.8,0)--(2.12,0) node[below left,xshift=-1pt,yshift=-1.7pt]{$x$};
+\draw[->](0,-.65)--(0,2.5) node[left,xshift=-1.7pt,yshift=-4pt]{$y$};
+\node[below left] at (0,0){$O$};
+\draw[line width=.85pt]plot[domain=-1.44:1.44,samples=97] (\x,{\x*\x});
+\node[right] at (1.37,1.73){$y=x^2$};
+\end{tikzpicture}%

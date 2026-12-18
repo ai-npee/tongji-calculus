@@ -1,0 +1,63 @@
+% Original printed folio 080; native LaTeX. No forced page break.
+% 原印80，物理95；承印79“左、右极限”。
+
+\par\noindent 都存在且相等．这两个极限分别称为函数 $f(x)$ 在点 $x_0$ 处的\CJKunderwave{左导数}和\CJKunderwave{右导数}，记作 $f'_-(x_0)$ 及 $f'_+(x_0)$，即\par
+
+
+\[\begin{aligned}
+f'_-(x_0)&=\lim_{h\to0^-}\frac{f(x_0+h)-f(x_0)}h,\\
+f'_+(x_0)&=\lim_{h\to0^+}\frac{f(x_0+h)-f(x_0)}h.
+\end{aligned}\]
+
+
+\par\noindent 现在可以说，函数 $f(x)$ 在点 $x_0$ 处可导的充分必要条件是左导数 $f'_-(x_0)$ 和右导数 $f'_+(x_0)$ 都存在且相等．\par
+
+
+\par 函数 $f(x)=|x|$ 在 $x=0$ 处的左导数 $f'_-(0)=-1$ 及右导数 $f'_+(0)=1$ 虽然都存在，但不相等，故 $f(x)=|x|$ 在 $x=0$ 处不可导．\par
+
+
+\par 左导数和右导数统称为\CJKunderwave{单侧导数}．\par
+
+
+\par 如果函数 $f(x)$ 在开区间 $(a,b)$ 内可导，且 $f'_+(a)$ 及 $f'_-(b)$ 都存在，那么就说 $f(x)$ \CJKunderwave{在闭区间 $[a,b]$ 上可导}．\par
+
+
+\subsection{导数的几何意义}\label{u_c2s1_geometry}
+
+
+\par 由\hyperref[u_c2s1_intro]{第一目}中切线问题的讨论以及\hyperref[u_c2s1_definition]{第二目}中导数的定义可知：函数 $y=f(x)$ 在点 $x_0$ 处的导数 $f'(x_0)$ 在几何上表示曲线 $y=f(x)$ 在点 $M(x_0,f(x_0))$ 处的切线的斜率，即\par
+
+
+\par\noindent \begin{minipage}[c]{.53\linewidth}
+%
+
+
+\[f'(x_0)=\tan\alpha,\]
+
+
+\par\noindent 其中 $\alpha$ 是切线的倾角（\hyperref[u_c2s1_point_slope_curve]{图 2-3}）．\par
+
+
+\par 如果 $y=f(x)$ 在点 $x_0$ 处的导数为无穷大，那么这时曲线 $y=f(x)$ 的割线以垂直于 $x$ 轴的直线 $x=x_0$ 为极限位置，即曲线 $y=f(x)$ 在点 $M(x_0,f(x_0))$ 处具有垂直于 $x$ 轴的切线 $x=x_0$（参看后面\hyperref[u_c2s1_q_ex10]{例 10}）．\par
+
+
+\end{minipage}\hfill\begin{minipage}[c]{.44\linewidth}
+
+\centering
+\setcounter{figure}{2}
+\input{figures/point-slope.tex}
+\captionof{figure}{}\label{u_c2s1_point_slope_curve}
+
+\end{minipage}\par
+
+
+\par 根据导数的几何意义并应用直线的点斜式方程，可知曲线 $y=f(x)$ 在点 $M(x_0,y_0)$ 处的\CJKunderwave{切线方程}为\par
+
+
+\[y-y_0=f'(x_0)(x-x_0).\]
+
+
+\par\noindent 过切点 $M(x_0,y_0)$ 且与切线垂直的直线叫做曲线 $y=f(x)$ 在点 $M$ 处的\CJKunderwave{法线}．如果 $f'(x_0)\ne0$，法线的斜率为 $-\dfrac1{f'(x_0)}$，从而法线方程为\par
+
+
+\[y-y_0=-\frac1{f'(x_0)}(x-x_0).\]

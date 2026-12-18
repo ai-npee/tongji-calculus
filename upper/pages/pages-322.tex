@@ -1,0 +1,30 @@
+% 原印322，例1、例2到式(5-5)。
+依此法继续进行，接连积分 $n$ 次，便得方程 \eqref{u_c7s5_eq02} 的含有 $n$ 个任意常数的通解．
+\begin{example}\label{u_c7s5_ex01}
+求微分方程
+\[y'''=\mathrm e^{2x}-\cos x\]
+的通解．
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+对所给方程接连积分三次，得
+\begin{align*}
+y''&=\tfrac12\mathrm e^{2x}-\sin x+C,\\
+y'&=\tfrac14\mathrm e^{2x}+\cos x+Cx+C_2,\\
+y&=\tfrac18\mathrm e^{2x}+\sin x+C_1x^2+C_2x+C_3\quad\left(C_1=\frac C2\right),
+\end{align*}
+这就是所求的通解．
+\end{proof}\end{example}
+\begin{example}\label{u_c7s5_ex02}
+质量为 $m$ 的质点受力 $F$ 的作用沿 $Ox$ 轴做直线运动．设力 $F=F(t)$ 在开始时刻 $t=0$ 时 $F(0)=F_0$，随着时间 $t$ 的增大，力 $F$ 均匀地减小，直到 $t=T$ 时，$F(T)=0$．如果开始时质点位于原点，且初速度为零，求这质点的运动规律．
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+设 $x=x(t)$ 表示在时刻 $t$ 时质点的位置，根据牛顿第二定律，质点运动的微分方程为
+\begin{equation}m\frac{\mathrm d^2x}{\mathrm dt^2}=F(t).\tag{5-3}\label{u_c7s5_eq03}\end{equation}
+由题设，力 $F(t)$ 随 $t$ 增大而均匀地减小，且 $t=0$ 时，$F(0)=F_0$，所以 $F(t)=F_0-kt$；又当 $t=T$ 时，$F(T)=0$，从而
+\[F(t)=F_0\left(1-\frac tT\right).\]
+于是方程 \eqref{u_c7s5_eq03} 可以写成
+\begin{equation}\frac{\mathrm d^2x}{\mathrm dt^2}=\frac{F_0}{m}\left(1-\frac tT\right).\tag{5-4}\label{u_c7s5_eq04}\end{equation}
+其初值条件为
+\[\left.x\right|_{t=0}=0,\quad\left.\frac{\mathrm dx}{\mathrm dt}\right|_{t=0}=0.\]
+把 \eqref{u_c7s5_eq04} 式两端积分，得
+\[\frac{\mathrm dx}{\mathrm dt}=\frac{F_0}{m}\int\left(1-\frac tT\right)\mathrm dt,\]
+即
+\begin{equation}\frac{\mathrm dx}{\mathrm dt}=\frac{F_0}{m}\left(t-\frac{t^2}{2T}\right)+C_1.\tag{5-5}\label{u_c7s5_eq05}\end{equation}

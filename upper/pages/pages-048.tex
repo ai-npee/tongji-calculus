@@ -1,0 +1,78 @@
+% Original printed folio 048; native LaTeX. No forced page break.
+% 原印048；原PDF物理063；须按印号拼流，不单独编译。
+% 原印 48，PDF 物理 63。
+
+\begin{figure}[H]
+\centering
+\setcounter{figure}{30}
+\input{figures/sinc.tex}
+\caption{}\label{u_c1s6_sinc_figure}
+\end{figure}
+
+\setcounter{example}{0}
+\begin{example}
+\label{u_c1s6_q_ex1}求 $\displaystyle\lim_{x\to0}\frac{\tan x}{x}$．
+
+\begin{proof}[解]
+$\displaystyle\lim_{x\to0}\frac{\tan x}{x}=\lim_{x\to0}\left(\frac{\sin x}{x}\cdot\frac1{\cos x}\right)=\lim_{x\to0}\frac{\sin x}{x}\cdot\lim_{x\to0}\frac1{\cos x}=1$．
+\end{proof}
+
+\end{example}
+
+\setcounter{example}{1}
+\begin{example}
+\label{u_c1s6_q_ex2}求 $\displaystyle\lim_{x\to0}\frac{1-\cos x}{x^2}$．
+
+\begin{proof}[解]
+
+
+\[\begin{aligned}
+\lim_{x\to0}\frac{1-\cos x}{x^2}
+&=\lim_{x\to0}\left(\frac{\sin^2x}{x^2}\cdot\frac1{1+\cos x}\right)\\
+&=\lim_{x\to0}\left(\frac{\sin x}{x}\right)^2\cdot\lim_{x\to0}\frac1{1+\cos x}=\frac12.
+\end{aligned}\]
+
+\end{proof}
+
+\end{example}
+
+\setcounter{example}{2}
+\begin{example}
+\label{u_c1s6_q_ex3}求 $\displaystyle\lim_{x\to0}\frac{\arcsin x}{x}$．
+
+\begin{proof}[解]
+令 $t=\arcsin x$，则 $x=\sin t$，当 $x\to0$ 时，有 $t\to0$．于是由复合函数的极限运算法则得
+
+\[\lim_{x\to0}\frac{\arcsin x}{x}=\lim_{t\to0}\frac{t}{\sin t}=1.\]
+
+\end{proof}
+
+\end{example}
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{判别法 II}]\phantomsection\label{u_c1s6_monotone_sequence}
+\begingroup\bfseries 单调有界数列必有极限．
+\endgroup
+\end{trivlist}
+
+
+\par 如果数列 $\{x_n\}$ 满足条件\par
+
+
+\[x_1\leqslant x_2\leqslant x_3\leqslant\cdots\leqslant x_n\leqslant x_{n+1}\leqslant\cdots,\]
+
+
+\par\noindent 就称数列 $\{x_n\}$ 是\CJKunderwave{单调增加的}；如果数列 $\{x_n\}$ 满足条件\par
+
+
+\[x_1\geqslant x_2\geqslant x_3\geqslant\cdots\geqslant x_n\geqslant x_{n+1}\geqslant\cdots,\]
+
+
+\par\noindent 就称数列 $\{x_n\}$ 是\CJKunderwave{单调减少的}．单调增加和单调减少的数列统称为\CJKunderwave{单调数列}\footnote{这里的单调数列是广义的，就是说，在条件中也包括相等的情形．以后称单调数列都是指这种\CJKunderwave{广义的单调数列}．}．\par
+
+
+\par 在\hyperref[u_c1s2]{第二节}中曾证明：收敛的数列一定有界．但那时也曾指出：有界的数列不一定收敛．现在\hyperref[u_c1s6_monotone_sequence]{II}表明：如果数列不仅有界，并且是单调的，那么这数列的极限必定存在，也就是这数列一定收敛．\par
+
+
+\par 对\hyperref[u_c1s6_monotone_sequence]{II}我们不作证明，而给出如下的几何解释：\par

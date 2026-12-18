@@ -1,0 +1,69 @@
+% Original printed folio 043; native LaTeX. No forced page break.
+% 原印043；原PDF物理058；须按印号拼流，不单独编译。
+% pages-043
+\setcounter{example}{3}
+\begin{example}
+\label{u_c1s5_e04}求 $\displaystyle\lim_{x\to1}\frac{2x-3}{x^2-5x+4}$．
+
+\begin{proof}[解]
+因为分母的极限 $\displaystyle\lim_{x\to1}(x^2-5x+4)=1^2-5\cdot1+4=0$，不能应用商的极限的运算法则．但因
+
+\[\lim_{x\to1}\frac{x^2-5x+4}{2x-3}=\frac{1^2-5\cdot1+4}{2\cdot1-3}=0,\]
+
+故由\hyperref[u_c1s4]{第四节}\hyperref[u_c1s4_reciprocal]{定理 2}得
+
+\[\lim_{x\to1}\frac{2x-3}{x^2-5x+4}=\infty.\]
+
+\end{proof}
+
+\end{example}
+
+\setcounter{example}{4}
+\begin{example}
+\label{u_c1s5_e05}求 $\displaystyle\lim_{x\to\infty}\frac{3x^3+4x^2+2}{7x^3+5x^2-3}$．
+
+\begin{proof}[解]
+先用 $x^3$ 去除分母及分子，然后取极限：
+
+\[\lim_{x\to\infty}\frac{3x^3+4x^2+2}{7x^3+5x^2-3}
+=\lim_{x\to\infty}\frac{3+\dfrac4x+\dfrac2{x^3}}{7+\dfrac5x-\dfrac3{x^3}}=\frac37,\]
+
+这是因为
+
+\[\lim_{x\to\infty}\frac a{x^n}=a\lim_{x\to\infty}\frac1{x^n}
+=a\left(\lim_{x\to\infty}\frac1x\right)^n=0,\]
+
+其中 $a$ 为常数，$n$ 为正整数，$\displaystyle\lim_{x\to\infty}\frac1x=0$（见\hyperref[u_c1s3]{第三节}\hyperref[u_c1s3_x7]{例 7}）．
+\end{proof}
+
+\end{example}
+
+\setcounter{example}{5}
+\begin{example}
+\label{u_c1s5_e06}求 $\displaystyle\lim_{x\to\infty}\frac{3x^2-2x-1}{2x^3-x^2+5}$．
+
+\begin{proof}[解]
+先用 $x^3$ 去除分母和分子，然后求极限，得
+
+\[\lim_{x\to\infty}\frac{3x^2-2x-1}{2x^3-x^2+5}
+=\lim_{x\to\infty}\frac{\dfrac3x-\dfrac2{x^2}-\dfrac1{x^3}}{2-\dfrac1x+\dfrac5{x^3}}=\frac02=0.\]
+
+\end{proof}
+
+\end{example}
+
+\setcounter{example}{6}
+\begin{example}
+\label{u_c1s5_e07}求 $\displaystyle\lim_{x\to\infty}\frac{2x^3-x^2+5}{3x^2-2x-1}$．
+
+\begin{proof}[解]
+应用\hyperref[u_c1s5_e06]{例 6}的结果并根据上节\hyperref[u_c1s4_reciprocal]{定理 2}，即得
+
+\[\lim_{x\to\infty}\frac{2x^3-x^2+5}{3x^2-2x-1}=\infty.\]
+
+\end{proof}
+
+\end{example}
+
+
+\par \hyperref[u_c1s5_e05]{例 5}、\hyperref[u_c1s5_e06]{例 6}、\hyperref[u_c1s5_e07]{例 7}是下列一般情形的特例，即当 $a_0\ne0,b_0\ne0,m$ 和 $n$ 为非负整数时，有

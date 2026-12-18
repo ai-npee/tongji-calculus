@@ -1,0 +1,15 @@
+% 同济第七版下册原印 188；仅题干与题设图。
+\providecommand{\TongjiArcChXI}[1]{\overset{\resizebox{\widthof{$#1$}}{.65ex}{$\frown$}}{#1}}
+\providecommand{\TongjiClosedSurfaceStyle}[1]{\ooalign{\hfil$#1\iint$\hfil\cr\hfil\raisebox{.35ex}{\scalebox{.56}[.48]{$#1\bigcirc$}}\hfil\cr}}
+\providecommand{\TongjiClosedSurface}{\mathop{\mathchoice
+{\TongjiClosedSurfaceStyle{\displaystyle}}{\TongjiClosedSurfaceStyle{\textstyle}}
+{\TongjiClosedSurfaceStyle{\scriptstyle}}{\TongjiClosedSurfaceStyle{\scriptscriptstyle}}}\displaylimits}
+\providecommand{\TongjiClosedSurfaceInt}{\mathop{\ooalign{\hfil$\displaystyle\iint$\hfil\cr\hfil\raisebox{.08ex}{\scalebox{1.36}[.83]{$\scriptstyle\circ$}}\hfil\cr}}\displaylimits}
+\providecommand{\TongjiGaussClosedSurface}{\mathop{\mathpalette\TongjiGaussClosedGlyph\relax}\displaylimits}
+\providecommand{\TongjiGaussClosedGlyph}[2]{\ooalign{\hfil$#1\iint$\hfil\cr\hfil$#1\vphantom{\iint}\vcenter{\hbox{\scalebox{.72}[.50]{$\bigcirc$}}}$\hfil\cr}}
+\providecommand{\TongjiPowerSeriesApplicationEqRef}[2]{\ifcsname r@#1\endcsname\eqref{#1}\else(#2)\fi}
+\providecommand{\TongjiPowerSeriesApplicationRef}[2]{\ifcsname r@#1\endcsname\hyperref[#1]{#2}\else #2\fi}
+
+\WorkbookChapter{11}{曲线积分与曲面积分}\label{l_c11}
+
+\WorkbookSection[3]{1}{对弧长的曲线积分}\label{l_c11s1}

@@ -1,0 +1,13 @@
+\begin{tikzpicture}[x=1.32cm,y=1.47cm,>=Stealth,font=\scriptsize,line cap=round]
+\draw[->] (-.2,0)--(1.55,0) node[below] {$x$};
+\draw[->] (0,-1.2)--(0,1.21) node[left] {$y$};
+\node[below left,inner sep=1pt] at (0,0) {$O$};
+\draw[line width=.65pt,postaction={decorate},
+ decoration={markings,mark=at position .22 with {\arrow{>}},mark=at position .78 with {\arrow{>}}}]
+ plot[domain=-1:1,samples=45,variable=\t] ({\t*\t},\t);
+\fill (1,1) circle (1.15pt) node[right,inner sep=1pt] {$B(1,1)$};
+\fill (1,-1) circle (1.15pt) node[right,inner sep=1pt] {$A(1,-1)$};
+\node[above left,inner sep=1pt] at (.66,.84) {$y=\sqrt{x}$};
+\node[below left,inner sep=1pt] at (.66,-.84) {$y=-\sqrt{x}$};
+\node[left,inner sep=1pt] at (.245,.5) {$L$};
+\end{tikzpicture}

@@ -1,0 +1,9 @@
+\begin{tikzpicture}[x=2.18cm,y=2.18cm,>=Stealth,every node/.style={font=\scriptsize,inner sep=.65pt}]
+\draw[->](0,0)--(2.12,0)node[below]{$x$};\draw[->](0,0)--(0,1.92)node[left]{$y$};\node[below left] at(0,0){$O$};
+\draw[thick] (.33,.22) .. controls (.65,.30) and (1.01,.45) .. (1.27,.69)
+ .. controls (1.46,.86) and (1.62,1.22) .. (1.81,1.57);
+\foreach \a/\b in {.33/.22,.59/.31,.79/.40,1.15/.59,1.28/.70,1.36/.79,1.72/1.40,1.81/1.57}{\fill(\a,\b)circle(.8pt);}
+\node[below left]at(.33,.22){$A$}; \node[below]at(.59,.31){$M_1$};\node[below right]at(.79,.40){$M_2$};
+\node[below right]at(1.15,.59){$M_{i-1}$};\node[right]at(1.36,.79){$M_i$};\node[above left]at(1.28,.70){$(\xi_i,\eta_i)$};
+\node[right]at(1.72,1.40){$M_{n-1}$};\node[above]at(1.81,1.57){$B$};\node[left]at(1.54,1.13){$L$};
+\end{tikzpicture}

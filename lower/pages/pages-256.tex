@@ -1,0 +1,37 @@
+% 原印256：性质4末，性质5及反例，调和级数(1–5)的证明开头。
+\[\lim_{k\to\infty}A_k=\lim_{n\to\infty}s_n,\]
+即加括号后所成的级数收敛，且其和不变．
+\end{proof}
+
+\textbf{注意}\quad 如果加括号后所成的级数收敛，那么不能断定去括号后原来的级数也收敛．例如，级数
+\[(1-1)+(1-1)+\cdots\]
+收敛于零，但级数
+\[1-1+1-1+\cdots\]
+却是发散的．
+
+根据\hyperref[l_p121_4]{性质4}可得如下\textbf{推论：如果加括号后所成的级数发散，那么原来级数也发散}．事实上，倘若原来级数收敛，则根据\hyperref[l_p121_4]{性质4}知道，加括号后的级数就应该收敛了．
+\begin{property}[级数收敛的必要条件]\label{l_p121_5}
+如果级数 $\displaystyle\sum_{n=1}^\infty u_n$ 收敛，那么它的一般项 $u_n$ 趋于零，即
+\[\lim_{n\to\infty}u_n=0.\]
+\end{property}
+\begin{proof}[证]\renewcommand{\qed}{}
+设级数 $\displaystyle\sum_{n=1}^\infty u_n$ 的部分和为 $s_n$，且 $s_n\to s\;(n\to\infty)$，则
+\[\lim_{n\to\infty}u_n=\lim_{n\to\infty}(s_n-s_{n-1})
+=\lim_{n\to\infty}s_n-\lim_{n\to\infty}s_{n-1}=s-s=0.\]
+\end{proof}
+由\hyperref[l_p121_5]{性质5}可知，如果级数的一般项不趋于零，那么该级数必定发散．例如，级数
+\[\frac12-\frac23+\frac34-\cdots+(-1)^{n-1}\frac n{n+1}+\cdots,\]
+它的一般项 $u_n=(-1)^{n-1}\dfrac n{n+1}$ 当 $n\to\infty$ 时不趋于零，因此该级数是发散的．
+
+\textbf{注意}\quad 级数的一般项趋于零并不是级数收敛的充分条件．有些级数虽然一般项趋于零，但仍然是发散的．例如，\CJKunderwave{调和级数}
+\begin{equation}
+ 1+\frac12+\frac13+\cdots+\frac1n+\cdots,
+ \tag{1-5}\label{l_e121_5}
+\end{equation}
+虽然它的一般项 $u_n=\dfrac1n\to0\;(n\to\infty)$，但是它是发散的．现在我们用反证法证明如下：
+
+假若级数\eqref{l_e121_5}收敛，设它的部分和为 $s_n$，且 $s_n\to s\;(n\to\infty)$．显然，对级数\eqref{l_e121_5}的部分和 $s_{2n}$，也有 $s_{2n}\to s\;(n\to\infty)$．于是
+\[s_{2n}-s_n\to s-s=0\quad(n\to\infty).\]
+但另一方面
+\[s_{2n}-s_n=\frac1{n+1}+\frac1{n+2}+\cdots+\frac1{2n}>
+ \underbrace{\frac1{2n}+\frac1{2n}+\cdots+\frac1{2n}}_{n\text{项}}=\frac12,\]

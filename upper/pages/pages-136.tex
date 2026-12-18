@@ -1,0 +1,77 @@
+% Original printed folio 136; native LaTeX. No forced page break.
+% 原印136；例7续入，末句续至137。
+
+\par\noindent 当 $x\to0^+$ 时，上式右端是未定式 $\dfrac{\infty}{\infty}$，应用洛必达法则，得\par
+
+
+\[\lim_{x\to0^+}x^n\ln x=\lim_{x\to0^+}\frac{\ln x}{x^{-n}}=\lim_{x\to0^+}\frac{\dfrac1x}{-nx^{-n-1}}=\lim_{x\to0^+}\left(-\frac{x^n}{n}\right)=0.\]
+
+\end{proof}
+
+\end{example}
+
+\setcounter{example}{7}
+\begin{example}
+\label{u_c3s2_ex08}求 $\displaystyle\lim_{x\to\frac{\pi}2}(\sec x-\tan x)$．
+
+\begin{proof}[解]
+这是未定式 $\infty-\infty$．因为
+
+\[\sec x-\tan x=\frac{1-\sin x}{\cos x},\]
+
+
+\par\noindent 当 $x\to\dfrac{\pi}2$ 时，上式右端是未定式 $\dfrac00$，应用洛必达法则，得\par
+
+
+\[\lim_{x\to\frac{\pi}2}(\sec x-\tan x)=\lim_{x\to\frac{\pi}2}\frac{1-\sin x}{\cos x}=\lim_{x\to\frac{\pi}2}\frac{-\cos x}{-\sin x}=0.\]
+
+\end{proof}
+
+\end{example}
+
+\setcounter{example}{8}
+\begin{example}
+\label{u_c3s2_ex09}求 $\displaystyle\lim_{x\to0^+}x^x$．
+
+\begin{proof}[解]
+这是未定式 $0^0$．设 $y=x^x$，取对数得
+
+\[\ln y=x\ln x,\]
+
+
+\par\noindent 当 $x\to0^+$ 时，上式右端是未定式 $0\cdot\infty$．应用\hyperref[u_c3s2_ex07]{例 7}的结果，得\par
+
+
+\[\lim_{x\to0^+}\ln y=\lim_{x\to0^+}(x\ln x)=0.\]
+
+
+\par\noindent 因为 $y=\mathrm e^{\ln y}$，而 $\lim y=\lim\mathrm e^{\ln y}=\mathrm e^{\lim\ln y}$（当 $x\to0^+$），所以\par
+
+
+\[\lim_{x\to0^+}x^x=\lim_{x\to0^+}y=\mathrm e^0=1.\]
+
+\end{proof}
+
+\end{example}
+
+
+\par 洛必达法则是求未定式的一种有效方法，但最好能与其他求极限的方法结合使用．例如能化简时应尽可能先化简，可以应用等价无穷小替代或重要极限时，应尽可能应用，这样可以使运算简捷．\par
+
+\setcounter{example}{9}
+\begin{example}
+\label{u_c3s2_ex10}求 $\displaystyle\lim_{x\to0}\dfrac{\tan x-x}{x^2\sin x}$．
+
+\begin{proof}[解]
+如果直接用洛必达法则，那么分母的导数（尤其是高阶导数）较繁．如果作一个等价无穷小替代，那么运算就方便得多．其运算如下：
+
+\[\begin{aligned}
+\lim_{x\to0}\frac{\tan x-x}{x^2\sin x}&=\lim_{x\to0}\frac{\tan x-x}{x^3}=\lim_{x\to0}\frac{\sec^2 x-1}{3x^2}\\
+&=\lim_{x\to0}\frac{2\sec^2x\tan x}{6x}=\frac13\lim_{x\to0}\frac{\tan x}x=\frac13.
+\end{aligned}\]
+
+\end{proof}
+
+\end{example}
+
+
+\par 最后，我们指出，本节定理给出的是求未定式的一种方法．当定理条件满足时，所求的极限当然存在（或为 $\infty$），但当定理条件不满足时，所求极限却不一定不存在，这就是说，当 $\displaystyle\lim\dfrac{f'(x)}{F'(x)}$ 不存在时（等于无穷大的情形除外），$\displaystyle\lim\dfrac{f(x)}{F(x)}$ 仍

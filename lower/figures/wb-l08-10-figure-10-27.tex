@@ -1,0 +1,5 @@
+\begin{tikzpicture}[x=0.91cm,y=0.91cm,>=stealth,font=\scriptsize,line join=round,line cap=round]
+\filldraw[thick,fill=gray!23] (0,0) plot[domain=0:90,variable=\t,samples=70] ({2*pi*\t/180*cos(\t)},{2*pi*\t/180*sin(\t)})--cycle;
+\draw[->](0,0)--(2.45,0)node[below]{$A$};\draw[->](0,0)--(0,3.78)node[right]{$\theta=\dfrac\pi2$};\node[below left]at(0,0){$O$};
+\draw(0,0)--({2*pi/3*cos(60)},{2*pi/3*sin(60)});\draw[->](.47,0)arc(0:60:.47);\node at(.63,.42){$\theta$};\node at(.39,2.07){$D$};\node[right] at(1.0,2.06){$\rho=2\theta$};
+\end{tikzpicture}

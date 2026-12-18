@@ -1,0 +1,57 @@
+% 原印159；折射解续，例6图3-17，证明过160。
+$A$ 到 $B$ 的传播路径必为折线 $APB$，其所需要的传播时间为
+\[
+ T(x)=\frac{\sqrt{h_1^2+x^2}}{v_1}+\frac{\sqrt{h_2^2+(l-x)^2}}{v_2},\quad x\in[0,l].
+\]
+下面来确定 $x$ 满足什么条件时，$T(x)$ 在 $[0,l]$ 上取得最小值．
+
+由于
+\[
+ \begin{gathered}
+ T'(x)=\frac{1}{v_1}\cdot\frac{x}{\sqrt{h_1^2+x^2}}
+ -\frac{1}{v_2}\cdot\frac{l-x}{\sqrt{h_2^2+(l-x)^2}},
+ \quad x\in[0,l],\\[.3em]
+ T''(x)=\frac1{v_1}\cdot\frac{h_1^2}{(h_1^2+x^2)^{3/2}}
+ +\frac1{v_2}\cdot\frac{h_2^2}{[h_2^2+(l-x)^2]^{3/2}}>0,
+ \quad x\in[0,l],\\[.2em]
+ T'(0)<0,\quad T'(l)>0,
+ \end{gathered}
+\]
+又 $T'(x)$ 在 $[0,l]$ 上连续，故 $T'(x)$ 在 $(0,l)$ 内存在唯一零点 $x_0$，且 $x_0$ 是 $T(x)$ 在 $(0,l)$ 内的唯一极小值点，从而也是 $T(x)$ 在 $[0,l]$ 上的最小值点．
+
+设 $x_0$ 满足 $T'(x)=0$，即
+\[
+ \frac{x_0}{v_1\sqrt{h_1^2+x_0^2}}
+ =\frac{l-x_0}{v_2\sqrt{h_2^2+(l-x_0)^2}}.
+\]
+记
+\[
+ \frac{x_0}{\sqrt{h_1^2+x_0^2}}=\sin\theta_1,\qquad
+ \frac{l-x_0}{\sqrt{h_2^2+(l-x_0)^2}}=\sin\theta_2,
+\]
+就得到
+\[
+ \frac{\sin\theta_1}{v_1}=\frac{\sin\theta_2}{v_2}.
+\]
+这就是说，当点 $P$ 满足以上条件时，$APB$ 就是光线的传播路径．上式就是光学中著名的\CJKunderwave{折射定律}，其中 $\theta_1,\theta_2$ 分别是光线的入射角和折射角（见\hyperref[u_c3s5_fig16]{图 3-16}）．
+\end{proof}
+
+还要指出，实际问题中，往往根据问题的性质就可以断定可导函数 $f(x)$ 确有最大值或最小值，而且一定在定义区间内部取得．这时如果 $f(x)$ 在定义区间内部只有一个驻点 $x_0$，那么不必讨论 $f(x_0)$ 是不是极值，就可以断定 $f(x_0)$ 是最大值或最小值．
+
+\begin{example}\label{u_c3s5_ex06}
+把一根直径为 $d$ 的圆木锯成截面为矩形的梁（\hyperref[u_c3s5_fig17]{图 3-17}）．问矩形截面的高 $h$ 和宽 $b$ 应如何选择才能使梁的抗弯截面模量最大？
+\end{example}
+\noindent\begin{minipage}[c]{.65\linewidth}
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+由力学分析知道：矩形梁的抗弯截面模量为
+\[
+ W=\frac16 bh^2.
+\]
+由\hyperref[u_c3s5_fig17]{图 3-17}看出，$b$ 与 $h$ 有下面的关系：
+\end{proof}
+\end{minipage}\hfill\begin{minipage}[c]{.32\linewidth}\centering
+\setcounter{figure}{16}
+\captionsetup{type=figure}
+\adjustbox{max width=\linewidth}{\input{figures/sec35-fig-3-17.tex}}
+\caption{}\label{u_c3s5_fig17}
+\end{minipage}\par

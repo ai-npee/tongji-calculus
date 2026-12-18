@@ -1,0 +1,35 @@
+&=\frac4{\sqrt3}\int_0^{\pi/3}(\sin^2 u+3\cos^2u)\,\mathrm{d}u
+=\frac4{\sqrt3}\int_0^{\pi/3}(2+\cos2u)\,\mathrm{d}u\\
+&=\frac4{\sqrt3}\left[2u+\frac12\sin2u\right]_0^{\pi/3}=\frac{8\pi}{3\sqrt3}+1.
+\end{aligned}\]
+\end{proof}
+\begin{example}\label{u_c5s3_ex09}
+设函数
+\[f(x)=\begin{cases}
+\dfrac{1}{1+\cos x},&-\pi<x<0,\\[.45em]
+x\mathrm{e}^{-x^2},&x\geqslant0,
+\end{cases}\]
+计算 $\displaystyle\int_1^4 f(x-2)\,\mathrm{d}x$．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+设 $x-2=t$，则 $\mathrm{d} x=\mathrm{d} t$，且
+\[\text{当 }x=1\text{ 时，}t=-1;\ \text{当 }x=4\text{ 时，}t=2.\]
+于是
+\[\begin{aligned}
+\int_1^4 f(x-2)\,\mathrm{d}x&=\int_{-1}^2 f(t)\,\mathrm{d}t=\int_{-1}^0\frac{\mathrm{d} t}{1+\cos t}+\int_0^2t\mathrm{e}^{-t^2}\,\mathrm{d}t\\
+&=\left[\tan\frac t2\right]_{-1}^0-\left[\frac12\mathrm{e}^{-t^2}\right]_0^2
+=\tan\frac12-\frac12\mathrm{e}^{-4}+\frac12.
+\end{aligned}\]
+\end{proof}
+\subsection{定积分的分部积分法}\label{u_c5s3_parts}
+依据不定积分的分部积分法，可得
+\begin{align}
+\int_a^b u(x)v'(x)\,\mathrm{d}x&=\left[\int u(x)v'(x)\,\mathrm{d}x\right]_a^b\notag\\
+&=\left[u(x)v(x)-\int v(x)u'(x)\,\mathrm{d}x\right]_a^b\notag\\
+&=[u(x)v(x)]_a^b-\int_a^b v(x)u'(x)\,\mathrm{d}x,\tag{3-2}\label{u_c5s3_eq02}
+\end{align}
+简记作
+\[\int_a^b uv'\,\mathrm{d}x=[uv]_a^b-\int_a^b vu'\,\mathrm{d}x,\]
+或
+\[\int_a^b u\,\mathrm{d} v=[uv]_a^b-\int_a^b v\,\mathrm{d}u.\]
+公式\eqref{u_c5s3_eq02}叫做\CJKunderwave{定积分的分部积分公式}．公式表明原函数已经积出的部分可以先用上、下限代入．

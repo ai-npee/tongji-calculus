@@ -1,0 +1,13 @@
+\begin{tikzpicture}[x=15.0mm,y=9.8mm,>=Stealth,font=\small]
+\draw[->] (-1.55,0)--(4.05,0)node[below]{$x$};
+\draw[->] (0,-.63)--(0,6.07)node[left]{$y$};
+\node[below left]at(0,0){$O$};\node[above left,inner sep=1pt]at(0,1){$1$};
+\draw[very thick,smooth,samples=75,domain=-1.21:1.72]plot(\x,{exp(\x)});
+\draw[dashed,thick,domain=-1.20:3.24] plot(\x,{1+\x});
+\draw[dashed,thick,smooth,samples=75,domain=-1.35:2.26]plot(\x,{1+\x+\x^2/2});
+\draw[dashed,thick,smooth,samples=75,domain=-1.24:1.92]plot(\x,{1+\x+\x^2/2+\x^3/6});
+\node[above left,inner sep=1pt]at(1.45,5.02){$y=\mathrm e^x$};
+\draw[->,semithick] (2.19,5.72)node[above right,inner sep=1pt]{$y=1+x+\frac{x^2}{2}+\frac{x^3}{6}$}--(1.82,4.93);
+\draw[->,semithick] (2.76,5.15)node[above right,inner sep=1pt]{$y=1+x+\frac{x^2}{2}$}--(2.10,4.75);
+\node[below right,inner sep=1pt]at(2.83,3.83){$y=1+x$};
+\end{tikzpicture}

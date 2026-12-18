@@ -1,0 +1,18 @@
+根据上述定理，如果函数 $P(x,y)$ 与 $Q(x,y)$ 在单连通域 $G$ 内具有一阶连续偏导数，且满足条件 \eqref{l_e113_5}，那么 $P\,\mathrm dx+Q\,\mathrm dy$ 是某个函数的全微分，这函数可用公式 \eqref{l_e113_6} 来求出．因为公式 \eqref{l_e113_6} 中的曲线积分与路径无关，为计算简便起见，可以选择平行于坐标轴的直线段连成的折线 $M_0RM$ 或 $M_0SM$ 作为积分路线（\hyperref[l_f11_16]{图11-16}），当然要假定这些折线完全位于 $G$ 内．
+
+在公式 \eqref{l_e113_6} 中取 $M_0RM$ 为积分路线，得
+\[u(x,y)=\int_{x_0}^x P(x,y_0)\,\mathrm dx+\int_{y_0}^{y} Q(x,y)\,\mathrm dy.\]
+在公式 \eqref{l_e113_6} 中取 $M_0SM$ 为积分路线，则函数 $u$ 也可表为
+\[u(x,y)=\int_{y_0}^y Q(x_0,y)\,\mathrm dy+\int_{x_0}^{x} P(x,y)\,\mathrm dx.\]
+\begin{example}\label{l_ex113_5}验证：$\dfrac{x\,\mathrm dy-y\,\mathrm dx}{x^2+y^2}$ 在右半平面（$x>0$）内是某个函数的全微分，并求出一个这样的函数．\end{example}
+\noindent\textbf{解}\quad 在\hyperref[l_ex113_4]{例4}中已经知道，令
+\[P=\frac{-y}{x^2+y^2},\qquad Q=\frac{x}{x^2+y^2},\]
+就有
+\[\frac{\partial P}{\partial y}=\frac{y^2-x^2}{(x^2+y^2)^2}=\frac{\partial Q}{\partial x}\]
+在右半平面内恒成立，因此在右半平面内，$\dfrac{x\,\mathrm dy-y\,\mathrm dx}{x^2+y^2}$ 是某个函数的全微分．
+
+取积分路线如\hyperref[l_f11_17]{图11-17}所示，利用公式 \eqref{l_e113_6} 得所求函数为
+\[\begin{aligned}u(x,y)&=\int_{(1,0)}^{(x,y)}\frac{x\,\mathrm dy-y\,\mathrm dx}{x^2+y^2}\\
+&=\int_{AB}\frac{x\,\mathrm dy-y\,\mathrm dx}{x^2+y^2}+\int_{BC}\frac{x\,\mathrm dy-y\,\mathrm dx}{x^2+y^2}\\
+&=0+\int_0^y\frac{x\,\mathrm dy}{x^2+y^2}=\left[\arctan\frac yx\right]_0^y=\arctan\frac yx.\end{aligned}\]
+\begin{center}\begin{minipage}[t]{.38\linewidth}\vspace{0pt}\centering\captionsetup{type=figure}\adjustbox{max width=\linewidth}{\input{figures/ch11s03-fig-16.tex}}\caption{}\label{l_f11_16}\end{minipage}\hfill\begin{minipage}[t]{.38\linewidth}\vspace{0pt}\centering\captionsetup{type=figure}\adjustbox{max width=\linewidth}{\input{figures/ch11s03-fig-17.tex}}\caption{}\label{l_f11_17}\end{minipage}\end{center}

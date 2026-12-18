@@ -1,0 +1,49 @@
+% 上册原印354：例5末、习题7–8六题；355为独立§7.9页。
+从而当 $p=k$ 时，方程\eqref{u_e78_6}的通解为
+\[x=X+x^*=A\sin(kt+\varphi)-\frac h{2k}t\cos kt.\]
+上式右端第二项表明，强迫振动的振幅 $\dfrac h{2k}t$ 随时间 $t$ 的增大而无限增大．这就发生所谓\CJKunderwave{共振现象}．为了避免共振现象，应使干扰力的角频率 $p$ 不要靠近振动系统的固有频率 $k$．反之，如果要利用共振现象，那么应使 $p=k$ 或使 $p$ 与 $k$ 尽量靠近．
+
+有阻尼的强迫振动问题可作类似的讨论，这里从略了．
+\end{proof}
+\Needspace{5\baselineskip}
+\begin{center}\phantomsection\label{u_x78}\textbf{习\quad 题\quad 7--8}\end{center}
+\addcontentsline{toc}{subsection}{习题 7--8}
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,leftmargin=*]
+\item\label{u_q78_1} 求下列各微分方程的通解：
+\par\smallskip
+\begingroup\setcounter{enumii}{0}
+\makeatletter\def\p@enumii{}\makeatother
+\renewcommand{\theenumii}{\arabic{enumii}}
+\def\TongjiUpperEightPair#1#2#3#4{%
+ \noindent\begin{minipage}[t]{.49\linewidth}\refstepcounter{enumii}\label{#1}（\arabic{enumii}）#2\end{minipage}\hfill%
+ \begin{minipage}[t]{.49\linewidth}\refstepcounter{enumii}\label{#3}（\arabic{enumii}）#4\end{minipage}\par\smallskip}
+\TongjiUpperEightPair{u_q78_1_1}{$2y''+y'-y=2\mathrm e^x$；}
+ {u_q78_1_2}{$y''+a^2y=\mathrm e^x$；}
+\TongjiUpperEightPair{u_q78_1_3}{$2y''+5y'=5x^2-2x-1$；}
+ {u_q78_1_4}{$y''+3y'+2y=3x\mathrm e^{-x}$；}
+\TongjiUpperEightPair{u_q78_1_5}{$y''-2y'+5y=\mathrm e^x\sin2x$；}
+ {u_q78_1_6}{$y''-6y'+9y=(x+1)\mathrm e^{3x}$；}
+\TongjiUpperEightPair{u_q78_1_7}{$y''+5y'+4y=3-2x$；}
+ {u_q78_1_8}{$y''+4y=x\cos x$；}
+\TongjiUpperEightPair{u_q78_1_9}{$y''+y=\mathrm e^x+\cos x$；}
+ {u_q78_1_10}{$y''-y=\sin^2x$．}
+\endgroup
+\item\label{u_q78_2} 求下列各微分方程满足已给初值条件的特解：
+\begin{enumerate}[label=（\arabic*）,leftmargin=*]
+\item\label{u_q78_2_1} $y''+y+\sin2x=0,\ y|_{x=\pi}=1,\ y'|_{x=\pi}=1$；
+\item\label{u_q78_2_2} $y''-3y'+2y=5,\ y|_{x=0}=1,\ y'|_{x=0}=2$；
+\item\label{u_q78_2_3} $y''-10y'+9y=\mathrm e^{2x},\ y|_{x=0}=\dfrac67,\ y'|_{x=0}=\dfrac{33}7$；
+\item\label{u_q78_2_4} $y''-y=4x\mathrm e^x,\ y|_{x=0}=0,\ y'|_{x=0}=1$；
+\item\label{u_q78_2_5} $y''-4y'=5,\ y|_{x=0}=1,\ y'|_{x=0}=0$．
+\end{enumerate}
+\item\label{u_q78_3} 大炮以仰角 $\alpha$、初速度 $v_0$ 发射炮弹，若不计空气阻力，求弹道曲线．
+\item\label{u_q78_4} 在 $RLC$ 含源串联电路中，电动势为 $E$ 的电源对电容器 $C$ 充电．已知 $E=20\;\mathrm V$，$C=0.2\;\mu\mathrm F$，$L=0.1\;\mathrm H$，$R=1\,000\;\Omega$，试求合上开关 $S$ 后的电流 $i(t)$ 及电压 $u_c(t)$．
+\item\label{u_q78_5} 一链条悬挂在一钉子上，起动时一端离开钉子 $8\;\mathrm m$，另一端离开钉子 $12\;\mathrm m$，分别在以下两种情况下求链条滑下来所需要的时间：
+\begin{enumerate}[label=（\arabic*）,leftmargin=*]
+\item\label{u_q78_5_1} 若不计钉子对链条所产生的摩擦力；
+\item\label{u_q78_5_2} 若摩擦力的大小等于 $1\;\mathrm m$ 长的链条所受重力的大小．
+\end{enumerate}
+\item\label{u_q78_6} 设函数 $\varphi(x)$ 连续，且满足
+\[\varphi(x)=\mathrm e^x+\int_0^x t\varphi(t)\,\mathrm dt-x\int_0^x\varphi(t)\,\mathrm dt,\]
+求 $\varphi(x)$．
+\end{enumerate}

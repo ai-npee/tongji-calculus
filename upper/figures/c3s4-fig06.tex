@@ -1,0 +1,11 @@
+% 图3-6，原印146。函数 f(x)=2x^3-9x^2+12x-3，用原式绘制。
+\resizebox{.94\linewidth}{!}{%
+\begin{tikzpicture}[x=.82cm,y=.53cm,font=\scriptsize,line cap=round]
+\draw[-{Stealth[length=3pt]}] (-.13,0)--(4.08,0) node[below] {$x$};
+\draw[-{Stealth[length=3pt]}] (0,-4.25)--(0,3.85) node[left] {$y$};
+\node[below left,inner sep=1pt] at (0,0) {$O$};
+\foreach \y in {-3,-2,-1,1,2}{\draw (-.046,\y)--(.047,\y); \node[left,inner sep=1pt] at (-.03,\y) {$\y$};}
+\foreach \x in {1,2}{\draw (\x,-.064)--(\x,.064); \node[below,inner sep=1pt] at (\x,-.03) {$\x$};}
+\draw[densely dashed,thin] (1,0)--(1,2) (2,0)--(2,1);
+\draw[very thick,domain=-.07:2.72,samples=90,variable=\t] plot ({\t},{2*\t*\t*\t-9*\t*\t+12*\t-3});
+\end{tikzpicture}}

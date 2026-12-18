@@ -1,0 +1,19 @@
+% 原印259完整新页；第二节本身从页首开始。
+\section[常数项级数的审敛法]{\hyperref[toc]{常数项级数的审敛法}}\label{l_c12s2}
+\markright{\protect\hyperref[l_c12s2]{第二节\quad 常数项级数的审敛法}}
+\subsection[正项级数及其审敛法]{\hyperref[toc]{正项级数及其审敛法}}\label{l_c12s2a}
+一般的常数项级数，它的各项可以是正数、负数或零．现在我们先讨论各项都是正数或零的级数，这种级数称为\CJKunderwave{正项级数}．这种级数特别重要，以后将看到许多级数的收敛性问题可归结为正项级数的收敛性问题．
+
+设级数
+\begin{equation}\label{l_e122_1}u_1+u_2+\cdots+u_n+\cdots\tag{2-1}\end{equation}
+是一个正项级数（$u_n\geqslant0$），它的部分和为 $s_n$．显然，数列 $\{s_n\}$ 是一个单调增加数列
+\[s_1\leqslant s_2\leqslant\cdots\leqslant s_n\leqslant\cdots.\]
+如果数列 $\{s_n\}$ 有界，即 $s_n$ 总不大于某一常数 $M$，根据单调有界的数列必有极限的准则，级数 \eqref{l_e122_1} 必收敛于和 $s$，且 $s_n\leqslant s\leqslant M$．反之，如果正项级数 \eqref{l_e122_1} 收敛于和 $s$，即 $\lim_{n\to\infty}s_n=s$，根据有极限的数列是有界数列的性质可知，数列 $\{s_n\}$ 有界．因此，我们得到如下重要的结论．
+\begin{theorem}\label{l_t122_1}正项级数 $\sum_{n=1}^\infty u_n$ 收敛的充分必要条件是：它的部分和数列 $\{s_n\}$ 有界．\end{theorem}
+由\hyperref[l_t122_1]{定理1}可知，如果正项级数 $\sum_{n=1}^\infty u_n$ 发散，那么它的部分和数列 $s_n\to+\infty\ (n\to\infty)$，即 $\sum_{n=1}^\infty u_n=+\infty$．
+
+根据\hyperref[l_t122_1]{定理1}，可得关于正项级数的一个基本的审敛法．
+\begin{theorem}[比较审敛法]\label{l_t122_2}设 $\sum_{n=1}^\infty u_n$ 和 $\sum_{n=1}^\infty v_n$ 都是正项级数，且 $u_n\leqslant v_n\ (n=1,2,\cdots)$．若级数 $\sum_{n=1}^\infty v_n$ 收敛，则级数 $\sum_{n=1}^\infty u_n$ 收敛；反之，若级数 $\sum_{n=1}^\infty u_n$ 发散，则级数 $\sum_{n=1}^\infty v_n$ 发散．\end{theorem}
+\begin{proof}
+设级数 $\sum_{n=1}^\infty v_n$ 收敛于和 $\sigma$，则级数 $\sum_{n=1}^\infty u_n$ 的部分和
+\[s_n=u_1+u_2+\cdots+u_n\leqslant v_1+v_2+\cdots+v_n\leqslant\sigma\quad(n=1,2,\cdots),\]

@@ -1,0 +1,9 @@
+\begin{tikzpicture}[x=.57cm,y=.65cm,>=Latex,font=\small]
+\draw[->] (-1.12,0)--(7.7,0) node[below]{$x$};
+\draw[->] (0,-.06)--(0,2.97) node[left]{$y$};
+\draw[thick] plot[domain=-114:474,variable=\t,samples=144] ({\t*pi/180-sin(\t)},{1-cos(\t)});
+\draw[<->] (pi,0)--(pi,2) node[midway,right]{$2a$};
+\node[below,inner sep=2pt] at (0,0){$O$};
+\node[below,inner sep=2pt] at ({2*pi},0){$2\pi a$};
+\node at (4.71,3.0){$\begin{cases}x=a(\theta-\sin\theta)\\y=a(1-\cos\theta)\end{cases}$};
+\end{tikzpicture}

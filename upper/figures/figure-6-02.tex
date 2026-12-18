@@ -1,0 +1,13 @@
+\begin{tikzpicture}[x=2.0cm,y=1.85cm,>=Latex,font=\small]
+\fill[black!30] (.37,.1369)--(.43,.1849)--(.43,{sqrt(.43)})--(.37,{sqrt(.37)})--cycle;
+\draw (.37,.1369)--(.43,.1849)--(.43,{sqrt(.43)})--(.37,{sqrt(.37)})--cycle;
+\draw[->] (-.04,0)--(1.53,0) node[below]{$x$};
+\draw[->] (0,-.04)--(0,1.35) node[left]{$y$};
+\draw[thick] plot[domain=0:1.23,samples=55] ({\x*\x},\x);
+\draw[thick] plot[domain=0:1.12,samples=55] (\x,{\x*\x});
+\draw[dashed] (1,0) node[below]{$1$} -- (1,1) node[right]{$(1,1)$};
+\draw (.37,0) node[below left,inner sep=1pt]{$x$} -- (.37,.1369);
+\draw (.43,0) node[below right,inner sep=1pt]{$x+\mathrm{d}x$} -- (.43,.1849);
+\node[below left,inner sep=1pt] at (0,0){$O$};
+\node at (.62,1.02){$y^2=x$};\node[anchor=west,inner sep=.4pt] at (1.06,.37){$y=x^2$};
+\end{tikzpicture}

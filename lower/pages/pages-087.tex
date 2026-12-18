@@ -1,0 +1,59 @@
+% 原书印页 87
+ &=-\frac{F_{xx}F_y^2-2F_{xy}F_xF_y+F_{yy}F_x^2}{F_y^3}.
+ \end{aligned}\]\par
+
+
+\begin{example}
+\label{l_ex95_1}验证方程 $x^2+y^2-1=0$ 在点 $(0,1)$ 的某一邻域内能唯一确定一个有连续导数，当 $x=0,y=1$ 时的隐函数 $y=f(x)$，并求这函数的一阶与二阶导数在 $x=0$ 的值．
+\end{example}
+
+
+\begin{proof}[解]
+设 $F(x,y)=x^2+y^2-1$，则 $F_x=2x,F_y=2y,F(0,1)=0,F_y(0,1)=2\ne0$．因此由\hyperref[l_th95_1]{定理\,1}可知，方程 $x^2+y^2-1=0$ 在点 $(0,1)$ 的某邻域内能唯一确定一个有连续导数，当 $x=0,y=1$ 时的函数 $y=f(x)$．
+ 
+\par\indent 下面求这函数的一阶及二阶导数．\par
+
+ 
+\[\begin{aligned}
+ \frac{\mathrm dy}{\mathrm dx}
+ &=-\frac{F_x}{F_y}=-\frac xy,\qquad
+ \left.\frac{\mathrm dy}{\mathrm dx}\right|_{\substack{x=0\\y=1}}=0;\\
+ \frac{\mathrm d^2y}{\mathrm dx^2}
+ &=-\frac{y-xy'}{y^2}=-\frac{y-x\left(-\frac xy\right)}{y^2}=-\frac{y^2+x^2}{y^3}=-\frac1{y^3},\\
+ \left.\frac{\mathrm d^2y}{\mathrm dx^2}\right|_{\substack{x=0\\y=1}}&=-1.
+ \end{aligned}\]
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\par\indent 隐函数存在定理还可以推广到多元函数．既然一个二元方程\hyperref[l_e95_1]{(5-1)}可以确定一个一元隐函数，那么一个三元方程
+ 
+\begin{equation}
+F(x,y,z)=0\tag{5-3}\label{l_e95_3}
+\end{equation}
+
+ 
+\par\noindent 就有可能确定一个二元隐函数．\par\par
+
+
+\par\indent 与\hyperref[l_th95_1]{定理\,1}一样，我们同样可以由三元函数 $F(x,y,z)$ 的性质来断定由方程 $F(x,y,z)=0$ 所确定的二元函数 $z=f(x,y)$ 的存在以及这个函数的性质．这就是下面的定理．\par
+
+
+\begin{implicitfunctiontheorem}
+\label{l_th95_2}设函数 $F(x,y,z)$ 在点 $P(x_0,y_0,z_0)$ 的某一邻域内具有连续偏导数，且 $F(x_0,y_0,z_0)=0,F_z(x_0,y_0,z_0)\ne0$，则方程 $F(x,y,z)=0$ 在点 $(x_0,y_0,z_0)$ 的某一邻域内恒能唯一确定一个连续且具有连续偏导数的函数 $z=f(x,y)$，它满足条件 $z_0=f(x_0,y_0)$，并有
+ 
+\begin{equation}
+\frac{\partial z}{\partial x}=-\frac{F_x}{F_z},\qquad \frac{\partial z}{\partial y}=-\frac{F_y}{F_z}.\tag{5-4}\label{l_e95_4}
+\end{equation}
+\end{implicitfunctiontheorem}
+
+
+\par\indent 这个定理我们不证．与\hyperref[l_th95_1]{定理\,1}类似，仅就公式\hyperref[l_e95_4]{(5-4)}作如下推导．\par
+
+
+\par\indent 由于 $F(x,y,f(x,y))\equiv0$，将上式两端分别对 $x$ 和 $y$ 求导，应用复合函数求导法则得
+ 
+\[F_x+F_z\frac{\partial z}{\partial x}=0,\qquad F_y+F_z\frac{\partial z}{\partial y}=0.\]
+
+ 
+\par\noindent 因为 $F_z$ 连续，且 $F_z(x_0,y_0,z_0)\ne0$，所以存在点 $(x_0,y_0,z_0)$ 的一个邻域，在这个邻% 原印87至88，接同一句

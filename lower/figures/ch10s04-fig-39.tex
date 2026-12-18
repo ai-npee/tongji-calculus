@@ -1,0 +1,13 @@
+% 原书图10-39，可编辑几何图。
+\begin{tikzpicture}[x=.86cm,y=.86cm,>=Stealth,inner sep=.65pt,line cap=round,line join=round,every node/.style={font=\scriptsize}]
+\coordinate (Q) at (.88,0);
+\path[draw,fill=black!7] (Q)--(3.37,0)--(2.47,.79)--(0,.79)--cycle;
+\path[draw,fill=white] (0,.79)--(Q)--(2.15,2.26)--(1.25,3.05)--cycle;
+\draw[dashed] (0,.79)--(2.47,.79);\draw[line width=.55pt] (0,.79)--(Q);
+\node[left]at(.43,.40){$l$};\node at(2.08,2.40){$\Pi_1$};\node at(2.57,.57){$\Pi_2$};
+\path[draw,fill=black!70] (1.41,1.59)--(1.68,1.33)--(1.94,1.63)--(1.67,1.89)--cycle;
+\path[draw,fill=black!55] (1.41,.52)--(1.68,.26)--(1.94,.26)--(1.67,.52)--cycle;
+\draw[dashed] (1.41,1.59)--(1.41,.52) (1.68,1.33)--(1.68,.26) (1.94,1.63)--(1.94,.26) (1.67,1.89)--(1.67,.52);
+\node[left]at(1.52,1.37){$a$};\node[right]at(1.83,1.40){$b$};\node[left]at(1.55,.28){$a$};\node[below]at(1.92,.24){$b\cos\theta$};\node at(1.79,.53){$\sigma$};
+\draw (1.19,0)arc[start angle=0,end angle=47,radius=.31];\node at(1.27,.19){$\theta$};
+\end{tikzpicture}

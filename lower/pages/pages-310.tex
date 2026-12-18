@@ -1,0 +1,37 @@
+% 原印310：正交积分证明末，第二目傅里叶级数、系数推导。
+当 $k\ne n$ 时，有
+\begin{align*}
+ \int_{-\pi}^\pi\cos kx\cos nx\,\mathrm dx
+ &=\frac12\int_{-\pi}^\pi[\cos(k+n)x+\cos(k-n)x]\,\mathrm dx\\
+ &=\frac12\left[\frac{\sin(k+n)x}{k+n}+\frac{\sin(k-n)x}{k-n}\right]_{-\pi}^\pi\\
+ &=0\quad(k,n=1,2,3,\cdots,k\ne n).
+\end{align*}
+其余等式请读者自行验证．
+
+在三角函数系\eqref{l_e127_4}中，两个相同函数的乘积在区间 $[-\pi,\pi]$ 上的积分不等于零，即
+\[\int_{-\pi}^\pi1^2\,\mathrm dx=2\pi,\quad
+ \int_{-\pi}^\pi\sin^2 nx\,\mathrm dx=\pi,\quad
+ \int_{-\pi}^\pi\cos^2 nx\,\mathrm dx=\pi\quad(n=1,2,3,\cdots).\]
+\subsection{函数展开成傅里叶级数}\label{l_c12s7b}
+设 $f(x)$ 是周期为 $2\pi$ 的周期函数，且能展开成三角级数
+\begin{equation}
+ f(x)=\frac{a_0}{2}+\sum_{k=1}^\infty(a_k\cos kx+b_k\sin kx).
+ \tag{7-5}\label{l_e127_5}
+\end{equation}
+我们自然要问：系数 $a_0,a_1,b_1,\cdots$ 与函数 $f(x)$ 之间存在着怎样的关系？换句话说，如何利用 $f(x)$ 把 $a_0,a_1,b_1,\cdots$ 表达出来？为此，我们进一步假设\eqref{l_e127_5}式右端的级数可以逐项积分．
+
+先求 $a_0$．对\eqref{l_e127_5}式从 $-\pi$ 到 $\pi$ 积分，由于假设\eqref{l_e127_5}式右端级数可逐项积分，因此有
+\[\int_{-\pi}^\pi f(x)\,\mathrm dx=\int_{-\pi}^\pi\frac{a_0}{2}\,\mathrm dx+
+ \sum_{k=1}^\infty\left[a_k\int_{-\pi}^\pi\cos kx\,\mathrm dx+b_k\int_{-\pi}^\pi\sin kx\,\mathrm dx\right].\]
+根据三角函数系\eqref{l_e127_4}的正交性，等式右端除第一项外，其余各项均为零，所以
+\[\int_{-\pi}^\pi f(x)\,\mathrm dx=\frac{a_0}{2}\cdot2\pi,\]
+于是得
+\[a_0=\frac1\pi\int_{-\pi}^\pi f(x)\,\mathrm dx.\]
+其次求 $a_n$．用 $\cos nx$ 乘\eqref{l_e127_5}式两端，再从 $-\pi$ 到 $\pi$ 积分，我们得到
+\begin{align*}
+ &\int_{-\pi}^\pi f(x)\cos nx\,\mathrm dx\\
+ &=\frac{a_0}2\int_{-\pi}^\pi\cos nx\,\mathrm dx+
+ \sum_{k=1}^\infty\left[a_k\int_{-\pi}^\pi\cos kx\cos nx\,\mathrm dx+
+ b_k\int_{-\pi}^\pi\sin kx\cos nx\,\mathrm dx\right].
+\end{align*}
+根据三角函数系\eqref{l_e127_4}的正交性，等式右端除 $k=n$ 的一项外，其余各项均为%

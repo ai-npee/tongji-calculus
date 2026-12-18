@@ -1,0 +1,46 @@
+% Original printed folio 002; native LaTeX. No forced page break.
+% 原印002；原PDF物理017；须按印号拼流，不单独编译。
+% pages-002
+\setcounter{example}{0}
+\begin{example}
+\label{u_c1s1_square}设 $f\colon\mathbf R\to\mathbf R$，对每个 $x\in\mathbf R$，$f(x)=x^2$．显然，$f$ 是一个映射，$f$ 的定义域 $D_f=\mathbf R$，值域 $R_f=\{y\mid y\geqslant 0\}$，它是 $\mathbf R$ 的一个真子集．对于 $R_f$ 中的元素 $y$，除 $y=0$ 外，它的原像不是唯一的．如 $y=4$ 的原像就有 $x=2$ 和 $x=-2$ 两个．
+\end{example}
+
+\setcounter{example}{1}
+\begin{example}
+\label{u_c1s1_projection}设 $X=\{(x,y)\mid x^2+y^2=1\}$，$Y=\{(x,0)\mid |x|\leqslant 1\}$，$f\colon X\to Y$，对每个 $(x,y)\in X$，有唯一确定的 $(x,0)\in Y$ 与之对应．显然 $f$ 是一个映射，$f$ 的定义域 $D_f=X$，值域 $R_f=Y$．在几何上，这个映射表示将平面上一个圆心在原点的单位圆周上的点投影到 $x$ 轴的区间 $[-1,1]$ 上．
+\end{example}
+
+\setcounter{example}{2}
+\begin{example}
+\label{u_c1s1_sine}设 $f\colon\left[-\dfrac{\pi}{2},\dfrac{\pi}{2}\right]\to[-1,1]$，对每个 $x\in\left[-\dfrac{\pi}{2},\dfrac{\pi}{2}\right]$，$f(x)=\sin x$．$f$ 是一个映射，其定义域 $D_f=\left[-\dfrac{\pi}{2},\dfrac{\pi}{2}\right]$，值域 $R_f=[-1,1]$．
+\end{example}
+
+
+\par 设 $f$ 是从集合 $X$ 到集合 $Y$ 的映射，若 $R_f=Y$，即 $Y$ 中任一元素 $y$ 都是 $X$ 中某元素的像，则称 $f$ 为\CJKunderwave{$X$ 到 $Y$ 上的映射}或\CJKunderwave{满射}；若对 $X$ 中任意两个不同元素 $x_1\ne x_2$，它们的像 $f(x_1)\ne f(x_2)$，则称 $f$ 为 $X$ 到 $Y$ 的\CJKunderwave{单射}；若映射 $f$ 既是单射，又是满射，则称 $f$ 为\CJKunderwave{一一映射}（或\CJKunderwave{双射}）．\par
+
+
+\par 上面\hyperref[u_c1s1_square]{例 1}中的映射，既非单射，又非满射；\hyperref[u_c1s1_projection]{例 2}中的映射不是单射，是满射；\hyperref[u_c1s1_sine]{例 3}中的映射，既是单射，又是满射，因此是一一映射．\par
+
+
+\par 映射又称为\CJKunderwave{算子}．根据集合 $X$、$Y$ 的不同情形，在不同的数学分支中，映射又有不同的惯用名称．例如，从非空集 $X$ 到数集 $Y$ 的映射又称为 $X$ 上的\CJKunderwave{泛函}，从非空集 $X$ 到它自身的映射又称为 $X$ 上的\CJKunderwave{变换}，从实数集（或其子集）$X$ 到实数集 $Y$ 的映射通常称为定义在 $X$ 上的\CJKunderwave{函数}．\par
+
+
+\subsubsection{逆映射与复合映射}\label{u_c1s1_inverse}
+
+
+\par 设 $f$ 是 $X$ 到 $Y$ 的单射，则由定义，对每个 $y\in R_f$，有唯一的 $x\in X$，适合 $f(x)=y$．于是，我们可定义一个从 $R_f$ 到 $X$ 的新映射 $g$，即
+
+\[g\colon R_f\to X,\]
+
+对每个 $y\in R_f$，规定 $g(y)=x$，这 $x$ 满足 $f(x)=y$．这个映射 $g$ 称为 $f$ 的\CJKunderwave{逆映射}，记作 $f^{-1}$，其定义域 $D_{f^{-1}}=R_f$，值域 $R_{f^{-1}}=X$．\par
+
+
+\par 按上述定义，只有单射才存在逆映射．所以，在\hyperref[u_c1s1_square]{例 1}、\hyperref[u_c1s1_projection]{例 2}、\hyperref[u_c1s1_sine]{例 3}中，只有\hyperref[u_c1s1_sine]{例 3}中的映射 $f$ 才存在逆映射 $f^{-1}$，这个 $f^{-1}$ 就是反正弦函数的主值
+
+\[f^{-1}(x)=\arcsin x,\ x\in[-1,1],\]
+
+其定义域 $D_{f^{-1}}=[-1,1]$，值域 $R_{f^{-1}}=\left[-\dfrac{\pi}{2},\dfrac{\pi}{2}\right]$．\par
+
+
+\par 设有两个映射

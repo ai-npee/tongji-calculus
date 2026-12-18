@@ -1,0 +1,25 @@
+\[x=\varphi(t),\ y=\psi(t),\ z=\omega(t)\quad(\alpha\leqslant t\leqslant\beta)\]
+给出的情形，这时有
+\begin{equation}\label{l_e111_4}\begin{gathered}
+\int_\Gamma f(x,y,z)\,\mathrm ds=\int_\alpha^\beta f[\varphi(t),\psi(t),\omega(t)]\sqrt{\varphi^{\prime 2}(t)+\psi^{\prime 2}(t)+\omega^{\prime 2}(t)}\,\mathrm dt\\
+(\alpha<\beta).
+\end{gathered}\tag{1-4}\end{equation}
+\begin{example}\label{l_ex111_1}计算 $\int_L\sqrt y\,\mathrm ds$，其中 $L$ 是抛物线 $y=x^2$ 上点 $O(0,0)$ 与点 $B(1,1)$ 之间的一段弧（\hyperref[l_f11_2]{图11-2}）．\end{example}
+\noindent\textbf{解}\quad 由于 $L$ 由方程
+\[y=x^2\quad(0\leqslant x\leqslant1)\]
+给出，因此
+\[\begin{aligned}\int_L\sqrt y\,\mathrm ds&=\int_0^1\sqrt{x^2}\sqrt{1+(x^2)^{\prime 2}}\,\mathrm dx=\int_0^1x\sqrt{1+4x^2}\,\mathrm dx\\
+&=\left[\frac1{12}(1+4x^2)^{3/2}\right]_0^1=\frac1{12}(5\sqrt5-1).\end{aligned}\]
+\begin{example}\label{l_ex111_2}计算半径为 $R$、中心角为 $2\alpha$ 的圆弧 $L$ 对于它的对称轴的转动惯量 $I$（设线密度 $\mu=1$）．\end{example}
+\noindent\textbf{解}\quad 取坐标系如\hyperref[l_f11_3]{图11-3}所示，则
+\[I=\int_L y^2\,\mathrm ds.\]
+\begin{center}
+\begin{minipage}[t]{.42\linewidth}\vspace{0pt}\centering\captionsetup{type=figure}\adjustbox{max width=\linewidth}{\input{figures/ch11s01-fig-2.tex}}\caption{}\label{l_f11_2}\end{minipage}\hfill
+\begin{minipage}[t]{.42\linewidth}\vspace{0pt}\centering\captionsetup{type=figure}\adjustbox{max width=\linewidth}{\input{figures/ch11s01-fig-3.tex}}\caption{}\label{l_f11_3}\end{minipage}
+\end{center}
+为了便于计算，利用 $L$ 的参数方程
+\[x=R\cos\theta,\ y=R\sin\theta\quad(-\alpha\leqslant\theta\leqslant\alpha).\]
+于是
+\[\begin{aligned}I&=\int_L y^2\,\mathrm ds=\int_{-\alpha}^\alpha R^2\sin^2\theta\sqrt{(-R\sin\theta)^2+(R\cos\theta)^2}\,\mathrm d\theta\\
+&=R^3\int_{-\alpha}^\alpha\sin^2\theta\,\mathrm d\theta=\frac{R^3}{2}\left[\theta-\frac{\sin2\theta}{2}\right]_{-\alpha}^\alpha\\
+&=\frac{R^3}{2}(2\alpha-\sin2\alpha)=R^3(\alpha-\sin\alpha\cos\alpha).\end{aligned}\]

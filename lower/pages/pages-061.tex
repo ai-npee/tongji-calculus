@@ -1,0 +1,72 @@
+% 原书印页 61
+% 原印61（源物68）。
+ 
+\[|f(x,y)-0|<\epsilon\]
+
+ 
+\par\noindent 成立，所以\par
+
+ 
+\[\lim_{(x,y)\to(0,0)}f(x,y)=0.\]
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\par\indent 必须注意，所谓二重极限存在，是指 $P(x,y)$ 以任何方式趋于 $P_0(x_0,y_0)$ 时，$f(x,y)$ 都无限接近于 $A$．因此，如果 $P(x,y)$ 以某一特殊方式，例如沿着一条定直线或定曲线趋于 $P_0(x_0,y_0)$ 时，即使 $f(x,y)$ 无限接近于某一确定值，我们还不能由此断定函数的极限存在．但是反过来，如果当 $P(x,y)$ 以不同的方式趋于 $P_0(x_0,y_0)$ 时 $f(x,y)$ 趋于不同的值，那么就可以断定这函数的极限不存在．下面用例子来说明这种情形．\par
+
+
+\par\indent 考察函数\par
+
+
+\[f(x,y)=
+ \begin{cases}
+  \dfrac{xy}{x^2+y^2},&x^2+y^2\ne0,\\
+  0,&x^2+y^2=0.
+ \end{cases}\]
+
+
+\par\noindent 显然，当点 $P(x,y)$ 沿 $x$ 轴趋于点 $(0,0)$ 时，\par
+
+
+\[\lim_{\substack{(x,y)\to(0,0)\\y=0}}f(x,y)
+ =\lim_{x\to0}f(x,0)=\lim_{x\to0}0=0;\]
+
+
+\par\noindent 又当点 $P(x,y)$ 沿 $y$ 轴趋于点 $(0,0)$ 时，\par
+
+
+\[\lim_{\substack{(x,y)\to(0,0)\\x=0}}f(x,y)
+ =\lim_{y\to0}f(0,y)=\lim_{y\to0}0=0.\]
+
+
+\par\indent 虽然点 $P(x,y)$ 以上述两种特殊方式（沿 $x$ 轴或沿 $y$ 轴）趋于原点时函数的极限存在并且相等，但是 $\lim\limits_{(x,y)\to(0,0)}f(x,y)$ 并不存在．这是因为当点 $P(x,y)$ 沿着直线 $y=kx$ 趋于点 $(0,0)$ 时，有\par
+
+
+\[\lim_{\substack{(x,y)\to(0,0)\\y=kx}}\frac{xy}{x^2+y^2}
+ =\lim_{x\to0}\frac{kx^2}{x^2+k^2x^2}=\frac{k}{1+k^2},\]
+
+
+\par\noindent 显然它是随着 $k$ 的值的不同而改变的．\par
+
+
+\par\begingroup\setlength{\emergencystretch}{3em}\indent 以上关于二元函数的极限概念，可相应地推广到 $n$ 元函数 $u=f(P)$，即\allowbreak\ $u=f(x_1,x_2,\cdots,x_n)$ 上去．\par\par\endgroup
+
+
+\par\indent 关于多元函数的极限运算，有与一元函数类似的运算法则．\par
+
+
+\begin{example}
+\label{l_ex91_5}求 $\lim\limits_{(x,y)\to(0,2)}\dfrac{\sin(xy)}{x}$．
+\end{example}
+
+
+\begin{proof}[解]
+这里函数 $\dfrac{\sin(xy)}{x}$ 的定义域为 $D=\{(x,y)\mid x\ne0,y\in\mathbf R\}$，$P_0(0,2)$ 为 $D$ 的聚点．
+ 
+\par\indent 由积的极限运算法则，得\par
+
+ 
+\[\begin{aligned}
+ \lim_{(x,y)\to(0,2)}\frac{\sin(xy)}{x}
+ &=\lim_{(x,y)\to(0,2)}\left[\frac{\sin(xy)}{xy}\cdot y\right]
+   =\lim_{xy\to0}\frac{\sin(xy)}{xy}\cdot\lim_{y\to2}y\\

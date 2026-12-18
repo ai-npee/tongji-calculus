@@ -1,0 +1,36 @@
+\[\begin{cases}
+y_1v_1'+y_2v_2'=0,\\
+y_1'v_1'+y_2'v_2'=f.
+\end{cases}\]
+有
+\[\begin{cases}
+xv_1'+\mathrm{e}^xv_2'=0,\\
+v_1'+\mathrm{e}^xv_2'=x-1,
+\end{cases}\]
+解得
+\[v_1'=-1,\quad v_2'=x\mathrm{e}^{-x}.\]
+积分，得
+\[v_1=C_1-x,\quad v_2=C_2-(x+1)\mathrm{e}^{-x}.\]
+于是所求非齐次方程的通解为
+\[y=C_1x+C_2\mathrm{e}^x-(x^2+x+1).\]
+\end{proof}
+如果只知齐次方程\eqref{u_c7s6_eq06}的一个不恒为零的解 $y_1(x)$，那么，利用变换 $y=uy_1(x)$，可把非齐次方程\eqref{u_c7s6_eq05}化为一阶线性方程．
+
+事实上，把
+\[y=y_1u,\quad y'=y_1u'+y_1'u,\quad y''=y_1u''+2y_1'u'+y_1''u\]
+代入方程\eqref{u_c7s6_eq05}，得
+\[y_1u''+2y_1'u'+y_1''u+P(y_1u'+y_1'u)+Qy_1u=f,\]
+即
+\[y_1u''+(2y_1'+Py_1)u'+(y_1''+Py_1'+Qy_1)u=f,\]
+由于 $y_1''+Py_1'+Qy_1=0$，故上式为
+\[y_1u''+(2y_1'+Py_1)u'=f.\]
+令 $u'=z$，上式即化为一阶线性方程
+\begin{equation}y_1z'+(2y_1'+Py_1)z=f.\tag{6-13}\label{u_c7s6_eq13}\end{equation}
+把方程\eqref{u_c7s6_eq05}化为方程\eqref{u_c7s6_eq13}以后，按一阶线性方程的解法，设求得方程\eqref{u_c7s6_eq13}的通解为
+\[z=C_2Z(x)+z^{*}(x),\]
+积分得 $u=C_1+C_2U(x)+u^{*}(x)$（其中 $U'(x)=Z(x)$，$u^{*\prime}(x)=z^{*}(x)$），上式两端乘 $y_1(x)$，便得方程\eqref{u_c7s6_eq05}的通解
+\[y=C_1y_1(x)+C_2U(x)y_1(x)+u^{*}(x)y_1(x).\]
+上述方法显然也适用于求齐次方程\eqref{u_c7s6_eq06}的通解．
+\begin{example}\label{u_c7s6_ex04}
+已知 $y_1(x)=\mathrm{e}^x$ 是齐次方程 $y''-2y'+y=0$ 的解，求非齐次方程 $y''-2y'+y=\dfrac1x\mathrm{e}^x$ 的通解．
+\end{example}

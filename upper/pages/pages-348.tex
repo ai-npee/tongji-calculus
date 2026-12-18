@@ -1,0 +1,33 @@
+% 上册原印348；第一目指数乘多项式型，式(8–3)、(8–4)。
+\subsection[\texorpdfstring{$f(x)=\mathrm e^{\lambda x}P_m(x)$}{f(x) = exp(λx) Pₘ(x)} 型]{\texorpdfstring{$f(x)=\mathrm e^{\lambda x}P_m(x)$}{f(x) = exp(λx) Pₘ(x)} 型}\label{u_s78_1}
+
+我们知道，方程\eqref{u_e78_1}的特解 $y^*$ 是使\eqref{u_e78_1}成为恒等式的函数．怎样的函数能使\eqref{u_e78_1}成为恒等式呢？因为\eqref{u_e78_1}式右端 $f(x)$ 是多项式 $P_m(x)$ 与指数函数 $\mathrm e^{\lambda x}$ 的乘积，而多项式与指数函数乘积的导数仍然是多项式与指数函数的乘积，因此，我们推测 $y^*=R(x)\mathrm e^{\lambda x}$（其中 $R(x)$ 是某个多项式）可能是方程\eqref{u_e78_1}的特解．把 $y^*,y^{*\prime}$ 及 $y^{*\prime\prime}$ 代入方程\eqref{u_e78_1}，然后考虑能否选取适当的多项式 $R(x)$，使 $y^*=R(x)\mathrm e^{\lambda x}$ 满足方程\eqref{u_e78_1}．为此，将
+\begin{align*}
+ y^*&=R(x)\mathrm e^{\lambda x},\\
+ y^{*\prime}&=\mathrm e^{\lambda x}[\lambda R(x)+R'(x)],\\
+ y^{*\prime\prime}&=\mathrm e^{\lambda x}[\lambda^2R(x)+2\lambda R'(x)+R''(x)]
+\end{align*}
+代入方程\eqref{u_e78_1}并消去 $\mathrm e^{\lambda x}$，得
+\begin{equation}
+R''(x)+(2\lambda+p)R'(x)+(\lambda^2+p\lambda+q)R(x)=P_m(x).
+\tag{8-3}\label{u_e78_3}
+\end{equation}
+（i）如果 $\lambda$ 不是\eqref{u_e78_2}式的特征方程 $r^2+pr+q=0$ 的根，即 $\lambda^2+p\lambda+q\ne0$，由于 $P_m(x)$ 是一个 $m$ 次多项式，要使\eqref{u_e78_3}的两端恒等，那么可令 $R(x)$ 为另一个 $m$ 次多项式 $R_m(x)$：
+\[R_m(x)=b_0x^m+b_1x^{m-1}+\cdots+b_{m-1}x+b_m,\]
+代入\eqref{u_e78_3}式，比较等式两端 $x$ 同次幂的系数，就得到以 $b_0,b_1,\cdots,b_m$ 作为未知数的 $m+1$ 个方程的联立方程组．从而可以定出这些 $b_i\;(i=0,1,\cdots,m)$，并得到所求的特解 $y^*=R_m(x)\mathrm e^{\lambda x}$．
+
+（ii）如果 $\lambda$ 是特征方程 $r^2+pr+q=0$ 的单根，即 $\lambda^2+p\lambda+q=0$，但 $2\lambda+p\ne0$，要使\eqref{u_e78_3}的两端恒等，那么 $R'(x)$ 必须是 $m$ 次多项式．此时可令
+\[R(x)=xR_m(x),\]
+并且可用同样的方法来确定 $R_m(x)$ 的系数 $b_i\;(i=0,1,2,\cdots,m)$．
+
+（iii）如果 $\lambda$ 是特征方程 $r^2+pr+q=0$ 的重根，即 $\lambda^2+p\lambda+q=0$，且 $2\lambda+p=0$，要使\eqref{u_e78_3}的两端恒等，那么 $R''(x)$ 必须是 $m$ 次多项式．此时可令
+\[R(x)=x^2R_m(x),\]
+并用同样的方法来确定 $R_m(x)$ 中的系数．
+
+综上所述，我们有如下结论：
+
+如果 $f(x)=\mathrm e^{\lambda x}P_m(x)$，那么二阶常系数非齐次线性微分方程\eqref{u_e78_1}具有形如
+\begin{equation}
+ y^*=x^kR_m(x)\mathrm e^{\lambda x}
+ \tag{8-4}\label{u_e78_4}
+\end{equation}

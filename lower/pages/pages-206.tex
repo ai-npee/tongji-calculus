@@ -1,0 +1,22 @@
+设 $D$ 如\hyperref[l_f11_9]{图11-9}所示，于是 $D=\{(x,y)\mid \varphi_1(x)\leqslant y\leqslant\varphi_2(x),\allowbreak a\leqslant x\leqslant b\}$．因为 $\frac{\partial P}{\partial y}$ 连续，所以由二重积分的计算法有
+\[\begin{aligned}\iint_D\frac{\partial P}{\partial y}\,\mathrm dx\mathrm dy
+&=\int_a^b\left\{\int_{\varphi_1(x)}^{\varphi_2(x)}\frac{\partial P(x,y)}{\partial y}\,\mathrm dy\right\}\mathrm dx\\
+&=\int_a^b\{P[x,\varphi_2(x)]-P[x,\varphi_1(x)]\}\,\mathrm dx.\end{aligned}\]
+另一方面，由对坐标的曲线积分的性质及计算法有
+\[\begin{aligned}\oint_L P\,\mathrm dx&=\int_{L_1}P\,\mathrm dx+\int_{BC}P\,\mathrm dx+\int_{L_2}P\,\mathrm dx+\int_{GA}P\,\mathrm dx\\
+&=\int_{L_1}P\,\mathrm dx+\int_{L_2}P\,\mathrm dx=\int_a^b P[x,\varphi_1(x)]\,\mathrm dx+\int_b^a P[x,\varphi_2(x)]\,\mathrm dx\\
+&=\int_a^b\{P[x,\varphi_1(x)]-P[x,\varphi_2(x)]\}\,\mathrm dx,\end{aligned}\]
+因此，
+\begin{equation}\label{l_e113_2}-\iint_D\frac{\partial P}{\partial y}\,\mathrm dx\mathrm dy=\oint_L P\,\mathrm dx.\tag{3-2}\end{equation}
+又由于 $D=\{(x,y)\mid\psi_1(y)\leqslant x\leqslant\psi_2(y),\allowbreak c\leqslant y\leqslant d\}$，故有
+\begin{equation}\label{l_e113_3}\begin{aligned}\iint_D\frac{\partial Q}{\partial x}\,\mathrm dx\mathrm dy
+&=\int_c^d\left[\int_{\psi_1(y)}^{\psi_2(y)}\frac{\partial Q}{\partial x}\,\mathrm dx\right]\mathrm dy\\
+&=\int_c^d\{Q[\psi_2(y),y]-Q[\psi_1(y),y]\}\,\mathrm dy\\
+&=\int_{L_2'}Q\,\mathrm dy+\int_{L_1'}Q\,\mathrm dy=\oint_L Q\,\mathrm dy.\end{aligned}\tag{3-3}\end{equation}
+由于对区域 $D$，\eqref{l_e113_2} 与 \eqref{l_e113_3} 同时成立，合并后即得公式 \eqref{l_e113_1}．对于如\hyperref[l_f11_10]{图11-10}所示的区域 $D$，完全类似地可证 \eqref{l_e113_1} 成立．
+
+再考虑一般情形．如果闭区域 $D$ 不满足以上条件，那么可以在 $D$ 内引进一条或几条辅助曲线把 $D$ 分成有限个部分闭区域，使得每个部分闭区域都满足上述条件．例如，就\hyperref[l_f11_11]{图11-11}所示的闭区域 $D$ 来说，它的边界曲线 $L$ 为 $\overset{\frown}{MNPM}$，引进一条辅助线 $ABC$，把 $D$ 分成 $D_1,D_2,D_3$ 三部分．应用公式 \eqref{l_e113_1} 于每个部分，得
+\[\begin{aligned}\iint_{D_1}\left(\frac{\partial Q}{\partial x}-\frac{\partial P}{\partial y}\right)\mathrm dx\mathrm dy&=\oint_{\overset{\frown}{MCBAM}}P\,\mathrm dx+Q\,\mathrm dy,\\
+\iint_{D_2}\left(\frac{\partial Q}{\partial x}-\frac{\partial P}{\partial y}\right)\mathrm dx\mathrm dy&=\oint_{\overset{\frown}{ABPA}}P\,\mathrm dx+Q\,\mathrm dy,\\
+\iint_{D_3}\left(\frac{\partial Q}{\partial x}-\frac{\partial P}{\partial y}\right)\mathrm dx\mathrm dy&=\oint_{\overset{\frown}{BCNB}}P\,\mathrm dx+Q\,\mathrm dy.\end{aligned}\]
+\begin{center}\begin{minipage}[t]{.38\linewidth}\vspace{0pt}\centering\captionsetup{type=figure}\adjustbox{max width=\linewidth}{\input{figures/ch11s03-fig-11.tex}}\caption{}\label{l_f11_11}\end{minipage}\end{center}

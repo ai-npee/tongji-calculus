@@ -1,0 +1,48 @@
+% Original printed folio 133; native LaTeX. No forced page break.
+% 原印133；承132末句。
+大，那么极限 $\displaystyle\lim_{\substack{x\to a\\(x\to\infty)}}\frac{f(x)}{F(x)}$ 可能存在、也可能不存在．通常把这种极限叫做\CJKunderwave{未定式}，并分别简记为 $\dfrac00$ 或 $\dfrac{\infty}{\infty}$．在\hyperref[u_c1]{第一章}\hyperref[u_c1s6]{第六节}中讨论过的极限 $\displaystyle\lim_{x\to0}\dfrac{\sin x}{x}$ 就是未定式 $\dfrac00$ 的一个例子．对于这类极限，即使它存在也不能用“商的极限等于极限的商”这一法则．下面我们将根据\hyperref[u_c3s1_cauchy]{柯西中值定理}来推出求这类极限的一种简便且重要的方法．\par
+
+
+\par 我们着重讨论 $x\to a$ 时的未定式 $\dfrac00$ 的情形，关于这情形有以下定理：\par
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{定理 1}]\phantomsection\label{u_c3s2_zero_finite}
+\begingroup\bfseries 设
+
+\begin{enumerate}[label=(\arabic*)]
+
+
+\item 当 $x\to a$ 时，函数 $f(x)$ 及 $F(x)$ 都趋于零；
+
+\item 在点 $a$ 的某去心邻域内，$f'(x)$ 及 $F'(x)$ 都存在且 $F'(x)\ne0$；
+
+\item $\displaystyle\lim_{x\to a}\dfrac{f'(x)}{F'(x)}$ 存在（或为无穷大），
+
+\end{enumerate}
+
+
+\par\noindent 则\par
+
+
+\[\lim_{x\to a}\frac{f(x)}{F(x)}=\lim_{x\to a}\frac{f'(x)}{F'(x)}.\]
+
+\endgroup
+\end{trivlist}
+
+
+\par 这就是说，当 \allowbreak$\displaystyle\lim_{x\to a}\dfrac{f'(x)}{F'(x)}$ 存在时，\allowbreak$\displaystyle\lim_{x\to a}\dfrac{f(x)}{F(x)}$ 也存在且等于 \allowbreak$\displaystyle\lim_{x\to a}\dfrac{f'(x)}{F'(x)}$；当 \allowbreak$\displaystyle\lim_{x\to a}\dfrac{f'(x)}{F'(x)}$ 为无穷大时，\allowbreak$\displaystyle\lim_{x\to a}\dfrac{f(x)}{F(x)}$ 也是无穷大．这种在一定条件下通过分子分母分别求导再求极限来确定未定式的值的方法称为\CJKunderwave{洛必达（L’Hospital）法则}．\par
+
+
+\begin{proof}[证]
+因为求 $\dfrac{f(x)}{F(x)}$ 当 $x\to a$ 时的极限与 $f(a)$ 及 $F(a)$ 无关，所以可以假定 $f(a)=F(a)=0$，于是由条件（1）、（2）知道，$f(x)$ 及 $F(x)$ 在点 $a$ 的某一邻域内是连续的．设 $x$ 是这邻域内的一点，那么在以 $x$ 及 $a$ 为端点的区间上，\hyperref[u_c3s1_cauchy]{柯西中值定理}的条件均满足，因此有
+
+\[\frac{f(x)}{F(x)}=\frac{f(x)-f(a)}{F(x)-F(a)}=\frac{f'(\xi)}{F'(\xi)}\quad(\xi\text{ 在 }x\text{ 与 }a\text{ 之间}).\]
+
+
+\par\noindent 令 $x\to a$，并对上式两端求极限，注意到 $x\to a$ 时 $\xi\to a$，再根据条件（3）便得要证明的结论．\par
+
+\end{proof}
+
+
+\par 如果 $\dfrac{f'(x)}{F'(x)}$ 当 $x\to a$ 时仍属 $\dfrac00$ 型，且这时 $f'(x),F'(x)$ 能满足定理中 $f(x),F(x)$ 所要满足的条件，那么可以继续使用洛必达法则先确定 \allowbreak$\displaystyle\lim_{x\to a}\dfrac{f'(x)}{F'(x)}$，从而确定 \allowbreak$\displaystyle\lim_{x\to a}\dfrac{f(x)}{F(x)}$，即\par

@@ -1,0 +1,43 @@
+% 原印197：性质1–3、第二目计算法、公式(2–1)与证明开头。
+\begin{property}\label{l_h112_1}
+设 $\alpha$ 与 $\beta$ 为常数，则
+\begin{align*}
+&\int_L[\alpha\bm F_1(x,y)+\beta\bm F_2(x,y)]\cdot\mathrm d\bm r\\
+&=\alpha\int_L\bm F_1(x,y)\cdot\mathrm d\bm r+\beta\int_L\bm F_2(x,y)\cdot\mathrm d\bm r .
+\end{align*}
+\end{property}
+\begin{property}\label{l_h112_2}
+若有向曲线弧 $L$ 可分成两段光滑的有向曲线弧 $L_1$ 和 $L_2$，则
+\[\int_L\bm F(x,y)\cdot\mathrm d\bm r=\int_{L_1}\bm F(x,y)\cdot\mathrm d\bm r+\int_{L_2}\bm F(x,y)\cdot\mathrm d\bm r.\]
+\end{property}
+\begin{property}\label{l_h112_3}
+设 $L$ 是有向光滑曲线弧，$L^-$ 是 $L$ 的反向曲线弧，则
+\[\int_{L^-}\bm F(x,y)\cdot\mathrm d\bm r=-\int_L\bm F(x,y)\cdot\mathrm d\bm r.\]
+\end{property}
+\begin{proof}[证]\renewcommand{\qed}{}
+把 $L$ 分成 $n$ 小段，相应的 $L^-$ 也分成 $n$ 小段．对于每一个小弧段来说，当曲线弧的方向改变时，有向弧段在坐标轴上的投影，其绝对值不变，但要改变符号，因此\hyperref[l_h112_3]{性质3}成立．
+\end{proof}
+
+\hyperref[l_h112_3]{性质3}表示，当积分弧段的方向改变时，对坐标的曲线积分要改变符号．因此关于对坐标的曲线积分，\textbf{我们必须注意积分弧段的方向}．
+
+这一性质是对坐标的曲线积分所特有的，对弧长的曲线积分不具有这一性质．而对弧长的曲线积分所具有的性质3，对坐标的曲线积分也不具有类似的性质．
+\subsection{对坐标的曲线积分的计算法}\label{l_s112_2}
+\begin{theorem*}\phantomsection\label{l_t112_1}
+设 $P(x,y)$ 与 $Q(x,y)$ 在有向曲线弧 $L$ 上有定义且连续，$L$ 的参数方程为
+\[\begin{cases}
+x=\varphi(t),\\
+y=\psi(t),
+\end{cases}\]
+当参数 $t$ 单调地由 $\alpha$ 变到 $\beta$ 时，点 $M(x,y)$ 从 $L$ 的起点 $A$ 沿 $L$ 运动到终点 $B$，若 $\varphi(t)$ 与 $\psi(t)$ 在以 $\alpha$ 及 $\beta$ 为端点的闭区间上具有一阶连续导数，且 $\varphi'^2(t)+\psi'^2(t)\ne0$，则曲线积分 $\displaystyle\int_L P(x,y)\,\mathrm dx+Q(x,y)\,\mathrm dy$ 存在，且
+\begin{equation}
+\begin{aligned}
+&\int_L P(x,y)\,\mathrm dx+Q(x,y)\,\mathrm dy\\
+&=\int_\alpha^\beta\{P[\varphi(t),\psi(t)]\varphi'(t)+Q[\varphi(t),\psi(t)]\psi'(t)\}\,\mathrm dt .
+\end{aligned}
+\tag{2-1}\label{l_e112_1}
+\end{equation}
+\end{theorem*}
+\begin{proof}[证]\renewcommand{\qed}{}
+在 $L$ 上取一列点
+\[A=M_0,M_1,M_2,\cdots,M_{n-1},M_n=B,\]
+\noindent 它们对应于一列单调变化的参数值

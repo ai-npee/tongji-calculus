@@ -1,0 +1,29 @@
+\begin{tikzpicture}[x=.94cm,y=.94cm,>=Stealth,font=\scriptsize,line cap=round,line join=round]
+\coordinate (O) at (0,0); \coordinate (A) at (-.80,-1.37); \coordinate (B) at (1.37,-1.82);
+\coordinate (C) at (3.51,-1.02); \coordinate (D) at (1.62,-.52);
+\draw[->] (O)--(-1.51,-1.51) node[below]{$x$};
+\draw[->] (O)--(4.34,0) node[below]{$y$};
+\draw[->] (O)--(0,3.50) node[left]{$z$};
+\node[below right,inner sep=1pt] at (O) {$O$};
+\shade[top color=gray!30,bottom color=gray!68] (A) to[bend left=11] (D) to[bend left=13] (C) to[bend right=8] (B) to[bend left=9] cycle;
+\draw[line width=.58pt] (A) to[bend left=11] (D) to[bend left=13] (C) to[bend right=8] (B) to[bend left=9] cycle;
+\coordinate (a) at (-.80,1.79); \coordinate (b) at (1.37,.61);
+\coordinate (c) at (3.51,1.95); \coordinate (d) at (1.62,2.77);
+\foreach \p/\q in {a/A,b/B,c/C,d/D}{\draw[dashed,thin] (\p)--(\q);}
+\shade[top color=gray!17,bottom color=gray!72] (a) to[bend left=12] (d) to[bend left=16] (c) to[bend right=10] (b) to[bend left=12] cycle;
+\draw[line width=.66pt] (a) to[bend left=12] (d) to[bend left=16] (c) to[bend right=10] (b) to[bend left=12] cycle;
+\node[above right,inner sep=0pt] at (1.80,2.66) {$\Sigma:z=z(x,y)$};
+\node[below right,inner sep=1pt] at (-.45,-1.31) {$D_{xy}$};
+\draw[dashed,thin] (1.18,1.85)--(1.18,-1.27) (1.60,1.48)--(1.60,-1.49)
+ (2.12,1.85)--(2.12,-1.22) (1.70,2.08)--(1.70,-1.02);
+\draw[fill=gray!15,line width=.53pt] (1.18,1.85) to[bend left=9] (1.70,2.08)
+ to[bend left=10] (2.12,1.85) to[bend right=10] (1.60,1.48) to[bend left=11] cycle;
+\draw[fill=gray!27,line width=.53pt] (1.18,-1.27) to[bend left=9] (1.70,-1.02)
+ to[bend left=10] (2.12,-1.22) to[bend right=7] (1.60,-1.49) to[bend left=9] cycle;
+\fill (1.68,1.82) circle (.8pt); \fill (1.68,-1.25) circle (.8pt);
+\node[left,inner sep=1pt] at (1.13,1.91) {$(\xi_i,\eta_i,\zeta_i)$};
+\node[below left,inner sep=0pt] at (1.35,-1.19) {$(\xi_i,\eta_i)$};
+\node[below right,inner sep=0pt] at (1.66,-1.36) {$(\Delta\sigma_i)_{xy}$};
+\draw[thin] (2.10,1.97)--(3.55,2.22);
+\node[right,inner sep=1pt] at (3.55,2.22) {$\Delta S_i$};
+\end{tikzpicture}

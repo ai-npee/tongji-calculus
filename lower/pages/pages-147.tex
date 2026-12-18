@@ -1,0 +1,27 @@
+\begin{figure}[H]\centering
+\begin{minipage}[b]{.46\linewidth}\centering\phantomsection\label{l_f10_16a}\adjustbox{max width=\linewidth}{\input{figures/figure-10-16a.tex}}\par (a)\end{minipage}\hfill
+\begin{minipage}[b]{.46\linewidth}\centering\phantomsection\label{l_f10_16b}\adjustbox{max width=\linewidth}{\input{figures/figure-10-16b.tex}}\par (b)\end{minipage}
+\caption{}\label{l_f10_16}\end{figure}
+\begin{align*}
+V_1&=\iint\limits_D\sqrt{R^2-x^2}\,\mathrm d\sigma
+=\int_0^R\left[\int_0^{\sqrt{R^2-x^2}}\sqrt{R^2-x^2}\,\mathrm dy\right]\mathrm dx\\
+&=\int_0^R\left[\sqrt{R^2-x^2}\,y\right]_0^{\sqrt{R^2-x^2}}\mathrm dx
+=\int_0^R(R^2-x^2)\,\mathrm dx=\frac23R^3 .
+\end{align*}
+从而所求立体的体积为
+\[ V=8V_1=\frac{16}{3}R^3. \]
+\end{proof}
+\subsection[利用极坐标计算二重积分]{\hyperref[toc]{利用极坐标计算二重积分}}\label{l_c10s2b}
+有些二重积分，积分区域 $D$ 的边界曲线用极坐标方程来表示比较方便，且被积函数用极坐标变量 $\rho,\theta$ 表达比较简单．这时，就可以考虑利用极坐标来计算二重积分 $\iint\limits_D f(x,y)\,\mathrm d\sigma$．
+
+按二重积分的定义
+\[
+\iint\limits_D f(x,y)\,\mathrm d\sigma
+=\lim_{\lambda\to0}\sum_{i=1}^n f(\xi_i,\eta_i)\,\Delta\sigma_i,
+\]
+下面我们来研究这个和的极限在极坐标系中的形式．
+\begin{figure}[H]
+\centering
+\begin{minipage}[b]{.60\linewidth}\centering\adjustbox{max width=\linewidth}{\input{figures/figure-10-17.tex}}\caption{}\label{l_f10_17}\end{minipage}
+\end{figure}
+假定从极点 $O$ 出发且穿过闭区域 $D$ 内部的射线与 $D$ 的边界曲线相交不多于两点．我们用以极点为中心的一族同心圆：$\rho=\text{常数}$ 以及从极点出发的一族射线：$\theta=\text{常数}$，把 $D$ 分成 $n$ 个小闭区域（\hyperref[l_f10_17]{图\,10--17}）．除了包含边界点的一些小%

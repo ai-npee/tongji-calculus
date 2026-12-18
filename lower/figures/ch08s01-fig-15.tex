@@ -1,0 +1,12 @@
+\begin{tikzpicture}[>={Stealth[length=6.5pt,width=3.3pt,inset=.8pt]},line cap=round,line join=round,inner sep=1.3pt,line width=.86pt]
+\coordinate (O) at (0,0); \coordinate (P) at (1.76,-.40); \coordinate (M) at (2.18,1.448);
+\draw[->,line width=.58pt] (O) node[below left] {$O$} -- (0,2.5) node[right] {$z$};
+\draw[->,line width=.58pt] (O) -- (3.48,-.791) node[below left] {$x$};
+\draw[->,line width=.58pt] (O) -- (1.13,1.66) node[right] {$y$};
+\draw[->] (O) -- (M) node[right] {$M$};
+\draw[dashed,line width=.58pt,dash phase=2pt] (P) node[below] {$P$} -- (M);
+\draw[line width=.5pt] (1.59,-.361) -- (1.629,-.191) -- (1.799,-.23);
+\draw[line width=.54pt] (-12.80:.45) arc (-12.8:33.59:.45)
+ (33.59:.68) arc (33.59:55.75:.68) (33.59:.36) arc (33.59:90:.36);
+\node at (9:.66) {$\alpha$}; \node at (45:1.07) {$\beta$}; \node at (72:.77) {$\gamma$};
+\end{tikzpicture}

@@ -1,0 +1,10 @@
+% 图 1-32；原印49，物64。点列单调趋近 A，M 位于 A 的右侧。
+\begin{tikzpicture}[x=9mm,y=8mm,>=Latex,inner sep=1.5pt,font=\small]
+  \draw[->] (0,0)--(8.65,0) node[below left]{$x$};
+  \foreach \p in {0.48,1.72,2.41,3.00,3.47,3.87,4.23,4.49,4.66,4.79,4.88}{
+    \fill (\p,0) circle[radius=.55mm];}
+  \draw (4.98,-.08)--(4.98,.10) (6.45,-.05)--(6.45,.10);
+  \foreach \p/\n in {0.48/x_1,1.72/x_2,2.41/x_3,3.87/x_n,4.47/x_{n+1},5.05/A,6.45/M}{
+    \node[below] at (\p,-.06){$\n$};
+  }
+\end{tikzpicture}

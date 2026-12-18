@@ -1,0 +1,141 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{tongji-workbook}[2026/12/18 Tongji exercise edition; reserve each heading with its real first prompt]
+\RequirePackage{needspace,hyperref,bookmark}
+\pdfstringdefDisableCommands{\def\optionalmark{*}}
+\newdimen\TongjiWorkbookGap
+\newdimen\TongjiWorkbookRemaining
+\newcommand\TongjiWorkbookShort{1.25}
+\newcommand\TongjiWorkbookNormal{2.25}
+\newcommand\TongjiWorkbookExtended{3.5}
+\DeclareOption{compact}{\TongjiWorkbookPracticefalse%
+  \renewcommand\TongjiWorkbookShort{.85}%
+  \renewcommand\TongjiWorkbookNormal{1.4}%
+  \renewcommand\TongjiWorkbookExtended{2.1}}
+\DeclareOption{standard}{}
+\DeclareOption{loose}{%
+  \renewcommand\TongjiWorkbookShort{1.8}%
+  \renewcommand\TongjiWorkbookNormal{3.25}%
+  \renewcommand\TongjiWorkbookExtended{4.75}}
+
+% Chapter and section headings use the book's standard typography and TOC.
+\newcommand\WorkbookChapter[2]{%
+  \setcounter{chapter}{\numexpr #1-1\relax}%
+  \chapter{#2}}
+\newcommand\WorkbookItemLevel{2}
+\newcommand\WorkbookSection[3][3]{%
+  \TongjiWorkbookReserveHeading{#1}{14}%
+  \setcounter{section}{\numexpr #2-1\relax}%
+  \section{#3}%
+  \renewcommand\WorkbookItemLevel{2}}
+\newcommand\WorkbookGroup[2][3]{%
+  \TongjiWorkbookReserveHeading{#1}{14}%
+  \section*{#2}%
+  \addcontentsline{toc}{section}{#2}%
+  \renewcommand\WorkbookItemLevel{2}}
+% Use exactly the ordinary native style; only the lifecycle is changed.
+\newcommand\WorkbookExercises[2][3]{%
+  \TongjiWorkbookReserveHeading{#1}{12}%
+  \subsection*{#2}%
+  \addcontentsline{toc}{subsection}{#2}%
+  \renewcommand\WorkbookItemLevel{3}}
+\newcommand\WorkbookItemBookmark[2]{%
+  \edef\TongjiWorkbookPdfTarget{#2.\WorkbookItemLevel}%
+  \Hy@raisedlink{\hyper@anchorstart{\TongjiWorkbookPdfTarget}\hyper@anchorend}%
+  \bookmark[dest=\TongjiWorkbookPdfTarget,level=\WorkbookItemLevel]{#1}}
+\newcommand\WorkbookUnnumberedLabel[1]{%
+  \leavevmode\phantomsection
+  \begingroup\def\@currentlabel{}\label{#1}\endgroup}
+% Only this edition plans page density; the ordinary layout isn't loaded here.
+% A short prompt uses two of six slots; an ordinary prompt uses three;
+% a genuinely long prompt or one with essential figures may use a full page.
+\newif\ifTongjiWorkbookPractice
+\TongjiWorkbookPracticetrue
+\ProcessOptions\relax
+\newcount\TongjiWorkbookUsed
+\newcount\TongjiWorkbookStartPage
+\newcount\TongjiWorkbookPage
+\newcount\TongjiWorkbookGrade
+\newdimen\TongjiWorkbookStartY
+\newdimen\TongjiWorkbookPitch
+\newdimen\TongjiWorkbookDesired
+\newcommand\TongjiWorkbookSync{%
+  \ifnum\TongjiWorkbookPage=\value{page}\relax\else
+    \global\TongjiWorkbookPage=\value{page}\relax
+    \global\TongjiWorkbookUsed=0\relax
+    % If a prompt finished on this page after crossing a page boundary,
+    % preserve practical space for the continuation instead of treating it as blank.
+    \ifdim\pagetotal>.22\textheight
+      \global\TongjiWorkbookUsed=2\relax
+    \fi
+  \fi}
+\newcommand\TongjiWorkbookPreflight[2]{%
+  \par
+  \ifTongjiWorkbookPractice
+    \TongjiWorkbookSync
+    \ifnum\numexpr\TongjiWorkbookUsed+#1\relax>6\relax
+      \ifdim\pagetotal>0pt\newpage\TongjiWorkbookSync\fi
+    \fi
+  \fi
+  \Needspace{#2\baselineskip}}
+% The optional value is the first true question's slot cost, not a style choice.
+% Reserve both heading and first marked prompt before emitting any title/label.
+% A section followed by a question group shares the largest keep allowance;
+% the following WorkbookStart must not insert a second, orphaning page break.
+\newif\ifTongjiWorkbookPendingHeading
+\newcount\TongjiWorkbookFirstGrade
+\newcommand\TongjiWorkbookReserveHeading[2]{%
+  \ifTongjiWorkbookPendingHeading
+    \par\nobreak
+    \ifnum#1=\TongjiWorkbookFirstGrade\relax\else
+      \PackageError{tongji-workbook}{Adjacent workbook headings declare unequal first prompt slots}%
+        {Use the actual next WorkbookStart grade for both source headings.}%
+    \fi
+  \else
+    \TongjiWorkbookPreflight{#1}{#2}%
+    \global\TongjiWorkbookPendingHeadingtrue
+    \global\TongjiWorkbookFirstGrade=#1\relax
+  \fi}
+\newcommand\WorkbookStart[1][3]{%
+  \ifTongjiWorkbookPendingHeading
+    \ifnum#1=\TongjiWorkbookFirstGrade\relax\else
+      \PackageError{tongji-workbook}{Heading slot cost differs from the first actual prompt}%
+        {Match the heading optional argument to this WorkbookStart grade before compiling.}%
+    \fi
+    \global\TongjiWorkbookPendingHeadingfalse
+    \par\nobreak
+  \else
+    \TongjiWorkbookPreflight{#1}{5}%
+  \fi
+  \ifTongjiWorkbookPractice
+    \TongjiWorkbookSync
+    \global\advance\TongjiWorkbookUsed by #1\relax
+    \global\TongjiWorkbookGrade=#1\relax
+    \global\TongjiWorkbookStartPage=\value{page}\relax
+    \global\TongjiWorkbookStartY=\pagetotal
+  \fi}
+% A raw optional dimension remains an explicit local override.
+\NewDocumentCommand\WorkbookSpace{o}{%
+  \par
+  \IfNoValueTF{#1}{%
+    \TongjiWorkbookGap=\TongjiWorkbookNormal\baselineskip
+    \ifTongjiWorkbookPractice
+      \ifnum\TongjiWorkbookStartPage=\value{page}\relax
+        \TongjiWorkbookPitch=\dimexpr\textheight*\TongjiWorkbookGrade/6\relax
+        \TongjiWorkbookDesired=\dimexpr\TongjiWorkbookPitch-\pagetotal+\TongjiWorkbookStartY-1.15\baselineskip\relax
+        % On a long question, the blank after the stem is answer space, not a forced page.
+        \ifdim\TongjiWorkbookGap<\TongjiWorkbookDesired \TongjiWorkbookGap=\TongjiWorkbookDesired\fi
+      \fi
+    \fi
+  }{\TongjiWorkbookGap=#1\relax}%
+  \ifdim\pagegoal<\maxdimen
+    \TongjiWorkbookRemaining=\dimexpr\pagegoal-\pagetotal-1.1\baselineskip\relax
+    \ifdim\TongjiWorkbookGap>\TongjiWorkbookRemaining
+      \TongjiWorkbookGap=\TongjiWorkbookRemaining
+    \fi
+  \fi
+  \ifdim\TongjiWorkbookGap>0pt\nobreak\vspace{\TongjiWorkbookGap}\fi}
+\newcommand\WorkbookShortSpace{%
+  \ifTongjiWorkbookPractice\WorkbookSpace\else\WorkbookSpace[\TongjiWorkbookShort\baselineskip]\fi}
+\newcommand\WorkbookExtendedSpace{%
+  \ifTongjiWorkbookPractice\WorkbookSpace\else\WorkbookSpace[\TongjiWorkbookExtended\baselineskip]\fi}
+\endinput

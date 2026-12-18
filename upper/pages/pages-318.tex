@@ -1,0 +1,27 @@
+令
+\[\cos\varphi=\frac{R}{\sqrt{R^2+\omega^2L^2}},\quad\sin\varphi=\frac{\omega L}{\sqrt{R^2+\omega^2L^2}},\]
+于是\eqref{u_c7s4_eq09}式可写成
+\[i(t)=\frac{\omega LE_{\mathrm{m}}}{R^2+\omega^2L^2}\mathrm{e}^{-\frac RL t}
++\frac{E_{\mathrm{m}}}{\sqrt{R^2+\omega^2L^2}}\sin(\omega t-\varphi),\]
+其中
+\[\varphi=\arctan\frac{\omega L}{R}.\]
+当 $t$ 增大时，上式右端第一项（叫做\CJKunderwave{暂态电流}）逐渐衰减而趋于零；第二项（叫做\CJKunderwave{稳态电流}）是正弦函数，它的周期和电动势的周期相同而相角落后 $\varphi$．
+\end{proof}
+在\ifcsname r@u_c7s3\endcsname\hyperref[u_c7s3]{上节}\else 上节\fi{}中，对于齐次方程 $y'=f\left(\dfrac yx\right)$，我们通过变量代换 $y=xu$，把它化为变量可分离的方程，然后分离变量，经积分求得通解．在本节中，对于一阶非齐次线性方程
+\[y'+P(x)y=Q(x),\]
+我们通过解对应的齐次线性方程找到变量代换
+\[y=u\mathrm{e}^{-\int P(x)\,\mathrm{d}x},\]
+利用这一代换，把非齐次线性方程化为变量可分离的方程，然后经积分求得通解．
+
+利用变量代换（因变量的变量代换或自变量的变量代换）把一个微分方程化为变量可分离的方程，或化为已经知其求解步骤的方程，这是解微分方程最常用的方法．下面再举一个例子．
+\begin{example}\label{u_c7s4_ex03}
+解方程 $\dfrac{\mathrm{d} y}{\mathrm{d} x}=\dfrac1{x+y}$．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+若把所给方程变形为
+\[\frac{\mathrm{d} x}{\mathrm{d} y}=x+y,\]
+即为一阶线性方程，则按一阶线性方程的解法可求得通解．
+
+也可用变量代换来解所给方程．令 $x+y=u$，则 $y=u-x$，$\dfrac{\mathrm{d} y}{\mathrm{d} x}=\dfrac{\mathrm{d} u}{\mathrm{d} x}-1$．代入原方程，得
+\[\frac{\mathrm{d} u}{\mathrm{d} x}-1=\frac1u,\quad\frac{\mathrm{d} u}{\mathrm{d} x}=\frac{u+1}{u}.\]
+分离变量得

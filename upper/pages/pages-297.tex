@@ -1,0 +1,26 @@
+% 原印297：第七章另页起，例2的解跨298。
+\chapter{微分方程}\label{u_c7}
+函数是客观事物的内部联系在数量方面的反映，利用函数关系又可以对客观事物的规律性进行研究．因此如何寻求函数关系，在实践中具有重要意义．在许多问题中，往往不能直接找出所需要的函数关系，但是根据问题所提供的情况，有时可以列出含有要找的函数及其导数的关系式．这样的关系式就是所谓\CJKunderwave{微分方程}．微分方程建立以后，对它进行研究，找出未知函数来，这就是\CJKunderwave{解微分方程}．本章主要介绍微分方程的一些基本概念和几种常用的微分方程的解法．
+
+\section{微分方程的基本概念}\label{u_c7s1}
+下面我们通过几何、力学及物理学中的几个具体例题来说明微分方程的基本概念．
+\begin{example}\label{u_c7s1_ex01}
+一曲线通过点 $(1,2)$，且在该曲线上任一点 $M(x,y)$ 处的切线的斜率为 $2x$，求这曲线的方程．
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+设所求曲线的方程为 $y=\varphi(x)$．根据导数的几何意义，可知未知函数 $y=\varphi(x)$ 应满足关系式
+\begin{equation}\frac{\mathrm dy}{\mathrm dx}=2x.\tag{1-1}\label{u_c7s1_eq01}\end{equation}
+此外，未知函数 $y=\varphi(x)$ 还应满足下列条件：
+\begin{equation}x=1\text{ 时},\,y=2.\tag{1-2}\label{u_c7s1_eq02}\end{equation}
+把 \eqref{u_c7s1_eq01} 式两端积分，得
+\begin{equation}y=\int 2x\,\mathrm dx\quad\text{即}\quad y=x^2+C,\tag{1-3}\label{u_c7s1_eq03}\end{equation}
+其中 $C$ 是任意常数．
+
+把条件“$x=1$ 时，$y=2$”代入 \eqref{u_c7s1_eq03} 式，得
+\[2=1^2+C,\]
+由此定出 $C=1$．把 $C=1$ 代入 \eqref{u_c7s1_eq03} 式，即得所求曲线方程
+\begin{equation}y=x^2+1.\tag{1-4}\label{u_c7s1_eq04}\end{equation}
+\end{proof}\end{example}
+\begin{example}\label{u_c7s1_ex02}
+列车在平直铁路上以 $20\ \mathrm{m/s}$（相当于 $72\ \mathrm{km/h}$）的速度行驶，当制动时列车获得加速度 $-0.4\ \mathrm{m/s^2}$．问开始制动后多少时间列车才能停住以及列车在这段时间里行驶了多少路程？
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+设列车在开始制动后 $t\ \mathrm s$ 时行驶了 $s\ \mathrm m$．根据题意，反映制动阶段列车运%

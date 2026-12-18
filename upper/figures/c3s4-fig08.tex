@@ -1,0 +1,42 @@
+% 图3-8，印147。弧、弦、弦中点和其同横坐标的点为独立可编辑对象。
+\resizebox{.96\linewidth}{!}{%
+\begin{tikzpicture}[x=1cm,y=1cm,font=\small,line cap=round]
+\begin{scope}
+\node[inner sep=0] at (.08,3.42) {\phantomsection\label{u_c3s4_fig08_a}};
+\draw[-{Stealth[length=3pt]}] (0,0)--(4.36,0) node[below] {$x$};
+\draw[-{Stealth[length=3pt]}] (0,0)--(0,3.71) node[left] {$y$};
+\node[below left,inner sep=1pt] at (0,0) {$O$};
+\draw[very thick] (.76,3.43)..controls (1.09,2.71) and (1.25,2.66)..(1.38,2.52)
+ ..controls (1.87,2.06) and (2.15,1.96)..(2.37,1.893)
+ ..controls (2.74,1.78) and (3.12,1.80)..(3.36,1.89)
+ ..controls (3.69,2.02) and (3.89,2.23)..(4.11,2.48);
+\draw (1.38,2.52)--(3.36,1.89);
+\draw[densely dashed,thin] (1.38,0)--(1.38,2.52) (2.37,0)--(2.37,2.205) (3.36,0)--(3.36,1.89);
+\fill (2.37,2.205) circle (1.3pt) (2.37,1.893) circle (1.3pt);
+\node[below,inner sep=2pt] at (1.38,0) {$x_1$};\node[below,inner sep=2pt] at (3.36,0) {$x_2$};
+\node[below,inner sep=2pt] at (2.37,0) {$\dfrac{x_1+x_2}{2}$};
+\node at (.90,1.14) {$f(x_1)$};\node at (3.79,1.14) {$f(x_2)$};
+\node at (2.48,2.77) {$\dfrac{f(x_1)+f(x_2)}2$};
+\node[fill=white,inner sep=0] at (2.39,1.28) {$f\left(\dfrac{x_1+x_2}2\right)$};
+\node at (2.36,-.98) {(a)};
+\end{scope}
+\begin{scope}[xshift=5.70cm]
+\node[inner sep=0] at (.08,3.42) {\phantomsection\label{u_c3s4_fig08_b}};
+\draw[-{Stealth[length=3pt]}] (0,0)--(4.36,0) node[below] {$x$};
+\draw[-{Stealth[length=3pt]}] (0,0)--(0,3.71) node[left] {$y$};
+\node[below left,inner sep=1pt] at (0,0) {$O$};
+\draw[very thick] (.86,2.14)..controls (1.10,2.47) and (1.32,2.63)..(1.44,2.73)
+ ..controls (1.83,3.03) and (2.20,3.14)..(2.445,3.18)
+ ..controls (2.89,3.26) and (3.27,3.18)..(3.45,3.07)
+ ..controls (3.66,2.93) and (3.81,2.72)..(3.92,2.59);
+\draw (1.44,2.73)--(3.45,3.07);
+\draw[densely dashed,thin] (1.44,0)--(1.44,2.73) (2.445,0)--(2.445,3.18) (3.45,0)--(3.45,3.07);
+\fill (2.445,2.90) circle (1.3pt) (2.445,3.18) circle (1.3pt);
+\node[below,inner sep=2pt] at (1.44,0) {$x_1$};\node[below,inner sep=2pt] at (3.45,0) {$x_2$};
+\node[below,inner sep=2pt] at (2.445,0) {$\dfrac{x_1+x_2}2$};
+\node at (1.05,1.05) {$f(x_1)$};\node at (3.85,1.05) {$f(x_2)$};
+\node[fill=white,inner sep=0] at (2.45,2.16) {$\dfrac{f(x_1)+f(x_2)}2$};
+\node at (2.45,3.77) {$f\left(\dfrac{x_1+x_2}2\right)$};
+\node at (2.45,-.98) {(b)};
+\end{scope}
+\end{tikzpicture}}

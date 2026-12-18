@@ -1,0 +1,37 @@
+% 原印344，小阻尼与大阻尼共列原图，临界阻尼续345。
+那么 \eqref{u_c7s7_eq08} 式又可写成
+\begin{equation}x=A\mathrm e^{-nt}\sin(\omega t+\varphi),\tag{7-10}\label{u_c7s7_eq10}\end{equation}
+其中
+\[\omega=\sqrt{k^2-n^2},\quad
+A=\sqrt{x_0^2+\frac{(v_0+nx_0)^2}{\omega^2}},\quad
+\tan\varphi=\frac{x_0\omega}{v_0+nx_0}.\]
+从 \eqref{u_c7s7_eq10} 式看出，物体的运动是周期为 $T=\dfrac{2\pi}{\omega}$ 的振动．但与简谐振动不同，它的振幅 $A\mathrm e^{-nt}$ 随时间 $t$ 的增大而逐渐减小．因此，物体随时间 $t$ 的增大而趋于平衡位置．
+
+函数 \eqref{u_c7s7_eq10} 的图形如\hyperref[u_c7s7_fig11]{图7-11}所示（图中假定 $x_0=0,v_0>0$）．
+\item\label{u_c7s7_damp02} 大阻尼情形：$n>k$．
+
+特征方程的根 $r_1=-n+\sqrt{n^2-k^2},r_2=-n-\sqrt{n^2-k^2}$ 是两个不相等的负实根，所以方程 \eqref{u_c7s7_eq07} 的通解为
+\begin{equation}
+x=C_1\mathrm e^{-(n-\sqrt{n^2-k^2})t}+C_2\mathrm e^{-(n+\sqrt{n^2-k^2})t},\tag{7-11}\label{u_c7s7_eq11}
+\end{equation}
+其中任意常数 $C_1,C_2$ 可以由初值条件来确定．
+
+从 \eqref{u_c7s7_eq11} 式看出，使 $x=0$ 的 $t$ 值最多只有一个，即物体最多越过平衡位置一次，因此物体已不再有振动现象．又当 $t\to+\infty$ 时，$x\to0$．因此，物体随时间 $t$ 的增大而趋于平衡位置．
+
+函数 \eqref{u_c7s7_eq11} 的图形如\hyperref[u_c7s7_fig12]{图7-12}所示（图中假定 $x_0>0,v_0>0$）．
+\begin{center}
+\begin{minipage}[b]{.49\linewidth}\centering
+\resizebox{.98\linewidth}{!}{\input{figures/figure-7-11.tex}}%
+\captionsetup{hypcap=false}\captionof{figure}{}\label{u_c7s7_fig11}
+\end{minipage}\hfill
+\begin{minipage}[b]{.46\linewidth}\centering
+\resizebox{.98\linewidth}{!}{\input{figures/figure-7-12.tex}}%
+\captionsetup{hypcap=false}\captionof{figure}{}\label{u_c7s7_fig12}
+\end{minipage}
+\end{center}
+\item\label{u_c7s7_damp03} 临界阻尼情形：$n=k$．
+
+特征方程的根 $r_1=r_2=-n$ 是两个相等的实根，所以方程 \eqref{u_c7s7_eq07} 的通解为
+\[x=\mathrm e^{-nt}(C_1+C_2t),\]
+其中任意常数 $C_1$ 及 $C_2$ 可由初值条件来确定．由上式可以看出，在临界阻尼情形使 $x=0$ 的 $t$ 值也最多只有一个，因此物体也不再有振动现象．又由于
+\[\lim_{t\to+\infty}t\mathrm e^{-nt}=\lim_{t\to+\infty}\frac{t}{\mathrm e^{nt}}=\lim_{t\to+\infty}\frac1{n\mathrm e^{nt}}=0,\]

@@ -1,0 +1,43 @@
+% 原印200：例2及例3题干、解(1)(2)，图11-6/7。
+\begin{example}\label{l_ex112_2}
+计算 $\displaystyle\int_L y^2\,\mathrm dx$ 其中 $L$ 为（\hyperref[l_f11_6]{图\,11--6}）：
+\begin{enumerate}[label=（\arabic*）,leftmargin=*]
+\item\label{l_ex112_2_1} 半径为 $a$、圆心为原点、按逆时针方向绕行的上半圆周；
+\item\label{l_ex112_2_2} 从点 $A(a,0)$ 沿 $x$ 轴到点 $B(-a,0)$ 的直线段．
+\end{enumerate}
+\end{example}
+\begin{proof}[解]\renewcommand{\qed}{}
+\hyperref[l_ex112_2_1]{（1）} $L$ 是参数方程
+\[x=a\cos\theta,\quad y=a\sin\theta\]
+当参数 $\theta$ 从 0 变到 $\pi$ 的曲线弧．因此
+\begin{align*}
+\int_Ly^2\,\mathrm dx
+&=\int_0^\pi a^2\sin^2\theta(-a\sin\theta)\,\mathrm d\theta
+=a^3\int_0^\pi(1-\cos^2\theta)\,\mathrm d(\cos\theta)\\
+&=a^3\left[\cos\theta-\frac{\cos^3\theta}{3}\right]_0^\pi=-\frac43a^3 .
+\end{align*}
+\hyperref[l_ex112_2_2]{（2）} $L$ 的方程为 $y=0$，$x$ 从 $a$ 变到 $-a$．所以
+\[\int_L y^2\,\mathrm dx=\int_a^{-a}0\,\mathrm dx=0.\]
+\end{proof}
+从\hyperref[l_ex112_2]{例2}看出，虽然两个曲线积分的被积函数相同，起点和终点也相同，但沿不同路径得出的积分值并不相等．
+
+\begin{example}\label{l_ex112_3}
+计算 $\displaystyle\int_L2xy\,\mathrm dx+x^2\,\mathrm dy$，其中 $L$ 为（\hyperref[l_f11_7]{图\,11--7}）：
+\begin{figure}[H]
+\centering
+\begin{minipage}[b]{.46\linewidth}\centering\adjustbox{max width=\linewidth}{\input{figures/figure-11-06.tex}}\caption{}\phantomsection\label{l_f11_6}\end{minipage}\hfill
+\begin{minipage}[b]{.46\linewidth}\centering\adjustbox{max width=\linewidth}{\input{figures/figure-11-07.tex}}\caption{}\phantomsection\label{l_f11_7}\end{minipage}
+\end{figure}
+\begin{enumerate}[label=（\arabic*）,leftmargin=*]
+\item\label{l_ex112_3_1} 抛物线 $y=x^2$ 上从 $O(0,0)$ 到 $B(1,1)$ 的一段弧；
+\item\label{l_ex112_3_2} 抛物线 $x=y^2$ 上从 $O(0,0)$ 到 $B(1,1)$ 的一段弧；
+\item\label{l_ex112_3_3} 有向折线 $OAB$，这里 $O,A,B$ 依次是点 $(0,0),(1,0),(1,1)$．
+\end{enumerate}
+\end{example}
+\begin{proof}[解]\renewcommand{\qed}{}
+\hyperref[l_ex112_3_1]{（1）} 化为对 $x$ 的定积分．$L:y=x^2$，$x$ 从 0 变到 1．所以
+\[\int_L2xy\,\mathrm dx+x^2\,\mathrm dy
+=\int_0^1(2x\cdot x^2+x^2\cdot2x)\,\mathrm dx=4\int_0^1x^3\,\mathrm dx=1.\]
+\hyperref[l_ex112_3_2]{（2）} 化为对 $y$ 的定积分．$L:x=y^2$，$y$ 从 0 变到 1．所以
+\[\int_L2xy\,\mathrm dx+x^2\,\mathrm dy
+=\int_0^1(2y^2\cdot y\cdot2y+y^4)\,\mathrm dy=5\int_0^1y^4\,\mathrm dy=1.\]

@@ -1,0 +1,23 @@
+\CJKunderwave{转动惯量}依次为
+\[I_x=\sum_{i=1}^n y_i^2m_i,\qquad I_y=\sum_{i=1}^n x_i^2m_i.\]
+设有一薄片，占有 $xOy$ 面上的闭区域 $D$，在点 $(x,y)$ 处的面密度为 $\mu(x,y)$，假定 $\mu(x,y)$ 在 $D$ 上连续．现在要求该薄片对于 $x$ 轴的转动惯量 $I_x$ 以及对于 $y$ 轴的转动惯量 $I_y$．
+
+应用元素法．在闭区域 $D$ 上任取一直径很小的闭区域 $\mathrm d\sigma$（这小闭区域的面积也记作 $\mathrm d\sigma$），$(x,y)$ 是这小闭区域上的一个点．因为 $\mathrm d\sigma$ 的直径很小，且 $\mu(x,y)$ 在 $D$ 上连续，所以薄片中相应于 $\mathrm d\sigma$ 部分的质量近似等于 $\mu(x,y)\mathrm d\sigma$，这部分质量可近似看做集中在点 $(x,y)$ 上，于是可写出薄片对于 $x$ 轴以及对于 $y$ 轴的转动惯量元素
+\[\mathrm dI_x=y^2\mu(x,y)\,\mathrm d\sigma,\qquad \mathrm dI_y=x^2\mu(x,y)\,\mathrm d\sigma.\]
+以这些元素为被积表达式，在闭区域 $D$ 上积分，便得
+\[I_x=\iint_D y^2\mu(x,y)\,\mathrm d\sigma,\qquad I_y=\iint_D x^2\mu(x,y)\,\mathrm d\sigma.\]
+\begin{example}\label{l_ex104_5}求半径为 $a$ 的均匀半圆薄片（面密度为常量 $\mu$）对于其直径边的转动惯量．\end{example}
+\noindent\textbf{解}\quad 取坐标系如\hyperref[l_f10_42]{图10-42}所示，则薄片所占闭区域
+\[D=\{(x,y)\mid x^2+y^2\leqslant a^2,y\geqslant0\},\]
+\begin{center}\begin{minipage}{.44\linewidth}\centering\captionsetup{type=figure}\adjustbox{max width=\linewidth}{\input{figures/ch10s04-fig-42.tex}}\caption{}\label{l_f10_42}\end{minipage}\end{center}
+而所求转动惯量即半圆薄片对于 $x$ 轴的转动惯量 $I_x$．
+\[\begin{aligned}I_x&=\iint_D\mu y^2\,\mathrm d\sigma=\mu\iint_D\rho^3\sin^2\theta\,\mathrm d\rho\mathrm d\theta
+=\mu\int_0^\pi\mathrm d\theta\int_0^a\rho^3\sin^2\theta\,\mathrm d\rho\\
+&=\mu\cdot\frac{a^4}{4}\int_0^\pi\sin^2\theta\,\mathrm d\theta
+=\frac14\mu a^4\cdot\frac\pi2=\frac14Ma^2,\end{aligned}\]
+其中 $M=\dfrac12\pi a^2\mu$ 为半圆薄片的质量．
+
+类似地，占有空间有界闭区域 $\Omega$、在点 $(x,y,z)$ 处的密度为 $\rho(x,y,z)$（假定 $\rho(x,y,z)$ 在 $\Omega$ 上连续）的物体对于 $x,y$ 和 $z$ 轴的转动惯量为
+\[\begin{aligned}I_x&=\iiint_\Omega(y^2+z^2)\rho(x,y,z)\,\mathrm dv,\\
+I_y&=\iiint_\Omega(z^2+x^2)\rho(x,y,z)\,\mathrm dv,\\
+I_z&=\iiint_\Omega(x^2+y^2)\rho(x,y,z)\,\mathrm dv.\end{aligned}\]

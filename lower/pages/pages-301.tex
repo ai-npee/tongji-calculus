@@ -1,0 +1,26 @@
+\begin{example}\label{l_c12s6_ex02} 研究级数
+\[\frac1{x+1}+\left(\frac1{x+2}-\frac1{x+1}\right)+\cdots+
+\left(\frac1{x+n}-\frac1{x+n-1}\right)+\cdots\]
+在区间 \([0,+\infty)\) 上的一致收敛性．
+\begin{proof}[解] 级数的前 \(n\) 项和 \(s_n(x)=\dfrac1{x+n}\)，因此级数的和
+\[s(x)=\lim_{n\to\infty}s_n(x)=\lim_{n\to\infty}\frac1{x+n}=0
+\quad(0\leq x<+\infty).\]
+于是，余项的绝对值
+\[|r_n(x)|=|s(x)-s_n(x)|=\frac1{x+n}\leq\frac1n\quad(0\leq x<+\infty).\]
+对于任给 \(\varepsilon>0\)，取正整数 \(N\geq\dfrac1\varepsilon\)，则当 \(n>N\) 时，对于区间 \([0,+\infty)\) 上的一切 \(x\)，有
+\[|r_n(x)|<\varepsilon.\]
+根据定义，所给级数在区间 \([0,+\infty)\) 上一致收敛于 \(s(x)\equiv0\)．
+\end{proof}\end{example}
+\begin{example}\label{l_c12s6_ex03} 研究\hyperref[l_c12s6_ex01]{例 1} 中的级数
+\[x+(x^2-x)+\cdots+(x^n-x^{n-1})+\cdots\]
+在区间 \((0,1)\) 内的一致收敛性．
+\begin{proof}[解] 这级数在区间 \((0,1)\) 内处处收敛于和 \(s(x)\equiv0\)，但并不一致收敛．事实上，这个级数的部分和 \(s_n(x)=x^n\)，对于任意一个正整数 \(n\)，取 \(x_n=\dfrac1{\sqrt[n]{2}}\)，于是
+\[s_n(x_n)=x_n^n=\frac12,\]
+但 \(s(x_n)=0\)，从而
+\[|r_n(x_n)|=|s(x_n)-s_n(x_n)|=\frac12.\]
+\noindent\begin{minipage}[t]{.61\linewidth}\vspace{0pt}
+所以，只要取 \(\varepsilon<\dfrac12\)，不论 \(n\) 多么大，在 \((0,1)\) 内总存在这样的点 \(x_n\)，使得 \(|r_n(x_n)|>\varepsilon\)，因此所给级数在 \((0,1)\) 内不一致收敛．这表明虽然函数序列 \(s_n(x)=x^n\) 在 \((0,1)\) 内处处收敛于 \(s(x)\equiv0\)，但 \(s_n(x)\) 在 \((0,1)\) 内各点处收敛于零的“快慢”程度是不一致的，从\hyperref[l_c12s6_fig07]{图 12-7} 中我们也可以看出这一情形．
+\end{minipage}\hfill\begin{minipage}[t]{.36\linewidth}\vspace{0pt}\centering\captionsetup{type=figure}
+\input{figures/c12s6-fig07.tex}
+\caption{}\label{l_c12s6_fig07}
+\end{minipage}\par

@@ -1,0 +1,14 @@
+\begin{tikzpicture}[x=.65cm,y=.69cm,>=Stealth,font=\footnotesize,inner sep=1.2pt]
+\draw[->](-3.7,0)--(5.75,0)node[below left,yshift=-1pt]{$x$};
+\draw[->](0,-4.39)--(0,4.42)node[left,yshift=-4pt]{$y$};
+\draw[dash pattern=on 4pt off 2.7pt](1,-4.17)--(1,4.16);
+\node[below right] at (1,0){$1$};
+\node[below left] at (0,0){$O$};
+\draw(-.10,1)--(.11,1)node[left,xshift=-4.2pt]{$1$};
+\node[left] at (0,-1.31){$-1$};
+\draw[line width=.84pt]plot[domain=-3.48:.76,samples=135] (\x,{1/(\x-1)});
+\draw[line width=.84pt]plot[domain=1.238:5.29,samples=132] (\x,{1/(\x-1)});
+\draw[->,line width=.78pt] (.60,-2.5) -- (.674,-3.07);
+\draw[->,line width=.78pt](1.393,2.544)--(1.321,3.114);
+\node[right=2pt] at (1.77,1.78){$y=\dfrac{1}{x-1}$};
+\end{tikzpicture}%

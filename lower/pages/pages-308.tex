@@ -1,0 +1,23 @@
+% 原印308：三角级数与正交性开头、矩形波图12–8、公式(7–1)。
+\subsection[三角级数 三角函数系的正交性]{三角级数\quad 三角函数系的正交性}\label{l_c12s7a}
+在第一章中，我们介绍过周期函数的概念，周期函数反映了客观世界中的周期运动．
+
+正弦函数是一种常见而简单的周期函数．例如描述简谐振动的函数
+\[y=A\sin(\omega t+\varphi)\]
+就是一个以 $\dfrac{2\pi}{\omega}$ 为周期的正弦函数，其中 $y$ 表示动点的位置，$t$ 表示时间，$A$ 为\CJKunderwave{振幅}，$\omega$ 为\CJKunderwave{角频率}，$\varphi$ 为\CJKunderwave{初相}．
+
+在实际问题中，除了正弦函数外，还会遇到非正弦函数的周期函数，它们反映了较复杂的周期运动．如电子技术中常用的周期为 $T$ 的\CJKunderwave{矩形波}（\hyperref[l_f12_8]{\mbox{图\,12--8}}），就是一个非正弦周期函数的例子．
+\begin{figure}[H]\centering
+\adjustbox{max width=.70\linewidth}{\input{figures/figure-12-08.tex}}
+\caption{}\label{l_f12_8}
+\end{figure}
+如何深入研究非正弦周期函数呢？联系到前面介绍过的用函数的幂级数展开式表示与讨论函数，我们也想将周期函数展开成由简单的周期函数例如三角函数组成的级数．具体地说，将周期为 $T$（$=\dfrac{2\pi}{\omega}$）的周期函数用一系列以 $T$ 为周期的正弦函数 $A_n\sin(n\omega t+\varphi_n)$ 组成的级数来表示，记为
+\begin{equation}
+ f(t)=A_0+\sum_{n=1}^\infty A_n\sin(n\omega t+\varphi_n),
+ \tag{7-1}\label{l_e127_1}
+\end{equation}
+其中 $A_0,A_n,\varphi_n\;(n=1,2,3,\cdots)$ 都是常数．
+
+将周期函数按上述方式展开，它的物理意义是很明确的，这就是把一个比较复杂的周期运动看成是许多不同频率的简谐振动的叠加．在电工学上，这种展开称为\CJKunderwave{谐波分析}，其中常数项 $A_0$ 称为 $f(t)$ 的\CJKunderwave{直流分量}，$A_1\sin(\omega t+\varphi_1)$ 称为\CJKunderwave{一次谐波}（又叫做\CJKunderwave{基波}），$A_2\sin(2\omega t+\varphi_2),A_3\sin(3\omega t+\varphi_3),\cdots$ 依次称为\CJKunderwave{二次谐波}、\CJKunderwave{三次谐波}，等等．
+
+为了以后讨论方便起见，我们将正弦函数 $A_n\sin(n\omega t+\varphi_n)$ 按三角公式变%

@@ -1,0 +1,28 @@
+因此，所给方程是全微分方程．
+
+取 $x_0=0,y_0=0$，根据公式 \eqref{l_e113_8}，有
+\[\begin{aligned}u(x,y)&=\int_{(0,0)}^{(x,y)}(5x^4+3xy^2-y^3)\,\mathrm dx+(3x^2y-3xy^2+y^2)\,\mathrm dy\\
+&=\int_0^x(5x^4+3xy^2-y^3)\,\mathrm dx+\int_0^y y^2\,\mathrm dy\\
+&=x^5+\frac32x^2y^2-xy^3+\frac13y^3.\end{aligned}\]
+于是，方程的通解为
+\[x^5+\frac32x^2y^2-xy^3+\frac13y^3=C.\]
+除了利用公式 \eqref{l_e113_8} 以外，还可以用下面的方法求解全微分方程．
+
+以上面的方程为例．因为要求的方程通解为 $u(x,y)=C$，其中 $u(x,y)$ 满足
+\[\frac{\partial u}{\partial x}=5x^4+3xy^2-y^3,\]
+故
+\[u(x,y)=\int(5x^4+3xy^2-y^3)\,\mathrm dx=x^5+\frac32x^2y^2-xy^3+\varphi(y),\]
+这里 $\varphi(y)$ 是以 $y$ 为自变量的待定函数．由此，得
+\[\frac{\partial u}{\partial y}=3x^2y-3xy^2+\varphi'(y).\]
+又 $u(x,y)$ 必须满足
+\[\frac{\partial u}{\partial y}=3x^2y-3xy^2+y^2.\]
+故
+\[3x^2y-3xy^2+\varphi'(y)=3x^2y-3xy^2+y^2.\]
+从而
+\[\varphi'(y)=y^2,\quad \varphi(y)=\frac13y^3+C.\]
+所以，所给方程的通解为
+\[x^5+\frac32x^2y^2-xy^3+\frac13y^3=C.\]
+\subsection[\texorpdfstring{*}{*}曲线积分的基本定理]{\optionalmark 曲线积分的基本定理}\label{l_c11s3d}
+若曲线积分 $\int_L\bm F\cdot\mathrm d\bm r$ 在区域 $G$ 内与积分路径无关，则称向量场 $\bm F$ 为\CJKunderwave{保守场}．
+
+下面的定理给出了平面曲线积分与路径无关的另一种形式的条件，并为计%

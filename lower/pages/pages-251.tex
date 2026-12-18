@@ -1,0 +1,30 @@
+% 原印251（物理258）：第十二章及第一节始，图12–1，公式(1–1)。
+\chapter[无穷级数]{\hyperref[toc]{无\quad 穷\quad 级\quad 数}}\label{l_c12}
+\markboth{\protect\hyperref[l_c12]{第十二章\quad 无穷级数}}{}
+无穷级数是高等数学的一个重要组成部分，它是表示函数、研究函数的性质以及进行数值计算的一种工具．本章先讨论常数项级数，介绍无穷级数的一些基本内容，然后讨论函数项级数，着重讨论如何将函数展开成幂级数和三角级数的问题．
+
+\section[常数项级数的概念和性质]{\hyperref[toc]{常数项级数的概念和性质}}\label{l_c12s1}
+\markright{\protect\hyperref[l_c12s1]{第一节\quad 常数项级数的概念和性质}}
+\subsection{常数项级数的概念}\label{l_c12s1a}
+人们认识事物在数量方面的特性，往往有一个由近似到精确的过程．在这种认识过程中，会遇到由有限个数量相加到无穷多个数量相加的问题．
+
+例如计算半径为 $R$ 的圆面积 $A$，具体做法如下：作圆的内接正六边形，算出这六边形的面积 $a_1$，它是圆面积 $A$ 的一个粗糙的近似值．为了比较准确地计算出 $A$ 的值，我们以这个正六边形的每一边为底分别作一个顶点在圆周上的等腰三角形（\hyperref[l_f12_1]{\mbox{图\,12--1}}），算出这六个等腰三角形的面积之和 $a_2$．那么 $a_1+a_2$（即内接正十二边形的面积）就是 $A$ 的一个较好的近似值．同样地，在这正十二边形的每一边上分别作一个顶点在圆周上的等腰三角形，算出这十二个等腰三角形的面积之和 $a_3$．那么 $a_1+a_2+a_3$（即内接正二十四边形的面积）是 $A$ 的一个更好的近似值．如此继续下去，内接正 $3\times2^n$ 边形的面积就逐步逼近圆面积：
+\par\noindent\begin{minipage}[t]{.74\linewidth}\vspace{0pt}\setlength{\parindent}{2em}
+\begin{gather*}
+A\approx a_1,\quad A\approx a_1+a_2,\quad A\approx a_1+a_2+a_3,\ \cdots,\\
+A\approx a_1+a_2+\cdots+a_n.
+\end{gather*}
+\noindent 如果内接正多边形的边数无限增多，即 $n$ 无限增大，那么和 $a_1+a_2+\cdots+a_n$ 的极限就是所要求的圆面积 $A$．这时和式中的项数无限增多，于是出现了无穷多个数量依次相加的数学式子．
+\end{minipage}\hfill
+\begin{minipage}[t]{.23\linewidth}\vspace{0pt}\captionsetup{type=figure}\centering
+\adjustbox{max width=\linewidth}{\input{figures/figure-12-01.tex}}
+\caption{}\label{l_f12_1}
+\end{minipage}\par
+
+一般地，如果给定一个数列
+\[u_1,u_2,u_3,\cdots,u_n,\cdots,\]
+那么由这数列构成的表达式
+\begin{equation}
+ u_1+u_2+u_3+\cdots+u_n+\cdots
+ \tag{1-1}\label{l_e121_1}
+\end{equation}

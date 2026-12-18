@@ -1,0 +1,27 @@
+\begin{tikzpicture}[x=.94cm,y=.92cm,>=Stealth,font=\footnotesize,inner sep=1.1pt]
+\fill[black!33](-2.57,.73)rectangle(2.57,1.49);
+\draw[->](-2.98,0)--(2.95,0)node[below left,yshift=-1pt]{$x$};
+\draw[->](0,-.73)--(0,2.77)node[left,yshift=-4pt]{$y$};
+\draw[thin](-2.57,.73)--(2.57,.73) (-2.57,1.49)--(2.57,1.49);
+\draw[densely dashed](-2.57,1.11)--(2.57,1.11);
+\draw[dash pattern=on 4.4pt off 3pt](-1.49,0)--(-1.49,1.38) (1.51,0)--(1.51,1.11);
+\node[below] at (-1.49,0){$-X$};
+\node[below] at (1.51,0){$X$};
+\node[above right] at (0,1.49){$A+\varepsilon$};
+\node[left] at (0,1.10){$A$};
+\node[below left] at (0,.73){$A-\varepsilon$};
+\node[below left] at (0,0){$O$};
+\draw[line width=.85pt](-2.82,1.06)
+ .. controls(-2.59,1.08)and(-2.59,1.18)..(-2.45,1.11)
+ .. controls(-2.34,1.02)and(-2.25,1.01)..(-2.18,1.11)
+ .. controls(-2.09,1.26)and(-2.00,1.16)..(-1.90,1.07)
+ .. controls(-1.73,.89)and(-1.65,1.41)..(-1.48,1.37)
+ .. controls(-1.30,1.31)and(-1.27,.52)..(-1.01,.54)
+ .. controls(-.76,.54)and(-.55,1.64)..(-.30,1.62)
+ .. controls(-.03,1.61)and(.16,.49)..(.46,.47)
+ .. controls(.76,.47)and(.98,1.69)..(1.24,1.67)
+ .. controls(1.56,1.67)and(1.64,.94)..(1.87,.94)
+ .. controls(2.00,.94)and(2.12,1.24)..(2.25,1.19)
+ .. controls(2.44,1.16)and(2.45,1.03)..(2.56,1.08)
+ .. controls(2.64,1.15)and(2.71,1.12)..(2.80,1.06);
+\end{tikzpicture}%

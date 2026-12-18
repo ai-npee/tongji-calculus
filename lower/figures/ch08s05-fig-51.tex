@@ -1,0 +1,23 @@
+\begin{tikzpicture}[>={Stealth[length=6.7pt,width=3.45pt,inset=.7pt]},line cap=round,line join=round,inner sep=1.15pt,line width=.85pt,x=0.78cm,y=0.78cm]
+\coordinate (O) at (0,0);
+\draw[->,thin] (O)--(0,2.65) node[right] {$z$};
+\draw[->,thin] (-2.75,.754)--(3.72,-1.02) node[below left] {$x$};
+\draw[->,thin] (-1.53,-1.897)--(1.50,1.86) node[right] {$y$};
+\shade[draw=black,inner color=white,outer color=black!88,line width=.85pt]
+ (-2.84,-2.10).. controls (-2.66,0) and (-2.56,1.28)..(-1.87,1.31)
+ .. controls (-1.59,1.33) and (-1.48,.94)..(-1.24,.67)
+ .. controls (-.75,.07) and (-.08,-.17)..(1.18,-.03)
+ .. controls (2.18,.08) and (2.54,.63)..(3.20,-.28)
+ .. controls (2.78,-1.36) and (2.12,-1.74)..(1.43,-2.47)
+ .. controls (.88,-1.32) and (.10,-1.11)..(-.38,-1.10)
+ .. controls (-1.37,-1.08) and (-2.21,-1.66)..(-2.84,-2.10)--cycle;
+\draw[line width=.66pt] (O).. controls (-.16,-.31) and (-.31,-.61)..(-.38,-1.1)
+ (1.24,-.03).. controls (.90,-.26) and (.55,-.72)..(.43,-1.32)
+ (2.37,.33).. controls (1.93,-.13) and (1.52,-1.08)..(1.43,-2.47);
+\draw[thin,dashed] (-1.87,1.31).. controls (-1.89,.29) and (-1.82,-.42)..(-1.69,-1.36)
+ (-1.97,.96).. controls (-1.56,.41) and (-1.38,-.27)..(-1.13,-.31)
+ (O)--(2.94,-.806)
+ (-2.76,-1.82).. controls (-1.19,.08) and (-1.20,.34)..(.03,-.24)
+ .. controls (.91,-.54) and (1.52,-.52)..(2.26,-.43);
+\node[above left] at (O) {$O$};
+\end{tikzpicture}

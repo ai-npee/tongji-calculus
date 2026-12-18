@@ -1,0 +1,91 @@
+% 原书印页 9
+
+\begin{proof}[解]
+如同解以实数为元的线性方程组一样，可解得
+  
+\[\bm{x}=2\bm{a}-3\bm{b},\quad \bm{y}=3\bm{a}-5\bm{b}.\]
+
+  
+\par\noindent 将 $\bm{a},\bm{b}$ 的坐标表示式代入，即得\par
+
+  
+\[
+    \begin{aligned}
+      \bm{x}&=2(2,1,2)-3(-1,1,-2)=(7,-1,10),\\
+      \bm{y}&=3(2,1,2)-5(-1,1,-2)=(11,-2,16).
+    \end{aligned}
+  \]
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+  
+\begin{example}
+\label{l_ex81_3}已知两点 $A(x_1,y_1,z_1)$ 和 $B(x_2,y_2,z_2)$ 以及实数 $\lambda\ne-1$，在直线 $AB$ 上求点 $M$，使
+    
+\[\overrightarrow{AM}=\lambda\,\overrightarrow{MB}.\]
+\end{example}
+
+
+\begin{proof}[解]
+如\hyperref[l_f8_14]{图\,8-14}所示．由于
+  
+\par\noindent\begin{minipage}[t]{.56\linewidth}\vspace{0pt}
+%
+  
+\[\overrightarrow{AM}=\overrightarrow{OM}-\overrightarrow{OA},\quad \overrightarrow{MB}=\overrightarrow{OB}-\overrightarrow{OM},\]
+
+  
+\par\noindent 因此\par
+
+  
+\[\overrightarrow{OM}-\overrightarrow{OA}=\lambda(\overrightarrow{OB}-\overrightarrow{OM}),\]
+\end{minipage}\hfill\begin{minipage}[t]{.40\linewidth}\vspace{0pt}
+\captionsetup{type=figure}\centering
+\adjustbox{max width=\linewidth}{\input{figures/ch08s01-fig-14.tex}}
+\caption{}\label{l_f8_14}
+\end{minipage}\par
+
+  
+\par\noindent 从而\par
+
+  
+\[\overrightarrow{OM}=\frac{1}{1+\lambda}(\overrightarrow{OA}+\lambda\,\overrightarrow{OB}).\]
+
+  
+\par\noindent 将 $\overrightarrow{OA}$、$\overrightarrow{OB}$ 的坐标（即点 $A$、点 $B$ 的坐标）代入，即得\par
+
+  
+\[\overrightarrow{OM}=\left(\frac{x_1+\lambda x_2}{1+\lambda},\ \frac{y_1+\lambda y_2}{1+\lambda},\ \frac{z_1+\lambda z_2}{1+\lambda}\right),\]
+
+  
+\par\noindent 这就是点 $M$ 的坐标．\par
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\par\indent 本例中的点 $M$ 叫做有向线段 $\overrightarrow{AB}$ 的 $\lambda$ 分点．特别地，当 $\lambda=1$ 时，得线段 $AB$ 的中点为\par
+
+
+\[M\left(\frac{x_1+x_2}2,\ \frac{y_1+y_2}2,\ \frac{z_1+z_2}2\right).\]
+
+
+\par\indent 通过本例，我们应注意以下两点：
+\begin{enumerate*}[label={(\arabic*)},ref=\arabic*,itemjoin={\enspace}]
+%
+  
+\item 由于点 $M$ 与向量 $\overrightarrow{OM}$ 有相同的坐标，因此，求点 $M$ 的坐标，就是求 $\overrightarrow{OM}$ 的坐标．
+%
+  
+\item 记号 $(x,y,z)$ 既可表示点 $M$，又可表示向量 $\overrightarrow{OM}$，在几何中点与向量是两个不同的概念，不可混淆．因此，在看到记号 $(x,y,z)$ 时，须从上下文去认清它究竟表示点还是表示向量．当 $(x,y,z)$ 表示向量时，可对它进行运算；当 $(x,y,z)$ 表示点时，就不能进行运算．
+\end{enumerate*}\par
+
+
+
+\subsection[向量的模、方向角、投影]{\hyperref[toc]{向量的模、方向角、投影}}\label{l_c8s1e}
+
+
+\subsubsection{向量的模与两点间的距离公式}\label{l_c8s1e1}
+
+
+\par\indent 设向量 $\bm{r}=(x,y,z)$，作 $\overrightarrow{OM}=\bm{r}$，如\hyperref[l_f8_13]{图\,8-13}所示，有\par

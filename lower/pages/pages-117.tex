@@ -1,0 +1,88 @@
+% 原书印页 117
+
+\par\indent 现在先来寻求函数
+ 
+\begin{equation}
+z=f(x,y)\tag{8-1}\label{l_e98_1}
+\end{equation}
+
+ 
+\par\noindent 在条件\par
+
+ 
+\begin{equation}
+\varphi(x,y)=0\tag{8-2}\label{l_e98_2}
+\end{equation}
+
+ 
+\par\noindent 下取得极值的必要条件．\par\par
+
+
+\par\indent 如果函数\hyperref[l_e98_1]{(8-1)}在 $(x_0,y_0)$ 取得所求的极值，那么首先有
+ 
+\begin{equation}
+\varphi(x_0,y_0)=0.\tag{8-3}\label{l_e98_3}
+\end{equation}
+
+ 
+\par\noindent 我们假定在 $(x_0,y_0)$ 的某一邻域内 $f(x,y)$ 与 $\varphi(x,y)$ 均有连续的一阶偏导数，而 $\varphi_y(x_0,y_0)\ne0$．由\hyperref[l_th95_1]{隐函数存在定理}可知，方程\hyperref[l_e98_2]{(8-2)}确定一个连续且具有连续导数的函数 $y=\psi(x)$，将其代入\hyperref[l_e98_1]{(8-1)}式，结果得到一个变量 $x$ 的函数\par
+
+ 
+\begin{equation}
+z=f[x,\psi(x)].\tag{8-4}\label{l_e98_4}
+\end{equation}
+
+ 
+\par\noindent 于是函数\hyperref[l_e98_1]{(8-1)}在 $(x_0,y_0)$ 取得所求的极值，也就是相当于函数\hyperref[l_e98_4]{(8-4)}在 $x=x_0$ 取得极值．由一元可导函数取得极值的必要条件知道\par
+
+ 
+\begin{equation}
+\left.\frac{\mathrm dz}{\mathrm dx}\right|_{x=x_0}
+ =f_x(x_0,y_0)+f_y(x_0,y_0)\left.\frac{\mathrm dy}{\mathrm dx}\right|_{x=x_0}=0,\tag{8-5}\label{l_e98_5}
+\end{equation}
+
+ 
+\par\noindent 而由\hyperref[l_e98_2]{(8-2)}用隐函数求导公式，有\par
+
+ 
+\[\left.\frac{\mathrm dy}{\mathrm dx}\right|_{x=x_0}
+ =-\frac{\varphi_x(x_0,y_0)}{\varphi_y(x_0,y_0)}.\]
+
+ 
+\par\noindent 把上式代入\hyperref[l_e98_5]{(8-5)}式，得\par
+
+ 
+\begin{equation}
+f_x(x_0,y_0)-f_y(x_0,y_0)\frac{\varphi_x(x_0,y_0)}{\varphi_y(x_0,y_0)}=0.\tag{8-6}\label{l_e98_6}
+\end{equation}
+
+ 
+\par\noindent \hyperref[l_e98_3]{(8-3)}、\hyperref[l_e98_6]{(8-6)}两式就是函数\hyperref[l_e98_1]{(8-1)}在条件\hyperref[l_e98_2]{(8-2)}下在 $(x_0,y_0)$ 取得极值的必要条件．\par\par
+
+
+\par\indent 设 $\dfrac{f_y(x_0,y_0)}{\varphi_y(x_0,y_0)}=-\lambda$，上述必要条件就变为
+ 
+\begin{equation}
+\begin{cases}
+ f_x(x_0,y_0)+\lambda\varphi_x(x_0,y_0)=0,\\
+ f_y(x_0,y_0)+\lambda\varphi_y(x_0,y_0)=0,\\
+ \varphi(x_0,y_0)=0.
+ \end{cases}\tag{8-7}\label{l_e98_7}
+\end{equation}\par
+
+
+\par\indent 若引进辅助函数
+ 
+\[L(x,y)=f(x,y)+\lambda\varphi(x,y),\]
+
+ 
+\par\noindent 则不难看出，\hyperref[l_e98_7]{(8-7)}中前两式就是\par
+
+ 
+\[L_x(x_0,y_0)=0,\quad L_y(x_0,y_0)=0.\]
+
+ 
+\par\noindent 函数 $L(x,y)$ 称为\CJKunderwave{拉格朗日函数}，参数 $\lambda$ 称为\CJKunderwave{拉格朗日乘子}．\par\par
+
+
+\par\indent 由以上讨论，我们得到以下结论．\par

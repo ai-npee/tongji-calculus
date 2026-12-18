@@ -1,0 +1,56 @@
+% Original printed folio 040; native LaTeX. No forced page break.
+% 原印040；原PDF物理055；须按印号拼流，不单独编译。
+% pages-040
+
+\begin{proof}[证]
+先证\hyperref[u_c1s5_rule_sum]{(1)}．
+
+\par\noindent 因 $\lim f(x)=A,\lim g(x)=B$，由\hyperref[u_c1s4]{第四节}\hyperref[u_c1s4_small_relation]{定理 1}有
+
+\[f(x)=A+\alpha,\quad g(x)=B+\beta,\]
+
+其中 $\alpha$ 及 $\beta$ 为无穷小．于是
+
+\[f(x)\pm g(x)=(A+\alpha)\pm(B+\beta)=(A\pm B)+(\alpha\pm\beta).\]
+
+由本节\hyperref[u_c1s5_sum]{定理 1}，$\alpha\pm\beta$ 是无穷小（$\alpha-\beta$ 可看作 $\alpha+(-1)\beta$，由本节\hyperref[u_c1s5_prod]{定理 2}的\hyperref[u_c1s5_const_inf]{推论 1}，$(-1)\beta$ 是无穷小，因此 $\alpha-\beta$ 也可看作两个无穷小的和）．再由\hyperref[u_c1s4]{第四节}\hyperref[u_c1s4_small_relation]{定理 1}，得
+
+\[\lim[f(x)\pm g(x)]=A\pm B=\lim f(x)\pm\lim g(x).\]
+\par
+
+
+\par 关于\hyperref[u_c1s5_rule_product]{(2)}的证明，建议读者作为练习．\par
+
+
+\par 再证\hyperref[u_c1s5_rule_quotient]{(3)}．\par
+
+
+\par 由 $\lim f(x)=A,\lim g(x)=B$，有
+
+\[f(x)=A+\alpha,g(x)=B+\beta,\]
+
+其中 $\alpha$ 及 $\beta$ 为无穷小．设
+
+\[\gamma=\frac{f(x)}{g(x)}-\frac AB,\]
+
+则
+
+\[\gamma=\frac{A+\alpha}{B+\beta}-\frac AB=\frac1{B(B+\beta)}(B\alpha-A\beta).\]
+
+上式表示，$\gamma$ 可看作两个函数的乘积，其中函数 $B\alpha-A\beta$ 是无穷小．下面我们证明另一个函数 $\dfrac1{B(B+\beta)}$ 在点 $x_0$ 的某一邻域内有界．\par
+
+
+\par 根据\hyperref[u_c1s3]{第三节}\hyperref[u_c1s3_sign_prime]{定理 3′}，由于 $\lim g(x)=B\ne0$，存在着点 $x_0$ 的某一去心邻域 $\mathring U(x_0)$，当 $x\in\mathring U(x_0)$ 时，$|g(x)|>\dfrac{|B|}2$，从而 $\left|\dfrac1{g(x)}\right|<\dfrac2{|B|}$．于是
+
+\[\left|\frac1{B(B+\beta)}\right|=\frac1{|B|}\cdot\left|\frac1{g(x)}\right|<\frac1{|B|}\cdot\frac2{|B|}=\frac2{B^2}.\]
+
+这就证明了 $\dfrac1{B(B+\beta)}$ 在点 $x_0$ 的去心邻域 $\mathring U(x_0)$ 内有界．\par
+
+
+\par 因此，根据本节\hyperref[u_c1s5_prod]{定理 2}，$\gamma$ 是无穷小．而
+
+\[\frac{f(x)}{g(x)}=\frac AB+\gamma,\]
+
+所以由上节\hyperref[u_c1s4_small_relation]{定理 1}，得
+
+\[\lim\frac{f(x)}{g(x)}=\frac AB=\frac{\lim f(x)}{\lim g(x)}.\]

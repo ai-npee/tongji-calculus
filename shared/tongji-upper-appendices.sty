@@ -1,0 +1,125 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{tongji-upper-appendices}[2026/12/18 Tongji seventh edition appendices I--III]
+% Dedicated layouts for the three printed upper-volume appendices.
+% The project's native classical.sty is loaded by the parent document.
+\RequirePackage{accsupp}
+\newcommand{\TongjiAppendixAccessibleMath}[2]{%
+ \BeginAccSupp{method=hex,unicode,ActualText=#1}#2\EndAccSupp{}}
+\newcommand{\TongjiAppendixTitleText}{}
+\newcommand{\TongjiAppendixTitleID}{}
+\newcommand{\TongjiAppendixLink}[2]{\ifcsname r@#1\endcsname\hyperref[#1]{#2}\else#2\fi}
+\newenvironment{TongjiUpperAppendixSet}{%
+  \clearpage\pagestyle{tongji-upper-appendix}\raggedbottom
+  \fontsize{10.0bp}{14.1bp}\selectfont
+  \setlength{\parindent}{2em}\setlength{\parskip}{0pt}%
+  \setlength{\abovedisplayskip}{2.5bp plus 1bp minus 1bp}%
+  \setlength{\belowdisplayskip}{2.5bp plus 1bp minus 1bp}%
+  \setlength{\abovedisplayshortskip}{1bp}%
+  \setlength{\belowdisplayshortskip}{1.5bp}%
+  \setlength{\emergencystretch}{1em}\setlength{\jot}{1bp}\renewcommand{\arraystretch}{.72}%
+}{\clearpage}
+\fancypagestyle{tongji-upper-appendix}{%
+  \fancyhf{}\renewcommand{\headrulewidth}{.42bp}%
+  \fancyfoot[LE,RO]{\small\textperiodcentered\ \textit{\thepage}\ \textperiodcentered}%
+  \fancyhead[LE,RO]{{\small\TongjiAppendixLink{\TongjiAppendixTitleID}{\TongjiAppendixTitleText}}}}
+\fancypagestyle{tongji-upper-appendix-first}{%
+  \fancyhf{}\renewcommand{\headrulewidth}{0pt}%
+  \fancyfoot[LE,RO]{\small\textperiodcentered\ \textit{\thepage}\ \textperiodcentered}}
+\newcommand{\TongjiAppendixTitle}[2]{%
+  \def\TongjiAppendixTitleID{#1}\def\TongjiAppendixTitleText{#2}%
+  \thispagestyle{tongji-upper-appendix-first}%
+  \vspace*{8bp}\phantomsection\label{#1}\addcontentsline{toc}{chapter}{#2}%
+  {\centering\sffamily\bfseries\fontsize{14.7bp}{17bp}\selectfont
+   \TongjiAppendixLink{toc}{#2}\par}\nobreak\vspace{15bp}}
+\makeatletter
+\newcommand{\TongjiAppendixTarget}[2]{%
+  \phantomsection\label{#1}\bookmark[level=1,dest=\@currentHref]{#2}}
+\makeatother
+\newcounter{tongjiDetExample}
+\newcounter{tongjiDetQuestion}
+\newcounter{tongjiDetAnswer}
+\newcommand{\TongjiDetExample}[3]{%
+  \par\noindent\makebox[2em][l]{\refstepcounter{tongjiDetExample}%
+  \TongjiAppendixTarget{#1}{#2}\textbf{例\enspace\thetongjiDetExample}}%
+  \enspace #3\par}
+\newcommand{\TongjiDetSolutionDisplay}[1]{%
+  \par\noindent\makebox[2.55em][l]{\textbf{解}}\(\displaystyle #1\)\par}
+\newcommand{\TongjiDetHeading}[3]{%
+  \par\medskip\TongjiAppendixTarget{#1}{#2}%
+  {\centering\sffamily\bfseries\fontsize{12.5bp}{16bp}\selectfont#3\par}%
+  \nobreak\vspace{9bp}}
+\newcommand{\TongjiDetQuestion}[1]{%
+  \par\noindent\refstepcounter{tongjiDetQuestion}\label{u_det_q#1}%
+  \TongjiAppendixLink{u_det_a#1}{\thetongjiDetQuestion.}\hspace{.55em}}
+\newcommand{\TongjiDetAnswer}[1]{%
+  \par\noindent\refstepcounter{tongjiDetAnswer}\label{u_det_a#1}%
+  \TongjiAppendixLink{u_det_q#1}{\thetongjiDetAnswer.}\hspace{.55em}}
+\newcommand{\TongjiDetPair}[2]{%
+  \par\noindent\hspace{1.1em}%
+  \begin{minipage}[t]{.37\linewidth}#1\end{minipage}%
+  \begin{minipage}[t]{.49\linewidth}#2\end{minipage}\par}
+\tikzset{
+ atlas curve/.style={black,line width=.77bp},
+ atlas detail/.style={black,line width=.48bp},
+ atlas direction/.style={postaction={decorate},decoration={markings,
+  mark=at position .886 with {\arrow{Stealth[length=4bp,width=2.8bp]}}}},
+ atlas two directions/.style={postaction={decorate},decoration={markings,
+  mark=at position .52 with {\arrow{Stealth[length=4bp,width=2.8bp]}},
+  mark=at position .84 with {\arrow{Stealth[length=4bp,width=2.8bp]}}}},
+ atlas near start/.style={postaction={decorate},decoration={markings,
+  mark=at position .24 with {\arrow{Stealth[length=4bp,width=2.8bp]}}}}
+}
+\newcommand{\TongjiAtlasSize}[1]{\fontsize{#1\dimexpr10.2bp\relax}{#1\dimexpr14bp\relax}\selectfont}
+\newcommand{\TongjiAtlasFamily}[1]{\par\noindent{\sffamily #1\par}\nobreak\smallskip}
+\newcommand{\TongjiAtlasLegend}[1]{\par{\centering #1\par}\smallskip}
+\newcommand{\TongjiAtlasSketchMin}{-1.59}
+\newcommand{\TongjiAtlasSketchMax}{1.61}
+\newcommand{\TongjiAtlasSketch}[1]{%
+  \begin{tikzpicture}[line cap=round,line join=round,every plot/.style={variable=\t},
+   every node/.style={inner sep=1.2pt,font=\TongjiAtlasSize{.81}}]
+   \path[use as bounding box] (-2.39,\TongjiAtlasSketchMin) rectangle (2.39,\TongjiAtlasSketchMax);
+   \input{back/appendices/figures/#1.tex}%
+  \end{tikzpicture}}
+\newcommand{\TongjiAtlasCard}[4]{%
+   \centering\TongjiAtlasSize{.96}%
+   \ifstrempty{#3}{\noindent\TongjiAppendixTarget{#1}{#2}}%
+     {{\raggedright\noindent\TongjiAppendixTarget{#1}{#2}#3\par}\nobreak\vspace{2bp}\noindent}%
+   \TongjiAtlasSketch{#4}}
+\newcommand{\TongjiAtlasPlot}[4]{%
+   \TongjiAtlasCard{#1}{#2}{}{#3}\par\nobreak\smallskip #4\par}
+\newcommand{\TongjiAtlasLabeledPlot}[5]{%
+   \TongjiAtlasCard{#1}{#2}{#3}{#4}\par\nobreak\smallskip #5\par}
+\newcommand{\TongjiAtlasPair}[3]{%
+ \par\noindent
+ \begin{minipage}[t][#1][t]{.477\linewidth}\vspace{0pt}#2\end{minipage}\hfill
+ \begin{minipage}[t][#1][t]{.477\linewidth}\vspace{0pt}#3\end{minipage}\par}
+\newcommand{\TongjiAtlasWide}[4]{%
+ \par\noindent\begin{minipage}{\linewidth}
+  \def\TongjiAtlasSketchMin{-1.03}\def\TongjiAtlasSketchMax{1.06}%
+  \TongjiAtlasPlot{#1}{#2}{#3}{#4}%
+ \end{minipage}\par}
+\newcommand{\AtlasAxes}[4]{%
+ \draw[atlas detail,-{Stealth[length=5.2bp,width=3.15bp]}] (#1,0)--(#2,0) node[below left]{$x$};
+ \draw[atlas detail,-{Stealth[length=5.2bp,width=3.15bp]}] (0,#3)--(0,#4) node[below left]{$y$};
+ \node[below left] at (0,0) {$O$};}
+\newcommand{\AtlasLemniscate}{%
+ \draw[atlas curve] plot[domain=0:360,samples=244]
+ ({cos(\t)/(1+sin(\t)^2)},{sin(\t)*cos(\t)/(1+sin(\t)^2)});}
+\newcommand{\AtlasRose}[2]{%
+ \foreach \center/\labelnum in {#2}{%
+   \pgfmathsetmacro\aa{\center-90/#1}\pgfmathsetmacro\zz{\center+90/#1}%
+   \draw[atlas detail] (0,0)--({cos(\center)},{sin(\center)});
+   \draw[atlas curve] plot[domain=\aa:\zz,samples=91]
+      ({cos(#1*(\t-\center))*cos(\t)},{cos(#1*(\t-\center))*sin(\t)});
+   \node at ({.59*cos(\center)-.085*sin(\center)},{.59*sin(\center)+.085*cos(\center)}) {$a$};
+   \ifnum\center=90\relax
+     \node at (.23,1.085) {$\labelnum$};
+   \else
+     \node at ({1.08*cos(\center)-.079*sin(\center)},{1.08*sin(\center)+.079*cos(\center)}) {$\labelnum$};
+   \fi
+ }}
+\newcommand{\FnTickX}[3][below]{\draw[atlas detail] (#2,0)--++(0,2bp); \node[#1,inner ysep=.84pt,inner xsep=.71pt] at (#2,0) {$#3$};}
+\newcommand{\FnTickY}[3][left]{\draw[atlas detail] (0,#2)--++(2bp,0); \node[#1] at (0,#2) {$#3$};}
+\newcommand{\FnTrigTicks}[1]{\foreach \x/\v in {#1}{\FnTickX{\x}{\v}}}
+\newcommand{\FnPoles}[1]{\foreach \x in {#1}{\draw[atlas detail,dashed] (\x,-4.1)--(\x,-1.18) (\x,.11)--(\x,4.1);}}
+\endinput

@@ -1,0 +1,14 @@
+% 图3-15子图，原印158；区间端点、驻点值和唯一水平切线。
+\begin{tikzpicture}[x=8.7mm,y=7.8mm,>=Stealth,font=\scriptsize,line cap=round]
+\draw[thin,->] (-.12,0)--(4.52,0) node[below left] {$x$};
+\draw[thin,->] (0,-.10)--(0,3.80) node[left] {$y$};
+\node[below left] at (0,0) {$O$};
+\draw[thin,densely dashed] (.62,0) node[below] {$a$}--(.62,1.93)
+ (1.84,0) node[below] {$x_0$}--(1.84,1.59)
+ (3.62,0) node[below] {$b$}--(3.62,2.54);
+\draw[thin] (1.27,1.59)--(2.50,1.59);
+\draw[semithick] (.62,1.93)..controls(1.03,1.68)and(1.45,1.59)..(1.84,1.59)..controls(2.57,1.59)and(3.12,1.93)..(3.62,2.54);
+\fill (1.84,1.59) circle[radius=.49mm];
+\node[right] at (1.86,.85) {$f(x_0)$};
+\node at (3.55,2.46) {$y=f(x)$};
+\end{tikzpicture}

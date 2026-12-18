@@ -1,0 +1,73 @@
+% 原书印页 100
+ 
+\[x-z=0.\]
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\subsection[曲面的切平面与法线]{\hyperref[toc]{曲面的切平面与法线}}\label{l_c9s6c}
+
+
+\par\noindent\begin{minipage}[t]{.56\linewidth}\vspace{0pt}
+%
+ 
+\par\indent 我们先讨论由隐式给出曲面方程
+  
+\begin{equation}
+F(x,y,z)=0\tag{6-15}\label{l_e96_15}
+\end{equation}
+
+  
+\par\noindent 的情形，然后把由显式给出的曲面方程 $z=f(x,y)$ 作为它的特殊情形．\par\par
+
+ 
+\par\indent 设曲面 $\Sigma$ 由方程\hyperref[l_e96_15]{(6-15)}给出，$M(x_0,y_0,z_0)$ 是曲面 $\Sigma$ 上的一点，并设函数 $F(x,y,z)$ 的偏导数在该点连续且不同时为零．在曲面 $\Sigma$ 上，通过点 $M$ 任意引一条曲线 $\Gamma$（\hyperref[l_f9_8]{图\,9-8}），假定曲线 $\Gamma$ 的参数方程为\par
+\end{minipage}\hfill\begin{minipage}[t]{.40\linewidth}\vspace{0pt}
+\captionsetup{type=figure}\centering
+\adjustbox{max width=\linewidth}{\input{figures/ch09s06-fig-08.tex}}
+\caption{}\label{l_f9_8}
+\end{minipage}\par
+
+
+\begin{equation}
+x=\varphi(t),\ y=\psi(t),\ z=\omega(t)\quad(\alpha\leqslant t\leqslant\beta),\tag{6-16}\label{l_e96_16}
+\end{equation}
+
+
+\par\noindent $t=t_0$ 对应于点 $M(x_0,y_0,z_0)$ 且 $\varphi'(t_0),\psi'(t_0),\omega'(t_0)$ 不全为零，则由\hyperref[l_e96_8]{(6-8)}式可得这曲线的切线方程为\par
+
+
+\[\frac{x-x_0}{\varphi'(t_0)}=\frac{y-y_0}{\psi'(t_0)}=\frac{z-z_0}{\omega'(t_0)}.\]
+
+
+\par\indent 我们现在要证明，在曲面 $\Sigma$ 上通过点 $M$ 且在点 $M$ 处具有切线的任何曲线，它们在点 $M$ 处的切线都在同一个平面上．事实上，因为曲线 $\Gamma$ 完全在曲面 $\Sigma$ 上，所以有恒等式
+ 
+\[F[\varphi(t),\psi(t),\omega(t)]\equiv0,\]
+
+ 
+\par\noindent 又因为 $F(x,y,z)$ 在点 $(x_0,y_0,z_0)$ 处有连续偏导数，且 $\varphi'(t_0),\psi'(t_0)$ 和 $\omega'(t_0)$ 存在，所以这恒等式左边的复合函数在 $t=t_0$ 时有全导数，且这全导数等于零：\par
+
+ 
+\[\left.\frac{\mathrm d}{\mathrm dt}F[\varphi(t),\psi(t),\omega(t)]\right|_{t=t_0}=0,\]
+
+ 
+\par\noindent 即有\par
+
+ 
+\begin{equation}
+F_x(x_0,y_0,z_0)\varphi'(t_0)+F_y(x_0,y_0,z_0)\psi'(t_0)+F_z(x_0,y_0,z_0)\omega'(t_0)=0.\tag{6-17}\label{l_e96_17}
+\end{equation}\par
+
+
+\par\indent 引入向量
+ 
+\[\bm{n}=(F_x(x_0,y_0,z_0),F_y(x_0,y_0,z_0),F_z(x_0,y_0,z_0)),\]
+
+ 
+\par\noindent 则\hyperref[l_e96_17]{(6-17)}式表示曲线\hyperref[l_e96_16]{(6-16)}在点 $M$ 处的切向量\par
+
+ 
+\[\bm{T}=(\varphi'(t_0),\psi'(t_0),\omega'(t_0))\]
+
+ 
+\par\noindent 与向量 $\bm{n}$ 垂直．因为曲线\hyperref[l_e96_16]{(6-16)}是曲面上通过点 $M$ 的任意一条曲线，它们在点% 同段跨原印100–101

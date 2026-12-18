@@ -1,0 +1,67 @@
+% 原印138，节首由137下自然续排。
+\[
+\mathrm e^x\approx 1+x,\quad \ln(1+x)\approx x.
+\]
+这些都是用一次多项式来近似表达函数的例子．显然，在 $x=0$ 处这些一次多项式及其一阶导数的值，分别等于被近似表达的函数及其导数的相应值．
+
+但是这种近似表达式的精确度不高，它所产生的误差仅是关于 $x$ 的高阶无穷小．为了提高精确度，自然想到用更高次的多项式来逼近函数．于是，提出如下问题：
+
+设 $f(x)$ 在 $x_0$ 处具有 $n$ 阶导数，试找出一个关于 $(x-x_0)$ 的 $n$ 次多项式
+\begin{equation}
+p_n(x)=a_0+a_1(x-x_0)+a_2(x-x_0)^2+\cdots+a_n(x-x_0)^n
+\tag{3-1}\label{u_c3s3_form01}
+\end{equation}
+来近似表达 $f(x)$，要求使得 $p_n(x)$ 与 $f(x)$ 之差是当 $x\to x_0$ 时比 $(x-x_0)^n$ 高阶的无穷小．
+
+下面我们来讨论这个问题．假设 $p_n(x)$ 在 $x_0$ 处的函数值及它的直到 $n$ 阶导数在 $x_0$ 处的值依次与 $f(x_0),f'(x_0),\cdots,f^{(n)}(x_0)$ 相等，即满足
+\[
+\begin{gathered}
+p_n(x_0)=f(x_0),\quad p'_n(x_0)=f'(x_0),\\
+p''_n(x_0)=f''(x_0),\quad\cdots,\quad p_n^{(n)}(x_0)=f^{(n)}(x_0),
+\end{gathered}
+\]
+按这些等式来确定多项式\eqref{u_c3s3_form01}的系数 $a_0,a_1,a_2,\cdots,a_n$．为此，对\eqref{u_c3s3_form01}式求各阶导数，然后分别代入以上等式，得
+\[
+\begin{gathered}
+a_0=f(x_0),\quad 1\cdot a_1=f'(x_0),\\
+2!\,a_2=f''(x_0),\quad\cdots,\quad n!\,a_n=f^{(n)}(x_0),
+\end{gathered}
+\]
+即得
+\[
+a_0=f(x_0),\quad a_1=f'(x_0),\quad a_2=\frac1{2!}f''(x_0),\quad\cdots,\quad a_n=\frac1{n!}f^{(n)}(x_0).
+\]
+将求得的系数 $a_0,a_1,a_2,\cdots,a_n$ 代入\eqref{u_c3s3_form01}式，有
+\begin{equation}
+\begin{aligned}
+p_n(x)={}&f(x_0)+f'(x_0)(x-x_0)+\frac{f''(x_0)}{2!}(x-x_0)^2\\
+ &+\cdots+\frac{f^{(n)}(x_0)}{n!}(x-x_0)^n.
+\end{aligned}
+\tag{3-2}\label{u_c3s3_form02}
+\end{equation}
+下面的定理表明，多项式\eqref{u_c3s3_form02}的确是所要找的 $n$ 次多项式．
+
+\begin{taylortheorem}\label{u_c3s3_taylor_peano}
+如果函数 $f(x)$ 在 $x_0$ 处具有 $n$ 阶导数，那么存在 $x_0$ 的一个邻域，对于该邻域内的任一 $x$，有
+\begin{equation}
+\begin{aligned}
+f(x)={}&f(x_0)+f'(x_0)(x-x_0)+\frac{f''(x_0)}{2!}(x-x_0)^2\\
+ &+\cdots+\frac{f^{(n)}(x_0)}{n!}(x-x_0)^n+R_n(x),
+\end{aligned}
+\tag{3-3}\label{u_c3s3_form03}
+\end{equation}
+其中
+\begin{equation}
+R_n(x)=o\bigl((x-x_0)^n\bigr).
+\tag{3-4}\label{u_c3s3_form04}
+\end{equation}
+\end{taylortheorem}
+
+\begin{proof}[证]
+\renewcommand{\qedsymbol}{}
+记 $R_n(x)=f(x)-p_n(x)$，则
+\[
+R_n(x_0)=R'_n(x_0)=R''_n(x_0)=\cdots=R_n^{(n)}(x_0)=0.
+\]
+由于 $f(x)$ 在 $x_0$ 处有 $n$ 阶导数，因此 $f(x)$ 必在 $x_0$ 的某邻域内存在 $(n-1)$ 阶导%
+

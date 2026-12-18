@@ -1,0 +1,42 @@
+将\eqref{u_c7s10_eq05}、\eqref{u_c7s10_eq06}联立起来，就得到所给方程组的通解．
+
+如果我们要得到方程组满足初值条件
+\[y\big|_{x=0}=1,\qquad z\big|_{x=0}=0\]
+的特解，只需将此条件代入\eqref{u_c7s10_eq06}和\eqref{u_c7s10_eq05}式，得
+\[\begin{cases}
+1=\dfrac12(2C_1+C_2),\\[.3em]
+0=C_1.
+\end{cases}\]
+由此求得
+\[C_1=0,\quad C_2=2.\]
+于是所给微分方程组满足上述初值条件的特解为
+\[\begin{cases}
+y=(1+2x)\mathrm{e}^x,\\
+z=2x\mathrm{e}^x.
+\end{cases}\]
+\end{proof}
+在讨论常系数线性微分方程（或方程组）时，常采用\ifcsname r@u_c7s7_eq13\endcsname\hyperref[u_c7s7_eq13]{第七节}\else 第七节\fi{}中引入的记号 $\mathrm D$ 表示对自变量 $x$ 求导的运算 $\dfrac{\mathrm{d}}{\mathrm{d} x}$．
+\begin{example}\label{u_c7s10_ex02}
+解微分方程组
+\[\begin{cases}
+\dfrac{\mathrm{d}^2x}{\mathrm{d} t^2}+\dfrac{\mathrm{d} y}{\mathrm{d} t}-x=\mathrm{e}^t,\\[.65em]
+\dfrac{\mathrm{d}^2y}{\mathrm{d} t^2}+\dfrac{\mathrm{d} x}{\mathrm{d} t}+y=0.
+\end{cases}\]
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+用记号 $\mathrm D$ 表示 $\dfrac{\mathrm{d}}{\mathrm{d} t}$，则方程组可记作
+\begin{empheq}[left=\empheqlbrace]{align}
+(\mathrm D^2-1)x+\mathrm Dy&=\mathrm{e}^t,\tag{10-7}\label{u_c7s10_eq07}\\
+\mathrm Dx+(\mathrm D^2+1)y&=0.\tag{10-8}\label{u_c7s10_eq08}
+\end{empheq}
+我们可以类似于解代数方程组那样消去一个未知数，例如为消去 $x$，可作如下运算：
+\begin{align}
+\text{\eqref{u_c7s10_eq07}}-\mathrm D\text{\eqref{u_c7s10_eq08}}:&\quad -x-\mathrm D^3y=\mathrm{e}^t,\tag{10-9}\label{u_c7s10_eq09}\\
+\text{\eqref{u_c7s10_eq08}}+\mathrm D\text{\eqref{u_c7s10_eq09}}:&\quad (-\mathrm D^4+\mathrm D^2+1)y=\mathrm D\mathrm{e}^t,\notag
+\end{align}
+即
+\begin{equation}(-\mathrm D^4+\mathrm D^2+1)y=\mathrm{e}^t.\tag{10-10}\label{u_c7s10_eq10}\end{equation}
+\eqref{u_c7s10_eq10}式为四阶非齐次线性方程，其特征方程为
+\[-r^4+r^2+1=0,\]
+解得特征根为
+\[r_{1,2}=\pm\alpha=\pm\sqrt{\frac{1+\sqrt5}{2}},\quad r_{3,4}=\pm\beta\mathrm{i}=\pm\mathrm{i}\sqrt{\frac{\sqrt5-1}{2}},\]

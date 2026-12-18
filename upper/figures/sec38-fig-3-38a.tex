@@ -1,0 +1,14 @@
+\begin{tikzpicture}[x=1.02cm,y=1cm,>=Stealth,font=\small]
+\path[use as bounding box] (-.40,-1.88) rectangle (3.66,1.95);
+\draw[->] (-.1,0)--(3.55,0) node[below left] {$x$}; \draw[->] (0,-1.55)--(0,1.78) node[below left] {$y$};
+\node[below left,inner sep=1pt] at (0,0) {$O$};
+\draw[dashed] (0.6500,0.0000)--(0.6500,-0.8700) (3.0200,0.0000)--(3.0200,1.6384);
+\draw[thick] plot[smooth,domain=.65:3.02,samples=35] ({\x},{(-.87+.3*(\x-.65)+.32*(\x-.65)^2)});
+\draw (3.0200,1.6384)--(2.1182,0.0000);
+\fill (0.6500,-0.8700) circle(1.35pt) node[left,inner sep=2pt] {$A$} (3.0200,1.6384) circle(1.35pt) node[right,inner sep=2pt] {$B$};
+\node[above,inner sep=2pt] at (0.6500,0.0000) {$a$};
+\node[below,inner sep=2pt] at (3.0200,0.0000) {$b$};
+\node[above,inner sep=1.2pt] at (1.8954,0.0000) {$\xi$};
+\node[below,inner sep=1.2pt] at (2.1182,0.0000) {$x_1$};
+\node at (1.54,.99) {$y=f(x)$};
+\end{tikzpicture}

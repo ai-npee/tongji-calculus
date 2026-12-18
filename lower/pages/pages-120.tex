@@ -1,0 +1,73 @@
+% 原书印页 120
+隐函数记作 $z=z(x,y)$，将目标函数看做 $u=xyz(x,y)=F(x,y)$，再应用二元函数极值的充分条件判断，可知点 $(3a,3a,3a)$ 是函数 $u=xyz$ 在条件\hyperref[l_e98_12]{(8-12)}下的极小值点．因此，目标函数 $u=xyz$ 在条件\hyperref[l_e98_12]{(8-12)}下在点 $(3a,3a,3a)$ 处取得极小值 $27a^3$．\par
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\par\indent 下面的问题涉及经济学中的一个最优价格的模型．\par
+
+
+\par\indent 在生产和销售商品过程中，商品销售量、生产成本与销售价格是相互影响的．厂家要选择合理的销售价格，才能获得最大利润．这个价格称为最优价格．下面的例题就是讨论怎样确定电视机的最优价格．\par
+
+
+\begin{example}
+\label{l_ex98_9}设某电视机厂生产一台电视机的成本为 $C$，每台电视机的销售价格为 $p$，销售量为 $x$．假设该厂的生产处于平衡状态，即电视机的生产量等于销售量．根据市场预测，销售量 $x$ 与销售价格 $p$ 之间有下面的关系：
+ 
+\begin{equation}
+x=M\mathrm e^{-ap}\quad(M>0,a>0),\tag{8-14}\label{l_e98_14}
+\end{equation}
+
+ 
+\par\noindent 其中 $M$ 为市场最大需求量，$a$ 是价格系数．同时，生产部门根据对生产环节的分析，对每台电视机的生产成本 $C$ 有如下测算：\par
+
+ 
+\begin{equation}
+C=C_0-k\ln x\quad(k>0,x>1),\tag{8-15}\label{l_e98_15}
+\end{equation}
+
+ 
+\par\noindent 其中 $C_0$ 是只生产一台电视机时的成本，$k$ 是规模系数．\par
+
+ 
+\par\indent 根据上述条件，应如何确定电视机的售价 $p$，才能使该厂获得最大利润？\par
+\end{example}
+
+
+\begin{proof}[解]
+设厂家获得的利润为 $u$，每台电视机售价为 $p$，每台生产成本为 $C$，销售量为 $x$，则
+ 
+\[u=(p-C)x.\]
+
+ 
+\par\noindent 于是问题化为求利润函数 $u=(p-C)x$ 在附加条件\hyperref[l_e98_14]{(8-14)}、\hyperref[l_e98_15]{(8-15)}下的极值问题．\par
+
+ 
+\par\indent 作拉格朗日函数
+  
+\[L(x,p,C)=(p-C)x+\lambda(x-M\mathrm e^{-ap})+\mu(C-C_0+k\ln x).\]
+
+  
+\par\noindent 令\par
+
+  
+\[\begin{cases}
+  L_x=(p-C)+\lambda+k\dfrac{\mu}{x}=0,\\[.4em]
+  L_p=x+\lambda aM\mathrm e^{-ap}=0,\\
+  L_C=-x+\mu=0.
+  \end{cases}\]
+
+  
+\par\noindent 将\hyperref[l_e98_14]{(8-14)}代入\hyperref[l_e98_15]{(8-15)}，得\par
+
+  
+\begin{equation}
+C=C_0-k(\ln M-ap).\tag{8-16}\label{l_e98_16}
+\end{equation}
+
+  
+\par\noindent 由\hyperref[l_e98_14]{(8-14)}及 $L_p=0$ 知 $\lambda a=-1$，即\par
+
+  
+\begin{equation}
+\lambda=-\frac1a.\tag{8-17}\label{l_e98_17}
+\end{equation}

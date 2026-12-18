@@ -1,0 +1,53 @@
+% 原书印页 125
+\noindent 所以
+\begin{align*}
+&\left(h\frac{\partial}{\partial x}+k\frac{\partial}{\partial y}\right)f(0,0)
+    =hf_x(0,0)+kf_y(0,0)=h+k,\\
+&\left(h\frac{\partial}{\partial x}+k\frac{\partial}{\partial y}\right)^2f(0,0)\\
+&\quad =h^2f_{xx}(0,0)+2hkf_{xy}(0,0)+k^2f_{yy}(0,0)=-(h+k)^2,\\
+&\left(h\frac{\partial}{\partial x}+k\frac{\partial}{\partial y}\right)^3f(0,0)\\
+&\quad =h^3f_{xxx}(0,0)+3h^2kf_{xxy}(0,0)
+         +3hk^2f_{xyy}(0,0)+k^3f_{yyy}(0,0)=2(h+k)^3.
+\end{align*}
+\noindent 又 $f(0,0)=0$，并将 $h=x,k=y$ 代入，由三阶泰勒公式便得
+\[
+ \ln(1+x+y)=x+y-\frac12(x+y)^2+\frac13(x+y)^3+R_3,
+\]
+\noindent 其中
+\begin{align*}
+R_3&=\frac1{4!}\left[\left(h\frac{\partial}{\partial x}
+       +k\frac{\partial}{\partial y}\right)^4 f(\theta h,\theta k)\right]_{h=x,\,k=y}\\
+   &=-\frac14\cdot\frac{(x+y)^4}{(1+\theta x+\theta y)^4}\quad(0<\theta<1).
+\end{align*}
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+\subsection[极值充分条件的证明]{\hyperref[toc]{极值充分条件的证明}}\label{l_c9s9b}
+
+\hyperref[l_n98_1]{下面来证明}\hyperref[l_th98_2]{第八节中的定理2}．
+
+设函数 $z=f(x,y)$ 在点 $P_0(x_0,y_0)$ 的某邻域 $U_1(P_0)$ 内连续且有一阶及二阶连续偏导数，又 $f_x(x_0,y_0)=0,f_y(x_0,y_0)=0$．
+
+依二元函数的泰勒公式，对于任一 $(x_0+h,y_0+k)\in U_1(P_0)$ 有
+\begin{equation}
+\begin{aligned}
+\Delta f&=f(x_0+h,y_0+k)-f(x_0,y_0)\\
+ &=\frac12\bigl[h^2f_{xx}(x_0+\theta h,y_0+\theta k)
+ +2hkf_{xy}(x_0+\theta h,y_0+\theta k)+{}\\
+ &\qquad k^2f_{yy}(x_0+\theta h,y_0+\theta k)\bigr]\quad (0<\theta<1).
+\end{aligned}\tag{9-5}\label{l_e99_5}
+\end{equation}
+
+\noindent\hspace{2em}(1) 设 $AC-B^2>0$，即
+\begin{equation}
+ f_{xx}(x_0,y_0)f_{yy}(x_0,y_0)-\bigl[f_{xy}(x_0,y_0)\bigr]^2>0.
+ \tag{9-6}\label{l_e99_6}
+\end{equation}
+\noindent 因 $f(x,y)$ 的二阶偏导数在 $U_1(P_0)$ 内连续，由不等式\eqref{l_e99_6}可知，存在点 $P_0$ 的邻域 $U_2(P_0)\subset U_1(P_0)$，使得对任一 $(x_0+h,y_0+k)\in U_2(P_0)$ 有
+\begin{equation}
+\begin{aligned}
+ &f_{xx}(x_0+\theta h,y_0+\theta k)f_{yy}(x_0+\theta h,y_0+\theta k)\\
+ &\qquad -\bigl[f_{xy}(x_0+\theta h,y_0+\theta k)\bigr]^2>0.
+\end{aligned}\tag{9-7}\label{l_e99_7}
+\end{equation}
+\noindent 为书写简便起见，把 $f_{xx}(x,y),f_{xy}(x,y),f_{yy}(x,y)$ 在点 $(x_0+\theta h,y_0+\theta k)$ 处的值依%

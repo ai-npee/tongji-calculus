@@ -1,0 +1,29 @@
+根据\hyperref[l_c12s6_thm01]{定理 1} 知，\(\varphi(x)\) 在 \([a,b]\) 上连续，根据\hyperref[l_c12s6_thm02]{定理 2}，级数 \(\displaystyle\sum_{n=1}^{\infty}u_n'(x)\) 可逐项积分，故有
+\[\int_{x_0}^{x}\varphi(x)\,\mathrm dx
+=\sum_{n=1}^{\infty}\int_{x_0}^{x}u_n'(x)\,\mathrm dx
+=\sum_{n=1}^{\infty}[u_n(x)-u_n(x_0)],\]
+而
+\[\sum_{n=1}^{\infty}u_n(x)=s(x),\qquad\sum_{n=1}^{\infty}u_n(x_0)=s(x_0),\]
+故
+\[\sum_{n=1}^{\infty}[u_n(x)-u_n(x_0)]=s(x)-s(x_0),\]
+从而有
+\[\int_{x_0}^{x}\varphi(x)\,\mathrm dx=s(x)-s(x_0),\]
+其中 \(a\leq x_0<x\leq b\)．上式两端求导，即得关系式
+\[\varphi(x)=s'(x).\]
+再证级数 \(\displaystyle\sum_{n=1}^{\infty}u_n(x)\) 在 \([a,b]\) 上也一致收敛．
+
+根据\hyperref[l_c12s6_thm02]{定理 2}，级数 \(\displaystyle\sum_{n=1}^{\infty}\int_{x_0}^{x}u_n'(x)\,\mathrm dx\) 在 \([a,b]\) 上一致收敛，而
+\[\sum_{n=1}^{\infty}\int_{x_0}^{x}u_n'(x)\,\mathrm dx=\sum_{n=1}^{\infty}u_n(x)-\sum_{n=1}^{\infty}u_n(x_0),\]
+所以
+\[\sum_{n=1}^{\infty}u_n(x)=\sum_{n=1}^{\infty}\int_{x_0}^{x}u_n'(x)\,\mathrm dx+\sum_{n=1}^{\infty}u_n(x_0),\]
+由此即得所要证的结论．
+\end{proof}
+
+必须注意，级数一致收敛并不能保证可以逐项求导．例如，在\hyperref[l_c12s6_ex04]{例 4} 中我们已证明了级数
+\[\frac{\sin x}{1^2}+\frac{\sin 2^2x}{2^2}+\cdots+\frac{\sin n^2x}{n^2}+\cdots\]
+在任何区间 \([a,b]\) 上都是一致收敛的，但逐项求导后的级数
+\[\cos x+\cos 2^2x+\cdots+\cos n^2x+\cdots,\]
+其一般项不趋于零，所以对任意值 \(x\) 都是发散的，因此原级数不可以逐项求导．
+
+下面我们来讨论幂级数的一致收敛性．
+\begin{theorem}\label{l_c12s6_thm04} 如果幂级数 \(\displaystyle\sum_{n=0}^{\infty}a_nx^n\) 的收敛半径为 \(R>0\)，那么此级数在 \((-R,R)\)

@@ -1,0 +1,10 @@
+\begin{scope}[shift={(-.56,0)},x=.661cm,y=.339cm]
+ \AtlasAxes{-2.74}{4.94}{-4.09}{4.63}
+ \FnTickY{1}{1}\FnPoles{-2,2,4}
+ \foreach \k in {-1,1,3}{
+  \pgfmathsetmacro\lo{\k-.841}\pgfmathsetmacro\hi{\k+.841}
+  \draw[atlas curve] plot[domain=\lo:\hi,samples=110] (\t,{1/sin(90*\t)});
+ }
+ \FnTrigTicks{-2/-\pi,1/\frac\pi2,2/\pi,4/2\pi}
+ \FnTickX[above]{-1}{-\frac\pi2}\FnTickX[above]{3}{\frac{3\pi}2}
+\end{scope}

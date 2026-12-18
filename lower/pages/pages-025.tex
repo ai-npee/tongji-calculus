@@ -1,0 +1,77 @@
+% 原书印页 25
+$\Pi$ 上一点 $M_0(x_0,y_0,z_0)$ 和它的一个法线向量 $\bm{n}=(A,B,C)$ 为已知时，平面 $\Pi$ 的位置就完全确定了．下面我们来建立平面 $\Pi$ 的方程．\par
+
+
+\par\noindent\begin{minipage}[t]{.56\linewidth}\vspace{0pt}
+%
+  
+\par\indent 设 $M(x,y,z)$ 是平面 $\Pi$ 上的任一点（\hyperref[l_f8_30]{图\,8-30}）．则向量 $\overrightarrow{M_0M}$ 必与平面 $\Pi$ 的法线向量 $\bm{n}$ 垂直，即它们的数量积等于零\par
+
+  
+\[\bm{n}\cdot \overrightarrow{M_0M}=0.\]
+
+  
+\par\noindent 因为 $\bm{n}=(A,B,C),\overrightarrow{M_0M}=(x-x_0,y-y_0,z-z_0)$，所以有\par
+
+  
+\begin{equation}
+A(x-x_0)+B(y-y_0)+C(z-z_0)=0.\tag{3-3}\label{l_e83_3}
+\end{equation}
+\end{minipage}\hfill\begin{minipage}[t]{.40\linewidth}\vspace{0pt}
+\captionsetup{type=figure}\centering
+\adjustbox{max width=\linewidth}{\input{figures/ch08s03-fig-30.tex}}
+\caption{}\label{l_f8_30}
+\end{minipage}\par
+
+
+\par\noindent 这就是平面 $\Pi$ 上任一点 $M$ 的坐标 $x,y,z$ 所满足的方程．\par
+
+
+\par\indent 反过来，如果 $M(x,y,z)$ 不在平面 $\Pi$ 上，那么向量 $\overrightarrow{M_0M}$ 与法线向量 $\bm{n}$ 不垂直，从而 $\bm{n}\cdot \overrightarrow{M_0M}\ne0$，即不在平面 $\Pi$ 上的点 $M$ 的坐标 $x,y,z$ 不满足方程\hyperref[l_e83_3]{(3-3)}．\par
+
+
+\par\indent 由此可知，平面 $\Pi$ 上的任一点的坐标 $x,y,z$ 都满足方程\hyperref[l_e83_3]{(3-3)}；不在平面 $\Pi$ 上的点的坐标都不满足方程\hyperref[l_e83_3]{(3-3)}．这样，方程\hyperref[l_e83_3]{(3-3)}就是平面 $\Pi$ 的方程，而平面 $\Pi$ 就是方程\hyperref[l_e83_3]{(3-3)}的图形．因为方程\hyperref[l_e83_3]{(3-3)}是由平面 $\Pi$ 上的一点 $M_0(x_0,y_0,z_0)$ 及它的一个法线向量 $\bm{n}=(A,B,C)$ 确定的，所以方程\hyperref[l_e83_3]{(3-3)}叫做\CJKunderwave{平面的点法式方程}．\par
+
+
+\begin{example}
+\label{l_ex83_1}求过点 $(2,-3,0)$ 且以 $\bm{n}=(1,-2,3)$ 为法线向量的平面的方程．
+\end{example}
+
+
+\begin{proof}[解]
+根据平面的点法式方程\hyperref[l_e83_3]{(3-3)}，得所求平面的方程为
+  
+\[(x-2)-2(y+3)+3z=0,\]
+
+  
+\par\noindent 即\par
+
+  
+\[x-2y+3z-8=0.\]
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\begin{example}
+\label{l_ex83_2}求过三点 $M_1(2,-1,4)$、$M_2(-1,3,-2)$ 和 $M_3(0,2,3)$ 的平面的方程．
+\end{example}
+
+
+\begin{proof}[解]
+先找出这平面的法线向量 $\bm{n}$．因为向量 $\bm{n}$ 与向量 $\overrightarrow{M_1M_2}$ 和 $\overrightarrow{M_1M_3}$ 都垂直，而 $\overrightarrow{M_1M_2}=(-3,4,-6),\overrightarrow{M_1M_3}=(-2,3,-1)$，所以可取它们的向量积为 $\bm{n}$，即
+  
+\[\bm{n}=\overrightarrow{M_1M_2}\times \overrightarrow{M_1M_3}=\begin{vmatrix} \bm{i}&\bm{j}&\bm{k}\\-3&4&-6\\-2&3&-1 \end{vmatrix}=14\bm{i}+9\bm{j}-\bm{k},\]
+
+  
+\par\noindent 根据平面的点法式方程\hyperref[l_e83_3]{(3-3)}，得所求平面的方程为\par
+
+  
+\[14(x-2)+9(y+1)-(z-4)=0,\]
+
+  
+\par\noindent 即\par
+
+  
+\[14x+9y-z-15=0.\]
+\renewcommand{\qedsymbol}{}
+\end{proof}

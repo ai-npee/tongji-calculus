@@ -1,0 +1,12 @@
+\begin{tikzpicture}[x=1.42cm,y=1.42cm,>=Latex,font=\small]
+\draw[->] (-1.31,0)--(1.48,0) node[below]{$x$};\draw[->] (0,-1.28)--(0,1.55) node[left]{$y$};
+\draw[dashed] (0,0) circle[radius=1];
+\draw[dashed] (0,0) ellipse[x radius=1,y radius=.31];
+\filldraw[fill=black!52,line width=.52pt] (-.67,.75) .. controls (-.42,1.05) and (.42,1.05) .. (.67,.75)
+ .. controls (.37,.47) and (-.37,.47) .. (-.67,.75)--cycle;
+\draw[dashed] (.04,1.00)--(.89,1.00) (.66,.75)--(.89,.75);
+\draw[->] (.87,1.33)--(.87,1.04);\draw[->] (.87,.46)--(.87,.71);
+\node[right,inner sep=1pt] at (.87,.87){$H$};
+\draw[->] (0,0)--(.81,-.24) node[midway,below]{$R$};
+\node[below left,inner sep=1pt] at (0,0){$O$};
+\end{tikzpicture}

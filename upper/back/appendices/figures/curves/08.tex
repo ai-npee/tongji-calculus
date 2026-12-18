@@ -1,0 +1,11 @@
+\begin{scope}[shift={(-1.66,-.62)},x=.531cm,y=.531cm]
+ \AtlasAxes{-.85}{7.46}{-.62}{2.73}
+ \draw[atlas curve] plot[domain=-1.31:7.59,samples=240]
+  ({\t-sin(deg(\t))},{1-cos(deg(\t))});
+ \draw[atlas detail] (0.94,1) circle[radius=1];
+ \draw[atlas detail] (.94,0)--(.94,2) (3.1416,0)--(3.1416,2);
+ \draw[atlas detail] (.94,1)--({.94-sin(deg(.94))},{1-cos(deg(.94))});
+ \draw[atlas detail] (.94,.43) arc[start angle=-90,end angle=-143.9,radius=.57];
+ \node at (.73,.56) {$\theta$};
+ \foreach \x/\y/\s in {.94/.36/right,.94/1.6/left,3.1416/.49/right,3.1416/1.5/right}{\node[\s] at (\x,\y) {$a$};}
+\end{scope}

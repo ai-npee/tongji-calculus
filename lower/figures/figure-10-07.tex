@@ -1,0 +1,24 @@
+% 原印143，图10-7：非X型且非Y型的D被剖为三个X型片。
+\begin{tikzpicture}[x=.99cm,y=.97cm,>=Latex,font=\small,line cap=round,line join=round]
+ \draw[->] (0,0)--(3.70,0) node[below left]{$x$};
+ \draw[->] (0,0)--(0,2.74) node[below left]{$y$};
+ \node[below left] at (0,0){$O$};
+ \path[fill=black!43] (1.74,2.39) .. controls (.82,2.27) and (.38,1.70) .. (.49,1.14)
+     .. controls (.59,.67) and (1.10,.37) .. (1.74,.28) -- cycle;
+ \path[fill=black!66] (1.74,2.39) .. controls (2.41,2.48) and (2.91,2.20) .. (3.00,1.79)
+     .. controls (3.08,1.49) and (2.84,1.35) .. (2.62,1.50)
+     .. controls (2.29,1.78) and (1.91,1.83) .. (1.74,1.41) -- cycle;
+ \path[fill=black!14] (1.74,1.41) .. controls (1.70,.97) and (2.08,.73) .. (2.43,.98)
+     .. controls (2.78,1.22) and (2.97,1.07) .. (2.89,.77)
+     .. controls (2.78,.42) and (2.18,.21) .. (1.74,.28) -- cycle;
+ \draw[thick] (1.74,2.39) .. controls (.82,2.27) and (.38,1.70) .. (.49,1.14)
+     .. controls (.59,.67) and (1.10,.37) .. (1.74,.28)
+     .. controls (2.18,.21) and (2.78,.42) .. (2.89,.77)
+     .. controls (2.97,1.07) and (2.78,1.22) .. (2.43,.98)
+     .. controls (2.08,.73) and (1.70,.97) .. (1.74,1.41)
+     .. controls (1.91,1.83) and (2.29,1.78) .. (2.62,1.50)
+     .. controls (2.84,1.35) and (3.08,1.49) .. (3.00,1.79)
+     .. controls (2.91,2.20) and (2.41,2.48) .. (1.74,2.39) -- cycle;
+ \draw[dashed] (1.74,.28)--(1.74,2.39);
+ \node at (1.18,1.36){I}; \node at (2.17,.58){II}; \node at (2.20,2.08){III};
+\end{tikzpicture}

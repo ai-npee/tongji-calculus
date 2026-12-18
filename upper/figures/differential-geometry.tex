@@ -1,0 +1,19 @@
+% 原印113 图2-11：N在曲线上，P为相同横坐标的切线点，Q为M所在水平线交点。
+\begin{tikzpicture}[x=8.2mm,y=7.8mm,>=latex,line cap=round,font=\scriptsize]
+\draw[thin,->] (-.34,0)--(6.13,0) node[below left] {$x$};
+\draw[thin,->] (0,-.12)--(0,4.64) node[left] {$y$};
+\node[below left=-.7pt] at (0,0) {$O$};
+\draw[semithick] (.60,.65) .. controls (1.35,.72) and (2.10,.84) .. (2.65,1.39)
+ .. controls (3.14,1.88) and (3.42,2.30) .. (3.66,2.92)
+ .. controls (3.81,3.30) and (3.92,3.72) .. (4.03,4.29);
+\draw[semithick] (1.10,0)--(5.25,3.72) node[right] {$T$};
+\draw[thin] (2.65,0) node[below] {$x_0$} -- (2.65,1.39) -- (5.02,1.39) (3.66,0) node[below] {$x_0+\Delta x$} -- (3.66,2.92) -- (5.15,2.92);
+\draw[thin] (3.66,2.295)--(4.60,2.295);
+\draw[<->,thin] (2.65,.48)--(3.66,.48) node[midway,above,inner sep=.8pt] {$\Delta x$};
+\draw[<->,thin] (4.18,1.39)--(4.18,2.295) node[midway,left,inner sep=.7pt] {$\mathrm dy$};
+\draw[<->,thin] (4.65,1.39)--(4.65,2.92) node[midway,right,inner sep=.7pt] {$\Delta y$};
+\draw[thin] (1.75,0) arc[start angle=0,end angle=40,radius=5.33mm];\node at (1.76,.22) {$\alpha$};
+\fill (2.65,1.39) circle[radius=.40mm] node[above left] {$M$};\fill (3.66,2.92) circle[radius=.40mm] node[left] {$N$};
+\node[below right,inner sep=1pt] at (3.66,1.39) {$Q$};\node[above left,inner sep=1pt] at (3.69,2.295) {$P$};
+\node at (1.38,1.16) {$y=f(x)$};
+\end{tikzpicture}

@@ -1,0 +1,18 @@
+用 $\lambda$ 表示 $n$ 个小弧段的最大长度．为了计算 $m$ 的精确值，取上式右端之和当 $\lambda\to0$ 时的极限，从而得到
+\[m=\lim_{\lambda\to0}\sum_{i=1}^n\mu(\xi_i,\eta_i)\Delta s_i.\]
+这种和的极限在研究其他问题时也会遇到．现在引进下面的定义：
+\phantomsection\label{l_d111_1}
+\begin{definition*}
+设 $L$ 为 $xOy$ 面内的一条光滑曲线弧，函数 $f(x,y)$ 在 $L$ 上有界．在 $L$ 上任意插入一点列 $M_1,M_2,\cdots,M_{n-1}$ 把 $L$ 分成 $n$ 个小段．设第 $i$ 个小段的长度为 $\Delta s_i$，又 $(\xi_i,\eta_i)$ 为第 $i$ 个小段上任意取定的一点，作乘积 $f(\xi_i,\eta_i)\Delta s_i$（$i=1,2,\cdots,n$），并作和 $\sum_{i=1}^n f(\xi_i,\eta_i)\Delta s_i$，如果当各小弧段的长度的最大值 $\lambda\to0$ 时，这和的极限总存在，且与曲线弧 $L$ 的分法及点 $(\xi_i,\eta_i)$ 的取法无关，那么称此极限为函数 $f(x,y)$ 在曲线弧 $L$ 上\CJKunderwave{对弧长的曲线积分}或\CJKunderwave{第一类曲线积分}，记作 $\int_L f(x,y)\,\mathrm ds$，即
+\[\int_L f(x,y)\,\mathrm ds=\lim_{\lambda\to0}\sum_{i=1}^n f(\xi_i,\eta_i)\Delta s_i,\]
+其中 $f(x,y)$ 叫做\CJKunderwave{被积函数}，$L$ 叫做\CJKunderwave{积分弧段}．
+\end{definition*}
+在\hyperref[l_c11s1b]{第二目}中我们将看到，当 $f(x,y)$ 在光滑曲线弧 $L$ 上连续时，对弧长的曲线积分 $\int_L f(x,y)\,\mathrm ds$ 是存在的．以后我们总假定 $f(x,y)$ 在 $L$ 上是连续的．
+
+根据这个定义，前述曲线形构件的质量 $m$ 当线密度 $\mu(x,y)$ 在 $L$ 上连续时，就等于 $\mu(x,y)$ 对弧长的曲线积分，即
+\[m=\int_L\mu(x,y)\,\mathrm ds.\]
+上述定义可以类似地推广到积分弧段为空间曲线弧 $\Gamma$ 的情形，即函数 $f(x,y,z)$ 在曲线弧 $\Gamma$ 上对弧长的曲线积分
+\[\int_\Gamma f(x,y,z)\,\mathrm ds=\lim_{\lambda\to0}\sum_{i=1}^n f(\xi_i,\eta_i,\zeta_i)\Delta s_i.\]
+如果 $L$（或 $\Gamma$）是分段光滑的{\renewcommand{\thefootnote}{\ding{172}}\footnote{\label{l_n111_2}就是说，$L$（或 $\Gamma$）可以分成有限段，而每一段都是光滑的．以后我们总假定 $L$（或 $\Gamma$）是光滑的或分段光滑的．}}，我们规定函数在 $L$（或 $\Gamma$）上的曲线积分等于函数在光滑的各段上的曲线积分之和．例如，设 $L$ 可分成两段光滑曲线弧 $L_1$ 及 $L_2$（记作 $L=L_1+L_2$），就规定
+\[\int_{L_1+L_2}f(x,y)\,\mathrm ds=\int_{L_1}f(x,y)\,\mathrm ds+\int_{L_2}f(x,y)\,\mathrm ds.\]
+如果 $L$ 是闭曲线，那么函数 $f(x,y)$ 在闭曲线 $L$ 上对弧长的曲线积分记%

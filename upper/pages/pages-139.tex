@@ -1,0 +1,55 @@
+% 原印139。上一叶的同一证明、同一段继续。
+数，从而 $R_n(x)$ 也在该邻域内 $(n-1)$ 阶可导，反复应用\hyperref[u_c3s2]{洛必达法则}，得
+\[
+\begin{aligned}
+\lim_{x\to x_0}\frac{R_n(x)}{(x-x_0)^n}
+ &=\lim_{x\to x_0}\frac{R'_n(x)}{n(x-x_0)^{n-1}}
+ =\lim_{x\to x_0}\frac{R''_n(x)}{n(n-1)(x-x_0)^{n-2}}\\
+ &=\cdots=\lim_{x\to x_0}\frac{R_n^{(n-1)}(x)}{n!\,(x-x_0)}\\
+ &=\frac1{n!}\lim_{x\to x_0}\frac{R_n^{(n-1)}(x)-R_n^{(n-1)}(x_0)}{x-x_0}\\
+ &=\frac1{n!}R_n^{(n)}(x_0)=0,
+\end{aligned}
+\]
+因此 $R_n(x)=o\bigl((x-x_0)^n\bigr)$，定理证毕．
+\end{proof}
+
+多项式\eqref{u_c3s3_form02}称为函数 $f(x)$ 在 $x_0$ 处（或按 $(x-x_0)$ 的幂展开）的 \CJKunderwave{$n$ 次泰勒多项式}，公式\eqref{u_c3s3_form03}称为 $f(x)$ 在 $x_0$ 处（或按 $(x-x_0)$ 的幂展开）的带有佩亚诺（Peano）余项的 \CJKunderwave{$n$ 阶泰勒公式}，而 $R_n(x)$ 的表达式\eqref{u_c3s3_form04}称为\CJKunderwave{佩亚诺余项}，它就是用 $n$ 次泰勒多项式来近似表达 $f(x)$ 所产生的误差，这一误差是当 $x\to x_0$ 时比 $(x-x_0)^n$ 高阶的无穷小，但不能由它具体估算出误差的大小．下面给出的具有另一种余项形式的泰勒定理则解决了这一问题．
+
+\begin{taylortheorem}\label{u_c3s3_taylor_lagrange}
+如果函数 $f(x)$ 在 $x_0$ 的某个邻域 $U(x_0)$ 内具有 $(n+1)$ 阶导数，那么对任一 $x\in U(x_0)$，有
+\begin{equation}
+\begin{aligned}
+f(x)={}&f(x_0)+f'(x_0)(x-x_0)+\frac{f''(x_0)}{2!}(x-x_0)^2+\cdots+\\
+ &\frac{f^{(n)}(x_0)}{n!}(x-x_0)^n+R_n(x),
+\end{aligned}
+\tag{3-5}\label{u_c3s3_form05}
+\end{equation}
+其中
+\begin{equation}
+R_n(x)=\frac{f^{(n+1)}(\xi)}{(n+1)!}(x-x_0)^{n+1},
+\tag{3-6}\label{u_c3s3_form06}
+\end{equation}
+这里 $\xi$ 是 $x_0$ 与 $x$ 之间的某个值．
+\end{taylortheorem}
+
+\begin{proof}[证]
+\renewcommand{\qedsymbol}{}
+记 $R_n(x)=f(x)-p_n(x)$．只需证明
+\[
+R_n(x)=\frac{f^{(n+1)}(\xi)}{(n+1)!}(x-x_0)^{n+1}\quad
+\text{（$\xi$ 在 $x_0$ 与 $x$ 之间）}.
+\]
+由假设可知，$R_n(x)$ 在 $U(x_0)$ 内具有 $(n+1)$ 阶导数，且
+\[
+R_n(x_0)=R'_n(x_0)=R''_n(x_0)=\cdots=R_n^{(n)}(x_0)=0.
+\]
+对两个函数 $R_n(x)$ 及 $(x-x_0)^{n+1}$ 在以 $x_0$ 及 $x$ 为端点的区间上应用\hyperref[u_c3s1_cauchy]{柯西中值定理}（显然，这两个函数满足\hyperref[u_c3s1_cauchy]{柯西中值定理}的条件），得
+\[
+\begin{aligned}
+\frac{R_n(x)}{(x-x_0)^{n+1}}
+ &=\frac{R_n(x)-R_n(x_0)}{(x-x_0)^{n+1}-0}
+ =\frac{R'_n(\xi_1)}{(n+1)(\xi_1-x_0)^n}\\
+ &\hspace{2em}\text{（$\xi_1$ 在 $x_0$ 与 $x$ 之间）},
+\end{aligned}
+\]
+

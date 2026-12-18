@@ -1,0 +1,26 @@
+不全为零，则曲面 $S$ 的面积
+\[A=\iint_D\sqrt{EG-F^2}\,\mathrm du\mathrm dv,\]
+其中
+\[\begin{aligned}
+ E &= x_u^2+y_u^2+z_u^2,\\ F &= x_ux_v+y_uy_v+z_uz_v,\\ G &= x_v^2+y_v^2+z_v^2.
+\end{aligned}\]
+下面我们对\hyperref[l_ex104_2]{例2}用球面的参数方程按上述公式来进行计算．
+
+$\Sigma$ 的参数方程为
+\[\begin{cases}x=R\sin\varphi\cos\theta,\\y=R\sin\varphi\sin\theta,\\z=R\cos\varphi\end{cases}
+\qquad(\varphi,\theta)\in D_{\varphi\theta}.\]
+这里 $D_{\varphi\theta}=\{(\varphi,\theta)\mid0\leqslant\varphi\leqslant\alpha,0\leqslant\theta\leqslant2\pi\}$．
+
+由于 $\sqrt{EG-F^2}=R^2\sin\varphi$，于是
+\[\begin{aligned}A&=\iint_{D_{\varphi\theta}}\sqrt{EG-F^2}\,\mathrm d\varphi\mathrm d\theta
+\\&=\iint_{D_{\varphi\theta}}R^2\sin\varphi\,\mathrm d\varphi\mathrm d\theta=R^2\int_0^{2\pi}\mathrm d\theta\int_0^\alpha\sin\varphi\,\mathrm d\varphi\\
+&=2\pi R^2(1-\cos\alpha)=2\pi R^2\cdot\frac{h}{R+h}.\end{aligned}\]
+\subsection[质心]{\hyperref[toc]{质心}}\label{l_c10s4b}
+先讨论平面薄片的质心．
+
+设在 $xOy$ 平面上有 $n$ 个质点，它们分别位于点 $(x_1,y_1),(x_2,y_2),\cdots,(x_n,y_n)$ 处，质量分别为 $m_1,m_2,\cdots,m_n$．由力学知道，该质点系的质心的坐标为
+\[\bar x=\frac{M_y}{M}=\frac{\sum_{i=1}^n m_ix_i}{\sum_{i=1}^n m_i},\qquad
+\bar y=\frac{M_x}{M}=\frac{\sum_{i=1}^n m_iy_i}{\sum_{i=1}^n m_i},\]
+其中 $M=\sum_{i=1}^n m_i$ 为该质点系的总质量，
+\[M_y=\sum_{i=1}^n m_ix_i,\qquad M_x=\sum_{i=1}^n m_iy_i,\]
+分别为该质点系对 $y$ 轴和 $x$ 轴的\CJKunderwave{静矩}．

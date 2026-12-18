@@ -1,0 +1,25 @@
+% 原印171图3-32：同一个圆的两真切点与圆心角。
+\resizebox{.88\linewidth}{!}{%
+\begin{tikzpicture}[x=1cm,y=1cm,font=\scriptsize,line cap=round]
+\draw[-{Stealth[length=3pt]}] (0,0)--(4.72,0) node[below]{$x$};
+\draw[-{Stealth[length=3pt]}] (0,0)--(0,3.61) node[left]{$y$};
+\node[below left,inner sep=1pt] at (0,0){$O$};
+\coordinate (D) at (2.0,2.12);
+\coordinate (M) at ($(D)+(-66:1.27)$);
+\coordinate (N) at ($(D)+(-42:1.27)$);
+\draw[very thick] (D) circle[radius=1.27];
+\draw[thin] (M)--(D)--(N);
+\draw[-{Stealth[length=3pt]}] (.37,0)--($(M)+(24:1.85)$) node[right]{$T$};
+\draw[-{Stealth[length=3pt]}] ({2+1.27*cos(42)-(2.12-1.27*sin(42))/tan(48)},0)--($(N)+(48:1.43)$) node[right]{$T'$};
+\draw[thin] ($(D)+(-66:.44)$) arc[start angle=-66,end angle=-42,radius=.44];
+\draw[thin] (.89,0) arc[start angle=0,end angle=24,radius=.52];
+\draw[thin] (2.39,0) arc[start angle=0,end angle=48,radius=.47];
+\fill (D)circle(1.4pt) (M)circle(1.4pt) (N)circle(1.4pt);
+\node[left,inner sep=1pt] at (D){$D$};
+\node[below,inner sep=1pt] at (M){$M$};
+\node[right,inner sep=1pt] at (N){$M'$};
+\node[above,inner sep=1pt] at (2.59,1.74){$a$};
+\node[below,inner sep=1pt] at (2.50,1.78){$\Delta\alpha$};
+\node[right,inner sep=1pt] at (.86,.13){$\alpha$};
+\node[right,inner sep=1pt] at (2.42,.20){$\alpha+\Delta\alpha$};
+\end{tikzpicture}}

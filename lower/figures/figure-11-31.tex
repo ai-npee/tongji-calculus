@@ -1,0 +1,18 @@
+\begin{tikzpicture}[x=.92cm,y=.92cm,>=Stealth,font=\scriptsize,line cap=round,line join=round]
+\draw[->] (0,0)--(-1.55,-1.45) node[below] {$x$};
+\draw[->] (0,0)--(3.68,0) node[below] {$y$};
+\draw[->] (0,0)--(0,2.84) node[left] {$z$};
+\node[above left,inner sep=1pt] at (0,0) {$O$};
+\coordinate (A) at (.78,.25);
+\coordinate (B) at (-.18,-.78);
+\coordinate (C) at (1.88,-.78);
+\coordinate (D) at (1.88,1.72);
+\foreach \a/\b in {A/B,B/C,C/D}{
+ \draw[line width=.69pt,postaction={decorate},decoration={markings,mark=at position .53 with {\arrow{>}}}] (\a)--(\b);
+}
+\fill (A) circle (1.05pt); \fill (D) circle (1.05pt);
+\node[above left,inner sep=1pt] at (A) {$M_0(x_0,y_0,z_0)$};
+\node[below,inner sep=1pt] at (B) {$M_1(x,y_0,z_0)$};
+\node[below,inner sep=1pt] at (C) {$M_2(x,y,z_0)$};
+\node[right,inner sep=1pt] at (D) {$M(x,y,z)$};
+\end{tikzpicture}

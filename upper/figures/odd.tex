@@ -1,0 +1,14 @@
+\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth,font=\footnotesize,inner sep=1pt]
+\draw[->](-2,0)--(2.36,0) node[below left,xshift=-1pt,yshift=-1.7pt]{$x$};
+\draw[->](0,-1.91)--(0,2.20) node[left,xshift=-1.7pt,yshift=-4pt]{$y$};
+\node[below right] at (0,0){$O$};
+\draw[dash pattern=on 4.5pt off 2pt](-1.27,0) node[above]{$-x$}--(-1.27,-1.11)--(1.27,1.11)--(1.27,0) node[below=1pt]{$x$};
+\foreach \s in {1,-1}{
+ \begin{scope}[scale=\s]
+ \draw[line width=.85pt](0,0)..controls (.54,.11) and (1.06,.40)..(1.27,1.11)
+ ..controls (1.34,1.34) and (1.36,1.55)..(1.38,1.73);
+ \end{scope}}
+\node[above left] at (1.24,1.13){$A$};
+\node[below right] at (-1.27,-1.11){$A''$};
+\node[right] at (1.4,1.53){$y=f(x)$};
+\end{tikzpicture}%

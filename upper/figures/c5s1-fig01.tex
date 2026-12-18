@@ -1,0 +1,12 @@
+\begin{tikzpicture}[x=3.72mm,y=5.0mm,>=Stealth,font=\scriptsize]
+\draw[->] (-.15,0)--(11.7,0) node[below] {$x$};
+\draw[->] (0,-.08)--(0,5.85) node[left] {$y$};\node[below left] at (0,0) {$O$};
+\foreach \a/\b/\m/\h in {1.35/2.32/1.9/3.76,2.32/3.22/2.75/4.11,3.22/4.18/3.59/4.08,4.18/5.03/4.76/3.75,5.03/5.85/5.45/3.42,5.85/6.8/6.32/3.25,6.8/7.82/7.26/3.25,7.82/8.72/8.31/3.55,8.72/9.62/9.23/4.17,9.62/10.55/10.15/4.89}{
+\draw[thin] (\a,0)--(\a,\h)--(\b,\h)--(\b,0); \draw[densely dashed,thin] (\m,.22)--(\m,\h);
+}
+\draw[semithick] (1.35,3.37)..controls (3.0,5.06) and (4.65,3.82)..(5.8,3.38)..controls (7.45,2.62) and (9.15,3.62)..(10.55,5.45);
+\node at(5.7,4.5){$y=f(x)$};\node[below] at(1.35,0){$a=x_0$};\node[below] at(2.58,0){$x_1$};\node[below] at(3.62,0){$x_2$};
+\node[below] at(5.98,0){$x_{i-1}$};\node[below] at(7.02,0){$x_i$};
+\node[below] at(9.14,0){$x_{n-1}$};\node[below] at(10.64,0){$x_n=b$};
+\foreach \x/\i in {1.9/1,2.87/2,6.32/i,10.15/n}{\node[above,inner sep=.4pt,fill=white] at(\x,.10){$\xi_{\i}$};}
+\end{tikzpicture}

@@ -1,0 +1,37 @@
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+令 $y=\mathrm{e}^xu$，则 $y'=\mathrm{e}^x(u'+u)$，$y''=\mathrm{e}^x(u''+2u'+u)$，代入非齐次方程，得
+\[\mathrm{e}^x(u''+2u'+u)-2\mathrm{e}^x(u'+u)+\mathrm{e}^xu=\frac1x\mathrm{e}^x,\]
+即
+\[\mathrm{e}^xu''=\frac1x\mathrm{e}^x,\quad u''=\frac1x.\]
+这里不需再作变换去化为一阶线性方程，只要直接积分，便得
+\[u'=C+\ln|x|,\]
+再积分得
+\[u=C_1+Cx+x\ln|x|-x,\]
+即
+\[u=C_1+C_2x+x\ln|x|\quad(C_2=C-1).\]
+于是所求通解为
+\[y=C_1\mathrm{e}^x+C_2x\mathrm{e}^x+x\mathrm{e}^x\ln|x|.\]
+\end{proof}
+\subsection*{习题 7-6}\phantomsection\label{u_c7s6_exercises}\addcontentsline{toc}{subsection}{习题 7-6}
+\begin{enumerate}[label=\arabic*.,ref=\arabic*]
+\item\label{u_c7s6_q01} 下列函数组在其定义区间内哪些是线性无关的？
+\setcounter{enumii}{0}
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c7s6_q01_p01}(\arabic{enumii})\enspace $ x,x^2;$\end{minipage}%
+\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c7s6_q01_p02}(\arabic{enumii})\enspace $ x,2x;$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c7s6_q01_p03}(\arabic{enumii})\enspace $ \mathrm{e}^{2x},3\mathrm{e}^{2x};$\end{minipage}%
+\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c7s6_q01_p04}(\arabic{enumii})\enspace $ \mathrm{e}^{-x},\mathrm{e}^{x};$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c7s6_q01_p05}(\arabic{enumii})\enspace $ \cos 2x,\sin 2x;$\end{minipage}%
+\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c7s6_q01_p06}(\arabic{enumii})\enspace $ \mathrm{e}^{x^2},x\mathrm{e}^{x^2};$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c7s6_q01_p07}(\arabic{enumii})\enspace $ \sin 2x,\cos x\sin x;$\end{minipage}%
+\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c7s6_q01_p08}(\arabic{enumii})\enspace $ \mathrm{e}^{x}\cos 2x,\mathrm{e}^{x}\sin 2x;$\end{minipage}\par\smallskip
+\par\noindent \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c7s6_q01_p09}(\arabic{enumii})\enspace $ \ln x,x\ln x;$\end{minipage}%
+\hfill \begin{minipage}[c]{.49\linewidth}\refstepcounter{enumii}\label{u_c7s6_q01_p10}(\arabic{enumii})\enspace $ \mathrm{e}^{ax},\mathrm{e}^{bx}\ (a\ne b).$\end{minipage}\par\smallskip
+\item\label{u_c7s6_q02} 验证 $y_1=\cos\omega x$ 及 $y_2=\sin\omega x$ 都是方程 $y''+\omega^2y=0$ 的解，并写出该方程的通解．
+\item\label{u_c7s6_q03} 验证 $y_1=\mathrm{e}^{x^2}$ 及 $y_2=x\mathrm{e}^{x^2}$ 都是方程 $y''-4xy'+(4x^2-2)y=0$ 的解，并写出该方程的通解．
+\item\label{u_c7s6_q04} 验证：
+\begin{enumerate}[label=(\arabic*),ref=\arabic*]
+\item\label{u_c7s6_q04_p01} $y=C_1\mathrm{e}^x+C_2\mathrm{e}^{2x}+\dfrac1{12}\mathrm{e}^{5x}$（$C_1,C_2$ 是任意常数）是方程 $y''-3y'+2y=\mathrm{e}^{5x}$ 的通解；
+\item\label{u_c7s6_q04_p02} $y=C_1\cos3x+C_2\sin3x+\dfrac1{32}(4x\cos x+\sin x)$（$C_1,C_2$ 是任意常数）是方程 $y''+9y=x\cos x$ 的通解；
+\item\label{u_c7s6_q04_p03} $y=C_1x^2+C_2x^2\ln x$（$C_1,C_2$ 是任意常数）是方程 $x^2y''-3xy'+4y=0$ 的通解；
+\item\label{u_c7s6_q04_p04} $y=C_1x^5+\dfrac{C_2}{x}-\dfrac{x^2}{9}\ln x$（$C_1,C_2$ 是任意常数）是方程 $x^2y''-3xy'-5y=x^2\ln x$ 的通解；
+\item\label{u_c7s6_q04_p05} $y=\dfrac1x(C_1\mathrm{e}^x+C_2\mathrm{e}^{-x})+\dfrac{\mathrm{e}^x}{2}$（$C_1,C_2$ 是任意常数）是方程 $xy''+2y'-xy=\mathrm{e}^x$ 的通解；

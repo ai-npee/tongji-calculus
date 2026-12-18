@@ -1,0 +1,15 @@
+\begin{tikzpicture}[x=.80cm,y=.82cm,>=Latex,font=\small]
+\draw[thick] (.68,.62) .. controls (1.44,1.00) and (2.25,1.17) .. (3.50,1.25);
+\draw (.68,0)--(.68,.62) (3.50,0)--(3.50,1.25);
+\fill[black!45] (1.81,1.01)--(2.27,1.1)--(2.27,-1.1)--(1.81,-1.01)--cycle;
+\filldraw[fill=black!47,thick] (1.81,0) ellipse[x radius=.32,y radius=1.01];
+\filldraw[fill=black!24,thick] (2.27,0) ellipse[x radius=.34,y radius=1.10];
+\draw[thick] (1.81,1.01)--(2.27,1.1) (1.81,-1.01)--(2.27,-1.1);
+\draw[->] (-.02,0)--(4.07,0) node[below] {$x$};
+\draw[->] (0,-1.28)--(0,1.59) node[left] {$y$};
+\node[below left,inner sep=1pt] at (0,0){$O$};
+\node[below,inner sep=2pt] at (.68,0){$a$};\node[below,inner sep=2pt] at (3.56,-.19){$b$};
+\node[below left,inner sep=.4pt] at (1.81,0){$x$};
+\node[below right,inner sep=.4pt,fill=white] at (2.27,0){$x+\mathrm{d}x$};
+\node[above] at (2.15,1.16){$y=f(x)$};
+\end{tikzpicture}

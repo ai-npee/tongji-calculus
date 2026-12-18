@@ -1,0 +1,12 @@
+\begin{figure}[H]\centering
+\begin{tikzpicture}[x=1.02cm,y=.93cm,>=stealth,line cap=round,line join=round,font=\small]
+\draw (0,1.45)--(4.84,1.45);\draw[->] (0,0)--(5.25,0) node[below left] {$x$};
+\foreach \xx in {0,1.82,2.70}{
+\draw (\xx,.0) arc[start angle=270,end angle=90,x radius=.35,y radius=.725];
+\draw[dashed] (\xx,0) arc[start angle=270,end angle=450,x radius=.35,y radius=.725];}
+\draw (4.30,.725) ellipse[x radius=.35,y radius=.725];
+\draw[->,thick] (4.30,.725)--(5.15,.725);\node at (1.82,.72) {$S$};
+\foreach \xx/\tag in {0/O,.72/a,1.82/x,2.70/{x+\mathrm dx},4.30/b}{
+\draw (\xx,0)--(\xx,.09);\node[below] at (\xx,0) {$\tag$};}
+\end{tikzpicture}\caption{}\label{u_c6s3_fig28}
+\end{figure}

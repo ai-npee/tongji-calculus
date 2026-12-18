@@ -1,0 +1,13 @@
+\begin{tikzpicture}[>={Stealth[length=6.7pt,width=3.45pt,inset=.7pt]},line cap=round,line join=round,inner sep=1.15pt,line width=.85pt,x=.95cm,y=.95cm]
+\coordinate (O) at (0,0); \coordinate (R) at (0,1.92);
+\coordinate (P) at (-.55,-.55); \coordinate (Q) at (1.52,0);
+\shade[draw=black,top color=white,bottom color=black!87,shading angle=112] (P) -- (R) -- (Q) -- cycle;
+\draw[->,line width=.61pt] (P) -- (-1.21,-1.23) node[right] {$x$};
+\draw[->,line width=.61pt] (Q) -- (2.66,0) node[below left] {$y$};
+\draw[->,line width=.61pt] (R) -- (0,3.02) node[left] {$z$};
+\draw[dashed,line width=.61pt] (P) -- (O) -- (R) (O) -- (Q);
+\node[above left] at (O) {$O$};
+\node[above left] at (R) {$R$};
+\node[below] at (P) {$P$};
+\node[below right] at (Q) {$Q$};
+\end{tikzpicture}

@@ -1,0 +1,35 @@
+三角形（\hyperref[u_c6s2_fig09]{图 6-9}）．将它绕 $x$ 轴旋转一周构成一个底半径为 $r$、高为 $h$ 的圆锥体．计算这圆锥体的体积．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+过原点 $O$ 及点 $P(h,r)$ 的直线方程为
+\[y=\frac rhx.\]
+取横坐标 $x$ 为积分变量，它的变化区间为 $[0,h]$．圆锥体中相应于 $[0,h]$ 上任一小区间 $[x,x+\mathrm{d} x]$ 的薄片的体积近似于底半径为 $\dfrac rhx$、高为 $\mathrm{d} x$ 的扁圆柱体的体积，即体积元素
+\[\mathrm{d} V=\pi\left[\frac rhx\right]^2\,\mathrm{d}x.\]
+于是所求圆锥体的体积为
+\[V=\int_0^h\pi\left(\frac rhx\right)^2\,\mathrm{d}x
+=\frac{\pi r^2}{h^2}\left[\frac{x^3}{3}\right]_0^h=\frac{\pi r^2h}{3}.\]
+\end{proof}
+\begin{example}\label{u_c6s2_ex07}
+计算由椭圆
+\[\frac{x^2}{a^2}+\frac{y^2}{b^2}=1\]
+所围成的图形绕 $x$ 轴旋转一周而成的旋转体（叫做\CJKunderwave{旋转椭球体}）的体积．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+这个旋转椭球体也可以看作是由半个椭圆
+\[y=\frac ba\sqrt{a^2-x^2}\]
+及 $x$ 轴围成的图形绕 $x$ 轴旋转一周而成的立体．
+
+取 $x$ 为积分变量，它的变化区间为 $[-a,a]$．旋转椭球体中相应于 $[-a,a]$ 上任一小区间 $[x,x+\mathrm{d} x]$ 的薄片的体积，近似于底半径为 $\dfrac ba\sqrt{a^2-x^2}$、高为 $\mathrm{d} x$ 的扁圆柱体的体积（\hyperref[u_c6s2_fig10]{图 6-10}），即体积元素
+\[\mathrm{d} V=\frac{\pi b^2}{a^2}(a^2-x^2)\,\mathrm{d}x.\]
+\begin{center}
+\adjustbox{max width=\linewidth,max height=.24\textheight}{\input{figures/figure-6-10.tex}}
+\captionsetup{hypcap=false,labelsep=space,font={small,bf}}\captionof{figure}{}\label{u_c6s2_fig10}
+\end{center}
+于是所求旋转椭球体的体积为
+\[\begin{aligned}
+ V&=\int_{-a}^a\pi\frac{b^2}{a^2}(a^2-x^2)\,\mathrm{d}x
+ =\frac{2\pi b^2}{a^2}\int_0^a(a^2-x^2)\,\mathrm{d}x\\
+ &=2\pi\frac{b^2}{a^2}\left[a^2x-\frac{x^3}{3}\right]_0^a=\frac43\pi ab^2.
+\end{aligned}\]
+\end{proof}
+当 $a=b$ 时，旋转椭球体就成为半径为 $a$ 的球，它的体积为 $\dfrac43\pi a^3$．

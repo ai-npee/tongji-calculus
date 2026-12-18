@@ -1,0 +1,6 @@
+\begin{tikzpicture}[x=9mm,y=9mm,>=Stealth,thick]
+\draw (-1.5,0)--(1.6,0);
+\foreach \t in {-1.35,-1.15,...,1.5}{\draw[thin] (\t,0)--++(-.12,-.19);}
+\draw[->] (0,0)--(0,4.15) node[left] {$x$};\node[above left] at (0,0) {$O$};
+\fill (0,1.1) circle (1.4pt) node[right] {$x_0=x(0)$};\fill (0,2.45) circle (1.4pt) node[right] {$x=x(t)$};
+\end{tikzpicture}

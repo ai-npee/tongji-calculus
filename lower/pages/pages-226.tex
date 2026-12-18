@@ -1,0 +1,35 @@
+作 \(\displaystyle\iint_\Sigma R(x,y,z)\,\mathrm dx\,\mathrm dy\)，即
+\[\iint_\Sigma R(x,y,z)\,\mathrm dx\,\mathrm dy
+=\lim_{\lambda\to0}\sum_{i=1}^n R(\xi_i,\eta_i,\zeta_i)(\Delta S_i)_{xy},\]
+其中 \(R(x,y,z)\) 叫做\CJKunderwave{被积函数}，\(\Sigma\) 叫做\CJKunderwave{积分曲面}．
+\end{definition*}
+类似地可以定义函数 \(P(x,y,z)\) 在有向曲面 \(\Sigma\) 上\CJKunderwave{对坐标 \(y,z\) 的曲面积分}\linebreak[4]\(\iint_\Sigma P(x,y,z)\,\mathrm dy\,\mathrm dz\) 及函数 \(Q(x,y,z)\) 在有向曲面 \(\Sigma\) 上\CJKunderwave{对坐标 \(z,x\) 的曲面积分}\linebreak[4]\(\iint_\Sigma Q(x,y,z)\,\mathrm dz\,\mathrm dx\) 分别为
+\begin{align*}
+\iint_\Sigma P(x,y,z)\,\mathrm dy\,\mathrm dz
+&=\lim_{\lambda\to0}\sum_{i=1}^n P(\xi_i,\eta_i,\zeta_i)(\Delta S_i)_{yz},\\
+\iint_\Sigma Q(x,y,z)\,\mathrm dz\,\mathrm dx
+&=\lim_{\lambda\to0}\sum_{i=1}^n Q(\xi_i,\eta_i,\zeta_i)(\Delta S_i)_{zx}.
+\end{align*}
+以上三个曲面积分也称为\CJKunderwave{第二类曲面积分}．
+
+我们指出，当 \(P(x,y,z)\)、\(Q(x,y,z)\) 与 \(R(x,y,z)\) 在有向光滑曲面 \(\Sigma\) 上连续时，对坐标的曲面积分是存在的，以后总假定 \(P,Q\) 与 \(R\) 在 \(\Sigma\) 上连续．
+
+在应用上出现较多的是
+\[\iint_\Sigma P(x,y,z)\,\mathrm dy\,\mathrm dz
++\iint_\Sigma Q(x,y,z)\,\mathrm dz\,\mathrm dx+\iint_\Sigma R(x,y,z)\,\mathrm dx\,\mathrm dy\]
+这种合并起来的形式．为简便起见，我们把它写成
+\[\iint_\Sigma P(x,y,z)\,\mathrm dy\,\mathrm dz+Q(x,y,z)\,\mathrm dz\,\mathrm dx+R(x,y,z)\,\mathrm dx\,\mathrm dy.\]
+例如，上述流向 \(\Sigma\) 指定侧的流量 \(\Phi\) 可表示为
+\[\Phi=\iint_\Sigma P(x,y,z)\,\mathrm dy\,\mathrm dz+Q(x,y,z)\,\mathrm dz\,\mathrm dx+R(x,y,z)\,\mathrm dx\,\mathrm dy.\]
+如果 \(\Sigma\) 是分片光滑的有向曲面，我们规定函数在 \(\Sigma\) 上对坐标的曲面积分等于函数在各片光滑曲面上对坐标的曲面积分之和．
+
+对坐标的曲面积分具有与对坐标的曲线积分相类似的一些性质．例如：
+\begin{enumerate}[label=（\arabic*）]
+\item\label{l_c11s5_prop01} 如果把 \(\Sigma\) 分成 \(\Sigma_1\) 和 \(\Sigma_2\)，那么
+\begin{equation}\tag{5-1}\label{l_c11s5_eq01}
+\begin{aligned}
+&\iint_\Sigma P\,\mathrm dy\,\mathrm dz+Q\,\mathrm dz\,\mathrm dx+R\,\mathrm dx\,\mathrm dy\\
+&\quad=\iint_{\Sigma_1} P\,\mathrm dy\,\mathrm dz+Q\,\mathrm dz\,\mathrm dx+R\,\mathrm dx\,\mathrm dy\\
+&\quad+\iint_{\Sigma_2} P\,\mathrm dy\,\mathrm dz+Q\,\mathrm dz\,\mathrm dx+R\,\mathrm dx\,\mathrm dy.
+\end{aligned}
+\end{equation}

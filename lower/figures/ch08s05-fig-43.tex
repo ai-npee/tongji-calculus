@@ -1,0 +1,16 @@
+\begin{tikzpicture}[>={Stealth[length=6.7pt,width=3.45pt,inset=.7pt]},line cap=round,line join=round,inner sep=1.15pt,line width=.85pt,x=0.77cm,y=0.77cm]
+\draw[->,thin] (0,0) -- (0,3.53) node[left] {$z$};
+\draw[->,thin] (0,0) -- (3.3,0) node[below left] {$x$};
+\draw[->,thin] (0,0) -- (2.97,2.97) node[right] {$y$};
+\shade[top color=white,bottom color=black!85,shading angle=97,draw=black]
+ (2.3,2.58) .. controls (1.2,2.6) and (-.25,2.31) .. (.10,2.03)
+ .. controls (.32,1.82) and (.96,1.73) .. (1.38,1.71)
+ -- (1.38,-2.38) .. controls (.87,-2.34) and (-.23,-2.26) .. (.1,-1.98)
+ .. controls (.57,-1.72) and (1.56,-1.67) .. (2.3,-1.66) -- cycle;
+\draw[line width=.65pt] (1.38,1.71)--(1.38,-2.38)
+ (0,0) .. controls (.16,-.32) and (.89,-.39) .. (1.38,-.39);
+\draw[dashed,thin] (0,0) .. controls (.27,.25) and (1.48,.48) .. (2.3,.45)
+ (0,0)--(2.3,2.3) (0,0)--(2.3,0)
+ (0,-2.02).. controls (.25,-1.87) and (1.08,-1.74)..(1.38,-1.73);
+\node[left] at (0,0) {$O$}; \node[right] at (2.26,1.62) {$y^2=2x$};
+\end{tikzpicture}

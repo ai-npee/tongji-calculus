@@ -1,0 +1,44 @@
+% 原书印页 1
+\newsavebox{\TongjiLowerNoteMark}
+
+\setcounter{chapter}{7}
+\chapter[向量代数与空间解析几何]{\hyperref[toc]{向量代数与空间解析几何}}\label{l_c8}\markboth{\protect\hyperref[l_c8]{第八章\quad 向量代数与空间解析几何}}{}
+
+
+\par\indent 在平面解析几何中，通过坐标法把平面上的点与一对有次序的数对应起来，把平面上的图形和方程对应起来，从而可以用代数方法来研究几何问题．空间解析几何也是按照类似的方法建立起来的．\par
+
+
+\par\indent 正像平面解析几何的知识对学习一元函数微积分是不可缺少的一样，空间解析几何的知识对学习多元函数微积分也是必要的．\par
+
+
+\par\indent 本章先引进向量的概念，根据向量的线性运算建立空间坐标系，然后利用坐标讨论向量的运算，并介绍空间解析几何的有关内容．\par
+
+
+
+\section[向量及其线性运算]{\hyperref[toc]{向量及其线性运算}}\label{l_c8s1}\markright{\protect\hyperref[l_c8s1]{第一节\quad 向量及其线性运算}}
+
+
+\subsection[向量的概念]{\hyperref[toc]{向量的概念}}\label{l_c8s1a}
+
+
+\par\indent 客观世界中有这样一类量，它们既有大小，又有方向，例如位移、速度、加速度、力、力矩等等，这一类量叫做\CJKunderwave{向量}（或\CJKunderwave{矢量}）．\par
+
+
+\par\noindent\begin{minipage}[t]{.56\linewidth}\vspace{0pt}
+%
+  
+\par\indent 在数学上，常用一条有方向的线段，即有向线段来表示向量．有向线段的长度表示向量的大小，有向线段的方向表示向量的方向．以 $A$ 为起点、$B$ 为终点的有向线段所表示的向量记作 $\overrightarrow{AB}$（\hyperref[l_f8_1]{图\,8-1}）．有时也用一个黑体字母（书写时，在字母上面加箭头）来表示向量，例如 $\bm{a}$、$\bm{r}$、$\bm{v}$、$\bm{F}$ 或 $\vec a$、$\vec r$、$\vec v$、$\vec F$ 等．\par
+\end{minipage}\hfill\begin{minipage}[t]{.40\linewidth}\vspace{0pt}
+\captionsetup{type=figure}\centering
+\adjustbox{max width=\linewidth}{\input{figures/ch08s01-fig-01.tex}}
+\caption{}\label{l_f8_1}
+\end{minipage}\par
+
+
+\par\indent 在实际问题中，有些向量与其起点有关（例如质点运动的速度与该质点的位置有关，一个力与该力的作用点的位置有关），有些向量与其起点无关．由于一切向量的共性是它们都有大小和方向，因此在数学上我们只研究与起点无关的向量，并称这种向量为\CJKunderwave{自由向量}（以后简称\CJKunderwave{向量}），即只考虑向量的大小和方向，而不论它的起点在什么地方．当遇到与起点有关的向量时，可在一般原则下作特别处理．\par
+
+
+\par\indent 由于我们只讨论自由向量，所以如果两个向量 $\bm{a}$ 和 $\bm{b}$ 的大小相等，且方向相同，我们就说向量 $\bm{a}$ 和 $\bm{b}$ 是\CJKunderwave{相等的}，记作 $\bm{a}=\bm{b}$．这就是说，经过平行移动后能完全重合的向量是相等的．\par
+
+
+\par\indent 向量的大小叫做向量的\CJKunderwave{模}．向量 $\overrightarrow{AB}$、$\bm{a}$ 和 $\vec a$ 的模依次记作 $|\overrightarrow{AB}|$、$|\bm{a}|$ 和 $|\vec a|$．\par

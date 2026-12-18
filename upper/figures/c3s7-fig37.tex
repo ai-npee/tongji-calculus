@@ -1,0 +1,30 @@
+% 原印176图3-37：跨径和矢高为原题件；原黑色侧面车形作可编辑矢量轮廓。
+\resizebox{.68\linewidth}{!}{%
+\begin{tikzpicture}[x=1cm,y=1cm,font=\scriptsize,line cap=round,line join=round]
+\draw[very thick,domain=-5:5,samples=48,variable=\u] plot ({\u},{.28-.0112*\u*\u});
+\draw[densely dashed,thin] (-5,0)--(5,0);
+\draw[thin] (-5,.04)--(-5,-.86) (5,.04)--(5,-.86);
+\draw[{Stealth[length=3pt]}-{Stealth[length=3pt]}] (-5,-.75)--(5,-.75)
+ node[midway,fill=white,inner sep=1pt]{$10\,\mathrm m$};
+\draw[thin] (.08,.27)--(.08,-.50);
+\draw[-{Stealth[length=2.26pt]}] (.08,-.43)--(.08,.002);
+\draw[-{Stealth[length=2.26pt]}] (.08,.51)--(.08,.276);
+\node[left,fill=white,inner sep=.65pt] at (.02,-.19){$0.25\,\mathrm m$};
+\begin{scope}[shift={(-.13,.26)}]
+ \fill[black] (-1.60,.52)..controls (-1.61,.63) and (-1.40,.64)..(-1.20,.64)
+   --(-1.04,.84)..controls (-.86,1.19) and (-.38,1.27)..(.17,1.25)
+   ..controls (.57,1.23) and (.82,.96)..(1.02,.86)
+   --(1.53,.80)..controls (1.70,.77) and (1.72,.64)..(1.70,.50)
+   --(1.60,.30)--(-1.53,.30)--cycle;
+ \path[fill=white!66!black] (-.97,.84)..controls (-.73,1.12) and (-.46,1.17)..(-.15,1.18)
+   --(-.20,.86)--cycle;
+ \path[fill=white!66!black] (-.09,.87)--(-.03,1.18)..controls (.48,1.17) and (.70,.98)..(.86,.86)--cycle;
+ \draw[white!45!black,line width=.1mm] (-1.41,.60)--(1.54,.59) (-.17,.85)--(-.22,.48) (.88,.83)--(.94,.54);
+ \draw[white!50!black,line width=.12mm] (1.50,.69)--(1.69,.67) (-1.56,.56)--(-1.39,.56);
+ \foreach \u in {-1.04,1.13}{
+   \fill[black] (\u,.26) circle[radius=.237];
+   \fill[white] (\u,.26) circle[radius=.153];
+   \draw[thin,gray] (\u,.26) circle[radius=.070];
+ }
+\end{scope}
+\end{tikzpicture}}

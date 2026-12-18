@@ -1,0 +1,7 @@
+% 原书图10-30，可编辑几何图，不载入扫描位图。
+\begin{tikzpicture}[x=.88cm,y=.88cm,>=Stealth,line cap=round,line join=round,inner sep=.6pt,every node/.style={font=\scriptsize}]
+\coordinate(O)at(0,0);\coordinate(A)at(-1.05,-1.12);\coordinate(B)at(1.10,0);\coordinate(C)at(0,1.72);
+\path[fill=black!17,draw] (A)--(B)--(C)--cycle;
+\draw[dashed] (A)--(O)--(B) (O)--(C);\draw[->] (A)--(-1.51,-1.6)node[below]{$x$};\draw[->](B)--(2.32,0)node[right]{$y$};\draw[->](C)--(0,2.35)node[above]{$z$};
+\fill (.40,-.2)circle(1.4pt) (.40,.67)circle(1.4pt); \draw(.40,-.2)--(.40,.67); \node[left]at(O){$O$};\node[below right]at(A){$A(1,0,0)$};\node[above right]at(B){$B(0,\tfrac12,0)$};\node[above right]at(C){$C(0,0,1)$};\draw[->](.4,-.89)node[below]{$D_{xy}$}--(.05,-.33);
+\end{tikzpicture}

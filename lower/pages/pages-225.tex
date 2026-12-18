@@ -1,0 +1,34 @@
+由于现在所考虑的不是平面闭区域而是一片曲面，且流速 \(\bm v\) 也不是常向量，因此所求流量不能直接用上述方法计算．然而过去在引出各类积分概念的例子中一再使用过的方法，也可用来解决目前的问题．
+
+把曲面 \(\Sigma\) 分成 \(n\) 小块 \(\Delta S_i\)（\(\Delta S_i\) 同时也代表第 \(i\) 小块曲面的面积）．在 \(\Sigma\) 是光滑的和 \(\bm v\) 是连续的前提下，只要 \(\Delta S_i\) 的直径很小，我们就可以用 \(\Delta S_i\) 上任一点 \((\xi_i,\eta_i,\zeta_i)\) 处的流速
+\begin{align*}
+\bm v_i&=\bm v(\xi_i,\eta_i,\zeta_i)\\
+&=P(\xi_i,\eta_i,\zeta_i)\bm i+Q(\xi_i,\eta_i,\zeta_i)\bm j+R(\xi_i,\eta_i,\zeta_i)\bm k
+\end{align*}
+\noindent\begin{minipage}[t]{.62\linewidth}\vspace{0pt}
+代替 \(\Delta S_i\) 上其他各点处的流速，以该点 \((\xi_i,\eta_i,\zeta_i)\) 处曲面 \(\Sigma\) 的单位法向量
+\[\bm n_i=\cos\alpha_i\bm i+\cos\beta_i\bm j+\cos\gamma_i\bm k\]
+代替 \(\Delta S_i\) 上其他各点处的单位法向量（\hyperref[l_c11s5_fig23]{图 11-23}）．从而得到通过 \(\Delta S_i\) 流向指定侧的流量的近似值为
+\[\bm v_i\cdot\bm n_i\Delta S_i\quad(i=1,2,\ldots,n).\]
+\end{minipage}\hfill
+\begin{minipage}[t]{.35\linewidth}\vspace{0pt}\centering
+\adjustbox{max width=.98\linewidth}{\input{figures/c11s5-fig23.tex}}\captionof{figure}{}\label{l_c11s5_fig23}
+\end{minipage}\par
+于是，通过 \(\Sigma\) 流向指定侧的流量
+\begin{align*}
+\Phi&\approx\sum_{i=1}^n\bm v_i\cdot\bm n_i\Delta S_i\\
+&=\sum_{i=1}^n[P(\xi_i,\eta_i,\zeta_i)\cos\alpha_i+Q(\xi_i,\eta_i,\zeta_i)\cos\beta_i\\
+&\hphantom{=\sum_{i=1}^n[}{}+R(\xi_i,\eta_i,\zeta_i)\cos\gamma_i]\Delta S_i,
+\end{align*}
+但
+\[\cos\alpha_i\cdot\Delta S_i\approx(\Delta S_i)_{yz},\quad
+ \cos\beta_i\cdot\Delta S_i\approx(\Delta S_i)_{zx},\quad
+ \cos\gamma_i\cdot\Delta S_i\approx(\Delta S_i)_{xy},\]
+因此上式可以写成
+\begin{align*}
+\Phi&\approx\sum_{i=1}^n[P(\xi_i,\eta_i,\zeta_i)(\Delta S_i)_{yz}
+ +Q(\xi_i,\eta_i,\zeta_i)(\Delta S_i)_{zx}\\
+&\hphantom{\approx\sum_{i=1}^n[}{}+R(\xi_i,\eta_i,\zeta_i)(\Delta S_i)_{xy}].
+\end{align*}
+当各小块曲面的直径的最大值 \(\lambda\to0\) 取上述和的极限，就得到流量 \(\Phi\) 的精确值．这样的极限还会在其他问题中遇到．抽去它们的具体意义，就得出下列\CJKunderwave{对坐标的曲面积分}的概念：
+\begin{definition*}\phantomsection\label{l_c11s5_def} 设 \(\Sigma\) 为光滑的有向曲面，函数 \(R(x,y,z)\) 在 \(\Sigma\) 上有界．把 \(\Sigma\) 任意分成 \(n\) 块小曲面 \(\Delta S_i\)（\(\Delta S_i\) 同时又表示第 \(i\) 块小曲面的面积），\(\Delta S_i\) 在 \(xOy\) 面上的投影为 \((\Delta S_i)_{xy}\)，\((\xi_i,\eta_i,\zeta_i)\) 是 \(\Delta S_i\) 上任意取定的一点，作乘积 \(R(\xi_i,\eta_i,\zeta_i)(\Delta S_i)_{xy}\)（\(i=1,2,\ldots,n\)），并作和 \(\displaystyle\sum_{i=1}^n R(\xi_i,\eta_i,\zeta_i)(\Delta S_i)_{xy}\)，如果当各小块曲面的直径的最大值 \(\lambda\to0\) 时，这和的极限总存在，且与曲面 \(\Sigma\) 的分法及点 \((\xi_i,\eta_i,\zeta_i)\) 的取法无关，那么称此极限为函数 \(R(x,y,z)\) 在有向曲面 \(\Sigma\) 上\CJKunderwave{对坐标 \(x,y\) 的曲面积分}，记%

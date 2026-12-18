@@ -1,0 +1,36 @@
+% 原印278：例5末，第三目幂级数四则运算。
+\[\rho=\lim_{n\to\infty}\left|\frac{a_{n+1}}{a_n}\right|=\lim_{n\to\infty}\frac{2^n\cdot n}{2^{n+1}(n+1)}=\frac12,\]
+所以收敛半径 $R=2$．收敛区间为 $|t|<2$，即 $-1<x<3$．
+
+当 $x=-1$ 时，级数成为 $\displaystyle\sum_{n=1}^\infty\frac{(-1)^n}{n}$，这级数收敛；当 $x=3$ 时，级数成为 $\displaystyle\sum_{n=1}^\infty\frac1n$，这级数发散．因此原级数的收敛域为 $[-1,3)$．
+\end{proof}
+\subsection{幂级数的运算}\label{l_c12s3c}
+设幂级数
+\[a_0+a_1x+a_2x^2+\cdots+a_nx^n+\cdots\]
+及
+\[b_0+b_1x+b_2x^2+\cdots+b_nx^n+\cdots\]
+分别在区间 $(-R,R)$ 及 $(-R',R')$ 内收敛，对于这两个幂级数，可以进行下列四则运算：
+
+\textbf{加法}
+\begin{align*}
+ & (a_0+a_1x+a_2x^2+\cdots+a_nx^n+\cdots)+(b_0+b_1x+b_2x^2+\cdots+b_nx^n+\cdots)\\
+ &= (a_0+b_0)+(a_1+b_1)x+(a_2+b_2)x^2+\cdots+(a_n+b_n)x^n+\cdots .
+\end{align*}
+\textbf{减法}
+\begin{align*}
+ & (a_0+a_1x+a_2x^2+\cdots+a_nx^n+\cdots)-(b_0+b_1x+b_2x^2+\cdots+b_nx^n+\cdots)\\
+ &= (a_0-b_0)+(a_1-b_1)x+(a_2-b_2)x^2+\cdots+(a_n-b_n)x^n+\cdots .
+\end{align*}
+根据收敛级数的基本\ifcsname r@l_p121_2\endcsname\hyperref[l_p121_2]{性质2}\else 性质2\fi{}，上面两式在 $(-R,R)$ 与 $(-R',R')$ 中较小的区间内成立．
+
+\textbf{乘法}
+\begin{align*}
+ &(a_0+a_1x+a_2x^2+\cdots+a_nx^n+\cdots)(b_0+b_1x+b_2x^2+\cdots+b_nx^n+\cdots)\\
+ &=a_0b_0+(a_0b_1+a_1b_0)x+(a_0b_2+a_1b_1+a_2b_0)x^2+\cdots+{}\\
+ &\quad(a_0b_n+a_1b_{n-1}+\cdots+a_nb_0)x^n+\cdots .
+\end{align*}
+这是两个幂级数的柯西乘积．可以证明上式在 $(-R,R)$ 与 $(-R',R')$ 中较小的区间内成立．
+
+\textbf{除法}
+\[\frac{a_0+a_1x+a_2x^2+\cdots+a_nx^n+\cdots}{b_0+b_1x+b_2x^2+\cdots+b_nx^n+\cdots}
+=c_0+c_1x+c_2x^2+\cdots+c_nx^n+\cdots,\]

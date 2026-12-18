@@ -1,0 +1,24 @@
+\begin{enumerate}[label=(\arabic*),leftmargin=*]
+\item $z=6-x^2-y^2$ 及 $z=\sqrt{x^2+y^2}$；
+\refstepcounter{enumii}\item[\textsuperscript{*}(\arabic{enumii})] $x^2+y^2+z^2=2az$（$a>0$）及 $x^2+y^2=z^2$（含有 $z$ 轴的部分）；
+\item $z=\sqrt{x^2+y^2}$ 及 $z=x^2+y^2$；
+\item $z=\sqrt{5-x^2-y^2}$ 及 $x^2+y^2=4z$．
+\end{enumerate}
+\refstepcounter{enumi}\item[\textsuperscript{*}\arabic{enumi}.]\label{l_q103_13} 求球体 $r\leqslant a$ 位于锥面 $\varphi=\frac\pi3$ 和 $\varphi=\frac23\pi$ 之间的部分的体积．
+\item\label{l_q103_14} 求上、下分别为球面 $x^2+y^2+z^2=2$ 和抛物面 $z=x^2+y^2$ 所围立体的体积．
+\refstepcounter{enumi}\item[\textsuperscript{*}\arabic{enumi}.]\label{l_q103_15} 球心在原点、半径为 $R$ 的球，在其上任意一点的密度的大小与这点到球心的距离成正比，求这球的质量．
+\end{enumerate}
+
+% 原印168下，须接在第三节习题第15题及列表末之后。
+\section[重积分的应用]{\hyperref[toc]{重积分的应用}}\label{l_c10s4}
+\markright{\protect\hyperref[l_c10s4]{第四节\quad 重积分的应用}}
+由前面的讨论可知，曲顶柱体的体积、平面薄片的质量可用二重积分计算，空间物体的质量可用三重积分计算．本节中我们将把定积分应用中的元素法推广到重积分的应用中，利用重积分的元素法来讨论重积分在几何、物理上的一些其他应用．
+
+\subsection[曲面的面积]{\hyperref[toc]{曲面的面积}}\label{l_c10s4a}
+设曲面 $S$ 由方程
+\[z=f(x,y)\]
+给出，$D$ 为曲面 $S$ 在 $xOy$ 面上的投影区域，函数 $f(x,y)$ 在 $D$ 上具有连续偏导数 $f_x(x,y)$ 和 $f_y(x,y)$．要计算曲面 $S$ 的面积 $A$．
+
+\noindent\begin{minipage}[t]{.68\linewidth}\vspace{0pt}\setlength{\parindent}{2em}\indent
+在闭区域 $D$ 上任取一直径很小的闭区域 $\mathrm d\sigma$（这小闭区域的面积也记作 $\mathrm d\sigma$）．在 $\mathrm d\sigma$ 上取一点 $P(x,y)$，曲面 $S$ 上对应地有一点 $M(x,y,f(x,y))$，点 $M$ 在 $xOy$ 面上的投影即点 $P$．点 $M$ 处曲面 $S$ 的切平面设为 $T$（\hyperref[l_f10_38]{图10-38}）．以小闭区域 $\mathrm d\sigma$ 的边界为准线作母线平行于 $z$ 轴的柱面，这柱面在曲面 $S$ 上截下一小片曲面，在切平面 $T$ 上截下一小片平面．由于 $\mathrm d\sigma$ 的直径很小，切平面 $T$ 上的那一小片平面的面积 $\mathrm dA$ 可以近似代替相应的那小片曲面的面积．设点 $M$ 处曲面 $S$ 上的法线（指向朝上）与 $z$ 轴所成的角为 $\gamma$，则
+\end{minipage}\hfill\begin{minipage}[t]{.28\linewidth}\vspace{0pt}\centering\captionsetup{type=figure}\adjustbox{max width=\linewidth}{\input{figures/ch10s04-fig-38.tex}}\caption{}\label{l_f10_38}\end{minipage}\par

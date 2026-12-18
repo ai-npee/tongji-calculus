@@ -1,0 +1,103 @@
+% Original printed folio 014; native LaTeX. No forced page break.
+% 原印014；原PDF物理029；须按印号拼流，不单独编译。
+% pages-014: same chain of identities as on pages-013.
+
+\begin{equation}
+\operatorname{sh}(x-y)=\operatorname{sh}x\operatorname{ch}y-\operatorname{ch}x\operatorname{sh}y,
+\tag{1-4}\label{u_c1s1_shsub}
+\end{equation}
+
+
+\begin{equation}
+\operatorname{ch}(x+y)=\operatorname{ch}x\operatorname{ch}y+\operatorname{sh}x\operatorname{sh}y,
+\tag{1-5}\label{u_c1s1_chadd}
+\end{equation}
+
+
+\begin{equation}
+\operatorname{ch}(x-y)=\operatorname{ch}x\operatorname{ch}y-\operatorname{sh}x\operatorname{sh}y.
+\tag{1-6}\label{u_c1s1_chsub}
+\end{equation}
+
+\par
+
+% pages-014: continued identities first in hyperbolic_identities.tex
+
+\par 我们来证明公式\hyperref[u_c1s1_shadd]{(1-3)}，其他三个公式读者可自行证明．由定义，得
+
+\[
+\begin{aligned}
+&\operatorname{sh}x\operatorname{ch}y+\operatorname{ch}x\operatorname{sh}y\\
+={}&\frac{\mathrm e^x-\mathrm e^{-x}}2\cdot\frac{\mathrm e^y+\mathrm e^{-y}}2+
+ \frac{\mathrm e^x+\mathrm e^{-x}}2\cdot\frac{\mathrm e^y-\mathrm e^{-y}}2\\
+={}&\frac{\mathrm e^{x+y}-\mathrm e^{y-x}+\mathrm e^{x-y}-\mathrm e^{-(x+y)}}4+
+ \frac{\mathrm e^{x+y}+\mathrm e^{y-x}-\mathrm e^{x-y}-\mathrm e^{-(x+y)}}4\\
+={}&\frac{\mathrm e^{x+y}-\mathrm e^{-(x+y)}}2=\operatorname{sh}(x+y).
+\end{aligned}
+\]
+\par
+
+
+\par 由以上几个公式可以导出其他一些公式，例如：\par
+
+
+\par 在公式\hyperref[u_c1s1_chsub]{(1-6)}中令 $x=y$，并注意到 $\operatorname{ch}0=1$，得
+
+\begin{equation}
+\operatorname{ch}^2 x-\operatorname{sh}^2 x=1;
+\tag{1-7}\label{u_c1s1_hyperbolic_identity}
+\end{equation}
+\par
+
+
+\par 在公式\hyperref[u_c1s1_shadd]{(1-3)}中令 $x=y$，得
+
+\begin{equation}
+\operatorname{sh}2x=2\operatorname{sh}x\operatorname{ch}x;
+\tag{1-8}\label{u_c1s1_shdouble}
+\end{equation}
+\par
+
+
+\par 在公式\hyperref[u_c1s1_chadd]{(1-5)}中令 $x=y$，得
+
+\begin{equation}
+\operatorname{ch}2x=\operatorname{ch}^2 x+\operatorname{sh}^2 x.
+\tag{1-9}\label{u_c1s1_chdouble}
+\end{equation}
+\par
+
+
+\par 以上关于双曲函数的公式\hyperref[u_c1s1_shadd]{(1-3)}至\hyperref[u_c1s1_chdouble]{(1-9)}与三角函数的有关公式相类似，把它们对比可帮助记忆．\par
+
+
+\par 双曲函数 $y=\operatorname{sh}x,y=\operatorname{ch}x\ (x\geqslant0),y=\operatorname{th}x$ 的反函数依次记为\par
+
+
+\par \CJKunderwave{反双曲正弦} $y=\operatorname{arsh}x$，\par
+
+
+\par \CJKunderwave{反双曲余弦} $y=\operatorname{arch}x$，\par
+
+
+\par \CJKunderwave{反双曲正切} $y=\operatorname{arth}x$．\par
+
+
+\par\noindent 这些反双曲函数都可通过自然对数函数来表示，分别讨论如下：\par
+
+
+\par 先讨论双曲正弦 $y=\operatorname{sh}x$ 的反函数．由 $x=\operatorname{sh}y$，有
+
+\[x=\frac{\mathrm e^y-\mathrm e^{-y}}2.\]
+
+令 $u=\mathrm e^y$，则由上式有
+
+\[u^2-2xu-1=0.\]
+
+这是关于 $u$ 的一个二次方程，它的根为
+
+\[u=x\pm\sqrt{x^2+1}.\]
+
+因 $u=\mathrm e^y>0$，故上式根号前应取正号，于是
+
+\[u=x+\sqrt{x^2+1}.\]

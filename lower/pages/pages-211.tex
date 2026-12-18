@@ -1,0 +1,22 @@
+\subsection[二元函数的全微分求积]{\hyperref[toc]{二元函数的全微分求积}}\label{l_c11s3c}
+现在要讨论：函数 $P(x,y)$ 与 $Q(x,y)$ 满足什么条件时，表达式 $P(x,y)\,\mathrm dx+Q(x,y)\,\mathrm dy$ 才是某个二元函数 $u(x,y)$ 的全微分；当这样的二元函数存在时把它求出来．
+\begin{theorem}\label{l_t113_3}设区域 $G$ 是一个单连通域，若函数 $P(x,y)$ 与 $Q(x,y)$ 在 $G$ 内具有一阶连续偏导数，则 $P(x,y)\,\mathrm dx+Q(x,y)\,\mathrm dy$ 在 $G$ 内为某一函数 $u(x,y)$ 的全微分的充分必要条件是
+\begin{equation*}\frac{\partial P}{\partial y}=\frac{\partial Q}{\partial x}\tag*{\hyperref[l_e113_5]{(3-5)}}\end{equation*}
+在 $G$ 内恒成立．\end{theorem}
+\begin{proof}
+先证必要性．假设存在着某一函数 $u(x,y)$，使得
+\[\mathrm du=P(x,y)\,\mathrm dx+Q(x,y)\,\mathrm dy,\]
+则必有
+\[\frac{\partial u}{\partial x}=P(x,y),\qquad\frac{\partial u}{\partial y}=Q(x,y).\]
+从而
+\[\frac{\partial^2 u}{\partial x\partial y}=\frac{\partial P}{\partial y},\qquad\frac{\partial^2u}{\partial y\partial x}=\frac{\partial Q}{\partial x}.\]
+由于 $P$ 与 $Q$ 具有一阶连续偏导数，所以 $\frac{\partial^2u}{\partial x\partial y}$ 与 $\frac{\partial^2u}{\partial y\partial x}$ 连续，因此 $\frac{\partial^2u}{\partial x\partial y}=\frac{\partial^2u}{\partial y\partial x}$，即 $\frac{\partial P}{\partial y}=\frac{\partial Q}{\partial x}$．这就证明了条件 \eqref{l_e113_5} 是必要的．
+
+再证充分性．设已知条件 \eqref{l_e113_5} 在 $G$ 内恒成立，则由\hyperref[l_t113_2]{定理2}可知，起点为 $M_0(x_0,y_0)$，终点为 $M(x,y)$ 的曲线积分在区域 $G$ 内与路径无关，于是可把这条曲线积分写作
+\[\int_{(x_0,y_0)}^{(x,y)}P(x,y)\,\mathrm dx+Q(x,y)\,\mathrm dy.\]
+当起点 $M_0(x_0,y_0)$ 固定时，这个积分的值取决于终点 $M(x,y)$，因此，它与 $x$ 及 $y$ 构成函数关系，把这函数记作 $u(x,y)$，即
+\newsavebox{\TongjiLowerGreenNote}
+{\renewcommand{\thefootnote}{\ding{172}}\sbox{\TongjiLowerGreenNote}{\footnotemark}%
+\begin{equation}\label{l_e113_6}u(x,y)=\int_{(x_0,y_0)}^{(x,y)}P(x,y)\,\mathrm dx+Q(x,y)\,\mathrm dy\,\text{\usebox{\TongjiLowerGreenNote}}.\tag{3-6}\end{equation}
+\footnotetext{\label{l_n113_2}为区别函数的自变量与积分变量，可记
+\[u(x,y)=\int_{(x_0,y_0)}^{(x,y)}P(s,t)\,\mathrm ds+Q(s,t)\,\mathrm dt.\]}}

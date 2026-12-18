@@ -1,0 +1,84 @@
+% 原书印页 76
+ $z=f(x,y)$ 在点 $P(x,y)$ 的两个偏导数 $f_x(x,y),f_y(x,y)$ 连续，并且 $|\Delta x|,|\Delta y|$ 都较小时，就有近似等式
+ 
+\begin{equation}
+\Delta z\approx\mathrm dz=f_x(x,y)\Delta x+f_y(x,y)\Delta y.\tag{3-8}\label{l_e93_8}
+\end{equation}
+
+ 
+\par\noindent 上式也可以写成\par
+
+ 
+\begin{equation}
+f(x+\Delta x,y+\Delta y)\approx f(x,y)+f_x(x,y)\Delta x+f_y(x,y)\Delta y.\tag{3-9}\label{l_e93_9}
+\end{equation}\par
+
+
+\par\indent 与一元函数的情形相类似，可以利用\hyperref[l_e93_8]{(3-8)}式或\hyperref[l_e93_9]{(3-9)}式对二元函数作近似计算和误差估计，举例如下．\par
+
+
+\begin{example}
+\label{l_ex93_4}有一圆柱体受压后发生形变，它的半径由 $20\,\mathrm{cm}$ 增大到 $20.05\,\mathrm{cm}$，高度由 $100\,\mathrm{cm}$ 减少到 $99\,\mathrm{cm}$．求此圆柱体体积变化的近似值．
+\end{example}
+
+
+\begin{proof}[解]
+设圆柱体的半径、高和体积依次为 $r$、$h$ 和 $V$，则有
+ 
+\[V=\pi r^2h.\]
+
+ 
+\par\noindent 记 $r,h$ 和 $V$ 的增量依次为 $\Delta r,\Delta h$ 和 $\Delta V$．应用公式\hyperref[l_e93_8]{(3-8)}，有\par
+
+ 
+\[\Delta V\approx\mathrm dV=V_r\Delta r+V_h\Delta h=2\pi rh\Delta r+\pi r^2\Delta h.\]
+
+ 
+\par\indent 把 $r=20,h=100,\Delta r=0.05,\Delta h=-1$ 代入，得\par
+
+ 
+\[\Delta V\approx2\pi\times20\times100\times0.05+\pi\times20^2\times(-1)=-200\pi\;(\mathrm{cm}^3).\]
+
+ 
+\par\noindent 即此圆柱体在受压后体积约减少了 $200\pi\,\mathrm{cm}^3$．\par
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\begin{example}
+\label{l_ex93_5}计算 $(1.04)^{2.02}$ 的近似值．
+\end{example}
+
+
+\begin{proof}[解]
+设函数 $f(x,y)=x^y$．显然，要计算的值就是函数在 $x=1.04,y=2.02$ 时的函数值 $f(1.04,2.02)$．
+ 
+\par\indent 取 $x=1,y=2,\Delta x=0.04,\Delta y=0.02$．由于\par
+
+ 
+\[\begin{gathered}
+ f_x(x,y)=yx^{y-1},\quad f_y(x,y)=x^y\ln x,\\
+ f(1,2)=1,\quad f_x(1,2)=2,\quad f_y(1,2)=0,
+ \end{gathered}\]
+
+ 
+\par\noindent 所以，应用公式\hyperref[l_e93_9]{(3-9)}便有\par
+
+ 
+\[(1.04)^{2.02}\approx1+2\times0.04+0\times0.02=1.08.\]
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\begin{example}
+\label{l_ex93_6}利用单摆摆动测定重力加速度 $g$ 的公式是
+ 
+\[g=\frac{4\pi^2l}{T^2}.\]
+
+ 
+\par\noindent 现测得单摆摆长 $l$ 与振动周期 $T$ 分别为 $l=(100\pm0.1)\,\mathrm{cm}$，$T=(2\pm0.004)\,\mathrm{s}$．问由于测定 $l$ 与 $T$ 的误差而引起 $g$ 的\CJKunderwave{绝对误差}和\CJKunderwave{相对误差}各为多少\footnote{按第二章第五节的说明，这里的绝对误差和相对误差各指相应的误差限．}？\par
+\end{example}
+
+
+\begin{proof}[解]
+如果把测量 $l$ 与 $T$ 时所产生的误差当作 $|\Delta l|$ 与 $|\Delta T|$，那么利用上述计算公式所产生的误差就是二元函数 $g=\dfrac{4\pi^2l}{T^2}$ 的全增量的绝对值 $|\Delta g|$．由于 $|\Delta l|$、% 原印76至77，自然接这一解答

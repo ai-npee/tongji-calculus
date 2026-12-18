@@ -1,0 +1,27 @@
+\[\int_a^b[g(x)-f(x)]\,\mathrm dx\geq0.\]
+再利用\hyperref[u_c5s1_prop01]{性质 1}，便得要证的不等式．
+\end{proof}
+\begin{corollary}\label{u_c5s1_cor02}
+\(\displaystyle\left|\int_a^b f(x)\,\mathrm dx\right|\leq\int_a^b|f(x)|\,\mathrm dx\quad(a<b)\)．
+\end{corollary}
+\begin{proof} 因为
+\[-|f(x)|\leq f(x)\leq|f(x)|,\]
+所以由\hyperref[u_c5s1_cor01]{推论 1} 及\hyperref[u_c5s1_prop01]{性质 1} 可得
+\[-\int_a^b|f(x)|\,\mathrm dx\leq\int_a^b f(x)\,\mathrm dx\leq\int_a^b|f(x)|\,\mathrm dx,\]
+即
+\[\left|\int_a^b f(x)\,\mathrm dx\right|\leq\int_a^b|f(x)|\,\mathrm dx.\]
+\end{proof}
+\begin{property}\label{u_c5s1_prop05} 设 \(M\) 及 \(m\) 分别是函数 \(f(x)\) 在区间 \([a,b]\) 上的最大值及最小值，则
+\[m(b-a)\leq\int_a^b f(x)\,\mathrm dx\leq M(b-a)\quad(a<b).\]
+\end{property}
+\begin{proof} 因为 \(m\leq f(x)\leq M\)，所以由\hyperref[u_c5s1_prop04]{性质 4} 的\hyperref[u_c5s1_cor01]{推论 1}，得
+\[\int_a^b m\,\mathrm dx\leq\int_a^b f(x)\,\mathrm dx\leq\int_a^b M\,\mathrm dx.\]
+再由\hyperref[u_c5s1_prop01]{性质 1} 及\hyperref[u_c5s1_prop03]{性质 3}，即得所要证的不等式．
+\end{proof}
+这个性质说明，由被积函数在积分区间上的最大值及最小值，可以估计积分值的大致范围．例如，定积分 \(\displaystyle\int_{\frac12}^1 x^4\,\mathrm dx\)，它的被积函数 \(f(x)=x^4\) 在积分区间 \(\left[\dfrac12,1\right]\) 上是单调增加的，于是有最小值 \(m=\left(\dfrac12\right)^4=\dfrac1{16}\)、最大值 \(M=(1)^4=1\)．由\hyperref[u_c5s1_prop05]{性质 5}，得
+\[\frac1{16}\left(1-\frac12\right)\leq\int_{\frac12}^1 x^4\,\mathrm dx\leq1\cdot\left(1-\frac12\right),\]
+即
+\[\frac1{32}\leq\int_{\frac12}^1 x^4\,\mathrm dx\leq\frac12.\]
+\begin{property}[定积分中值定理]\label{u_c5s1_prop06} 如果函数 \(f(x)\) 在积分区间 \([a,b]\) 上连续，那么在 \([a,b]\) 上至少存在一个点 \(\xi\)，使下式成立：
+\[\int_a^b f(x)\,\mathrm dx=f(\xi)(b-a)\quad(a\leq\xi\leq b).\]
+\end{property}

@@ -1,0 +1,44 @@
+% 原印347上，习题7-7第2题(2)–第5题，图7-13；第八节在此印页别接。
+\item\label{u_c7s7_q02b} $4y''+4y'+y=0,\left.y\right|_{x=0}=2,\left.y'\right|_{x=0}=0$；
+\item\label{u_c7s7_q02c} $y''-3y'-4y=0,\left.y\right|_{x=0}=0,\left.y'\right|_{x=0}=-5$；
+\item\label{u_c7s7_q02d} $y''+4y'+29y=0,\left.y\right|_{x=0}=0,\left.y'\right|_{x=0}=15$；
+\item\label{u_c7s7_q02e} $y''+25y=0,\left.y\right|_{x=0}=2,\left.y'\right|_{x=0}=5$；
+\item\label{u_c7s7_q02f} $y''-4y'+13y=0,\left.y\right|_{x=0}=0,\left.y'\right|_{x=0}=3$．
+\end{enumerate}
+\item\label{u_c7s7_q03} 一个单位质量的质点在数轴上运动，开始时质点在原点 $O$ 处且速度为 $v_0$，在运动过程中，它受到一个力的作用，这个力的大小与质点到原点的距离成正比（比例系数 $k_1>0$）而方向与初速度一致．又介质的阻力与速度成正比（比例系数 $k_2>0$）．求反映这质点的运动规律的函数．
+\item\label{u_c7s7_q04}
+在\hyperref[u_c7s7_fig13]{图7-13}所示的电路中先将开关 $S$ 拨向 $A$，达到稳定状态后再将开关 $S$ 拨向 $B$，求电压 $u_c(t)$ 及电流 $i(t)$．已知 $E=20\ \mathrm V$，$C=0.5\times10^{-6}\ \mathrm F$，$L=0.1\ \mathrm H$，$R=2\,000\ \Omega$．
+\begin{figure}[H]\centering
+\input{figures/figure-7-13.tex}%
+\caption{}\label{u_c7s7_fig13}
+\end{figure}
+\item\label{u_c7s7_q05} 设圆柱形浮筒的底面直径为 $0.5\ \mathrm m$，将它铅直放在水中，当稍向下压后突然放开，浮筒在水中上下振动的周期为 $2\ \mathrm s$，求浮筒的质量．
+\end{enumerate}
+% 上册原印347下：自第八节标题起；上半习题7–7第5题为前节。
+\Needspace{6\baselineskip}
+\section[常系数非齐次线性微分方程]{\hyperref[toc]{常系数非齐次线性微分方程}}\label{u_c7s8}
+\markright{\protect\hyperref[u_c7s8]{第八节\quad 常系数非齐次线性微分方程}}
+本节着重讨论二阶常系数非齐次线性微分方程的解法，并对 $n$ 阶方程的解法作必要的说明．
+
+二阶常系数非齐次线性微分方程的一般形式是
+\begin{equation}
+ y''+py'+qy=f(x),
+ \tag{8-1}\label{u_e78_1}
+\end{equation}
+其中 $p,q$ 是常数．
+
+由\ifcsname r@u_c7s6_thm03\endcsname\hyperref[u_c7s6_thm03]{第六节定理3}\else 第六节定理3\fi{}可知，求二阶常系数非齐次线性微分方程的通解，归结为求对应的齐次方程
+\begin{equation}
+ y''+py'+qy=0
+ \tag{8-2}\label{u_e78_2}
+\end{equation}
+的通解和非齐次方程\eqref{u_e78_1}本身的一个特解．由于二阶常系数齐次线性微分方程的通解的求法已在\ifcsname r@u_c7s7\endcsname\hyperref[u_c7s7]{第七节}\else 第七节\fi{}得到解决，所以这里只需讨论求二阶常系数非齐次线性微分方程的一个特解 $y^*$ 的方法．
+
+本节只介绍当方程\eqref{u_e78_1}中的 $f(x)$ 取两种常见形式时求 $y^*$ 的方法．这种方法的特点是不用积分就可求出 $y^*$ 来，它叫做\CJKunderwave{待定系数法}．$f(x)$ 的两种形式是
+
+（1）$f(x)=\mathrm e^{\lambda x}P_m(x)$，其中 $\lambda$ 是常数，$P_m(x)$ 是 $x$ 的一个 $m$ 次多项式：
+\[P_m(x)=a_0x^m+a_1x^{m-1}+\cdots+a_{m-1}x+a_m;\]
+
+（2）$f(x)=\mathrm e^{\lambda x}[P_l(x)\cos\omega x+Q_n(x)\sin\omega x]$，\hfil\break 其中 $\lambda,\omega$ 是常数，$\omega\ne0$，$P_l(x),Q_n(x)$ 分别是 $x$ 的 $l$ 次、$n$ 次多项式，且仅有一个可为零．
+
+下面分别介绍 $f(x)$ 为上述两种形式时 $y^*$ 的求法．

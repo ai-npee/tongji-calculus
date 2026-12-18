@@ -1,0 +1,59 @@
+% Original printed folio 051; native LaTeX. No forced page break.
+% 原印051；原PDF物理066；须按印号拼流，不单独编译。
+% 原印 51，PDF 物理 66。
+
+\[\lim_{z\to0}(1+z)^{\frac1z}=\lim_{x\to\infty}\left(1+\frac1x\right)^x=\mathrm e.\]
+
+
+\par 下面的\hyperref[u_c1s6_q_ex4]{例 4}也是用代换方法来做的，实质上还是用到了复合函数的极限运算法则．\par
+
+\setcounter{example}{3}
+\begin{example}
+\label{u_c1s6_q_ex4}求 $\displaystyle\lim_{x\to\infty}\left(1-\frac1x\right)^x$．
+
+\begin{proof}[解]
+令 $t=-x$，则当 $x\to\infty$ 时，$t\to-\infty$．于是
+
+\[\lim_{x\to\infty}\left(1-\frac1x\right)^x
+=\lim_{t\to-\infty}\left(1+\frac1t\right)^{-t}
+=\lim_{t\to-\infty}\frac{1}{\left(1+\dfrac1t\right)^t}=\frac1{\mathrm e}.\]
+
+\end{proof}
+
+\end{example}
+
+
+\par 相应于单调有界数列必有极限的\hyperref[u_c1s6_monotone_sequence]{II}，函数极限也有类似的准则．对于自变量的不同变化过程（$x\to x_0^-$，$x\to x_0^+$，$x\to-\infty$，$x\to+\infty$），准则有不同的形式．现以 $x\to x_0^-$ 为例，将相应的准则叙述如下：\par
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{判别法}]\phantomsection\label{u_c1s6_monotone_function}
+\begingroup\bfseries 设函数 $f(x)$ 在点 $x_0$ 的某个左邻域内单调并且有界，则 $f(x)$ 在 $x_0$ 的左极限 $f(x_0^-)$ 必定存在．
+\endgroup
+\end{trivlist}
+
+\phantomsection\label{u_c1s6_cauchy_topic}\textbf{柯西（Cauchy）\footnote{柯西（Augustin-Louis Cauchy，1789—1857），法国数学家．他出版了《分析教程》（1821）、《无穷小分析教程概论》（1823）、《微积分在几何中的应用》（1826—1828）这几部划时代的著作，给出了分析学一系列基本概念的严格定义，将微积分理论完整而严密地奠基于极限的基础之上，从而使他成为严格微积分学的奠基者．}极限存在准则}
+
+\par 在\hyperref[u_c1s2]{第二节}\hyperref[u_c1s2_q_ex1]{例 1}及\hyperref[u_c1s2_q_ex2]{例 2}中，我们看到收敛数列不一定是单调的．因此，\hyperref[u_c1s6_monotone_sequence]{II}所给出的单调有界这条件，是数列收敛的充分条件，而不是必要的．当然，其中有界这一条件对数列的收敛性来说是必要的．下面叙述的\hyperref[u_c1s6_cauchy]{柯西极限存在准则}，它给出了数列收敛的充分必要条件．\par
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{柯西极限存在准则}]\phantomsection\label{u_c1s6_cauchy}
+\begingroup\bfseries 数列 $\{x_n\}$ 收敛的充分必要条件是：对于任意给定的正数 $\varepsilon$，存在正整数 $N$，使得当 $m>N$，$n>N$ 时，有
+
+\[|x_n-x_m|<\varepsilon.\]
+
+\endgroup
+\end{trivlist}
+
+
+\begin{proof}[证]
+\textbf{必要性}设 $\displaystyle\lim_{n\to\infty}x_n=a$．$\forall\,\varepsilon>0$，由数列极限的定义，$\exists$ 正整数 $N$，当 $n>N$ 时，有
+
+\[|x_n-a|<\frac{\varepsilon}2;\]
+
+
+\par\noindent 同样，当 $m>N$ 时，也有\par
+
+
+\[|x_m-a|<\frac{\varepsilon}2.\]

@@ -1,0 +1,78 @@
+% 原书印页 101
+ $M$ 的切线都与同一个向量 $\bm{n}$ 垂直，所以曲面上通过点 $M$ 的一切曲线在点 $M$ 的切线都在同一个平面上（\hyperref[l_f9_8]{图\,9-8}）．这个平面称为曲面 $\Sigma$ 在点 $M$ 的\CJKunderwave{切平面}．这\CJKunderwave{切平面的方程}是\par
+
+ 
+\begin{equation}
+\begin{gathered}
+ F_x(x_0,y_0,z_0)(x-x_0)+F_y(x_0,y_0,z_0)(y-y_0)+{}\\
+ F_z(x_0,y_0,z_0)(z-z_0)=0.
+ \end{gathered}\tag{6-18}\label{l_e96_18}
+\end{equation}\par
+
+
+\par\indent 通过点 $M(x_0,y_0,z_0)$ 且垂直于切平面\hyperref[l_e96_18]{(6-18)}的直线称为曲面在该点的\CJKunderwave{法线}．\CJKunderwave{法线方程}是
+ 
+\begin{equation}
+\frac{x-x_0}{F_x(x_0,y_0,z_0)}=\frac{y-y_0}{F_y(x_0,y_0,z_0)}=\frac{z-z_0}{F_z(x_0,y_0,z_0)}.\tag{6-19}\label{l_e96_19}
+\end{equation}\par
+
+
+\par\indent 垂直于曲面上切平面的向量称为\CJKunderwave{曲面的法向量}．向量
+ 
+\[\bm{n}=(F_x(x_0,y_0,z_0),F_y(x_0,y_0,z_0),F_z(x_0,y_0,z_0))\]
+
+ 
+\par\noindent 就是曲面 $\Sigma$ 在点 $M$ 处的一个法向量．\par\par
+
+
+\par\indent 现在来考虑曲面方程
+ 
+\begin{equation}
+z=f(x,y).\tag{6-20}\label{l_e96_20}
+\end{equation}
+
+ 
+\par\noindent 令\par
+
+ 
+\[F(x,y,z)=f(x,y)-z,\]
+
+ 
+\par\noindent 可见\par
+
+ 
+\[F_x(x,y,z)=f_x(x,y),\quad F_y(x,y,z)=f_y(x,y),\quad F_z(x,y,z)=-1.\]
+
+ 
+\par\begingroup\setlength{\emergencystretch}{3em}\noindent 于是，当函数 $f(x,y)$ 的偏导数 $f_x(x,y),\allowbreak f_y(x,y)$ 在点 $(x_0,y_0)$ 连续时，曲面\hyperref[l_e96_20]{(6-20)}在点\allowbreak\ $M(x_0,y_0,z_0)$ 处的法向量为\par\par\endgroup
+
+ 
+\[\bm{n}=(f_x(x_0,y_0),f_y(x_0,y_0),-1),\]
+
+ 
+\par\noindent 切平面方程为\par
+
+ 
+\[f_x(x_0,y_0)(x-x_0)+f_y(x_0,y_0)(y-y_0)-(z-z_0)=0,\]
+
+ 
+\par\noindent 或\par
+
+ 
+\begin{equation}
+z-z_0=f_x(x_0,y_0)(x-x_0)+f_y(x_0,y_0)(y-y_0),\tag{6-21}\label{l_e96_21}
+\end{equation}
+
+ 
+\par\noindent 而法线方程为\par
+
+ 
+\begin{equation}
+\frac{x-x_0}{f_x(x_0,y_0)}=\frac{y-y_0}{f_y(x_0,y_0)}=\frac{z-z_0}{-1}.\tag{6-22}\label{l_e96_22}
+\end{equation}\par
+
+
+\par\indent 这里顺便指出，方程\hyperref[l_e96_21]{(6-21)}右端恰好是函数 $z=f(x,y)$ 在点 $(x_0,y_0)$ 的全微分，而左端是切平面上点的竖坐标的增量．因此，函数 $z=f(x,y)$ 在点 $(x_0,y_0)$ 的全微分，在几何上表示曲面 $z=f(x,y)$ 在点 $(x_0,y_0,z_0)$ 处的切平面上点的竖坐标的增量．\par
+
+
+\par\indent 如果用 $\alpha,\beta$ 和 $\gamma$ 表示曲面的法向量的方向角，并假定法向量的方向是向上的，即使得它与 $z$ 轴的正向所成的角 $\gamma$ 是一锐角，那么法向量的\CJKunderwave{方向余弦}为

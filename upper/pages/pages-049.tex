@@ -1,0 +1,59 @@
+% Original printed folio 049; native LaTeX. No forced page break.
+% 原印049；原PDF物理064；须按印号拼流，不单独编译。
+% 原印 49，PDF 物理 64。
+
+\par 从数轴上看，对应于单调数列的点 $x_n$ 只可能向一个方向移动，所以只有两种可能情形：或者点 $x_n$ 沿数轴移向无穷远（$x_n\to+\infty$ 或 $x_n\to-\infty$），或者点 $x_n$ 无限趋近于某一个定点 $A$（\hyperref[u_c1s6_monotone_figure]{图 1-32}），也就是数列 $\{x_n\}$ 趋于一个极限．但现在假定数列是有界的，而有界数列的点 $x_n$ 都落在数轴上某一个区间 $[-M,M]$ 内，那么上述第一种情形就不可能发生了．这就表示这个数列趋于一个极限，并且这个极限的绝对值不超过 $M$．\par
+
+
+\begin{figure}[H]
+\centering
+\setcounter{figure}{31}
+\input{figures/monotone-axis.tex}
+\caption{}\label{u_c1s6_monotone_figure}
+\end{figure}
+
+
+\par 作为\hyperref[u_c1s6_monotone_sequence]{II}的应用，我们讨论另一个重要极限\par
+
+
+\[\lim_{x\to\infty}\left(1+\frac1x\right)^x.\]
+
+
+\par\noindent 下面考虑 $x$ 取正整数 $n$ 而趋于 $+\infty$ 的情形．\par
+
+
+\par 设 $x_n=\left(1+\dfrac1n\right)^n$，我们来证数列 $\{x_n\}$ 单调增加并且有界．按牛顿二项公式，有\par
+
+
+\[\begin{aligned}
+x_n&=\left(1+\frac1n\right)^n\\
+&=1+\frac{n}{1!}\cdot\frac1n+\frac{n(n-1)}{2!}\cdot\frac1{n^2}
++\frac{n(n-1)(n-2)}{3!}\cdot\frac1{n^3}+\cdots+\\
+&\qquad\frac{n(n-1)\cdots(n-n+1)}{n!}\cdot\frac1{n^n}\\
+&=1+1+\frac1{2!}\left(1-\frac1n\right)
++\frac1{3!}\left(1-\frac1n\right)\left(1-\frac2n\right)+\cdots+\\
+&\qquad\frac1{n!}\left(1-\frac1n\right)\left(1-\frac2n\right)
+\cdots\left(1-\frac{n-1}{n}\right),
+\end{aligned}\]
+
+
+\par\noindent 类似地，\par
+
+
+\[\begin{aligned}
+x_{n+1}&=1+1+\frac1{2!}\left(1-\frac1{n+1}\right)
++\frac1{3!}\left(1-\frac1{n+1}\right)\left(1-\frac2{n+1}\right)+\cdots+\\
+&\qquad\frac1{n!}\left(1-\frac1{n+1}\right)\left(1-\frac2{n+1}\right)
+\cdots\left(1-\frac{n-1}{n+1}\right)+\\
+&\qquad\frac1{(n+1)!}\left(1-\frac1{n+1}\right)\left(1-\frac2{n+1}\right)
+\cdots\left(1-\frac{n}{n+1}\right).
+\end{aligned}\]
+
+
+\par\noindent 比较 $x_n$，$x_{n+1}$ 的展开式，可以看到除前两项外，$x_n$ 的每一项都小于 $x_{n+1}$ 的对应项，并且 $x_{n+1}$ 还多了最后的一项，其值大于 $0$，因此\par
+
+
+\[x_n<x_{n+1},\]
+
+
+\par\noindent 这就说明数列 $\{x_n\}$ 是单调增加的．这个数列同时还是有界的．因为，如果 $x_n$ 的展%

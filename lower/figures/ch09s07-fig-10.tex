@@ -1,0 +1,57 @@
+% 图9-10：封闭曲线是独立矢量路径；P0 位于 L*，梯度沿当地法线朝左。
+\begin{tikzpicture}[x=.0078cm,y=-.0078cm,>=latex,line cap=round,line join=round,
+ every node/.style={font=\scriptsize,inner sep=.7pt},contour/.style={line width=.77pt}]
+ \coordinate (O) at (49,402);
+ \draw[->,line width=.45pt] (O)--(574,402) node[below left]{$x$};
+ \draw[->,line width=.45pt] (O)--(49,41) node[left]{$y$};
+ \node[below left] at (O) {$O$};
+ \draw[contour] (92,231) .. controls (92,207) and (125,199) .. (150,175)
+   .. controls (174,153) and (205,159) .. (248,170)
+   .. controls (290,178) and (358,169) .. (408,174)
+   .. controls (459,177) and (490,193) .. (483,232)
+   .. controls (480,265) and (453,276) .. (418,276)
+   .. controls (359,275) and (317,307) .. (257,299)
+   .. controls (193,296) and (161,285) .. (129,277)
+   .. controls (103,269) and (93,247) .. cycle;
+ \draw[contour] (115,235) .. controls (118,210) and (153,194) .. (190,185)
+   .. controls (214,175) and (254,182) .. (286,187)
+   .. controls (326,189) and (377,189) .. (406,197)
+   .. controls (427,202) and (443,210) .. (440,225)
+   .. controls (437,247) and (406,260) .. (368,271)
+   .. controls (335,280) and (309,271) .. (279,275)
+   .. controls (217,285) and (173,284) .. (141,270)
+   .. controls (121,261) and (114,248) .. cycle;
+ \draw[contour] (146,234) .. controls (147,215) and (173,199) .. (206,194)
+   .. controls (242,188) and (269,196) .. (295,202)
+   .. controls (314,206) and (358,201) .. (385,210)
+   .. controls (410,215) and (405,232) .. (387,244)
+   .. controls (371,254) and (344,258) .. (317,258)
+   .. controls (281,256) and (262,273) .. (225,275)
+   .. controls (188,275) and (146,257) .. cycle;
+ \draw[contour] (165,234) .. controls (168,215) and (193,202) .. (224,201)
+   .. controls (254,199) and (270,217) .. (291,220)
+   .. controls (310,223) and (337,217) .. (348,224)
+   .. controls (358,232) and (346,239) .. (327,240)
+   .. controls (308,239) and (281,239) .. (265,250)
+   .. controls (237,273) and (198,264) .. (179,253)
+   .. controls (168,247) and (165,240) .. cycle;
+ \draw[contour] (183,234) .. controls (185,221) and (203,211) .. (225,213)
+   .. controls (246,213) and (265,219) .. (272,228)
+   .. controls (281,236) and (261,235) .. (250,241)
+   .. controls (231,250) and (208,252) .. (194,246)
+   .. controls (185,242) and (181,239) .. cycle;
+ \draw[contour] (209,232) .. controls (210,225) and (221,220) .. (232,220)
+   .. controls (241,220) and (246,225) .. (237,231)
+   .. controls (226,242) and (206,240) .. cycle;
+ \draw[line width=.46pt] (126,218)--(82,110)--(110,110);
+ \node[right] at (111,110) {$L^*\!:\ f(x,y)=c$};
+ \draw[line width=.46pt] (279,173)--(279,145)--(306,145);
+ \node[right] at (308,145) {$L_1\!:\ f(x,y)=c_1$};
+ \draw[line width=.46pt] (326,257)--(279,359)--(311,359);
+ \node[right] at (311,363) {$L_2\!:\ f(x,y)=c_2\ (c_2>c_1)$};
+ \draw[line width=.46pt] (440,225)--(517,184);
+ \node[right] at (521,187) {$P_0(x_0,y_0)$};
+ \fill (440,225) circle[radius=.85pt];
+ \draw[->,line width=.71pt] (440,225)--(362,225);
+ \node[fill=white,anchor=north west,inner sep=.6pt] at (382,239) {$\nabla f(x_0,y_0)$};
+\end{tikzpicture}

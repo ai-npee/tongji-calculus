@@ -1,0 +1,13 @@
+% 图3-12子图，原印154；角点、导数符号、水平切线与虚投影。
+\begin{tikzpicture}[x=8.2mm,y=8.4mm,>=Stealth,font=\scriptsize,line cap=round]
+\draw[thin,->] (-.08,0)--(4.28,0) node[below left] {$x$};
+\draw[thin,->] (0,-.08)--(0,3.22) node[left] {$y$};
+\node[below left] at (0,0) {$O$};
+\draw[thin,densely dashed] (1.68,0) node[below] {$x_0$}--(1.68,1.88);
+\draw[thin] (0.73,1.88)--(2.75,1.88);
+\draw[semithick] (0.86,1.63)..controls(1.14,1.81)and(1.48,1.88)..(1.68,1.88)..controls(2.25,1.88)and(2.94,1.51)..(3.48,1.02);
+\fill (1.68,1.88) circle[radius=.48mm];
+\node at (0.87,.78) {$f'(x)>0$};
+\node at (2.55,.78) {$f'(x)<0$};
+\node at (3.48,1.74) {$y=f(x)$};
+\end{tikzpicture}

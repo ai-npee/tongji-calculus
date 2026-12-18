@@ -1,0 +1,76 @@
+% 原书印页 99
+ 
+\par\noindent 这也是曲线 $\Gamma$ 在点 $M$ 处的一个切向量．由此可写出曲线 $\Gamma$ 在点 $M(x_0,y_0,z_0)$ 处的切线方程为\par
+
+ 
+\begin{equation}
+\frac{x-x_0}{{\begin{vmatrix}F_y&F_z\\G_y&G_z\end{vmatrix}}_M}
+ =\frac{y-y_0}{{\begin{vmatrix}F_z&F_x\\G_z&G_x\end{vmatrix}}_M}
+ =\frac{z-z_0}{{\begin{vmatrix}F_x&F_y\\G_x&G_y\end{vmatrix}}_M},\tag{6-13}\label{l_e96_13}
+\end{equation}
+
+ 
+\par\noindent 曲线 $\Gamma$ 在点 $M(x_0,y_0,z_0)$ 处的法平面方程为\par
+
+ 
+\begin{equation}
+{\begin{vmatrix}F_y&F_z\\G_y&G_z\end{vmatrix}}_M(x-x_0)
+ +{\begin{vmatrix}F_z&F_x\\G_z&G_x\end{vmatrix}}_M(y-y_0)
+ +{\begin{vmatrix}F_x&F_y\\G_x&G_y\end{vmatrix}}_M(z-z_0)=0.\tag{6-14}\label{l_e96_14}
+\end{equation}
+
+ 
+\par\noindent 如果 $\left.\dfrac{\partial(F,G)}{\partial(y,z)}\right|_M=0$ 而 $\left.\dfrac{\partial(F,G)}{\partial(z,x)}\right|_M$、$\left.\dfrac{\partial(F,G)}{\partial(x,y)}\right|_M$ 中至少有一个不等于零，那么我们可得同样的结果．\par\par
+
+
+\begin{example}
+\label{l_ex96_5}求曲线 $x^2+y^2+z^2=6,x+y+z=0$ 在点 $(1,-2,1)$ 处的切线及法平面方程．
+\end{example}
+
+
+\begin{proof}[解]
+这里可直接利用公式\hyperref[l_e96_13]{(6-13)}及\hyperref[l_e96_14]{(6-14)}来解，但下面我们依照推导公式的方法来做．
+ 
+\par\indent 将所给方程的两边对 $x$ 求导并移项，得\par
+
+ 
+\[\begin{cases}
+ y\dfrac{\mathrm dy}{\mathrm dx}+z\dfrac{\mathrm dz}{\mathrm dx}=-x,\\[.48em]
+ \dfrac{\mathrm dy}{\mathrm dx}+\dfrac{\mathrm dz}{\mathrm dx}=-1.
+ \end{cases}\]
+
+ 
+\par\noindent 由此得\par
+
+ 
+\[\begin{gathered}
+ \frac{\mathrm dy}{\mathrm dx}
+ =\frac{\begin{vmatrix}-x&z\\-1&1\end{vmatrix}}{\begin{vmatrix}y&z\\1&1\end{vmatrix}}
+ =\frac{z-x}{y-z},\quad
+ \frac{\mathrm dz}{\mathrm dx}
+ =\frac{\begin{vmatrix}y&-x\\1&-1\end{vmatrix}}{\begin{vmatrix}y&z\\1&1\end{vmatrix}}
+ =\frac{x-y}{y-z},\\
+ \left.\frac{\mathrm dy}{\mathrm dx}\right|_{(1,-2,1)}=0,\qquad
+ \left.\frac{\mathrm dz}{\mathrm dx}\right|_{(1,-2,1)}=-1.
+ \end{gathered}\]
+
+ 
+\par\noindent 从而\par
+
+ 
+\[\bm{T}=(1,0,-1).\]
+
+ 
+\par\noindent 故所求切线方程为\par
+
+ 
+\[\frac{x-1}{1}=\frac{y+2}{0}=\frac{z-1}{-1},\]
+
+ 
+\par\noindent 法平面方程为\par
+
+ 
+\[(x-1)+0\cdot(y+2)-(z-1)=0,\]
+
+ 
+\par\noindent 即\par

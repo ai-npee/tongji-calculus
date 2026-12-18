@@ -1,0 +1,26 @@
+\TongjiFiveOnePair{u_c5s1_q10a03}{\int_{\frac1{\sqrt3}}^{\sqrt3}x\arctan x\,\mathrm dx\text{；}}{u_c5s1_q10a04}{\int_2^0\mathrm e^{x^2-x}\,\mathrm dx\text{．}}
+\item\label{u_c5s1_q11} 设 \(f(x)\) 在 \([0,1]\) 上连续，证明 \(\displaystyle\int_0^1 f^2(x)\,\mathrm dx\geq\left(\int_0^1f(x)\,\mathrm dx\right)^2\)．
+\item\label{u_c5s1_q12} 设 \(f(x)\) 及 \(g(x)\) 在 \([a,b]\) 上连续，证明：
+\begin{enumerate}[label=（\arabic*）]
+\item\label{u_c5s1_q12a01} 若在 \([a,b]\) 上 \(f(x)\geq0\)，且 \(f(x)\not\equiv0\)，则 \(\displaystyle\int_a^b f(x)\,\mathrm dx>0\)；
+\item\label{u_c5s1_q12a02} 若在 \([a,b]\) 上 \(f(x)\geq0\)，且 \(\displaystyle\int_a^b f(x)\,\mathrm dx=0\)，则在 \([a,b]\) 上 \(f(x)\equiv0\)；
+\item\label{u_c5s1_q12a03} 若在 \([a,b]\) 上 \(f(x)\leq g(x)\)，且 \(\displaystyle\int_a^b f(x)\,\mathrm dx=\int_a^b g(x)\,\mathrm dx\)，则在 \([a,b]\) 上 \(f(x)\equiv g(x)\)．
+\end{enumerate}
+\item\label{u_c5s1_q13} 根据定积分的性质及第 \hyperref[u_c5s1_q12]{12 题}的结论，说明下列各对积分中哪一个的值较大：
+\begin{enumerate}[label=（\arabic*）]
+\item\label{u_c5s1_q13a01} \(\displaystyle\int_0^1x^2\,\mathrm dx\) 还是 \(\displaystyle\int_0^1x^3\,\mathrm dx\)？
+\item\label{u_c5s1_q13a02} \(\displaystyle\int_1^2x^2\,\mathrm dx\) 还是 \(\displaystyle\int_1^2x^3\,\mathrm dx\)？
+\item\label{u_c5s1_q13a03} \(\displaystyle\int_1^2\ln x\,\mathrm dx\) 还是 \(\displaystyle\int_1^2(\ln x)^2\,\mathrm dx\)？
+\item\label{u_c5s1_q13a04} \(\displaystyle\int_0^1x\,\mathrm dx\) 还是 \(\displaystyle\int_0^1\ln(1+x)\,\mathrm dx\)？
+\item\label{u_c5s1_q13a05} \(\displaystyle\int_0^1\mathrm e^x\,\mathrm dx\) 还是 \(\displaystyle\int_0^1(1+x)\,\mathrm dx\)？
+\end{enumerate}
+\end{enumerate}
+% 原印237，接习题5-1第13题（5）；本文件仅含第二节起的下半页。
+\section{微积分基本公式}\label{u_c5s2}
+在第一节中有一个应用定积分的定义计算积分的例子．从这个例子我们看到，被积函数虽然是简单的幂函数 $f(x)=x^2$，但直接按定义来计算它的定积分已经不是很容易的事．如果被积函数是其他复杂的函数，其困难就更大了．因此，我们必须寻求计算定积分的新方法．
+
+下面先从实际问题中寻找解决问题的线索．为此，我们对变速直线运动中遇到的位置函数 $s(t)$ 及速度函数 $v(t)$ 之间的联系作进一步的研究．
+\subsection{变速直线运动中位置函数与速度函数之间的联系}
+有一物体在一直线上运动．在这直线上取定原点、正方向及长度单位，使它成为一数轴．设时刻 $t$ 时物体所在位置为 $s(t)$，速度为 $v(t)$（为了讨论方便起见，可设 $v(t)\geqslant0$）．
+
+从第一节知道：物体在时间间隔 $[T_1,T_2]$ 内经过的路程可以用速度函数 $v(t)$ 在 $[T_1,T_2]$ 上的定积分

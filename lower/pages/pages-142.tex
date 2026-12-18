@@ -1,0 +1,59 @@
+% 原印142：先y后x、先x后y两个积分公式，图10-6(a)(b)。
+\[
+ V=\int_a^b A(x)\,\mathrm dx
+  =\int_a^b\left[\int_{\varphi_1(x)}^{\varphi_2(x)}
+         f(x,y)\,\mathrm dy\right]\mathrm dx.
+\]
+这个体积也就是所求二重积分的值，从而有等式
+\begin{equation}
+ \iint\limits_D f(x,y)\,\mathrm d\sigma
+ =\int_a^b\left[\int_{\varphi_1(x)}^{\varphi_2(x)}
+        f(x,y)\,\mathrm dy\right]\mathrm dx.
+ \tag{2-1}\label{l_e102_1}
+\end{equation}
+
+上式右端的积分叫做先对 $y$、后对 $x$ 的\CJKunderwave{二次积分}．就是说，先把 $x$ 看做常数，把 $f(x,y)$ 只看做 $y$ 的函数，并对 $y$ 计算从 $\varphi_1(x)$ 到 $\varphi_2(x)$ 的定积分；然后把算得的结果（是 $x$ 的函数）再对 $x$ 计算在区间 $[a,b]$ 上的定积分．这个先对 $y$、后对 $x$ 的二次积分也常记作
+\[
+ \int_a^b\mathrm dx\int_{\varphi_1(x)}^{\varphi_2(x)}f(x,y)\,\mathrm dy.
+\]
+因此，等式\eqref{l_e102_1}也写成
+\begin{equation}
+ \iint\limits_D f(x,y)\,\mathrm d\sigma
+ =\int_a^b\mathrm dx\int_{\varphi_1(x)}^{\varphi_2(x)}f(x,y)\,\mathrm dy,
+ \tag{2-1$'$}\label{l_e102_1p}
+\end{equation}
+这就是把二重积分化为先对 $y$、后对 $x$ 的二次积分的公式．
+
+在上述讨论中，我们假定 $f(x,y)\geqslant0$，但实际上公式\eqref{l_e102_1}的成立并不受此条件限制．
+ 
+类似地，如果积分区域 $D$ 可以用不等式
+\[
+ \psi_1(y)\leqslant x\leqslant\psi_2(y),\quad c\leqslant y\leqslant d
+\]
+来表示（\hyperref[l_f10_6]{图\,10--6}），其中函数 $\psi_1(y),\psi_2(y)$ 在区间 $[c,d]$ 上连续，那么就有
+\begin{equation}
+ \iint\limits_D f(x,y)\,\mathrm d\sigma
+ =\int_c^d\left[\int_{\psi_1(y)}^{\psi_2(y)}
+        f(x,y)\,\mathrm dx\right]\mathrm dy.
+ \tag{2-2}\label{l_e102_2}
+\end{equation}
+
+\begin{figure}[H]
+\centering
+\captionsetup[subfigure]{hypcap=true}
+\begin{subfigure}[b]{.39\linewidth}
+ \centering\adjustbox{max width=\linewidth}{\input{figures/figure-10-06a.tex}}
+ \caption{}\label{l_f10_6a}
+\end{subfigure}\hspace{.055\linewidth}
+\begin{subfigure}[b]{.39\linewidth}
+ \centering\adjustbox{max width=\linewidth}{\input{figures/figure-10-06b.tex}}
+ \caption{}\label{l_f10_6b}
+\end{subfigure}
+\caption{}\label{l_f10_6}
+\end{figure}
+
+上式右端的积分叫做先对 $x$、后对 $y$ 的二次积分，这个二次积分也常记作
+\[
+ \int_c^d\mathrm dy\int_{\psi_1(y)}^{\psi_2(y)}f(x,y)\,\mathrm dx.
+\]
+因此，等式\eqref{l_e102_2}也写成

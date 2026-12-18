@@ -1,0 +1,36 @@
+% 原印295：承例6，定理、例7首。
+\[a_1+2a_2x+\cdots+na_nx^{n-1}+\cdots=-2-(a_1+1)x-a_2x^2-\cdots-a_nx^n-\cdots.\]
+上式为恒等式，比较上式两端 $x$ 的同次幂的系数，得
+\[a_1=-2,\quad2a_2=-(a_1+1),\quad3a_3=-a_2,\ \cdots,\quad na_n=-a_{n-1},\ \cdots.\]
+故 $a_1=-2,a_2=\dfrac12,a_3=-\dfrac1{3!},\cdots$。由数学归纳法可得
+\[a_n=(-1)^n\frac1{n!}\quad(n\geqslant2).\]
+于是，得
+\[\begin{aligned}
+y&=2-2x+\frac1{2!}x^2-\frac1{3!}x^3+\cdots+(-1)^n\frac1{n!}x^n+\cdots\\
+&=1-x+\left[1-x+\frac1{2!}x^2-\frac1{3!}x^3+\cdots+(-1)^n\frac1{n!}x^n+\cdots\right]\\
+&=1-x+\mathrm e^{-x}.
+\end{aligned}\]
+这就是所求的特解。
+
+事实上，所给方程是一阶线性的，容易求得它的通解为 $y=C\mathrm e^{-x}+1-x$，由条件 $\left.y\right|_{x=0}=2$ 确定常数 $C=1$，即得方程的特解 $y=\mathrm e^{-x}+1-x$。
+\par
+
+关于二阶齐次线性方程
+\begin{equation}\label{l_e125_3}y''+P(x)y'+Q(x)y=0\tag{5-3}\end{equation}
+用幂级数求解的问题，我们先叙述一个定理：
+\begin{theorem*}\phantomsection\label{l_t125_1}
+如果方程 \eqref{l_e125_3} 中的系数 $P(x)$ 与 $Q(x)$ 可在 $-R<x<R$ 内展开为 $x$ 的幂级数，那么在 $-R<x<R$ 内方程 \eqref{l_e125_3} 必有形如
+\[y=\sum_{n=0}^\infty a_nx^n\]
+的解。\end{theorem*}
+
+这定理的证明从略。
+
+\begin{example}\label{l_ex125_7}求微分方程
+\[y''-xy=0\]
+满足初值条件
+\[\left.y\right|_{x=0}=0,\qquad\left.y'\right|_{x=0}=1\]
+的特解。\end{example}
+\noindent\textbf{解}\quad 
+这里 $P(x)=0,Q(x)=-x$ 在整个数轴上满足\hyperref[l_t125_1]{定理}的条件。因此所求的解可在整个数轴上展开成 $x$ 的幂级数
+\begin{equation}\label{l_e125_4}y=a_0+a_1x+a_2x^2+\cdots+a_nx^n+\cdots=\sum_{n=0}^\infty a_nx^n.\tag{5-4}\end{equation}
+由条件 $\left.y\right|_{x=0}=0$，得 $a_0=0$。对级数 \eqref{l_e125_4} 逐项求导，有

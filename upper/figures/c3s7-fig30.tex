@@ -1,0 +1,26 @@
+% 原印170图3-30：弧长、两切线及由倾角之差定义的转角。
+\resizebox{.98\linewidth}{!}{%
+\begin{tikzpicture}[x=1cm,y=1cm,font=\scriptsize,line cap=round]
+\draw[-{Stealth[length=3pt]}] (0,0)--(4.29,0) node[below]{$x$};
+\draw[-{Stealth[length=3pt]}] (0,0)--(0,3.52) node[left]{$y$};
+\node[below left,inner sep=1pt] at (0,0){$O$};
+\coordinate (Z) at (.55,.46);\coordinate (M) at (1.92,.80);\coordinate (N) at (2.73,1.50);
+\draw[very thick] (.38,.45)..controls (.82,.44) and (1.44,.55)..(M)
+ ..controls (2.22,.96) and (2.52,1.19)..(N)
+ ..controls (3.16,2.13) and (3.32,2.61)..(3.47,3.32);
+\draw[-{Stealth[length=3pt]}] (.38,0)--(4.10,1.93);
+\draw[-{Stealth[length=3pt]}] (1.712,0)--(3.68,2.900);
+\fill (Z)circle(1.35pt) (M)circle(1.35pt) (N)circle(1.35pt);
+\draw[thin] (.81,0) arc[start angle=0,end angle=27,radius=.43];
+\draw[thin] (2.10,0) arc[start angle=0,end angle=56,radius=.41];
+\draw[thin] (2.72,1.20)..controls (2.76,1.31) and (2.73,1.37)..(2.65,1.43);
+\node[above,inner sep=1pt] at (Z){$M_0$};
+\node[above left,inner sep=1pt] at (M){$M$};
+\node[above left,inner sep=1pt] at (N){$M'$};
+\node[above,inner sep=1pt] at (1.14,.54){$s$};
+\node[left,inner sep=1pt] at (2.52,1.28){$\Delta s$};
+\node[right,inner sep=1pt] at (2.80,1.53){$\Delta\alpha$};
+\node[right,inner sep=1pt] at (3.23,3.34){$C$};
+\node[above right,inner sep=1pt] at (.83,.02){$\alpha$};
+\node[above right,inner sep=1pt] at (2.06,.02){$\alpha+\Delta\alpha$};
+\end{tikzpicture}}

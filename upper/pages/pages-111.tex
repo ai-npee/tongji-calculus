@@ -1,0 +1,83 @@
+% Original printed folio 111; native LaTeX. No forced page break.
+% 原印111；承上页定义。
+数的增量
+
+\[\Delta y=f(x_0+\Delta x)-f(x_0)\]
+
+
+\par\noindent 可表示为\par
+
+
+\begin{equation}
+\Delta y=A\Delta x+o(\Delta x),
+\tag{5-1}\label{u_c2s5_form01}
+\end{equation}
+
+
+\par\noindent 其中 $A$ 是不依赖于 $\Delta x$ 的常数，那么称函数 $y=f(x)$ 在点 $x_0$ 是\CJKunderwave{可微的}，而 $A\Delta x$ 叫做函数 $y=f(x)$ 在点 $x_0$ 相应于自变量增量 $\Delta x$ 的\CJKunderwave{微分}，记作 $\mathrm dy$，即\par
+
+
+\[\mathrm dy=A\Delta x.\]
+
+\endgroup
+\end{trivlist}
+
+
+\par 下面讨论函数可微的条件．设函数 $y=f(x)$ 在点 $x_0$ 可微，则按定义有\hyperref[u_c2s5_form01]{(5-1)}式成立．\hyperref[u_c2s5_form01]{(5-1)}式两边除以 $\Delta x$，得\par
+
+
+\[\frac{\Delta y}{\Delta x}=A+\frac{o(\Delta x)}{\Delta x}.\]
+
+
+\par\noindent 于是，当 $\Delta x\to0$ 时，由上式就得到\par
+
+
+\[A=\lim_{\Delta x\to0}\frac{\Delta y}{\Delta x}=f'(x_0).\]
+
+
+\par\noindent 因此，如果函数 $f(x)$ 在点 $x_0$ 可微，那么 $f(x)$ 在点 $x_0$ 也一定可导（即 $f'(x_0)$ 存在），且 $A=f'(x_0)$．\par
+
+
+\par 反之，如果 $y=f(x)$ 在点 $x_0$ 可导，即\par
+
+
+\[\lim_{\Delta x\to0}\frac{\Delta y}{\Delta x}=f'(x_0)\]
+
+
+\par\noindent 存在，根据极限与无穷小的关系（\hyperref[u_c1]{第一章}\hyperref[u_c1s4]{第四节}\hyperref[u_c1s4_small_relation]{定理 1}），上式可写成\par
+
+
+\[\frac{\Delta y}{\Delta x}=f'(x_0)+\alpha,\]
+
+
+\par\noindent 其中 $\alpha\to0$（当 $\Delta x\to0$）．由此又有\par
+
+
+\[\Delta y=f'(x_0)\Delta x+\alpha\Delta x.\]
+
+
+\par\noindent 因 $\alpha\Delta x=o(\Delta x)$，且 $f'(x_0)$ 不依赖于 $\Delta x$，故上式相当于\hyperref[u_c2s5_form01]{(5-1)}式，所以 $f(x)$ 在点 $x_0$ 也是可微的．\par
+
+
+\par 由此可见，函数 $f(x)$ 在点 $x_0$ 可微的充分必要条件是函数 $f(x)$ 在点 $x_0$ 可导，且当 $f(x)$ 在点 $x_0$ 可微时，其微分一定是\par
+
+
+\begin{equation}
+\mathrm dy=f'(x_0)\Delta x.
+\tag{5-2}\label{u_c2s5_form02}
+\end{equation}
+
+
+\par 当 $f'(x_0)\ne0$ 时，有\par
+
+
+\[\lim_{\Delta x\to0}\frac{\Delta y}{\mathrm dy}=\lim_{\Delta x\to0}\frac{\Delta y}{f'(x_0)\Delta x}=\frac1{f'(x_0)}\lim_{\Delta x\to0}\frac{\Delta y}{\Delta x}=1.\]
+
+
+\par\noindent 从而，当 $\Delta x\to0$ 时，$\Delta y$ 与 $\mathrm dy$ 是等价无穷小，于是由\hyperref[u_c1]{第一章}\hyperref[u_c1s7]{第七节}\hyperref[u_c1s7_equivalence]{定理 1}可知，这时有\par
+
+
+\begin{equation}
+\Delta y=\mathrm dy+o(\mathrm dy),
+\tag{5-3}\label{u_c2s5_form03}
+\end{equation}

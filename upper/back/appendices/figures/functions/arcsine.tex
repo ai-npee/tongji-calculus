@@ -1,0 +1,7 @@
+\begin{scope}[x=.85cm,y=.67cm]
+ \AtlasAxes{-1.69}{2.29}{-2.17}{2.42}
+ \FnTickX{-1}{-1}\FnTickX{1}{1}\FnTickY{1}{\frac\pi2}\FnTickY{-1}{-\frac\pi2}
+ \draw[atlas curve] plot[domain=-90:90,samples=140] ({sin(\t)},{\t/90});
+ \draw[atlas detail,dashed] plot[domain=-180:-90,samples=85] ({sin(\t)},{\t/90});
+ \draw[atlas detail,dashed] plot[domain=90:180,samples=85] ({sin(\t)},{\t/90});
+\end{scope}

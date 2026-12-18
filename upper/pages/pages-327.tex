@@ -1,0 +1,29 @@
+% 原印327，例5承上；例6至自由落体分离变量，原图7-7。
+两端积分，得
+\[\ln|p|=\ln|y|+C,\]
+即
+\[p=C_1y\quad\text{或}\quad y'=C_1y\quad(C_1=\pm\mathrm e^C).\]
+再分离变量并两端积分，便得方程 \eqref{u_c7s5_eq12} 的通解为
+\[\ln|y|=C_1x+C'_2,\]
+或
+\[y=C_2\mathrm e^{C_1x}\quad(C_2=\pm\mathrm e^{C'_2}).\]
+\end{proof}\end{example}
+\begin{example}\label{u_c7s5_ex06}
+一个离地面很高的物体，受地球引力的作用由静止开始落向地面．求它落到地面时的速度和所需的时间（不计空气阻力）．
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+取联结地球中心与该物体的直线为 $y$ 轴，其方向铅直向上，取地球的中心为原点 $O$（\hyperref[u_c7s5_fig07]{图7-7}）．
+\begin{figure}[H]\centering
+\input{figures/figure-7-07.tex}%
+\caption{}\label{u_c7s5_fig07}
+\end{figure}
+设地球的半径为 $R$，物体的质量为 $m$，物体开始下落时与地球中心的距离为 $l$（$l>R$），在时刻 $t$ 物体所在位置为 $y=\varphi(t)$，于是速度为 $v(t)=\dfrac{\mathrm dy}{\mathrm dt}$．根据万有引力定律，即得微分方程
+\[m\frac{\mathrm d^2y}{\mathrm dt^2}=-\frac{GmM}{y^2},\]
+即
+\begin{equation}\frac{\mathrm d^2y}{\mathrm dt^2}=-\frac{GM}{y^2},\tag{5-13}\label{u_c7s5_eq13}\end{equation}
+其中 $M$ 为地球的质量，$G$ 为引力常数．因为当 $y=R$ 时，$\dfrac{\mathrm d^2y}{\mathrm dt^2}=-g$（这里置负号是由于物体运动加速度的方向与 $y$ 轴的正向相反的缘故），所以 $g=\dfrac{GM}{R^2}$，$GM=gR^2$．于是方程 \eqref{u_c7s5_eq13} 成为
+\begin{equation}\frac{\mathrm d^2y}{\mathrm dt^2}=-\frac{gR^2}{y^2}.\tag{5-14}\label{u_c7s5_eq14}\end{equation}
+初值条件是
+\[\left.y\right|_{t=0}=l,\ \left.y'\right|_{t=0}=0.\]
+先求物体到达地面时的速度．由 $\dfrac{\mathrm dy}{\mathrm dt}=v$，得
+\[\frac{\mathrm d^2y}{\mathrm dt^2}=\frac{\mathrm dv}{\mathrm dt}=\frac{\mathrm dv}{\mathrm dy}\cdot\frac{\mathrm dy}{\mathrm dt}=v\frac{\mathrm dv}{\mathrm dy},\]
+代入方程 \eqref{u_c7s5_eq14} 并分离变量，得

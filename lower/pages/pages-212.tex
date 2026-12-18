@@ -1,0 +1,23 @@
+下面来证明这函数 $u(x,y)$ 的全微分就是 $P(x,y)\,\mathrm dx+Q(x,y)\,\mathrm dy$．因为 $P(x,y)$ 与 $Q(x,y)$ 都是连续的，因此只要证明
+\[\frac{\partial u}{\partial x}=P(x,y),\qquad \frac{\partial u}{\partial y}=Q(x,y).\]
+按偏导数的定义，有
+\[\frac{\partial u}{\partial x}=\lim_{\Delta x\to0}\frac{u(x+\Delta x,y)-u(x,y)}{\Delta x}.\]
+由 \eqref{l_e113_6} 式，得
+\[u(x+\Delta x,y)=\int_{(x_0,y_0)}^{(x+\Delta x,y)}P(x,y)\,\mathrm dx+Q(x,y)\,\mathrm dy.\]
+由于这里的曲线积分与路径无关，可以取先从点 $M_0$ 到点 $M$，然后沿平行于 $x$ 轴的直线段从点 $M$ 到点 $N$ 作为上式右端曲线积分的路径（\hyperref[l_f11_15]{图11-15}）．这样就有
+\[u(x+\Delta x,y)=u(x,y)+\int_{(x,y)}^{(x+\Delta x,y)}P(x,y)\,\mathrm dx+Q(x,y)\,\mathrm dy.\]
+\begin{center}\begin{minipage}[t]{.38\linewidth}\vspace{0pt}\centering\captionsetup{type=figure}\adjustbox{max width=\linewidth}{\input{figures/ch11s03-fig-15.tex}}\caption{}\label{l_f11_15}\end{minipage}\end{center}
+从而
+\[u(x+\Delta x,y)-u(x,y)=\int_{(x,y)}^{(x+\Delta x,y)}P(x,y)\,\mathrm dx+Q(x,y)\,\mathrm dy.\]
+因为直线段 $MN$ 的方程为 $y=$ 常数，按对坐标的曲线积分的计算法，上式成为
+\[u(x+\Delta x,y)-u(x,y)=\int_x^{x+\Delta x}P(x,y)\,\mathrm dx.\]
+应用定积分中值定理，得
+\[u(x+\Delta x,y)-u(x,y)=P(x+\theta\Delta x,y)\Delta x\quad(0\leqslant\theta\leqslant1).\]
+上式两边除以 $\Delta x$，并令 $\Delta x\to0$ 取极限．由于 $P(x,y)$ 的偏导数在 $G$ 内连续，$P(x,y)$ 本身也一定连续，于是得
+\[\frac{\partial u}{\partial x}=P(x,y).\]
+同理可证
+\[\frac{\partial u}{\partial y}=Q(x,y).\]
+这就证明了条件 \eqref{l_e113_5} 是充分的．\renewcommand{\qedsymbol}{}证毕．\end{proof}
+由\hyperref[l_t113_2]{定理2}及\hyperref[l_t113_3]{定理3}，立即可得如下推论：
+\phantomsection\label{l_cor113}
+\begin{corollary*}设区域 $G$ 是一个单连通域，若函数 $P(x,y)$ 与 $Q(x,y)$ 在 $G$ 内具有一阶连续偏导数，则曲线积分 $\int_L P\,\mathrm dx+Q\,\mathrm dy$ 在 $G$ 内与路径无关的充分必要条件是：在 $G$ 内存在函数 $u(x,y)$，使 $\mathrm du=P\,\mathrm dx+Q\,\mathrm dy$．\end{corollary*}

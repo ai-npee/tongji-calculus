@@ -1,0 +1,29 @@
+内的任一闭区间 \([a,b]\) 上一致收敛．
+\end{theorem}
+\begin{proof} 记 \(r=\max\{|a|,|b|\}\)，则对 \([a,b]\) 上的一切 \(x\)，都有
+\[|a_nx^n|\leq |a_nr^n|\quad(n=0,1,2,\ldots),\]
+而 \(0<r<R\)，根据\hyperref[l_t123_1]{第三节定理 1} 级数 \(\displaystyle\sum_{n=0}^{\infty}a_nr^n\) 绝对收敛，由\hyperref[l_c12s6_mtest]{魏尔斯特拉斯判别法}即得所要证的结论．
+\end{proof}
+
+进一步还可证明，如果幂级数 \(\displaystyle\sum_{n=0}^{\infty}a_nx^n\) 在收敛区间的端点收敛，那么一致收敛的区间可扩大到包含端点．
+
+下面我们来证明在\hyperref[l_c12s3]{第三节}中指出的关于幂级数在其收敛区间内的和函数的\hyperref[l_p123_cont]{连续性}、\hyperref[l_p123_diff]{逐项可导}、\hyperref[l_p123_int]{逐项可积}的结论．
+
+关于和函数的连续性及逐项可积的结论，由\hyperref[l_c12s6_thm04]{定理 4} 和\hyperref[l_c12s6_thm01]{定理 1}、\hyperref[l_c12s6_thm02]{定理 2} 立即可得．关于逐项可导的结论，我们重新叙述成如下定理并给出证明．
+
+\begin{theorem}\label{l_c12s6_thm05} 如果幂级数 \(\displaystyle\sum_{n=0}^{\infty}a_nx^n\) 的收敛半径为 \(R>0\)，那么其和函数 \(s(x)\) 在 \((-R,R)\) 内可导，且有逐项求导公式
+\[s'(x)=\left(\sum_{n=0}^{\infty}a_nx^n\right)'=\sum_{n=1}^{\infty}na_nx^{n-1},\]
+逐项求导后所得到的幂级数与原级数有相同的收敛半径．
+\end{theorem}
+\begin{proof} 先证级数 \(\displaystyle\sum_{n=1}^{\infty}na_nx^{n-1}\) 在 \((-R,R)\) 内收敛．
+
+在 \((-R,R)\) 内任意取定 \(x\)，再选定 \(x_1\)，使得 \(|x|<x_1<R\)．记 \(q=\dfrac{|x|}{x_1}<1\)，则
+\[|na_nx^{n-1}|=n\left|\frac{x}{x_1}\right|^{n-1}\cdot\frac1{x_1}\left|a_nx_1^n\right|
+=nq^{n-1}\cdot\frac1{x_1}\left|a_nx_1^n\right|,\]
+由比值审敛法可知级数 \(\displaystyle\sum_{n=1}^{\infty}nq^{n-1}\) 收敛，于是
+\[nq^{n-1}\to0\quad(n\to\infty),\]
+故数列 \(\{nq^{n-1}\}\) 有界，必有 \(M>0\)，使得
+\[nq^{n-1}\cdot\frac1{x_1}\leq M\quad(n=1,2,\ldots).\]
+又 \(0<x_1<R\)，级数 \(\displaystyle\sum_{n=1}^{\infty}\left|a_nx_1^n\right|\) 收敛，由比较审敛法的推论即得级数 \(\displaystyle\sum_{n=1}^{\infty}na_nx^{n-1}\) 收敛．
+
+由\hyperref[l_c12s6_thm04]{定理 4}，级数 \(\displaystyle\sum_{n=1}^{\infty}na_nx^{n-1}\) 在 \((-R,R)\) 内的任一闭区间 \([a,b]\) 上一致收敛，

@@ -1,0 +1,40 @@
+\TongjiAppendixTitle{u_appendix_determinants}{\texorpdfstring{附录\enspace{\rmfamily I}\quad 二阶和三阶行列式简介}{附录Ⅰ 二阶和三阶行列式简介}}
+
+给出二元线性方程组
+\begin{equation}\tag{1}\label{u_det_eq_1}
+\left\{\begin{array}{@{}l@{}}
+a_{11}x_1+a_{12}x_2=b_1,\\
+a_{21}x_1+a_{22}x_2=b_2,
+\end{array}\right.
+\end{equation}
+求这方程组的解．
+
+用大家熟知的消元法，分别消去方程组\eqref{u_det_eq_1}中的 \(x_2\) 及 \(x_1\)，得
+\begin{equation}\tag{2}\label{u_det_eq_2}
+\left\{\begin{array}{@{}l@{}}
+(a_{11}a_{22}-a_{12}a_{21})x_1=b_1a_{22}-a_{12}b_2,\\
+(a_{11}a_{22}-a_{12}a_{21})x_2=a_{11}b_2-b_1a_{21}.
+\end{array}\right.
+\end{equation}
+下面引入二阶行列式，然后利用二阶行列式来进一步讨论上述问题．
+
+设已知四个数排成正方形表
+\[\begin{pmatrix}a_{11}&a_{12}\\a_{21}&a_{22}\end{pmatrix},\]
+则数 \(a_{11}a_{22}-a_{12}a_{21}\) 称为对应于这个表的\CJKunderwave{二阶行列式}，用记号
+\begin{equation}\tag{3}\label{u_det_eq_3}
+\begin{vmatrix}a_{11}&a_{12}\\a_{21}&a_{22}\end{vmatrix}
+\end{equation}
+表示，因此
+\[\begin{vmatrix}a_{11}&a_{12}\\a_{21}&a_{22}\end{vmatrix}=a_{11}a_{22}-a_{12}a_{21}.\]
+
+数 \(a_{11}\)，\(a_{12}\)，\(a_{21}\)，\(a_{22}\) 叫做行列式\eqref{u_det_eq_3}的\CJKunderwave{元素}，横排叫做\CJKunderwave{行}，竖排叫做\CJKunderwave{列}．元素 \(a_{ij}\) 中的第一个指标 \(i\) 和第二个指标 \(j\) 依次表示该元素所在的行数和列数．例如，元素 \(a_{21}\) 在行列式\eqref{u_det_eq_3}中位于第二行和第一列．
+
+现在，方程组\eqref{u_det_eq_2}可利用行列式来表示．设
+\[
+\begin{aligned}
+D&=\begin{vmatrix}a_{11}&a_{12}\\a_{21}&a_{22}\end{vmatrix}=a_{11}a_{22}-a_{12}a_{21},\\
+D_1&=\begin{vmatrix}b_1&a_{12}\\b_2&a_{22}\end{vmatrix}=b_1a_{22}-a_{12}b_2,\\
+D_2&=\begin{vmatrix}a_{11}&b_1\\a_{21}&b_2\end{vmatrix}=a_{11}b_2-b_1a_{21},
+\end{aligned}
+\]
+则方程组\eqref{u_det_eq_2}可写成

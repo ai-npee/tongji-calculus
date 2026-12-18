@@ -1,0 +1,21 @@
+\subsection{无穷限反常积分的审敛法}\label{u_c5s5_infinite}
+\begin{theorem}\label{u_c5s5_thm01} 设函数 \(f(x)\) 在区间 \([a,+\infty)\) 上连续，且 \(f(x)\geq0\)．若函数
+\[F(x)=\int_a^x f(t)\,\mathrm dt\]
+在 \([a,+\infty)\) 上有上界，则反常积分 \(\displaystyle\int_a^{+\infty} f(x)\,\mathrm dx\) 收敛．
+\end{theorem}
+事实上，因为 \(f(x)\geq0\)，\(F(x)\) 在 \([a,+\infty)\) 上单调增加，又 \(F(x)\) 在 \([a,+\infty)\) 上有上界，故 \(F(x)\) 在 \([a,+\infty)\) 上是单调有界的函数．按照“\([a,+\infty)\) 上的单调有界函数 \(F(x)\) 必有极限 \(\displaystyle\lim_{x\to+\infty}F(x)\)”的准则，就可知道极限
+\[\lim_{x\to+\infty}\int_a^x f(t)\,\mathrm dt\]
+存在，即反常积分 \(\displaystyle\int_a^{+\infty} f(x)\,\mathrm dx\) 收敛．
+
+根据\hyperref[u_c5s5_thm01]{定理 1}，对于非负函数的无穷限的反常积分，有以下的比较审敛原理：
+\begin{theorem}[比较审敛原理]\label{u_c5s5_thm02} 设函数 \(f(x),g(x)\) 在区间 \([a,+\infty)\) 上连续．如果 \(0\leq f(x)\leq g(x)\)（\(a\leq x<+\infty\)），并且 \(\displaystyle\int_a^{+\infty}g(x)\,\mathrm dx\) 收敛，那么 \(\displaystyle\int_a^{+\infty}f(x)\,\mathrm dx\) 也收敛；如果 \(0\leq g(x)\leq f(x)\)（\(a\leq x<+\infty\)），并且 \(\displaystyle\int_a^{+\infty}g(x)\,\mathrm dx\) 发散，那么 \(\displaystyle\int_a^{+\infty}f(x)\,\mathrm dx\) 也发散．
+\end{theorem}
+\begin{proof} 设 \(a<t<+\infty\)，由 \(0\leq f(x)\leq g(x)\) 及 \(\displaystyle\int_a^{+\infty}g(x)\,\mathrm dx\) 收敛，得
+\[\int_a^t f(x)\,\mathrm dx\leq\int_a^t g(x)\,\mathrm dx\leq\int_a^{+\infty}g(x)\,\mathrm dx.\]
+这表明作为积分上限 \(t\) 的函数
+\[F(t)=\int_a^t f(x)\,\mathrm dx\]
+在 \([a,+\infty)\) 上有上界．由\hyperref[u_c5s5_thm01]{定理 1} 即知反常积分 \(\displaystyle\int_a^{+\infty}f(x)\,\mathrm dx\) 收敛．
+
+如果 \(0\leq g(x)\leq f(x)\)，且 \(\displaystyle\int_a^{+\infty}g(x)\,\mathrm dx\) 发散，那么 \(\displaystyle\int_a^{+\infty}f(x)\,\mathrm dx\) 必定发散．因为如果 \(\displaystyle\int_a^{+\infty}f(x)\,\mathrm dx\) 收敛，由定理的第一部分即知 \(\displaystyle\int_a^{+\infty}g(x)\,\mathrm dx\) 也收敛，这与假设相矛盾．
+\end{proof}
+由\hyperref[u_c5s4_ex03]{上节例 3} 知道，反常积分 \(\displaystyle\int_a^{+\infty}\frac{\mathrm dx}{x^p}\)（\(a>0\)）当 \(p>1\) 时收敛，当 \(p\leq1\) 时发散．因%

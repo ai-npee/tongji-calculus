@@ -1,0 +1,73 @@
+% 原印165。例1第(5)条继续。
+\[
+\left(-\frac13,\frac{32}{27}\right),\quad
+\left(\frac13,\frac{16}{27}\right),\quad(1,0).
+\]
+
+\noindent
+\begin{minipage}[c]{.54\linewidth}
+适当补充一些点．例如，计算出
+\[
+f(-1)=0,\ f(0)=1,\ f\left(\frac32\right)=\frac58,
+\]
+就可补充描出点 $(-1,0)$、点 $(0,1)$ 和点 $\left(\dfrac32,\dfrac58\right)$．结合\hyperref[u_c3s6_ex01_p3]{(3)}、\hyperref[u_c3s6_ex01_p4]{(4)}中得到的结果，就可以画出
+\[
+y=x^3-x^2-x+1
+\]
+的图形（\hyperref[u_c3s6_fig24]{图~\ref*{u_c3s6_fig24}}）．
+\end{minipage}\hfill
+\begin{minipage}[c]{.43\linewidth}
+\centering
+\setcounter{figure}{23}
+\begin{adjustbox}{max width=\linewidth}
+\input{figures/curve-sketch-cubic.tex}
+\end{adjustbox}
+\captionof{figure}{}\label{u_c3s6_fig24}
+\end{minipage}
+\end{enumerate}
+\end{proof}
+\end{example}
+
+\begin{example}\label{u_c3s6_ex02}
+描绘函数 $y=\dfrac1{\sqrt{2\pi}}\mathrm e^{-\frac{x^2}{2}}$ 的图形．
+\begin{proof}[解]
+\renewcommand{\qedsymbol}{}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*]
+\item\leavevmode\phantomsection\label{u_c3s6_ex02_p1}
+所给函数 $f(x)=\dfrac1{\sqrt{2\pi}}\mathrm e^{-\frac{x^2}{2}}$ 的定义域为 $(-\infty,+\infty)$．由于
+\[
+f(-x)=\frac1{\sqrt{2\pi}}\mathrm e^{-\frac{(-x)^2}{2}}
+ =\frac1{\sqrt{2\pi}}\mathrm e^{-\frac{x^2}{2}}=f(x),
+\]
+所以 $f(x)$ 是偶函数，它的图形关于 $y$ 轴对称．因此可以只讨论 $[0,+\infty)$ 上该函数的图形．求出
+\[
+\begin{aligned}
+f'(x)&=\frac1{\sqrt{2\pi}}\mathrm e^{-\frac{x^2}{2}}\cdot(-x)
+  =-\frac1{\sqrt{2\pi}}x\mathrm e^{-\frac{x^2}{2}},\\
+f''(x)&=-\frac1{\sqrt{2\pi}}\left[\mathrm e^{-\frac{x^2}{2}}
+  +x\mathrm e^{-\frac{x^2}{2}}\cdot(-x)\right]
+  =\frac1{\sqrt{2\pi}}\mathrm e^{-\frac{x^2}{2}}(x^2-1).
+\end{aligned}
+\]
+\item\leavevmode\phantomsection\label{u_c3s6_ex02_p2}
+在 $[0,+\infty)$ 上，$f'(x)$ 的零点为 $x=0$；$f''(x)$ 的零点为 $x=1$．用点 $x=1$ 把 $[0,+\infty)$ 划分成两个区间 $[0,1]$ 和 $[1,+\infty)$．
+\item\leavevmode\phantomsection\label{u_c3s6_ex02_p3}
+在 $(0,1)$ 内，$f'(x)<0,f''(x)<0$，所以在 $[0,1]$ 上的曲线弧下降而且是凸的．
+
+在 $(1,+\infty)$ 内，$f'(x)<0,f''(x)>0$，所以在 $[1,+\infty)$ 上的曲线弧下降而且是凹的．
+
+上述的这些结果，可以列成下表：
+\begin{center}
+\renewcommand{\arraystretch}{1.45}\setlength{\tabcolsep}{10pt}
+\begin{tabular}{c|c|c|c|c}
+\hline
+$x$ & $0$ & $(0,1)$ & $1$ & $(1,+\infty)$\\
+\hline
+$f'(x)$ & $0$ & $-$ & $-$ & $-$\\
+\hline
+$f''(x)$ & $-$ & $-$ & $0$ & $+$\\
+\hline
+$y=f(x)$ 的图形 & & \TongjiCurveDownConvex & 拐点 & \TongjiCurveDownConcave\\
+\hline
+\end{tabular}
+\end{center}

@@ -1,0 +1,27 @@
+% 原印274：几何级数示例（非编号例），阿贝尔定理及其证明与第一句解释。
+即 $x$ 取数轴上哪些点时幂级数收敛，取哪些点时幂级数发散？这就是幂级数的收敛性问题．
+
+先看一个例子．考察幂级数
+\[1+x+x^2+\cdots+x^n+\cdots\]
+的收敛性．由\ifcsname r@l_ex121_1\endcsname\hyperref[l_ex121_1]{第一节例1}\else 第一节例1\fi{}知道，当 $|x|<1$ 时，这级数收敛于和 $\dfrac1{1-x}$；当 $|x|\geqslant1$ 时，这级数发散．因此，这幂级数的收敛域是开区间 $(-1,1)$，发散域是 $(-\infty,-1]$ 及 $[1,+\infty)$，并有
+\[\frac1{1-x}=1+x+x^2+\cdots+x^n+\cdots\quad(-1<x<1).\]
+在这个例子中我们看到，这个幂级数的收敛域是一个区间．事实上，这个结论对于一般的幂级数也是成立的．我们有如下定理：
+\begin{theorem}[阿贝尔（Abel）定理]\label{l_t123_1}
+如果级数 $\displaystyle\sum_{n=0}^\infty a_nx^n$ 当 $x=x_0\;(x_0\ne0)$ 时收敛，那么适合不等式 $|x|<|x_0|$ 的一切 $x$ 使这幂级数绝对收敛．反之，如果级数 $\displaystyle\sum_{n=0}^\infty a_nx^n$ 当 $x=x_0$ 时发散，那么适合不等式 $|x|>|x_0|$ 的一切 $x$ 使这幂级数发散．
+\end{theorem}
+\begin{proof}[证]\renewcommand{\qed}{}
+先设 $x_0$ 是幂级数\eqref{l_e123_3}的收敛点，即级数
+\[a_0+a_1x_0+a_2x_0^2+\cdots+a_nx_0^n+\cdots\]
+收敛．根据\ifcsname r@l_p121_5\endcsname\hyperref[l_p121_5]{级数收敛的必要条件}\else 级数收敛的必要条件\fi{}，这时有
+\[\lim_{n\to\infty}a_nx_0^n=0,\]
+于是存在一个常数 $M$，使得
+\[|a_nx_0^n|\leqslant M\quad(n=0,1,2,\cdots).\]
+这样级数\eqref{l_e123_3}的一般项的绝对值
+\[|a_nx^n|=\left|a_nx_0^n\cdot\frac{x^n}{x_0^n}\right|
+ =|a_nx_0^n|\cdot\left|\frac{x}{x_0}\right|^n
+ \leqslant M\left|\frac{x}{x_0}\right|^n.\]
+因为当 $|x|<|x_0|$ 时，等比级数 $\displaystyle\sum_{n=0}^\infty M\left|\dfrac{x}{x_0}\right|^n$ 收敛（公比 $\left|\dfrac{x}{x_0}\right|<1$），所以级数 $\displaystyle\sum_{n=0}^\infty|a_nx^n|$ 收敛，也就是级数 $\displaystyle\sum_{n=0}^\infty a_nx^n$ 绝对收敛．
+
+定理的第二部分可用反证法证明．假设幂级数当 $x=x_0$ 时发散而有一点 $x_1$ 适合 $|x_1|>|x_0|$ 使级数收敛，则根据本定理的第一部分，级数当 $x=x_0$ 时应收敛，这与假设矛盾．定理得证．
+\end{proof}
+\hyperref[l_t123_1]{定理1}表明，如果幂级数在 $x=x_0$ 处收敛，那么对于开区间 $(-|x_0|,|x_0|)$ 内%

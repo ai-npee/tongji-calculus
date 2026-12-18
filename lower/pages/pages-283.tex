@@ -1,0 +1,36 @@
+余项 \(R_n(x)\) 当 \(n\to\infty\) 时的极限为零，即
+\[\lim_{n\to\infty}R_n(x)=0,\quad x\in U(x_0).\]
+\end{theorem*}
+\begin{proof} \(f(x)\) 的 \(n\) 阶泰勒公式为（见第三章第三节）
+\[f(x)=p_n(x)+R_n(x),\]
+其中
+\[p_n(x)=f(x_0)+f'(x_0)(x-x_0)+\cdots+\frac1{n!}f^{(n)}(x_0)(x-x_0)^n\]
+叫做函数 \(f(x)\) 的\CJKunderwave{\(n\) 次泰勒多项式}，而
+\[R_n(x)=f(x)-p_n(x)\]
+就是定理中所指的余项．
+
+由于 \(n\) 次泰勒多项式 \(p_n(x)\) 就是级数 \eqref{l_c12s4_eq03} 的前 \(n+1\) 项部分和，根据级数收敛的定义，即有
+\begin{align*}
+&\quad\sum_{n=0}^\infty\frac1{n!}f^{(n)}(x_0)(x-x_0)^n=f(x),&&x\in U(x_0)\\
+&\Longleftrightarrow\lim_{n\to\infty}p_n(x)=f(x),&&x\in U(x_0)\\
+&\Longleftrightarrow\lim_{n\to\infty}[f(x)-p_n(x)]=0,&&x\in U(x_0)\\
+&\Longleftrightarrow\lim_{n\to\infty}R_n(x)=0,&&x\in U(x_0).
+\end{align*}
+\end{proof}
+下面着重讨论 \(x_0=0\) 的情形．在 \eqref{l_c12s4_eq03} 式中，取 \(x_0=0\)，得
+\begin{equation}\tag{4-5}\label{l_c12s4_eq05}
+f(0)+f'(0)x+\cdots+\frac1{n!}f^{(n)}(0)x^n+\cdots
+=\sum_{n=0}^\infty\frac1{n!}f^{(n)}(0)x^n,
+\end{equation}
+级数 \eqref{l_c12s4_eq05} 称为函数 \(f(x)\) 的\CJKunderwave{麦克劳林级数}．若 \(f(x)\) 能在 \((-r,r)\) 内展开成 \(x\) 的幂级数，则有
+\begin{equation}f(x)=\sum_{n=0}^{\infty}\frac1{n!}f^{(n)}(0)x^n\quad(|x|<r),\tag{4-6}\label{l_c12s4_eq06}\end{equation}
+\eqref{l_c12s4_eq06} 式称为函数 \(f(x)\) 的\CJKunderwave{麦克劳林展开式}．
+
+要把函数 \(f(x)\) 展开成 \(x\) 的幂级数，可以按照下列步骤进行：
+\providecommand{\TongjiTaylorStep}[1]{\ifcase#1\or 一\or 二\or 三\or 四\fi}
+\begin{enumerate}[label=第\protect\TongjiTaylorStep{\arabic*}步,labelsep=1em,leftmargin=4em]
+\item\label{l_c12s4_step01} 求出 \(f(x)\) 的各阶导数 \(f'(x),f''(x),\ldots,f^{(n)}(x),\ldots\)，如果在 \(x=0\) 处某阶导数不存在，就停止进行，例如在 \(x=0\) 处，\(f(x)=x^{7/3}\) 的三阶导数不存在，它就不能展开为 \(x\) 的幂级数．
+\item\label{l_c12s4_step02} 求出函数及其各阶导数在 \(x=0\) 处的值：
+\[f(0),f'(0),f''(0),\ldots,f^{(n)}(0),\ldots.\]
+\item\label{l_c12s4_step03} 写出幂级数
+\[f(0)+f'(0)x+\frac{f''(0)}{2!}x^2+\cdots+\frac{f^{(n)}(0)}{n!}x^n+\cdots,\]

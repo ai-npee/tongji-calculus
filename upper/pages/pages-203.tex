@@ -1,0 +1,34 @@
+于是
+\begin{align*}
+\int\frac{\mathrm{d}x}{\sqrt{x^2-a^2}}&=\int\frac{a\sec t\tan t}{a\tan t}\mathrm{d}t=\int\sec t\mathrm{d}t\\
+&=\ln(\sec t+\tan t)+C.
+\end{align*}
+\noindent\begin{minipage}[c]{.62\linewidth}\parindent=2em
+为了把 $\sec t$ 及 $\tan t$ 换成 $x$ 的函数，我们根据 $\sec t=\dfrac xa$ 作辅助三角形（\hyperref[u_c4s2_fig04]{图 4-4}），得到
+\[\tan t=\frac{\sqrt{x^2-a^2}}a,\]
+\end{minipage}\hfill\begin{minipage}[c]{.35\linewidth}\centering
+\resizebox{\linewidth}{!}{\input{figures/sec42-fig-4-4.tex}}\captionof{figure}{}\label{u_c4s2_fig04}
+\end{minipage}
+
+因此
+\begin{align*}
+\int\frac{\mathrm{d}x}{\sqrt{x^2-a^2}}&=\ln\left(\frac xa+\frac{\sqrt{x^2-a^2}}a\right)+C\\
+&=\ln\left(x+\sqrt{x^2-a^2}\right)+C_1,
+\end{align*}
+其中 $C_1=C-\ln a$．
+
+当 $x<-a$ 时，令 $x=-u$，那么 $u>a$．由上段结果，有
+\begin{align*}
+\int\frac{\mathrm{d}x}{\sqrt{x^2-a^2}}&=-\int\frac{\mathrm{d}u}{\sqrt{u^2-a^2}}=-\ln(u+\sqrt{u^2-a^2})+C\\
+&=-\ln(-x+\sqrt{x^2-a^2})+C=\ln\frac{-x-\sqrt{x^2-a^2}}{a^2}+C\\
+&=\ln(-x-\sqrt{x^2-a^2})+C_1,
+\end{align*}
+其中 $C_1=C-2\ln a$．
+
+把在 $x>a$ 及 $x<-a$ 内的结果合起来，可写作
+\[\int\frac{\mathrm{d}x}{\sqrt{x^2-a^2}}=\ln|x+\sqrt{x^2-a^2}|+C.\]
+\end{proof}
+从上面的三个例子可以看出：如果被积函数含有 $\sqrt{a^2-x^2}$，可以作代换 $x=a\sin t$ 化去根式；如果被积函数含有 $\sqrt{x^2+a^2}$，可以作代换 $x=a\tan t$ 化去根式；如果被积函数含有 $\sqrt{x^2-a^2}$，可以作代换 $x=\pm a\sec t$ 化去根式．但具体解题时要分析被积函数的具体情况，选取尽可能简捷的代换，不要拘泥于上述的变量代换（如\hyperref[u_c4s2_ex05]{例 5}、\hyperref[u_c4s2_ex07]{例 7}）．
+
+当被积函数含有 $\sqrt{x^2\pm a^2}$ 时，为了化去根式，除采用三角代换 $x=a\tan t$ 或 $x=\pm a\sec t$ 外，还可利用公式
+\[\operatorname{ch}^2t-\operatorname{sh}^2t=1,\]

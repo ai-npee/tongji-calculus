@@ -1,0 +1,17 @@
+% 原印165 图3-24，f(x)=(x-1)^2(x+1)；各真点可编辑。
+\begin{tikzpicture}[x=13.6mm,y=14.5mm,>=latex,line cap=round,font=\scriptsize]
+ \draw[->,thin](-1.36,0)--(2.08,0) node[below left] {$x$};
+ \draw[->,thin](0,-.50)--(0,1.94) node[left] {$y$};
+ \node[below left,inner sep=1.55pt] at(0,0){$O$};
+ \node[below] at(-1,0){$-1$};
+ \node[below] at(1,0){$1$};
+ \node[left,inner sep=.8pt] at(0,1){$1$};
+ \draw[semithick] plot[domain=-1.07:1.66,samples=103] (\x,{(\x-1)^2*(\x+1)});
+ \fill (-.333333,1.185185) circle[radius=.47mm];
+ \fill (.333333,.592593) circle[radius=.47mm];
+ \fill (1.5,.625) circle[radius=.47mm];
+ \node[above left,inner sep=1pt] at(-.333333,1.185185){$\left(-\dfrac13,\dfrac{32}{27}\right)$};
+ \node[above right,inner sep=.7pt] at(.333333,.592593){$\left(\dfrac13,\dfrac{16}{27}\right)$};
+ \node[right=1.5mm,inner sep=.9pt] at(1.5,.625){$\left(\dfrac32,\dfrac58\right)$};
+ \node[above left,inner sep=.8pt] at(1.93,1.25){$y=x^3-x^2-x+1$};
+\end{tikzpicture}

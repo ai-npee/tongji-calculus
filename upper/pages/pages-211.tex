@@ -1,0 +1,49 @@
+% 原印211；例8题干在本叶、解在212。
+选作 $\mathrm dv$．只要把被积表达式凑成 $\varphi(x)\,\mathrm d\psi(x)$ 的形式，便可使用分部积分公式．
+
+\begin{example}\label{u_c4s3_ex06}
+求 $\displaystyle\int x\arctan x\,\mathrm dx$．
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+\[
+\begin{aligned}
+ \int x\arctan x\,\mathrm dx
+ &=\frac12\int\arctan x\,\mathrm d(x^2)\\
+ &=\frac{x^2}{2}\arctan x-\frac12\int\frac{x^2}{1+x^2}\,\mathrm dx\\
+ &=\frac{x^2}{2}\arctan x-\frac12\int\frac{1+x^2-1}{1+x^2}\,\mathrm dx\\
+ &=\frac{x^2}{2}\arctan x-\frac12\int\left(1-\frac1{1+x^2}\right)\mathrm dx\\
+ &=\frac{x^2}{2}\arctan x-\frac12(x-\arctan x)+C\\
+ &=\frac12(x^2+1)\arctan x-\frac12x+C .
+\end{aligned}
+\]
+\end{proof}
+\end{example}
+
+总结上面三个例子可以知道，如果被积函数是幂函数和对数函数或幂函数和反三角函数的乘积，就可以考虑用分部积分法，并设对数函数或反三角函数为 $u$．
+
+下面几个例子中所用的方法也是比较典型的．
+
+\begin{example}\label{u_c4s3_ex07}
+求 $\displaystyle\int\mathrm e^x\sin x\,\mathrm dx$．
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+\[
+ \int\mathrm e^x\sin x\,\mathrm dx
+ =\int\sin x\,\mathrm d(\mathrm e^x)=\mathrm e^x\sin x-\int\mathrm e^x\cos x\,\mathrm dx,
+\]
+等式右端的积分与等式左端的积分是同一类型的．对右端的积分再用一次分部积分法，得
+\[
+\begin{aligned}
+ \int\mathrm e^x\sin x\,\mathrm dx
+ &=\mathrm e^x\sin x-\int\cos x\,\mathrm d(\mathrm e^x)\\
+ &=\mathrm e^x\sin x-\mathrm e^x\cos x-\int\mathrm e^x\sin x\,\mathrm dx,
+\end{aligned}
+\]
+由于上式右端的第三项就是所求的积分 $\int\mathrm e^x\sin x\,\mathrm dx$，把它移到等号左端去，等式两端再同除以 $2$，便得
+\[
+ \int\mathrm e^x\sin x\,\mathrm dx=\frac12\mathrm e^x(\sin x-\cos x)+C.
+\]
+因上式右端已不包含积分项，所以必须加上任意常数 $C$．
+\end{proof}
+\end{example}
+
+\begin{example}\label{u_c4s3_ex08}
+求 $\displaystyle\int\sec^3x\,\mathrm dx$．

@@ -1,0 +1,83 @@
+% Original printed folio 087; native LaTeX. No forced page break.
+% 原印87，物理102。
+\setcounter{example}{4}
+\begin{example}
+\label{u_c2s2_q_ex5}$y=\sec x$，求 $y'$．
+
+\begin{proof}[解]
+$\begin{aligned}[t]
+y'&=(\sec x)'=\left(\frac1{\cos x}\right)'=\frac{(1)'\cos x-1\cdot(\cos x)'}{\cos^2x}\\
+&=\frac{\sin x}{\cos^2x}=\sec x\tan x,
+\end{aligned}$
+
+\par\noindent 即\par
+
+
+\[(\sec x)'=\sec x\tan x.\]
+
+
+\par\noindent 这就是正割函数的导数公式．\par
+
+\end{proof}
+
+\end{example}
+
+
+\par 用类似方法，还可求得余切函数及余割函数的导数公式\par
+
+
+\[\begin{aligned}
+(\cot x)'&=-\csc^2x,\\
+(\csc x)'&=-\csc x\cot x.
+\end{aligned}\]
+
+
+\subsection{反函数的求导法则}\label{u_c2s2_inverse}
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{定理 2}]\phantomsection\label{u_c2s2_inverse_thm}
+\begingroup\bfseries 如果函数 $x=f(y)$ 在区间 $I_y$ 内单调、可导且 $f'(y)\ne0$，那么它的反函数 $y=f^{-1}(x)$ 在区间 $I_x=\{x\mid x=f(y),y\in I_y\}$ 内也可导，且
+
+\begin{equation}
+[f^{-1}(x)]'=\frac1{f'(y)}\quad\text{或}\quad\frac{\mathrm dy}{\mathrm dx}=\frac1{\dfrac{\mathrm dx}{\mathrm dy}}.
+\tag{2-1}\label{u_c2s2_inverse_eq}
+\end{equation}
+
+\endgroup
+\end{trivlist}
+
+
+\begin{proof}[证]
+由于 $x=f(y)$ 在 $I_y$ 内单调、可导（从而连续），由\hyperref[u_c1]{第一章}\hyperref[u_c1s9]{第九节}\hyperref[u_c1s9_inverse_thm]{定理 2}知道，$x=f(y)$ 的反函数 $y=f^{-1}(x)$ 存在，且 $f^{-1}(x)$ 在 $I_x$ 内也单调、连续．
+
+\par 任取 $x\in I_x$，给 $x$ 以增量 $\Delta x$（$\Delta x\ne0,x+\Delta x\in I_x$），由 $y=f^{-1}(x)$ 的单调性可知\par
+
+
+\[\Delta y=f^{-1}(x+\Delta x)-f^{-1}(x)\ne0,\]
+
+
+\par\noindent 于是有\par
+
+
+\[\frac{\Delta y}{\Delta x}=\frac1{\dfrac{\Delta x}{\Delta y}}.\]
+
+
+\par\noindent 因 $y=f^{-1}(x)$ 连续，故\par
+
+
+\[\lim_{\Delta x\to0}\Delta y=0,\]
+
+
+\par\noindent 从而\par
+
+
+\[[f^{-1}(x)]'=\lim_{\Delta x\to0}\frac{\Delta y}{\Delta x}=\lim_{\Delta y\to0}\frac1{\dfrac{\Delta x}{\Delta y}}=\frac1{f'(y)}.\]
+
+\end{proof}
+
+
+\par 上述结论可简单地说成：反函数的导数等于直接函数导数的倒数．\par
+
+
+\par 下面用上述结论来求反三角函数及对数函数的导数．\par

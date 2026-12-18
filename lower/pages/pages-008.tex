@@ -1,0 +1,71 @@
+% 原书印页 8
+点 $M$ 在 $x$ 轴上，那么 $y=z=0$；同样，在 $y$ 轴上的点，有 $z=x=0$；在 $z$ 轴上的点，有 $x=y=0$．如点 $M$ 为原点，则 $x=y=z=0$．\par
+
+
+\subsection[利用坐标作向量的线性运算]{\hyperref[toc]{利用坐标作向量的线性运算}}\label{l_c8s1d}
+
+
+\par\indent 利用向量的坐标，可得向量的加法、减法以及向量与数的乘法的运算如下：\par
+
+
+\par\indent 设 $\bm{a}=(a_x,a_y,a_z)$，$\bm{b}=(b_x,b_y,b_z)$，即\par
+
+
+\[\bm{a}=a_x\bm{i}+a_y\bm{j}+a_z\bm{k},\quad \bm{b}=b_x\bm{i}+b_y\bm{j}+b_z\bm{k}.\]
+
+
+\par\noindent 利用向量加法的交换律与结合律以及向量与数的乘法的结合律与分配律，有\par
+
+
+\[
+  \begin{aligned}
+    \bm{a}+\bm{b}&=(a_x+b_x)\bm{i}+(a_y+b_y)\bm{j}+(a_z+b_z)\bm{k},\\
+    \bm{a}-\bm{b}&=(a_x-b_x)\bm{i}+(a_y-b_y)\bm{j}+(a_z-b_z)\bm{k},\\
+    \lambda \bm{a}&=(\lambda a_x)\bm{i}+(\lambda a_y)\bm{j}+(\lambda a_z)\bm{k}
+      \quad\text{（$\lambda$ 为实数）},
+  \end{aligned}
+\]
+
+
+\par\noindent 即\par
+
+
+\[
+  \begin{gathered}
+    \bm{a}+\bm{b}=(a_x+b_x,a_y+b_y,a_z+b_z),\\
+    \bm{a}-\bm{b}=(a_x-b_x,a_y-b_y,a_z-b_z),\\
+    \lambda \bm{a}=(\lambda a_x,\lambda a_y,\lambda a_z).
+  \end{gathered}
+\]
+
+
+\par\noindent 由此可见，对向量进行加、减及与数相乘，只需对向量的各个坐标分别进行相应的数量运算就行了．\par
+
+
+\par\indent \hyperref[l_th81_1]{定理\,1}指出，当向量 $\bm{a}\ne \bm{0}$ 时，向量 $\bm{b}\parallel \bm{a}$ 相当于 $\bm{b}=\lambda \bm{a}$，坐标表示式为\par
+
+
+\[(b_x,b_y,b_z)=\lambda(a_x,a_y,a_z),\]
+
+
+\par\noindent 这也就相当于向量 $\bm{b}$ 与 $\bm{a}$ 对应的坐标成比例\par
+
+
+\sbox{\TongjiLowerNoteMark}{\footnotemark}
+\begin{equation}
+\frac{b_x}{a_x}=\frac{b_y}{a_y}=\frac{b_z}{a_z}.\text{\usebox{\TongjiLowerNoteMark}}\tag{1-3}\label{l_e81_3}
+\end{equation}
+
+\footnotetext{当 $a_x,a_y,a_z$ 有一个为零，例如 $a_x=0,a_y,a_z\ne0$，这时\hyperref[l_e81_3]{(1-3)}式应理解为
+  \[\begin{cases} b_x=0,\\ \dfrac{b_y}{a_y}=\dfrac{b_z}{a_z};\end{cases}\]
+  当 $a_x,a_y,a_z$ 有两个为零，例如 $a_x=a_y=0,a_z\ne0$，这时\hyperref[l_e81_3]{(1-3)}式应理解为
+  \[\begin{cases} b_x=0,\\ b_y=0.\end{cases}\]}
+
+\begin{example}
+\label{l_ex81_2}求解以向量为元的线性方程组
+  
+\[\begin{cases}5\bm{x}-3\bm{y}=\bm{a},\\ 3\bm{x}-2\bm{y}=\bm{b},\end{cases}\]
+
+  
+\par\noindent 其中 $\bm{a}=(2,1,2),\bm{b}=(-1,1,-2)$．\par
+\end{example}

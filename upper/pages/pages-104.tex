@@ -1,0 +1,80 @@
+% Original printed folio 104; native LaTeX. No forced page break.
+% 原印104；图2-7。
+
+\[y=\mathrm e^{v\ln u}.\]
+
+
+\par\noindent 这样，便可直接求得\par
+
+
+\[y'=\mathrm e^{v\ln u}\left(v'\cdot\ln u+v\cdot\frac{u'}u\right)=u^v\left(v'\cdot\ln u+\frac{vu'}u\right).\]
+
+\setcounter{example}{5}
+\begin{example}
+\label{u_c2s4_ex06}求 $y=\sqrt{\dfrac{(x-1)(x-2)}{(x-3)(x-4)}}$ 的导数．
+
+\begin{proof}[解]
+先在等式两边取对数（假定 $x>4$），得
+
+\[\ln y=\frac12[\ln(x-1)+\ln(x-2)-\ln(x-3)-\ln(x-4)],\]
+
+
+\par\noindent 上式两边对 $x$ 求导，注意到 $y=y(x)$，得\par
+
+
+\[\frac1y y'=\frac12\left(\frac1{x-1}+\frac1{x-2}-\frac1{x-3}-\frac1{x-4}\right),\]
+
+
+\par\noindent 于是\par
+
+
+\[y'=\frac y2\left(\frac1{x-1}+\frac1{x-2}-\frac1{x-3}-\frac1{x-4}\right).\]
+
+
+\par 当 $x<1$ 时，$y=\sqrt{\dfrac{(1-x)(2-x)}{(3-x)(4-x)}}$；\par
+
+
+\par 当 $2<x<3$ 时，$y=\sqrt{\dfrac{(x-1)(x-2)}{(3-x)(4-x)}}$；\par
+
+
+\par\noindent 用同样的方法可得与上面相同的结果．\par
+
+\end{proof}
+
+\end{example}
+
+
+\subsection{由参数方程所确定的函数的导数}\label{u_c2s4_parametric}
+
+
+\par 研究物体运动的轨迹时，常遇到参数方程．例如，研究抛射体的运动问题时，如果空气阻力忽略不计，那么抛射体的运动轨迹可表示为\par
+
+
+\begin{equation}
+\begin{cases}x=v_1t,\\ y=v_2t-\dfrac12gt^2,\end{cases}
+\tag{4-2}\label{u_c2s4_form02}
+\end{equation}
+
+
+\par\noindent 其中 $v_1,v_2$ 分别是抛射体初速度的水平、铅直分量，$g$ 是重力加速度，$t$ 是飞行时间，$x$ 和 $y$ 分别是飞行中抛射体在铅直平面上的位置的横坐标和纵坐标（\hyperref[u_c2s4_fig07]{图 2-7}）．\par
+
+
+\par\noindent \begin{minipage}[c]{.53\linewidth}
+%
+
+
+\par 在\hyperref[u_c2s4_form02]{(4-2)}式中，$x,y$ 都与 $t$ 存在函数关系．如果把对应于同一个 $t$ 值的 $y$ 与 $x$ 的值看做是对应的，那么这样就得到 $y$ 与 $x$ 之间的函数关系．消去\hyperref[u_c2s4_form02]{(4-2)}中的参数 $t$，有\par
+
+
+\end{minipage}\hfill\begin{minipage}[c]{.44\linewidth}
+
+\centering
+\setcounter{figure}{6}
+
+\begin{adjustbox}{max width=\linewidth}
+\input{figures/projectile.tex}
+\end{adjustbox}
+
+\captionof{figure}{}\label{u_c2s4_fig07}
+
+\end{minipage}\par

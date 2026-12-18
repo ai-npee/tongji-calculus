@@ -1,0 +1,24 @@
+因此，当 $p>1$ 时，这反常积分收敛，其值为 $\dfrac{a^{1-p}}{p-1}$；当 $p\leqslant1$ 时，这反常积分发散．
+\end{proof}
+\subsection{无界函数的反常积分}\label{u_c5s4_unbounded}
+现在我们把定积分推广到被积函数为无界函数的情形．
+
+如果函数 $f(x)$ 在点 $a$ 的任一邻域内都无界，那么点 $a$ 称为函数 $f(x)$ 的\CJKunderwave{瑕点}（也称为无界间断点）．无界函数的反常积分又称为\CJKunderwave{瑕积分}．
+
+设函数 $f(x)$ 在区间 $(a,b]$ 上连续，点 $a$ 为 $f(x)$ 的瑕点．任取 $t>a$，作定积分 $\displaystyle\int_t^b f(x)\,\mathrm{d}x$，再求极限
+\begin{equation}\lim_{t\to a^+}\int_t^b f(x)\,\mathrm{d}x,\tag{4-4}\label{u_c5s4_eq04}\end{equation}
+这个对变下限的定积分求极限的算式\eqref{u_c5s4_eq04}称为\CJKunderwave{函数 $f(x)$ 在区间 $(a,b]$ 上的反常积分}，仍然记为 $\displaystyle\int_a^b f(x)\,\mathrm{d}x$，即
+\begin{equation}\int_a^b f(x)\,\mathrm{d}x=\lim_{t\to a^+}\int_t^b f(x)\,\mathrm{d}x.\tag{4-4$'$}\label{u_c5s4_eq04p}\end{equation}
+
+根据算式\eqref{u_c5s4_eq04}的结果是否存在，可引入反常积分 $\displaystyle\int_a^b f(x)\,\mathrm{d}x$ 收敛与发散的定义如下：
+\begin{definition}\label{u_c5s4_def02}
+\phantomsection\label{u_c5s4_def02a}\textbf{（1）设函数 $f(x)$ 在区间 $(a,b]$ 上连续，点 $a$ 为 $f(x)$ 的瑕点，如果极限\eqref{u_c5s4_eq04}存在，那么称反常积分 $\displaystyle\int_a^b f(x)\,\mathrm{d}x$ 收敛，并称此极限为该反常积分的值；如果极限\eqref{u_c5s4_eq04}不存在，那么称反常积分 $\displaystyle\int_a^b f(x)\,\mathrm{d}x$ 发散．}
+
+类似地，设函数 $f(x)$ 在区间 $[a,b)$ 上连续，点 $b$ 为 $f(x)$ 的瑕点．任取 $t<b$，算式
+\begin{equation}\lim_{t\to b^-}\int_a^t f(x)\,\mathrm{d}x\tag{4-5}\label{u_c5s4_eq05}\end{equation}
+称为\CJKunderwave{函数 $f(x)$ 在区间 $[a,b)$ 上的反常积分}，仍然记为 $\displaystyle\int_a^b f(x)\,\mathrm{d}x$，即
+\begin{equation}\int_a^b f(x)\,\mathrm{d}x=\lim_{t\to b^-}\int_a^t f(x)\,\mathrm{d}x.\tag{4-5$'$}\label{u_c5s4_eq05p}\end{equation}
+于是有
+
+\phantomsection\label{u_c5s4_def02b}\begingroup\bfseries
+（2）设函数 $f(x)$ 在区间 $[a,b)$ 上连续，点 $b$ 为 $f(x)$ 的瑕点，如果极限\eqref{u_c5s4_eq05}存在，那么称反常积分 $\displaystyle\int_a^b f(x)\,\mathrm{d}x$ 收敛，并称此极限为该反常积分的值；如果极限

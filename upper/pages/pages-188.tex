@@ -1,0 +1,21 @@
+又由于 \(F(x)\) 是 \(F'(x)\) 的原函数，所以
+\[\int F'(x)\,\mathrm dx=F(x)+C,\]
+或记作
+\begin{equation}\int \mathrm dF(x)=F(x)+C.\tag{1-2}\label{u_c4s1_eq2}\end{equation}
+由此可见，微分运算（以记号 \(\mathrm d\) 表示）与求不定积分的运算（简称积分运算，以记号 \(\int\) 表示）是互逆的．当记号 \(\int\) 与 \(\mathrm d\) 连在一起时，或者抵消，或者抵消后差一个常数．
+\subsection{基本积分表}\label{u_c4s1_table}
+既然积分运算是微分运算的逆运算，那么很自然地可以从导数公式得到相应的积分公式．
+
+例如，因为 \(\left(\dfrac{x^{\mu+1}}{\mu+1}\right)'=x^\mu\)，所以 \(\dfrac{x^{\mu+1}}{\mu+1}\) 是 \(x^\mu\) 的一个原函数，于是
+\[\int x^\mu\,\mathrm dx=\frac{x^{\mu+1}}{\mu+1}+C\quad(\mu\ne-1).\]
+类似地可以得到其他积分公式．下面我们把一些基本的积分公式列成一个表，这个表通常叫做\CJKunderwave{基本积分表}．
+\providecommand{\TongjiPrimitiveCircle}[1]{\tikz[baseline=(x.base)]\node[draw,circle,inner sep=.05em,minimum size=1.05em,font=\scriptsize](x){#1};}
+\begin{enumerate}[label=\protect\TongjiPrimitiveCircle{\arabic*},leftmargin=2.8em,itemsep=.7em]
+\item\label{u_c4s1_table01}\(\displaystyle\int k\,\mathrm dx=kx+C\)（\(k\) 是常数），
+\item\label{u_c4s1_table02}\(\displaystyle\int x^\mu\,\mathrm dx=\frac{x^{\mu+1}}{\mu+1}+C\)（\(\mu\ne-1\)），
+\item\label{u_c4s1_table03}\(\displaystyle\int\frac{\mathrm dx}{x}=\ln|x|+C\)，
+\item\label{u_c4s1_table04}\(\displaystyle\int\frac{\mathrm dx}{1+x^2}=\arctan x+C\)，
+\item\label{u_c4s1_table05}\(\displaystyle\int\frac{\mathrm dx}{\sqrt{1-x^2}}=\arcsin x+C\)，
+\item\label{u_c4s1_table06}\(\displaystyle\int\cos x\,\mathrm dx=\sin x+C\)，
+\item\label{u_c4s1_table07}\(\displaystyle\int\sin x\,\mathrm dx=-\cos x+C\)，
+\item\label{u_c4s1_table08}\(\displaystyle\int\frac{\mathrm dx}{\cos^2x}=\int\sec^2x\,\mathrm dx=\tan x+C\)，

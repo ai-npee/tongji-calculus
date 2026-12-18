@@ -1,0 +1,27 @@
+% 图9-7：切向量与由 M 经 N 指向同一增长方向的差商。
+\begin{tikzpicture}[x=.88cm,y=.88cm,>=latex,line cap=round,line join=round,
+   every node/.style={font=\scriptsize,inner sep=.7pt}]
+  \coordinate (O) at (0,0);
+  \coordinate (M) at (.91,2.11);
+  \coordinate (N) at (1.88,1.84);
+  \draw[->,line width=.44pt] (O)--(-1.37,-.56) node[below]{$x$};
+  \draw[->,line width=.44pt] (O)--(2.94,0) node[below left]{$y$};
+  \draw[->,line width=.44pt] (O)--(0,2.99) node[left]{$z$};
+  \draw[line width=.79pt] (-.79,1.39) .. controls (-.32,1.94) and (.54,2.10) .. (M)
+     .. controls (1.20,2.13) and (1.60,1.97) .. (N)
+     .. controls (2.16,1.72) and (2.55,1.42) .. (2.72,1.31);
+  \draw[->,line width=.55pt] (O)--(M);
+  \draw[->,line width=.55pt] (O)--(N);
+  \draw[->,line width=.59pt] (M)--(2.04,2.11);
+  \draw[->,line width=.52pt] (M)--(N);
+  \draw[->,line width=.52pt] (N)--(2.83,1.58);
+  \node[below] at (O) {$O$};
+  \node[above] at (M) {$M$};
+  \node[below right] at (N) {$N$};
+  \node[left] at (-.56,1.65) {$\Gamma$};
+  \node[left] at (.70,1.61) {$\bm{f}(t_0)$};
+  \node[right] at (1.08,.97) {$\bm{f}(t_0+\Delta t)$};
+  \node[above] at (2.06,2.27) {$\bm{f}'(t_0)$};
+  \node[below] at (1.35,1.96) {$\Delta\bm{r}$};
+  \node[right] at (2.82,1.57) {$\dfrac{\Delta\bm{r}}{\Delta t}$};
+\end{tikzpicture}

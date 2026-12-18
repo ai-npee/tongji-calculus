@@ -1,0 +1,16 @@
+级数，而级数 $\sum_{n=1}^\infty(-1)^{n-1}\dfrac1n$ 是条件收敛级数．
+
+级数绝对收敛与级数收敛有以下重要关系：
+\begin{theorem}\label{l_t122_8}如果级数 $\sum_{n=1}^\infty u_n$ 绝对收敛，那么级数 $\sum_{n=1}^\infty u_n$ 必定收敛．\end{theorem}
+\begin{proof}令
+\[v_n=\frac12(u_n+|u_n|)\quad(n=1,2,\cdots).\]
+显然 $v_n\geqslant0$ 且 $v_n\leqslant|u_n|\ (n=1,2,\cdots)$．因级数 $\sum_{n=1}^\infty |u_n|$ 收敛，故由\hyperref[l_t122_2]{比较审敛法}知道，级数 $\sum_{n=1}^\infty v_n$ 收敛，从而级数 $\sum_{n=1}^\infty 2v_n$ 也收敛．而 $u_n=2v_n-|u_n|$，由收敛级数的基本性质可知
+\[\sum_{n=1}^\infty u_n=\sum_{n=1}^\infty 2v_n-\sum_{n=1}^\infty |u_n|,\]
+所以级数 $\sum_{n=1}^\infty u_n$ 收敛．\renewcommand{\qedsymbol}{}定理证毕．\end{proof}
+上述证明中引入的级数 $\sum_{n=1}^\infty v_n$，其一般项
+\[v_n=\frac12(u_n+|u_n|)=\begin{cases}u_n,&u_n>0,\\0,&u_n\leqslant0,\end{cases}\]
+可见级数 $\sum_{n=1}^\infty v_n$ 是把级数 $\sum_{n=1}^\infty u_n$ 中的负项换成 $0$ 而得的，它也就是级数 $\sum_{n=1}^\infty u_n$ 中的全体正项所构成的级数．类似可知，令
+\[w_n=\frac12(|u_n|-u_n),\]
+则 $\sum_{n=1}^\infty w_n$ 为级数 $\sum_{n=1}^\infty u_n$ 中全体负项的绝对值所构成的级数．如果级数 $\sum_{n=1}^\infty u_n$ 绝对收敛，那么级数 $\sum_{n=1}^\infty v_n$ 与 $\sum_{n=1}^\infty w_n$ 都收敛；如果级数条件收敛（即 $\sum_{n=1}^\infty u_n$ 收敛，而 $\sum_{n=1}^\infty|u_n|$ 发散），那么级数 $\sum_{n=1}^\infty v_n$ 与 $\sum_{n=1}^\infty w_n$ 都发散．
+
+\begingroup\setlength{\emergencystretch}{2em}\hyperref[l_t122_8]{定理8}说明，对于一般的级数 $\sum_{n=1}^\infty u_n$，如果我们用正项级数的审敛法判定级数 $\sum_{n=1}^\infty |u_n|$ 收敛，那么此级数收敛．这就使得一大类级数的收敛性判定问题，转%

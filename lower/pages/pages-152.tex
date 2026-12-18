@@ -1,0 +1,36 @@
+\begin{align*}
+V&=4\iint\limits_D\sqrt{4a^2-\rho^2}\rho\,\mathrm d\rho\,\mathrm d\theta
+=4\int_0^{\pi/2}\mathrm d\theta\int_0^{2a\cos\theta}\sqrt{4a^2-\rho^2}\rho\,\mathrm d\rho\\
+&=\frac{32}{3}a^3\int_0^{\pi/2}(1-\sin^3\theta)\,\mathrm d\theta
+=\frac{32}{3}a^3\left(\frac\pi2-\frac23\right).
+\end{align*}
+\end{proof}
+\subsection[\texorpdfstring{\textsuperscript{*}}{*}二重积分的换元法]{\hyperref[toc]{\texorpdfstring{\textsuperscript{*}}{*}二重积分的换元法}}\label{l_c10s2c}
+上一目得到的二重积分的变量从直角坐标变换为极坐标的变换公式，是二重积分换元法的一种特殊情形．在那里，我们把平面上同一个点 $M$，既用直角坐标 $(x,y)$ 表示，又用极坐标 $(\rho,\theta)$ 表示，它们间的关系为
+\begin{equation}
+\begin{cases}x=\rho\cos\theta,\\ y=\rho\sin\theta.\end{cases}
+\tag{2-6}\label{l_e102_6}
+\end{equation}
+也就是说，由\eqref{l_e102_6}式联系的点 $(x,y)$ 和点 $(\rho,\theta)$ 看成是同一个平面上的同一个点，只是采用不同的坐标罢了．现在，我们采用另一种观点来加以解释．把\eqref{l_e102_6}式看成是从直角坐标平面 $\rho O\theta$ 到直角坐标平面 $xOy$ 的一种变换，即对于 $\rho O\theta$ 平面上的一点 $M'(\rho,\theta)$，通过变换\eqref{l_e102_6}，变成 $xOy$ 平面上的一点 $M(x,y)$．在两个平面各自限定的某个范围内，这种变换还是一对一的（即是一一映射）．下面就采用这种观点来讨论二重积分换元法的一般情形．
+\begin{theorem*}
+设 $f(x,y)$ 在 $xOy$ 平面上的闭区域 $D$ 上连续，若变换
+\begin{equation}
+T:x=x(u,v),\,y=y(u,v)\tag{2-7}\label{l_e102_7}
+\end{equation}
+将 $uOv$ 平面上的闭区域 $D'$ 变为 $xOy$ 平面上的 $D$，且满足
+\begin{enumerate}[label=（\arabic*）,leftmargin=*]
+\item $x(u,v),y(u,v)$ 在 $D'$ 上具有一阶连续偏导数；
+\item 在 $D'$ 上雅可比式
+\[J(u,v)=\frac{\partial(x,y)}{\partial(u,v)}\ne0;\]
+\item 变换 $T:D'\to D$ 是一对一的，
+\end{enumerate}
+则有
+\begin{equation}
+\iint\limits_D f(x,y)\,\mathrm dx\,\mathrm dy
+=\iint\limits_{D'} f[x(u,v),y(u,v)]\,|J(u,v)|\,\mathrm du\,\mathrm dv .
+\tag{2-8}\label{l_e102_8}
+\end{equation}
+\end{theorem*}
+公式\eqref{l_e102_8}称为\CJKunderwave{二重积分的换元公式}．
+\begin{proof}[证]
+显然，在定理的假设下，\eqref{l_e102_8}式两端的二重积分都存在．由于二重积分与积分区域的分法无关，我们用平行于坐标轴的直线网来分割 $D'$，使得除去包含边界点的小闭区域外，其余的小闭区域都为边长是 $h$ 的正方形闭区域．任取%

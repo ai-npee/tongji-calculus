@@ -1,0 +1,28 @@
+% 图3-23(b)，原印163：吊车侧视，保持原字母及高度。
+\begin{tikzpicture}[x=8.0mm,y=7.5mm,>=Stealth,font=\scriptsize,line cap=round]
+\draw[thin] (-.48,0)--(3.37,0);
+\draw[thin] (-.19,.43)--(1.20,.43);
+\coordinate (E) at (.14,.43);
+\coordinate (F) at (1.73,2.80);
+\coordinate (D) at (2.73,4.47);
+\coordinate (C) at (2.73,3.36);
+\draw[semithick] (E)--(F)--(D)--(C)--(F);
+\draw[semithick] (1.73,2.80) rectangle (3.74,2.12);
+\draw[semithick] (C)--(3.74,2.80) (C)--(2.73,2.80);
+\foreach \coord/\place in {D/above,C/right,E/above right,F/left}
+  {\fill (\coord) circle[radius=.33mm] node[\place] {$\coord$};}
+\node[right] at (2.73,.10) {$A$};
+\node[below right,inner sep=2pt] at (2.73,2.12) {$B$};
+\draw[thin] (2.73,0)--(2.73,2.12);
+\draw[<->,thin] (2.73,.07)--(2.73,2.07) node[midway,fill=white,inner sep=1pt,right] {$h$};
+\draw[<->,thin] (1.77,2.46)--(3.70,2.46) node[midway,fill=white,inner sep=1pt] {$6\,\mathrm m$};
+\draw[thin] (3.86,2.12)--(4.11,2.12) (3.86,2.80)--(4.11,2.80);
+\draw[->,thin] (4.03,3.26)--(4.03,2.80);
+\draw[<-,thin] (4.03,2.12)--(4.03,1.68);
+\node[right] at (4.03,2.48) {$2\,\mathrm m$};
+\draw[->,thin] (-.21,.99)--(-.21,.43);
+\draw[<-,thin] (-.21,0)--(-.21,-.53);
+\node[left] at (-.24,.18) {$1.5\,\mathrm m$};
+\draw[thin] ($(E)+(.36,0)$) arc[start angle=0,end angle=55,radius=2.88mm];
+\node[above right,inner sep=.75pt] at ($(E)+(.32,.09)$) {$\varphi$};
+\end{tikzpicture}

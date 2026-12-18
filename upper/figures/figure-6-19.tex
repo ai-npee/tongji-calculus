@@ -1,0 +1,6 @@
+\begin{tikzpicture}[x=.71cm,y=.71cm,>=Latex,font=\small]
+\draw[->] (0,0)--(4.73,0) node[below]{$x$};
+\draw[thick] plot[domain=0:360,variable=\t,samples=122] ({\t/100*cos(\t)},{\t/100*sin(\t)});
+\node[above] at (3.60,0){$2\pi a$};\node[below right,inner sep=1pt] at (0,0){$O$};
+\node[right] at (2.69,-2.35){$\rho=a\theta$};
+\end{tikzpicture}

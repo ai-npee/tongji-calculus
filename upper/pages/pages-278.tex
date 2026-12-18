@@ -1,0 +1,34 @@
+\begin{example}\label{u_c6s2_ex03}
+求椭圆 $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$ 所围成的图形的面积．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+该椭圆关于两坐标轴都对称（\hyperref[u_c6s2_fig04]{图 6-4}），所以椭圆所围成的图形的面积为
+\[A=4A_1,\]
+其中 $A_1$ 为该椭圆在第一象限部分与两坐标轴所围图形的面积，因此
+\[A=4A_1=4\int_0^a y\,\mathrm{d}x.\]
+\begin{center}
+\adjustbox{max width=\linewidth,max height=.24\textheight}{\input{figures/figure-6-04.tex}}
+\captionsetup{hypcap=false,labelsep=space,font={small,bf}}\captionof{figure}{}\label{u_c6s2_fig04}
+\end{center}
+利用椭圆的参数方程
+\[\begin{cases}x=a\cos t,\\y=b\sin t\end{cases}\quad\left(0\leqslant t\leqslant\frac\pi2\right),\]
+应用定积分换元法，令 $x=a\cos t$，则
+\[y=b\sin t,\quad\mathrm{d} x=-a\sin t\,\mathrm{d}t.\]
+当 $x$ 由 0 变到 $a$ 时，$t$ 由 $\dfrac\pi2$ 变到 0，所以
+\[\begin{aligned}
+A&=4\int_{\pi/2}^0 b\sin t(-a\sin t)\,\mathrm{d}t=-4ab\int_{\pi/2}^0\sin^2t\,\mathrm{d}t\\
+&=4ab\int_0^{\pi/2}\sin^2t\,\mathrm{d}t=4ab\cdot\frac12\cdot\frac\pi2=\pi ab.
+\end{aligned}\]
+\end{proof}
+当 $a=b$ 时，就得到大家所熟悉的圆面积的公式 $A=\pi a^2$．
+\begingroup\ctexset{subsubsection={number=\arabic{subsubsection},name={,.},aftername=\enspace}}\subsubsection{极坐标情形}\label{u_c6s2_polar}\endgroup
+某些平面图形，用极坐标来计算它们的面积比较方便．
+
+设由曲线 $\rho=\rho(\theta)$ 及射线 $\theta=\alpha$、$\theta=\beta$ 围成一图形（简称为曲边扇形），现在要计算它的面积（\hyperref[u_c6s2_fig05]{图 6-5}）．这里，$\rho(\theta)$ 在 $[\alpha,\beta]$ 上连续，且 $\rho(\theta)\geqslant0$，$0<\beta-\alpha\leqslant2\pi$．
+
+由于当 $\theta$ 在 $[\alpha,\beta]$ 上变动时，极径 $\rho=\rho(\theta)$ 也随之变动，因此所求图形的面积不能直接利用扇形面积的公式 $A=\dfrac12R^2\theta$ 来计算．
+\begin{center}
+\adjustbox{max width=\linewidth,max height=.24\textheight}{\input{figures/figure-6-05.tex}}
+\captionsetup{hypcap=false,labelsep=space,font={small,bf}}\captionof{figure}{}\label{u_c6s2_fig05}
+\end{center}
+取极角 $\theta$ 为积分变量，它的变化区间为 $[\alpha,\beta]$．相应于任一小区间 $[\theta,\theta+\mathrm{d}\theta]$ 的窄曲边扇形的面积可以用半径为 $\rho=\rho(\theta)$、中心角为 $\mathrm{d}\theta$ 的扇形的面积来近似代替，从而得到这窄曲边扇形面积的近似值，即曲边扇形的面积元素

@@ -1,0 +1,8 @@
+\begin{scope}[shift={(-1.49,-.04)},x=.82cm,y=.56cm]
+ \AtlasAxes{-.09}{4.67}{-2.47}{2.56}
+ \FnTickX{1}{1}\FnTickY{1}{1}
+ \draw[atlas curve] plot[domain=.131:4.08,samples=175] (\t,{ln(\t)/ln(2.6)});
+ \draw[atlas curve] plot[domain=.131:4.08,samples=175] (\t,{-ln(\t)/ln(2.6)});
+ \node at (3.23,.98) {$a>1$};
+ \node at (3.24,-.76) {$0<a<1$};
+\end{scope}

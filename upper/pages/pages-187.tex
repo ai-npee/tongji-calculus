@@ -1,0 +1,24 @@
+\begin{center}
+\begin{minipage}[c]{.46\linewidth}\centering\input{figures/c4s1-fig01.tex}\captionof{figure}{}\label{u_c4s1_fig01}\end{minipage}\hfill
+\begin{minipage}[c]{.46\linewidth}\centering\input{figures/c4s1-fig02.tex}\captionof{figure}{}\label{u_c4s1_fig02}\end{minipage}
+\end{center}
+又知
+\[\frac{\mathrm d^2x}{\mathrm dt^2}=\frac{\mathrm dv}{\mathrm dt}=a(t)\]
+即为质点在时刻 \(t\) 时向上运动的加速度，按题意，有 \(a(t)=-g\)，即
+\[\frac{\mathrm dv}{\mathrm dt}=-g\quad\text{或}\quad\frac{\mathrm d^2x}{\mathrm dt^2}=-g.\]
+先求 \(v(t)\)．由 \(\dfrac{\mathrm dv}{\mathrm dt}=-g\)，即 \(v(t)\) 是 \(-g\) 的原函数，故
+\[v(t)=\int(-g)\,\mathrm dt=-gt+C_1,\]
+由 \(v(0)=v_0\)，得 \(v_0=C_1\)，于是
+\[v(t)=-gt+v_0.\]
+再求 \(x(t)\)．由 \(\dfrac{\mathrm dx}{\mathrm dt}=v(t)\)，即 \(x(t)\) 是 \(v(t)\) 的原函数，故
+\[x(t)=\int v(t)\,\mathrm dt=\int(-gt+v_0)\,\mathrm dt=-\frac12gt^2+v_0t+C_2,\]
+由 \(x(0)=x_0\)，得 \(x_0=C_2\)，于是所求运动规律为
+\[x=-\frac12gt^2+v_0t+x_0,\quad t\in[0,T],\]
+其中 \(T\) 表示质点落地的时刻．
+\end{proof}\end{example}
+从不定积分的定义，即可知下述关系：
+
+由于 \(\displaystyle\int f(x)\,\mathrm dx\) 是 \(f(x)\) 的原函数，所以
+\[\frac{\mathrm d}{\mathrm dx}\left[\int f(x)\,\mathrm dx\right]=f(x),\]
+或
+\begin{equation}\mathrm d\left[\int f(x)\,\mathrm dx\right]=f(x)\,\mathrm dx;\tag{1-1}\label{u_c4s1_eq1}\end{equation}

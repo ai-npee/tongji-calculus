@@ -1,0 +1,37 @@
+% 原印273：函数项级数概念与性质、第二目幂级数定义、原印脚注一则。
+那么由这函数列构成的表达式
+\begin{equation}
+ u_1(x)+u_2(x)+u_3(x)+\cdots+u_n(x)+\cdots
+ \tag{3-1}\label{l_e123_1}
+\end{equation}
+称为定义在区间 $I$ 上的（\CJKunderwave{函数项}）\CJKunderwave{无穷级数}，简称（\CJKunderwave{函数项}）\CJKunderwave{级数}．
+
+对于每一个确定的值 $x_0\in I$，函数项级数\eqref{l_e123_1}成为常数项级数
+\begin{equation}
+ u_1(x_0)+u_2(x_0)+u_3(x_0)+\cdots+u_n(x_0)+\cdots .
+ \tag{3-2}\label{l_e123_2}
+\end{equation}
+这个级数\eqref{l_e123_2}可能收敛也可能发散．如果级数\eqref{l_e123_2}收敛，就称点 $x_0$ 是函数项级数\eqref{l_e123_1}的\CJKunderwave{收敛点}；如果级数\eqref{l_e123_2}发散，就称点 $x_0$ 是函数项级数\eqref{l_e123_1}的\CJKunderwave{发散点}．函数项级数\eqref{l_e123_1}的收敛点的全体称为它的\CJKunderwave{收敛域}，发散点的全体称为它的\CJKunderwave{发散域}．
+
+对应于收敛域内的任意一个数 $x$，函数项级数成为一收敛的常数项级数，因而有一确定的和 $s$．这样，在收敛域上，函数项级数的和是 $x$ 的函数 $s(x)$，通常称 $s(x)$ 为函数项级数的\CJKunderwave{和函数}，这函数的定义域就是级数的收敛域，并写成
+\[s(x)=u_1(x)+u_2(x)+u_3(x)+\cdots+u_n(x)+\cdots.\]
+把函数项级数\eqref{l_e123_1}的前 $n$ 项的部分和记作 $s_n(x)$，则在收敛域上有
+\[\lim_{n\to\infty}s_n(x)=s(x).\]
+记 $r_n(x)=s(x)-s_n(x)$，$r_n(x)$ 叫做函数项级数的\CJKunderwave{余项}（当然，只有 $x$ 在收敛域上 $r_n(x)$ 才有意义），并有
+\[\lim_{n\to\infty}r_n(x)=0.\]
+
+\subsection{幂级数及其收敛性}\label{l_c12s3b}
+函数项级数中简单而常见的一类级数就是各项都是常数乘幂函数的函数项级数，即所谓\CJKunderwave{幂级数}，它的形式是%
+{\renewcommand{\thefootnote}{\ding{172}}\footnote{\label{l_n123_273}幂级数的一般形式是 $a_0+a_1(x-x_0)+a_2(x-x_0)^2+\cdots+a_n(x-x_0)^n+\cdots$．只要作代换 $t=x-x_0$，就可以把它化成\eqref{l_e123_3}的形式．所以取\eqref{l_e123_3}式来讨论，并不影响一般性．}}
+\begin{equation}
+ \sum_{n=0}^\infty a_nx^n=a_0+a_1x+a_2x^2+\cdots+a_nx^n+\cdots,
+ \tag{3-3}\label{l_e123_3}
+\end{equation}
+其中常数 $a_0,a_1,a_2,\cdots,a_n,\cdots$ 叫做\CJKunderwave{幂级数的系数}．例如
+\begin{gather*}
+1+x+x^2+\cdots+x^n+\cdots,\\
+1+x+\frac1{2!}x^2+\cdots+\frac1{n!}x^n+\cdots
+\end{gather*}
+都是幂级数．
+
+现在我们来讨论：对于一个给定的幂级数，它的收敛域与发散域是怎样的？

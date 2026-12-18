@@ -1,0 +1,28 @@
+\[\int_a^{+\infty} f(x)\,\mathrm dx\]
+收敛．
+
+如果 \(\displaystyle\lim_{x\to+\infty}xf(x)=d>0\)（或 \(+\infty\)），那么存在充分大的 \(x_1\)，当 \(x>x_1\) 时，必有
+\[|xf(x)-d|<\frac d2,\]
+由此得
+\[xf(x)>\frac d2.\]
+（当 \(\displaystyle\lim_{x\to+\infty}xf(x)=+\infty\) 时，可取任意正数作为 \(d\)．）令 \(\dfrac d2=N>0\)，于是在区间 \(x_1<x<+\infty\) 内不等式 \(f(x)\geq\dfrac N{x}\) 成立．根据\hyperref[u_c5s5_thm03]{比较审敛法 1} 知 \(\displaystyle\int_{x_1}^{+\infty}f(x)\,\mathrm dx\) 发散，从而反常积分 \(\displaystyle\int_a^{+\infty}f(x)\,\mathrm dx\) 发散．
+\end{proof}
+\begin{example}\label{u_c5s5_ex02} 判定反常积分 \(\displaystyle\int_1^{+\infty}\frac{\mathrm dx}{x\sqrt{1+x^2}}\) 的收敛性．
+\begin{proof}[解] 由于
+\[\lim_{x\to+\infty}x^2\cdot\frac1{x\sqrt{1+x^2}}
+=\lim_{x\to+\infty}\frac1{\sqrt{\frac1{x^2}+1}}=1,\]
+根据\hyperref[u_c5s5_thm04]{极限审敛法 1}，知所给反常积分收敛．
+\end{proof}\end{example}
+\begin{example}\label{u_c5s5_ex03} 判定反常积分 \(\displaystyle\int_1^{+\infty}\frac{x^{3/2}}{1+x^2}\,\mathrm dx\) 的收敛性．
+\begin{proof}[解] 由于
+\[\lim_{x\to+\infty}x\,\frac{x^{3/2}}{1+x^2}
+=\lim_{x\to+\infty}\frac{x^2\sqrt{x}}{1+x^2}=+\infty,\]
+根据\hyperref[u_c5s5_thm04]{极限审敛法 1}，知所给反常积分发散．
+\end{proof}\end{example}
+\begin{example}\label{u_c5s5_ex04} 判定反常积分 \(\displaystyle\int_1^{+\infty}\frac{\arctan x}{x}\,\mathrm dx\) 的收敛性．
+\begin{proof}[解] 由于
+\[\lim_{x\to+\infty}x\,\frac{\arctan x}{x}
+=\lim_{x\to+\infty}\arctan x=\frac\pi2,\]
+根据\hyperref[u_c5s5_thm04]{极限审敛法 1}，知所给反常积分发散．
+\end{proof}\end{example}
+假定反常积分的被积函数在所讨论的区间内可取正值也可取负值，对于这类反常积分的收敛性，有如下的结论：

@@ -1,0 +1,23 @@
+% 原印110 图2-10：相同的两个线性矩形与二阶交叉阴影。
+\begin{tikzpicture}[x=7.6mm,y=7.6mm,>=latex,line cap=round,font=\scriptsize]
+\begin{scope}
+\clip (0,4.75) rectangle (4.75,5.64) (4.75,0) rectangle (5.64,4.75);
+\foreach \a in {-6,-5.85,...,5.65}{\draw[thin] (\a,0)--({\a+5.7},5.7);}
+\end{scope}
+\begin{scope}
+\clip (4.75,4.75) rectangle (5.64,5.64);
+\foreach \a in {-6,-5.85,...,5.65}{\draw[thin] (\a,0)--({\a+5.7},5.7);}
+\foreach \a in {9.3,9.45,...,11.4}{\draw[thin] (\a,0)--({\a-5.7},5.7);}
+\end{scope}
+\draw[semithick] (0,0) rectangle (5.64,5.64) (0,4.75)--(5.64,4.75) (4.75,0)--(4.75,5.64);
+\node at (2.5,2.5) {$A=x_0^2$};
+\node[fill=white,inner sep=.6pt] at (2.5,5.20) {$x_0\Delta x$};
+\node[fill=white,inner sep=.6pt] at (5.18,2.4) {$x_0\Delta x$};
+\draw[thin] (0,5.64)--(0,6.04) (4.75,5.64)--(4.75,6.13) (5.64,5.64)--(5.64,6.13);
+\draw[<->,thin] (0,5.93)--(4.75,5.93) node[midway,above,inner sep=.7pt] {$x_0$};
+\draw[<->,thin] (4.75,5.93)--(5.64,5.93) node[midway,above,inner sep=.7pt] {$\Delta x$};
+\draw[thin] (5.64,0)--(6.10,0) (5.64,4.75)--(6.10,4.75) (5.64,5.64)--(6.10,5.64);
+\draw[<->,thin] (5.99,0)--(5.99,4.75) node[midway,right,inner sep=.7pt] {$x_0$};
+\draw[<->,thin] (5.99,4.75)--(5.99,5.64) node[midway,right,inner sep=.7pt] {$\Delta x$};
+\draw[thin] (5.40,5.58)--(5.83,6.12) node[right,inner sep=1pt] {$(\Delta x)^2$};
+\end{tikzpicture}

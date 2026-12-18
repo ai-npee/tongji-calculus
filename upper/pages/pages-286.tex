@@ -1,0 +1,43 @@
+的一拱（$0\leqslant\theta\leqslant2\pi$）的长度．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+弧长元素为
+\[\begin{aligned}
+\mathrm{d} s&=\sqrt{a^2(1-\cos\theta)^2+a^2\sin^2\theta}\,\mathrm{d}\theta\\
+&=a\sqrt{2(1-\cos\theta)}\,\mathrm{d}\theta=2a\sin\frac\theta2\,\mathrm{d}\theta.
+\end{aligned}\]
+从而，所求弧长
+\[s=\int_0^{2\pi}2a\sin\frac\theta2\,\mathrm{d}\theta=2a\left[-2\cos\frac\theta2\right]_0^{2\pi}=8a.\]
+\end{proof}
+\begin{example}\label{u_c6s2_ex13}
+求阿基米德螺线 $\rho=a\theta$ $(a>0)$ 相应于 $0\leqslant\theta\leqslant2\pi$ 一段（\hyperref[u_c6s2_fig19]{图 6-19}）的弧长．
+\end{example}
+\par\noindent
+\begin{minipage}[t]{.48\linewidth}\centering
+\adjustbox{max width=\linewidth,max height=.24\textheight}{\input{figures/figure-6-18.tex}}
+\captionsetup{hypcap=false,labelsep=space,font={small,bf}}\captionof{figure}{}\label{u_c6s2_fig18}
+\end{minipage}\hfill
+\begin{minipage}[t]{.48\linewidth}\centering
+\adjustbox{max width=\linewidth,max height=.24\textheight}{\input{figures/figure-6-19.tex}}
+\captionsetup{hypcap=false,labelsep=space,font={small,bf}}\captionof{figure}{}\label{u_c6s2_fig19}
+\end{minipage}\par
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+弧长元素为
+\[\mathrm{d} s=\sqrt{a^2\theta^2+a^2}\,\mathrm{d}\theta=a\sqrt{1+\theta^2}\,\mathrm{d}\theta,\]
+于是所求弧长为
+\[s=a\int_0^{2\pi}\sqrt{1+\theta^2}\,\mathrm{d}\theta
+=\frac a2\left[2\pi\sqrt{1+4\pi^2}+\ln\bigl(2\pi+\sqrt{1+4\pi^2}\bigr)\right].\]
+\end{proof}
+\subsection*{习题 6-2}\phantomsection\label{u_c6s2_exercises}\addcontentsline{toc}{subsection}{习题 6-2}
+\begin{enumerate}[label=\arabic*.,ref=\arabic*]
+\item\label{u_c6s2_q01} 求\hyperref[u_c6s2_fig20]{图 6-20}中各阴影部分的面积．
+\item\label{u_c6s2_q02} 求由下列各组曲线所围成的图形的面积：
+\begin{enumerate}[label=(\arabic*),ref=\arabic*]
+\item\label{u_c6s2_q02_p01} $y=\dfrac12x^2$ 与 $x^2+y^2=8$（两部分都要计算）；
+\item\label{u_c6s2_q02_p02} $y=\dfrac1x$ 与直线 $y=x$ 及 $x=2$；
+\item\label{u_c6s2_q02_p03} $y=\mathrm{e}^x$、$y=\mathrm{e}^{-x}$ 与直线 $x=1$；
+\item\label{u_c6s2_q02_p04} $y=\ln x$、$y$ 轴与直线 $y=\ln a$、$y=\ln b$（$b>a>0$）．
+\end{enumerate}
+\item\label{u_c6s2_q03} 求抛物线 $y=-x^2+4x-3$ 及其在点 $(0,-3)$ 和 $(3,0)$ 处的切线所围成的图形的面积．
+\item\label{u_c6s2_q04} 求抛物线 $y^2=2px$ 及其在点 $\left(\dfrac p2,p\right)$ 处的法线所围成的图形的面积．
+\item\label{u_c6s2_q05} 求由下列各曲线所围成的图形的面积：

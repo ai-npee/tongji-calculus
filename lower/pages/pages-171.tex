@@ -1,0 +1,21 @@
+如\hyperref[l_f10_40]{图10-40}所示．
+通信卫星覆盖的曲面 $\Sigma$ 是上半球面被半顶角为 $\alpha$ 的圆锥面所截得的部分．$\Sigma$ 的方程为
+\[z=\sqrt{R^2-x^2-y^2},\qquad x^2+y^2\leqslant R^2\sin^2\alpha.\]
+于是通信卫星的覆盖面积为
+\[\begin{aligned}A&=\iint_{D_{xy}}\sqrt{1+\left(\frac{\partial z}{\partial x}\right)^2+\left(\frac{\partial z}{\partial y}\right)^2}\,\mathrm dx\mathrm dy\\
+&=\iint_{D_{xy}}\frac{R}{\sqrt{R^2-x^2-y^2}}\,\mathrm dx\mathrm dy.\end{aligned}\]
+其中 $D_{xy}$ 是曲面 $\Sigma$ 在 $xOy$ 面上的投影区域，$D_{xy}=\{(x,y)\mid x^2+y^2\leqslant R^2\sin^2\alpha\}$．
+\begin{center}\begin{minipage}{.44\linewidth}\centering\captionsetup{type=figure}\adjustbox{max width=\linewidth}{\input{figures/ch10s04-fig-40.tex}}\caption{}\label{l_f10_40}\end{minipage}\end{center}
+利用极坐标，得
+\[\begin{aligned}A&=\int_0^{2\pi}\mathrm d\theta\int_0^{R\sin\alpha}\frac{R}{\sqrt{R^2-\rho^2}}\rho\,\mathrm d\rho=2\pi R\int_0^{R\sin\alpha}\frac{\rho}{\sqrt{R^2-\rho^2}}\,\mathrm d\rho\\
+&=2\pi R^2(1-\cos\alpha).\end{aligned}\]
+由于 $\cos\alpha=\dfrac{R}{R+h}$，代入上式得
+\[A=2\pi R^2\left(1-\frac{R}{R+h}\right)=2\pi R^2\cdot\frac{h}{R+h}.\]
+由此得这颗通信卫星的覆盖面积与地球表面积之比为
+\[\frac{A}{4\pi R^2}=\frac{h}{2(R+h)}=\frac{36\cdot10^3}{2(36+6.4)\cdot10^3}\approx 42.5\%.\]
+由以上结果可知，卫星覆盖了全球三分之一以上的面积，故使用三颗相隔 $\dfrac23\pi$ 角度的通信卫星就可以覆盖几乎地球全部表面．
+\subsubsection*{\optionalmark 利用曲面的参数方程求曲面的面积}
+若曲面 $S$ 由参数方程
+\[\begin{cases}x=x(u,v),\\y=y(u,v),\\z=z(u,v)\end{cases}\qquad (u,v)\in D\]
+给出，其中 $D$ 是一个平面有界闭区域，又 $x(u,v),y(u,v),z(u,v)$ 在 $D$ 上具有连续的一阶偏导数，且
+\[\frac{\partial(x,y)}{\partial(u,v)},\quad\frac{\partial(y,z)}{\partial(u,v)},\quad\frac{\partial(z,x)}{\partial(u,v)}\]

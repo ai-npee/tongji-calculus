@@ -1,0 +1,41 @@
+% 原印203：公式(2-2)至(2-4′)，习题11-2题1–3(5)。
+\begin{equation}
+ \int_L P\,\mathrm dx+Q\,\mathrm dy=\int_L(P\cos\alpha+Q\cos\beta)\,\mathrm ds,
+ \tag{2-2}\label{l_e112_2}
+\end{equation}
+其中 $\alpha(x,y)$ 与 $\beta(x,y)$ 为有向曲线弧 $L$ 在点 $(x,y)$ 处的切向量的方向角．
+
+类似地可知，空间曲线弧 $\Gamma$ 上的两类曲线积分之间有如下联系：
+\begin{equation}
+ \int_\Gamma P\,\mathrm dx+Q\,\mathrm dy+R\,\mathrm dz
+ =\int_\Gamma(P\cos\alpha+Q\cos\beta+R\cos\gamma)\,\mathrm ds,
+ \tag{2-3}\label{l_e112_3}
+\end{equation}
+其中 $\alpha(x,y,z),\beta(x,y,z),\gamma(x,y,z)$ 为有向曲线弧 $\Gamma$ 在点 $(x,y,z)$ 处的切向量的方向角．
+
+两类曲线积分之间的联系也可用向量的形式表达．例如，空间曲线弧 $\Gamma$ 上的两类曲线积分之间的联系可写成如下形式：
+\begin{equation}
+ \int_\Gamma\bm A\cdot\mathrm d\bm r=\int_\Gamma\bm A\cdot\bm\tau\,\mathrm ds
+ \tag{2-4}\label{l_e112_4}
+\end{equation}
+或
+\begin{equation}
+ \int_\Gamma\bm A\cdot\mathrm d\bm r=\int_\Gamma A_\tau\,\mathrm ds,
+ \tag{2-4$'$}\label{l_e112_4p}
+\end{equation}
+其中 $\bm A=(P,Q,R)$，$\bm\tau=(\cos\alpha,\cos\beta,\cos\gamma)$ 为有向曲线弧 $\Gamma$ 在点 $(x,y,z)$ 处的单位切向量，$\mathrm d\bm r=\bm\tau\,\mathrm ds=(\mathrm dx,\mathrm dy,\mathrm dz)$，称为\CJKunderwave{有向曲线元}，$A_\tau$ 为向量 $\bm A$ 在向量 $\bm\tau$ 上的投影．
+\Needspace{5\baselineskip}
+\begin{center}\phantomsection\label{l_x112}\textbf{习\quad 题\quad 11--2}\end{center}
+\addcontentsline{toc}{subsection}{习题 11--2}
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,leftmargin=*]
+\item\label{l_q112_1} 设 $L$ 为 $xOy$ 面内直线 $x=a$ 上的一段，证明：
+\[\int_L P(x,y)\,\mathrm dx=0.\]
+\item\label{l_q112_2} 设 $L$ 为 $xOy$ 面内 $x$ 轴上从点 $(a,0)$ 到点 $(b,0)$ 的一段直线，证明：
+\[\int_L P(x,y)\,\mathrm dx=\int_a^bP(x,0)\,\mathrm dx.\]
+\item\label{l_q112_3} 计算下列对坐标的曲线积分：
+\begin{enumerate}[label=（\arabic*）,leftmargin=*]
+\item\label{l_q112_3_1} $\displaystyle\int_L(x^2-y^2)\,\mathrm dx$，其中 $L$ 是抛物线 $y=x^2$ 上从点 $(0,0)$ 到点 $(2,4)$ 的一段弧；
+\item\label{l_q112_3_2} $\displaystyle\oint_Lxy\,\mathrm dx$，其中 $L$ 为圆周 $(x-a)^2+y^2=a^2$（$a>0$）及 $x$ 轴所围成的在第一象限内的区域的整个边界（按逆时针方向绕行）；
+\item\label{l_q112_3_3} $\displaystyle\int_Ly\,\mathrm dx+x\,\mathrm dy$，其中 $L$ 为圆周 $x=R\cos t,y=R\sin t$ 上对应 $t$ 从 0 到 $\dfrac{\pi}{2}$ 的一段弧；
+\item\label{l_q112_3_4} $\displaystyle\oint_L\frac{(x+y)\,\mathrm dx-(x-y)\,\mathrm dy}{x^2+y^2}$，其中 $L$ 为圆周 $x^2+y^2=a^2$（按逆时针方向绕行）；
+\item\label{l_q112_3_5} $\displaystyle\int_\Gamma x^2\,\mathrm dx+z\,\mathrm dy-y\,\mathrm dz$，其中 $\Gamma$ 为曲线 $x=k\theta,y=a\cos\theta,z=a\sin\theta$ 上对应 $\theta$ 从 0 到 $\pi$ 的一段弧；

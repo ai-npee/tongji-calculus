@@ -1,0 +1,16 @@
+% 原印188，第十一章正文起始。
+\chapter[曲线积分与曲面积分]{\hyperref[toc]{曲线积分与曲面积分}}\label{l_c11}
+\markboth{\protect\hyperref[l_c11]{第十一章\quad 曲线积分与曲面积分}}{}
+上一章已经把积分概念从积分范围为数轴上一个区间的情形推广到积分范围为平面或空间内的一个闭区域的情形．本章将把积分概念推广到积分范围为一段曲线弧或一片曲面{\renewcommand{\thefootnote}{\ding{172}}\footnote{\label{l_n111_1}本章讨论的都是具有有限长度的曲线和具有有限面积的曲面．}}的情形（这样推广后的积分称为曲线积分和曲面积分），并阐明有关这两种积分的一些基本内容．
+\section[对弧长的曲线积分]{\hyperref[toc]{对弧长的曲线积分}}\label{l_c11s1}
+\markright{\protect\hyperref[l_c11s1]{第一节\quad 对弧长的曲线积分}}
+\subsection[对弧长的曲线积分的概念与性质]{\hyperref[toc]{对弧长的曲线积分的概念与性质}}\label{l_c11s1a}
+\noindent\textbf{曲线形构件的质量}\quad 在设计曲线形构件时，为了合理使用材料，应该根据构件各部分受力情况，把构件上各点处的粗细程度设计得不完全一样．因此，可以认为这构件的线密度（单位长度的质量）是变量．假设这构件所处的位置在 $xOy$ 面内的一段曲线弧 $L$ 上，它的端点是 $A,B$，在 $L$ 上任一点 $(x,y)$ 处，它的线密度为 $\mu(x,y)$．现在要计算这构件的质量 $m$（\hyperref[l_f11_1]{图11-1}）．
+
+\noindent\begin{minipage}[t]{.67\linewidth}\vspace{0pt}\setlength{\parindent}{2em}\indent
+如果构件的线密度为常量，那么这构件的质量就等于它的线密度与长度的乘积．现在构件上各点处的线密度是变量，就不能直接用上述方法来计算．为了克服这个困难，可以用 $L$ 上的点 $M_1,M_2,\cdots,M_{n-1}$ 把 $L$ 分成 $n$ 个小段，取其中一小段构件 $\overset{\frown}{M_{i-1}M_i}$ 来分析．
+\end{minipage}\hfill\begin{minipage}[t]{.28\linewidth}\vspace{0pt}\centering\captionsetup{type=figure}\adjustbox{max width=\linewidth}{\input{figures/ch11s01-fig-1.tex}}\caption{}\label{l_f11_1}\end{minipage}\par
+在线密度连续变化的前提下，只要这小段很短，就可以用这小段上任一点 $(\xi_i,\eta_i)$ 处的线密度代替这小段上其他各点处的线密度，从而得到这小段构件的质量的近似值为
+\[\mu(\xi_i,\eta_i)\Delta s_i,\]
+其中 $\Delta s_i$ 表示 $\overset{\frown}{M_{i-1}M_i}$ 的长度，于是整个曲线形构件的质量
+\[m\approx\sum_{i=1}^n\mu(\xi_i,\eta_i)\Delta s_i.\]

@@ -1,0 +1,30 @@
+函数，那么 \(f(x)\) 就有无限多个原函数．
+
+第二，如果在区间 \(I\) 上 \(F(x)\) 是 \(f(x)\) 的一个原函数，那么 \(f(x)\) 的其他原函数与 \(F(x)\) 有什么关系？
+
+设 \(\Phi(x)\) 是 \(f(x)\) 的另一个原函数，即对任一 \(x\in I\) 有
+\[\Phi'(x)=f(x),\]
+于是
+\[[\Phi(x)-F(x)]'=\Phi'(x)-F'(x)=f(x)-f(x)=0.\]
+在\hyperref[u_c3s1]{第三章第一节}中已经知道，在一个区间上导数恒为零的函数必为常数，所以
+\[\Phi(x)-F(x)=C_0\quad(C_0\text{ 为某个常数}).\]
+这表明 \(\Phi(x)\) 与 \(F(x)\) 只差一个常数．因此，当 \(C\) 为任意的常数时，表达式
+\[F(x)+C\]
+就可表示 \(f(x)\) 的任意一个原函数．
+
+由以上两点说明，我们引进下述定义．
+
+\begin{definition}\label{u_c4s1_d2}
+在区间 \(I\) 上，函数 \(f(x)\) 的带有任意常数项的原函数称为 \(f(x)\)（或 \(f(x)\,\mathrm dx\)）在区间 \(I\) 上的\CJKunderwave{不定积分}，记作
+\[\int f(x)\,\mathrm dx.\]
+其中记号 \(\int\) 称为\CJKunderwave{积分号}，\(f(x)\) 称为\CJKunderwave{被积函数}，\(f(x)\,\mathrm dx\) 称为\CJKunderwave{被积表达式}，\(x\) 称为\CJKunderwave{积分变量}．
+\end{definition}
+由此定义及前面的说明可知，如果 \(F(x)\) 是 \(f(x)\) 在区间 \(I\) 上的一个原函数，那么 \(F(x)+C\) 就是 \(f(x)\) 的不定积分，即
+\[\int f(x)\,\mathrm dx=F(x)+C.\]
+因而不定积分 \(\displaystyle\int f(x)\,\mathrm dx\) 可以表示 \(f(x)\) 的任意一个原函数．
+\begin{example}\label{u_c4s1_ex01} 求 \(\displaystyle\int x^2\,\mathrm dx\)．
+\begin{proof}[解] 由于 \(\left(\dfrac{x^3}{3}\right)'=x^2\)，所以 \(\dfrac{x^3}{3}\) 是 \(x^2\) 的一个原函数，因此
+\[\int x^2\,\mathrm dx=\frac{x^3}{3}+C.\]
+\end{proof}\end{example}
+\begin{example}\label{u_c4s1_ex02} 求 \(\displaystyle\int \frac1x\,\mathrm dx\)．
+\begin{proof}[解] 当 \(x>0\) 时，由于 \((\ln x)'=\dfrac1x\)，所以 \(\ln x\) 是 \(\dfrac1x\) 在 \((0,+\infty)\) 内的一个原函数．因此，在 \((0,+\infty)\) 内，

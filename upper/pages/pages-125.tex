@@ -1,0 +1,55 @@
+% Original printed folio 125; native LaTeX. No forced page break.
+% 原印125：第三章、第一节。费马引理证明跨126。
+
+\chapter{微分中值定理与导数的应用}\label{u_c3}
+
+
+\par 上一章里，从分析实际问题中因变量相对于自变量的变化快慢出发，引进了导数概念，并讨论了导数的计算方法．本章中，我们将应用导数来研究函数以及曲线的某些性态，并利用这些知识解决一些实际问题．为此，先要介绍微分学的几个中值定理，它们是导数应用的理论基础．\par
+
+
+\section{微分中值定理}\label{u_c3s1}
+
+
+\par 我们先讲罗尔（Rolle）定理，然后根据它推出拉格朗日（Lagrange）中值定理和柯西（Cauchy）中值定理．\par
+
+
+\subsection{罗尔定理}\label{u_c3s1_rolle_section}
+
+
+\par\noindent \begin{minipage}[c]{.53\linewidth}
+%
+
+
+\par 首先，我们观察\hyperref[u_c3s1_fig01]{图 3-1}．设曲线弧 $\overset{\frown}{AB}$ 是函数 $y=f(x)\ (x\in[a,b])$ 的图形．这是一条连续的曲线弧，除端点外处处有不垂直于 $x$ 轴的切线，且两个端点的纵坐标相等，即 $f(a)=f(b)$．可以发现在曲线弧的最高点 $C$ 处或最低点 $D$ 处，曲线有水平的切线．如果记点 $C$ 的横坐标为 $\xi$，那么就有 $f'(\xi)=0$．现在用分析语言把这个几何现象描述出来，就可得下面的罗尔定理．为了应用方便，先介绍费马（Fermat）引理．\par
+
+
+\end{minipage}\hfill\begin{minipage}[c]{.44\linewidth}
+
+\centering
+\setcounter{figure}{0}
+\input{figures/rolle-curve.tex}
+\captionof{figure}{}\label{u_c3s1_fig01}
+
+\end{minipage}\par
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{费马引理}]\phantomsection\label{u_c3s1_fermat}
+\begingroup\bfseries 设函数 $f(x)$ 在点 $x_0$ 的某邻域 $U(x_0)$ 内有定义，并且在 $x_0$ 处可导，如果对任意的 $x\in U(x_0)$，有
+
+\[f(x)\leqslant f(x_0)\qquad(\text{或 }f(x)\geqslant f(x_0)),\]
+
+
+\par\noindent 那么 $f'(x_0)=0$．\par
+
+\endgroup
+\end{trivlist}
+
+
+\begin{proof}[证]
+不妨设 $x\in U(x_0)$ 时，$f(x)\leqslant f(x_0)$（如果 $f(x)\geqslant f(x_0)$，可以类似地证明）．于是，对于 $x_0+\Delta x\in U(x_0)$，有
+
+\[f(x_0+\Delta x)\leqslant f(x_0),\]
+
+
+\par\noindent 从而当 $\Delta x>0$ 时，\par

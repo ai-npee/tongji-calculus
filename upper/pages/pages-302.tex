@@ -1,0 +1,29 @@
+% 原印302顶部，习题7-1第7题止；本叶中部接第二节。
+\item\label{u_c7s1_q07} 一个半球体形状的雪堆，其体积融化率与半球面面积 $A$ 成正比，比例系数 $k>0$．假设在融化过程中雪堆始终保持半球体状，已知半径为 $r_0$ 的雪堆在开始融化的 $3$ 小时内，融化了其体积的 $\dfrac78$，问雪堆全部融化需要多少小时？
+\end{enumerate}
+\section{可分离变量的微分方程}\label{u_c7s2}
+本节至第四节，我们讨论一阶微分方程
+\begin{equation}y'=f(x,y)\tag{2-1}\label{u_c7s2_eq01}\end{equation}
+的一些解法．
+
+一阶微分方程有时也写成如下的对称形式：
+\begin{equation}P(x,y)\,\mathrm{d}x+Q(x,y)\,\mathrm{d}y=0.\tag{2-2}\label{u_c7s2_eq02}\end{equation}
+在方程\eqref{u_c7s2_eq02}中，变量 $x$ 与 $y$ 对称，它既可看作是以 $x$ 为自变量 $y$ 为因变量的方程
+\[\frac{\mathrm{d} y}{\mathrm{d} x}=-\frac{P(x,y)}{Q(x,y)}\]
+（这时 $Q(x,y)\ne0$），也可看作是以 $y$ 为自变量 $x$ 为因变量的方程
+\[\frac{\mathrm{d} x}{\mathrm{d} y}=-\frac{Q(x,y)}{P(x,y)}\]
+（这时 $P(x,y)\ne0$）．
+
+在\ifcsname r@u_c7s1_ex01\endcsname\hyperref[u_c7s1_ex01]{第一节的例 1}\else 第一节的例 1\fi{}中，我们遇到一阶微分方程
+\[\frac{\mathrm{d} y}{\mathrm{d} x}=2x,\]
+或
+\[\mathrm{d} y=2x\,\mathrm{d}x.\]
+把上式两端积分就得到这个方程的通解
+\[y=x^2+C.\]
+但是并不是所有的一阶微分方程都能这样求解．例如，对于一阶微分方程
+\begin{equation}\frac{\mathrm{d} y}{\mathrm{d} x}=2xy^2,\tag{2-3}\label{u_c7s2_eq03}\end{equation}
+就不能像上面那样用直接对两端积分的方法求出它的通解．这是什么缘故呢？
+
+原因是方程\eqref{u_c7s2_eq03}的右端含有与 $x$ 存在函数关系的变量 $y$，积分
+\[\int 2xy^2\,\mathrm{d}x\]
+求不出来，这是困难所在．为了解决这个困难，在方程\eqref{u_c7s2_eq03}的两端同时乘 $\dfrac{\mathrm{d} x}{y^2}$，使

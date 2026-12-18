@@ -1,0 +1,15 @@
+% 图9-9：P0 与 P 在同一条方向射线上，单位向量 e_l 正向标示。
+\begin{tikzpicture}[x=.93cm,y=.93cm,>=latex,line cap=round,line join=round,
+  every node/.style={font=\scriptsize,inner sep=.8pt}]
+  \coordinate (O) at (0,0);
+  \coordinate (Pz) at (.57,.88);
+  \coordinate (P) at (1.54,1.68);
+  \draw[->,line width=.48pt] (O)--(3,0) node[below left]{$x$};
+  \draw[->,line width=.48pt] (O)--(0,2.91) node[left]{$y$};
+  \draw[->,line width=.54pt] (Pz)--(2.46,2.44) node[below right]{$l$};
+  \draw[->,line width=.65pt] (Pz)--(.98,1.22);
+  \node[below right] at (Pz) {$P_0(x_0,y_0)$};
+  \fill (P) circle[radius=1.18pt] node[right]{$P(x,y)$};
+  \node[above left] at (.95,1.19) {$\bm{e}_l$};
+  \node[below left] at (O) {$O$};
+\end{tikzpicture}

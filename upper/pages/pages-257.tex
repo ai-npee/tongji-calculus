@@ -1,0 +1,24 @@
+那么称反常积分 $\displaystyle\int_{-\infty}^b f(x)\,\mathrm{d}x$ 发散．\endgroup
+
+设函数 $f(x)$ 在区间 $(-\infty,+\infty)$ 上连续，反常积分 $\displaystyle\int_{-\infty}^0 f(x)\,\mathrm{d}x$ 与反常积分 $\displaystyle\int_0^{+\infty} f(x)\,\mathrm{d}x$ 之和称为\CJKunderwave{函数 $f(x)$ 在无穷区间 $(-\infty,+\infty)$ 上的反常积分}，记为\newline $\displaystyle\int_{-\infty}^{+\infty} f(x)\,\mathrm{d}x$，即
+\begin{equation}\int_{-\infty}^{+\infty} f(x)\,\mathrm{d}x=\int_{-\infty}^0 f(x)\,\mathrm{d}x+\int_0^{+\infty} f(x)\,\mathrm{d}x.\tag{4-3}\label{u_c5s4_eq03}\end{equation}
+
+\phantomsection\label{u_c5s4_def01c}\textbf{（3）设函数 $f(x)$ 在区间 $(-\infty,+\infty)$ 上连续，如果反常积分 $\displaystyle\int_{-\infty}^0f(x)\,\mathrm{d}x$ 与反常积分 $\displaystyle\int_0^{+\infty}f(x)\,\mathrm{d}x$ 均收敛，那么称反常积分 $\displaystyle\int_{-\infty}^{+\infty} f(x)\,\mathrm{d}x$ 收敛，并称反常积分 $\displaystyle\int_{-\infty}^0 f(x)\,\mathrm{d}x$ 的值与反常积分 $\displaystyle\int_0^{+\infty}f(x)\,\mathrm{d}x$ 的值之和为反常积分 $\displaystyle\int_{-\infty}^{+\infty} f(x)\,\mathrm{d}x$ 的值，否则就称反常积分 $\displaystyle\int_{-\infty}^{+\infty} f(x)\,\mathrm{d}x$ 发散．}
+\end{definition}
+上述反常积分统称为\CJKunderwave{无穷限的反常积分}．
+
+由上述定义及\ifcsname r@u_c5s2_thm03\endcsname\hyperref[u_c5s2_thm03]{牛顿--莱布尼茨公式}\else 牛顿--莱布尼茨公式\fi{}，可得如下结果：
+
+设 $F(x)$ 为 $f(x)$ 在 $[a,+\infty)$ 上的一个原函数，若 $\displaystyle\lim_{x\to+\infty}F(x)$ 存在，则反常积分
+\[\int_a^{+\infty} f(x)\,\mathrm{d}x=\lim_{x\to+\infty} F(x)-F(a);\]
+若 $\displaystyle\lim_{x\to+\infty}F(x)$ 不存在，则反常积分 $\displaystyle\int_a^{+\infty} f(x)\,\mathrm{d}x$ 发散．
+
+若记 $F(+\infty)=\displaystyle\lim_{x\to+\infty}F(x)$，$[F(x)]_a^{+\infty}=F(+\infty)-F(a)$，则当 $F(+\infty)$ 存在时，
+\[\int_a^{+\infty} f(x)\,\mathrm{d}x=[F(x)]_a^{+\infty};\]
+当 $F(+\infty)$ 不存在时，反常积分 $\displaystyle\int_a^{+\infty}f(x)\,\mathrm{d}x$ 发散．
+
+类似地，若在 $(-\infty,b]$ 上 $F'(x)=f(x)$，则当 $F(-\infty)$ 存在时，
+\[\int_{-\infty}^b f(x)\,\mathrm{d}x=[F(x)]_{-\infty}^{b};\]
+当 $F(-\infty)$ 不存在时，反常积分 $\displaystyle\int_{-\infty}^b f(x)\,\mathrm{d}x$ 发散．
+
+若在 $(-\infty,+\infty)$ 内 $F'(x)=f(x)$，则当 $F(-\infty)$ 与 $F(+\infty)$ 都存在时，

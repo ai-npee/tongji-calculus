@@ -1,0 +1,54 @@
+% Original printed folio 022; native LaTeX. No forced page break.
+% 原印022；原PDF物理037；须按印号拼流，不单独编译。
+% pages-022: proof is part of the example on pages-021.
+
+\begin{proof}[证]
+$|x_n-a|=\left|\dfrac{n+(-1)^{n-1}}n-1\right|=\dfrac1n$，
+
+\par\noindent $\forall\,\varepsilon>0$，为了使 $|x_n-a|<\varepsilon$，只要
+
+\[\frac1n<\varepsilon\quad\text{或}\quad n>\frac1\varepsilon.\]
+
+这个 $\dfrac1\varepsilon$ 是一个确定的实数，而对于任何一个实数都有无穷多个大于它的正整数存在，所以，任取一个大于 $\dfrac1\varepsilon$ 的正整数作为 $N$，则当 $n>N$ 时，就有
+
+\[\left|\frac{n+(-1)^{n-1}}n-1\right|<\varepsilon,\]
+
+即
+
+\[\lim_{n\to\infty}\frac{n+(-1)^{n-1}}n=1.\]
+\par
+
+\end{proof}
+
+
+\end{example}
+
+% pages-022: proof of example 1 is in limit_proof.tex.
+\setcounter{example}{1}
+\begin{example}
+\label{u_c1s2_q_ex2}已知 $x_n=\dfrac{(-1)^n}{(n+1)^2}$，证明数列 $\{x_n\}$ 的极限是 $0$．
+
+\begin{proof}[证]
+$|x_n-a|=\left|\dfrac{(-1)^n}{(n+1)^2}-0\right|=\dfrac1{(n+1)^2}<\dfrac1{n^2}$．
+
+\par $\forall\,\varepsilon>0$ 为了使 $|x_n-a|<\varepsilon$，只要
+
+\[\frac1{n^2}<\varepsilon\quad\text{或}\quad n>\frac1{\sqrt\varepsilon},\]
+
+这个 $\dfrac1{\sqrt\varepsilon}$ 是一个确定的实数，大于 $\dfrac1{\sqrt\varepsilon}$ 的正整数有无穷多个存在，任取其中一个作为 $N$，则当 $n>N$ 时，就有
+
+\[\left|\frac{(-1)^n}{(n+1)^2}-0\right|<\varepsilon,\]
+
+即
+
+\[\lim_{n\to\infty}\frac{(-1)^n}{(n+1)^2}=0.\]
+\par
+
+\end{proof}
+
+\end{example}
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{注意}]
+\begingroup\bfseries 在利用数列极限的定义来论证某个数 $a$ 是数列 $\{x_n\}$ 的极限时，重要的是对于任意给定的正数 $\varepsilon$，要能够指出定义中所说的这种正整数 $N$ 确实存在．如果知道 $|x_n-a|$ 小于某个量（这个量与 $n$ 存在函数关系），那么当这个量小于 $\varepsilon$ 时，$|x_n-a|<\varepsilon$ 当然也成立．若令这个量小于 $\varepsilon$ 能推出符合定义要求的正整数 $N$ 必定存在，就可采用这种方法．\hyperref[u_c1s2_q_ex2]{例 2}便是这样做的．当然，在利用极限定义证明极限时，如果能具体找出一个满足定义要求的正整数 $N$，那么也就证明了这种 $N$ 的%

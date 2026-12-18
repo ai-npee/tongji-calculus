@@ -1,0 +1,20 @@
+\begin{tikzpicture}[>={Stealth[length=6.7pt,width=3.45pt,inset=.7pt]},line cap=round,line join=round,inner sep=1.15pt,line width=.85pt,x=.742cm,y=.742cm]
+\draw[->,line width=.56pt] (0,-1.85) -- (0,2.12) node[right] {$z$};
+\draw[->,line width=.56pt] (-3.40,0) -- (3.78,0) node[below left] {$x$};
+\draw[->,line width=.56pt] (-.90,-1.04) -- (1.26,1.44) node[above left] {$y$};
+\node[below right] at (0,0) {$O$};
+\foreach \s in {-1,1}{
+  \begin{scope}[xscale=\s]
+  \shade[inner color=white,outer color=black!82,draw=black,line width=.90pt]
+   (.98,0) .. controls (.98,.61) and (1.76,1.43) .. (2.48,1.43)
+   .. controls (3.21,1.43) and (3.20,-1.43) .. (2.48,-1.43)
+   .. controls (1.76,-1.43) and (.98,-.61) .. (.98,0) -- cycle;
+  \draw[line width=.65pt] (2.48,1.43) .. controls (1.76,1.43) and (1.75,-1.43) .. (2.48,-1.43);
+  \draw[line width=.55pt] (2.48,1.43) -- (2.48,-1.43);
+  \draw[line width=.57pt] (.98,0) .. controls (1.02,-.47) and (1.84,-.72) .. (2.36,-.44)
+   .. controls (2.69,-.26) and (2.79,.22) .. (2.94,.54);
+  \draw[line width=.54pt,dashed] (.98,0) .. controls (1.09,.39) and (2.02,.72) .. (2.94,.54) 
+  (.98,0) -- (2.97,0);
+  \end{scope}
+}
+\end{tikzpicture}

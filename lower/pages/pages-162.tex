@@ -1,0 +1,20 @@
+\[\iint_{D_{xy}}F(x,y)\,\mathrm d\sigma=\iint_{D_{xy}}\left[\int_{z_1(x,y)}^{z_2(x,y)}f(x,y,z)\,\mathrm dz\right]\mathrm d\sigma.\]
+假如闭区域
+\[D_{xy}=\{(x,y)\mid y_1(x)\leqslant y\leqslant y_2(x),a\leqslant x\leqslant b\},\]
+把这个二重积分化为二次积分，于是得到三重积分的计算公式
+\begin{equation}\label{l_e103_2}\iiint_\Omega f(x,y,z)\,\mathrm dv=\int_a^b\mathrm dx\int_{y_1(x)}^{y_2(x)}\mathrm dy\int_{z_1(x,y)}^{z_2(x,y)} f(x,y,z)\,\mathrm dz.\tag{3-2}\end{equation}
+公式 \eqref{l_e103_2} 把三重积分化为先对 $z$、次对 $y$、最后对 $x$ 的\CJKunderwave{三次积分}．
+
+如果平行于 $x$ 轴或 $y$ 轴且穿过闭区域 $\Omega$ 内部的直线与 $\Omega$ 的边界曲面 $S$ 相交不多于两点，也可把闭区域 $\Omega$ 投影到 $yOz$ 面上或 $xOz$ 面上，这样便可把三重积分化为按其他顺序的三次积分．如果平行于坐标轴且穿过闭区域 $\Omega$ 内部的直线与边界曲面 $S$ 的交点多于两个，也可像处理二重积分那样，把 $\Omega$ 分成若干部分，使 $\Omega$ 上的三重积分化为各部分闭区域上的三重积分的和．
+\begin{example}\label{l_ex103_1}计算三重积分 $\iiint_\Omega x\,\mathrm dx\mathrm dy\mathrm dz$，其中 $\Omega$ 为三个坐标面及平面 $x+2y+z=1$ 所围成的闭区域．\end{example}
+\noindent\textbf{解}\quad 作闭区域 $\Omega$ 如\hyperref[l_f10_30]{图10-30}所示．
+
+将 $\Omega$ 投影到 $xOy$ 面上，得投影区域 $D_{xy}$ 为三角形闭区域 $OAB$．直线 $OA,OB$ 及 $AB$ 的方程依次为 $y=0,x=0$ 及 $x+2y=1$，所以
+\[D_{xy}=\left\{(x,y)\,\middle|\,0\leqslant y\leqslant\frac{1-x}{2},0\leqslant x\leqslant1\right\}.\]
+在 $D_{xy}$ 内任取一点 $(x,y)$，过此点作平行于 $z$ 轴的直线，该直线通过平面 $z=0$ 穿入 $\Omega$ 内，然后通过平面 $z=1-x-2y$ 穿出 $\Omega$ 外．
+\begin{center}\begin{minipage}{.49\linewidth}\centering\captionsetup{type=figure}\adjustbox{max width=\linewidth}{\input{figures/ch10s03-fig-30.tex}}\caption{}\label{l_f10_30}\end{minipage}\end{center}
+于是，由公式 \eqref{l_e103_2} 得
+\[\begin{aligned}\iiint_\Omega x\,\mathrm dx\mathrm dy\mathrm dz&=\int_0^1\mathrm dx\int_0^{(1-x)/2}\mathrm dy\int_0^{1-x-2y}x\,\mathrm dz\\
+&=\int_0^1 x\,\mathrm dx\int_0^{(1-x)/2}(1-x-2y)\,\mathrm dy\\
+&=\frac14\int_0^1(x-2x^2+x^3)\,\mathrm dx=\frac1{48}.\end{aligned}\]
+有时，我们计算一个三重积分也可以化为先计算一个二重积分、再计算一个定积分，即有下述计算公式．

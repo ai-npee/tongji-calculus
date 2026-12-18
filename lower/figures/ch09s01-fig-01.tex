@@ -1,0 +1,20 @@
+% 图9-1：点集E及P_1/P_2/P_3的邻域。
+\begin{tikzpicture}[x=.91cm,y=.91cm,semithick,line cap=round,
+  every node/.style={inner sep=1pt,font=\small}]
+  \foreach \px/\py/\pt in {.52/1.68/1,2.32/2.05/2,1.563/2.711/3}{
+    \fill[black!31] (\px,\py) circle[radius=.22];
+    \begin{scope}
+      \clip (\px,\py) circle[radius=.22];
+      \foreach \j in {-3,-2,...,3}
+        \foreach \k in {-3,-2,...,3}
+          \fill[black!49] ({\px+.057*\j+.014*sin(19*\j+53*\k)},{\py+.055*\k+.013*cos(41*\j-34*\k)}) circle[radius=.011];
+    \end{scope}
+    \draw[densely dashed,line width=.26pt] (\px,\py) circle[radius=.22];
+    \fill (\px,\py) circle[radius=.045];
+    \node[anchor=west] at ({\px+.23},\py) {$P_{\pt}$};
+  }
+  \draw plot[domain=0:360,samples=91,variable=\theta]
+    ({.6+.85*cos(\theta)*cos(26)+1.61*sin(\theta)*sin(26)},
+     {1.56-.85*cos(\theta)*sin(26)+1.61*sin(\theta)*cos(26)})--cycle;
+  \node[anchor=west] at (-.19,.43) {$E$};
+\end{tikzpicture}

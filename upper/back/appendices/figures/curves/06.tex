@@ -1,0 +1,11 @@
+\begin{scope}[shift={(.01,.07)},x=.65cm,y=.65cm]
+ \AtlasAxes{-2.52}{2.62}{-2.06}{2.12}
+ \draw[atlas detail] (-2.49,1.49)--(1.09,-2.09);
+ \foreach \swap in {0,1}{
+  \ifnum\swap=0\relax\begin{scope}\else\begin{scope}[cm={0,1,1,0,(0,0)}]\fi
+  \draw[atlas curve] plot[domain=0:1,samples=100] ({3*\t/(1+(\t)^3)},{3*(\t)^2/(1+(\t)^3)});
+  \draw[atlas curve] plot[domain=-.63:0,samples=115] ({3*\t/(1+(\t)^3)},{3*(\t)^2/(1+(\t)^3)});
+  \end{scope}}
+ \node[below] at (-.75,-.02) {$a$};
+ \node[left] at (-.02,-.76) {$a$};
+\end{scope}

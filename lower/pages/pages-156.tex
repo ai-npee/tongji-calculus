@@ -1,0 +1,32 @@
+上述二重积分直接化为二次积分计算比较麻烦．现采用换元法．令 $u=x+y,v=\dfrac yx$，则 $x=\dfrac{u}{1+v},y=\dfrac{uv}{1+v}$．在这变换下，$D$ 的边界 $x+y=c,x+y=d,y=ax,y=bx$ 依次与 $u=c,u=d,v=a,v=b$ 对应．后者构成与 $D$ 对应的闭区域 $D'$ 的边界．于是
+\[D'=\{(u,v)\mid c\leqslant u\leqslant d,\,a\leqslant v\leqslant b\},\]
+如\hyperref[l_f10_26b]{图\,10--26(b)}所示．又雅可比式
+\[J=\frac{\partial(x,y)}{\partial(u,v)}=\frac{u}{(1+v)^2}\ne0,\quad (u,v)\in D'.\]
+从而所求面积为
+\begin{align*}
+\iint\limits_D\mathrm dx\,\mathrm dy&=\iint\limits_{D'}\frac{u}{(1+v)^2}\,\mathrm du\,\mathrm dv
+=\int_a^b\frac{\mathrm dv}{(1+v)^2}\int_c^du\,\mathrm du\\
+&=\frac{(b-a)(d^2-c^2)}{2(1+a)(1+b)}.
+\end{align*}
+\end{proof}
+\begin{example}\label{l_ex102_9}
+计算 $\iint\limits_D\sqrt{1-\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}}\,\mathrm dx\,\mathrm dy$，其中 $D$ 为椭圆 $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$ 所围成的闭区域．
+\end{example}
+\begin{proof}[解]
+作广义极坐标变换
+\[\begin{cases}x=a\rho\cos\theta,\\y=b\rho\sin\theta,\end{cases}\]
+其中 $a>0,b>0,\rho\geqslant0,0\leqslant\theta\leqslant2\pi$．在这变换下，与 $D$ 对应的闭区域为 $D'=\{(\rho,\theta)\mid0\leqslant\rho\leqslant1,0\leqslant\theta\leqslant2\pi\}$，雅可比式
+\[J=\frac{\partial(x,y)}{\partial(\rho,\theta)}=ab\rho.\]
+$J$ 在 $D'$ 内仅当 $\rho=0$ 处为零，故换元公式仍成立，从而有
+\[
+\iint\limits_D\sqrt{1-\frac{x^2}{a^2}-\frac{y^2}{b^2}}\,\mathrm dx\,\mathrm dy
+=\iint\limits_{D'}\sqrt{1-\rho^2}\,ab\rho\,\mathrm d\rho\,\mathrm d\theta=\frac23\pi ab .
+\]
+\end{proof}
+\subsection*{\hyperref[toc]{习题10-2}}\label{l_c10s2ex}
+\addcontentsline{toc}{subsection}{习题10-2}
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,leftmargin=*]
+\item\label{l_q102_1} 计算下列二重积分：
+\begin{enumerate}[label=（\arabic*）,leftmargin=*]
+\item\label{l_q102_1_1} $\displaystyle\iint\limits_D(x^2+y^2)\,\mathrm d\sigma$，其中 $D=\{(x,y)\mid |x|\leqslant1,|y|\leqslant1\}$；
+\item\label{l_q102_1_2} $\displaystyle\iint\limits_D(3x+2y)\,\mathrm d\sigma$，其中 $D$ 是由两坐标轴及直线 $x+y=2$ 所围成的闭区域；

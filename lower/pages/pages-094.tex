@@ -1,0 +1,62 @@
+% 原书印页 94
+
+\par\indent 容易证明：向量值函数 $\bm{f}(t)$ 当 $t\to t_0$ 时的极限存在的充分必要条件是：$\bm{f}(t)$ 的三个分量函数 $f_1(t),f_2(t),f_3(t)$ 当 $t\to t_0$ 时的极限都存在；在函数 $\bm{f}(t)$ 当 $t\to t_0$ 时的极限存在时，其极限
+ 
+\begin{equation}
+\lim_{t\to t_0}\bm{f}(t)=\left(\lim_{t\to t_0}f_1(t),\lim_{t\to t_0}f_2(t),\lim_{t\to t_0}f_3(t)\right).\tag{6-5}\label{l_e96_5}
+\end{equation}\par
+
+
+\par\indent 设向量值函数 $\bm{f}(t)$ 在点 $t_0$ 的某一邻域内有定义，若
+ 
+\[\lim_{t\to t_0}\bm{f}(t)=\bm{f}(t_0),\]
+
+ 
+\par\noindent 则称\CJKunderwave{向量值函数 $\bm{f}(t)$ 在 $t_0$ 连续}．\par\par
+
+
+\par\indent 向量值函数 $\bm{f}(t)$ 在 $t_0$ 连续的充分必要条件是：$\bm{f}(t)$ 的三个分量函数 $f_1(t),f_2(t),f_3(t)$ 都在 $t_0$ 连续．\par
+
+
+\par\indent 设向量值函数 $\bm{f}(t),t\in D$．若 $D_1\subset D$，$\bm{f}(t)$ 在 $D_1$ 中的每一点处都连续，则称 $\bm{f}(t)$ 在 $D_1$ 上连续，并称 $\bm{f}(t)$ 是 $D_1$ 上的连续函数．\par
+
+
+\par\indent 下面给出向量值函数的导数（或导向量）的定义．\par
+
+
+\begin{definition}
+\label{l_def96_3}设向量值函数 $\bm{r}=\bm{f}(t)$ 在点 $t_0$ 的某一邻域内有定义，如果
+ 
+\[\lim_{\Delta t\to0}\frac{\Delta\bm{r}}{\Delta t}
+ =\lim_{\Delta t\to0}\frac{\bm{f}(t_0+\Delta t)-\bm{f}(t_0)}{\Delta t}\]
+
+ 
+\par\noindent 存在，那么就称这个极限向量为\CJKunderwave{向量值函数 $\bm{r}=\bm{f}(t)$ 在 $t_0$ 处的导数}或\CJKunderwave{导向量}，记作 $\bm{f}'(t_0)$ 或 $\left.\dfrac{\mathrm d\bm{r}}{\mathrm dt}\right|_{t=t_0}$．\par
+\end{definition}
+
+
+\par\indent 设向量值函数 $\bm{r}=\bm{f}(t),t\in D$．若 $D_1\subset D$，$\bm{f}(t)$ 在 $D_1$ 中的每一点 $t$ 处都存在导向量 $\bm{f}'(t)$（或 $\dfrac{\mathrm d\bm{r}}{\mathrm dt}$），则称 $\bm{f}(t)$ 在 $D_1$ 上可导．\par
+
+
+\par\indent 向量值函数 $\bm{f}(t)$ 在 $t_0$ 可导（即存在导数）的充分必要条件是：$\bm{f}(t)$ 的三个分量函数 $f_1(t),f_2(t),f_3(t)$ 都在 $t_0$ 可导；当 $\bm{f}(t)$ 在 $t_0$ 可导时，其导数
+ 
+\begin{equation}
+\bm{f}'(t_0)=f'_1(t_0)\bm{i}+f'_2(t_0)\bm{j}+f'_3(t_0)\bm{k}.\tag{6-6}\label{l_e96_6}
+\end{equation}\par
+
+
+\par\indent 向量值函数的导数运算法则与数量函数的导数运算法则的形式相同，现列出如下：\par
+
+
+\par\indent 设 $\bm{u}(t),\bm{v}(t)$ 是可导的向量值函数，$\bm{C}$ 是常向量，$c$ 是任一常数，$\varphi(t)$ 是可导的数量函数，则
+ 
+\begin{enumerate}[label={(\arabic*)},ref=\arabic*,leftmargin=*]
+%
+ 
+\item $\dfrac{\mathrm d}{\mathrm dt}\bm{C}=\bm{0}$；
+
+ 
+\item $\dfrac{\mathrm d}{\mathrm dt}[c\bm{u}(t)]=c\bm{u}'(t)$；
+
+ 
+\item $\dfrac{\mathrm d}{\mathrm dt}[\bm{u}(t)\pm\bm{v}(t)]=\bm{u}'(t)\pm\bm{v}'(t)$；

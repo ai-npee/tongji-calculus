@@ -1,0 +1,12 @@
+\begin{tikzpicture}[>={Stealth[length=6.7pt,width=3.45pt,inset=.7pt]},line cap=round,line join=round,inner sep=1.15pt,line width=.85pt,x=.87cm,y=.87cm]
+\coordinate (N) at (.79,.33); \coordinate (P) at (-.51,.59); \coordinate (Q) at (.79,2.13);
+\shade[top color=white,bottom color=black!83,shading angle=112,draw=black]
+   (-1.67,-.24) -- (1.83,-.24) -- (2.80,1.25) -- (-.72,1.25) -- cycle;
+\draw[line width=.69pt] (P) node[below left] {$P_1$} -- (N) node[below right] {$N$} -- (Q) node[right] {$P_0$};
+\draw[->] (Q) -- (.79,3.37) node[right] {$\bm{n}$};
+\draw[->] (P) -- (Q);
+\draw[line width=.55pt] (Q) -- (1.38,2.83);
+\draw[line width=.54pt] (.79,2.47) arc (90:49.88:.34);
+\node at (.98,2.64) {$\theta$};
+\draw[line width=.49pt] (.61,.37) -- (.61,.55) -- (.79,.52);
+\end{tikzpicture}

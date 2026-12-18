@@ -1,0 +1,48 @@
+% 原书印页 89
+ 
+\begin{equation}
+\begin{aligned}
+ \frac{\partial u}{\partial x}&=-\frac1J\frac{\partial(F,G)}{\partial(x,v)}
+  =-\frac{\begin{vmatrix}F_x&F_v\\G_x&G_v\end{vmatrix}}{\begin{vmatrix}F_u&F_v\\G_u&G_v\end{vmatrix}},\\[.24em]
+ \frac{\partial v}{\partial x}&=-\frac1J\frac{\partial(F,G)}{\partial(u,x)}
+  =-\frac{\begin{vmatrix}F_u&F_x\\G_u&G_x\end{vmatrix}}{\begin{vmatrix}F_u&F_v\\G_u&G_v\end{vmatrix}},\\[.24em]
+ \frac{\partial u}{\partial y}&=-\frac1J\frac{\partial(F,G)}{\partial(y,v)}
+  =-\frac{\begin{vmatrix}F_y&F_v\\G_y&G_v\end{vmatrix}}{\begin{vmatrix}F_u&F_v\\G_u&G_v\end{vmatrix}},\\[.24em]
+ \frac{\partial v}{\partial y}&=-\frac1J\frac{\partial(F,G)}{\partial(u,y)}
+  =-\frac{\begin{vmatrix}F_u&F_y\\G_u&G_y\end{vmatrix}}{\begin{vmatrix}F_u&F_v\\G_u&G_v\end{vmatrix}}.
+ \end{aligned}\tag{5-6}\label{l_e95_6}
+\end{equation}
+\end{implicitfunctiontheorem}
+
+
+\par\indent 这个定理我们不证．与前两个定理类似，下面仅就公式\hyperref[l_e95_6]{(5-6)}作如下推导．\par
+
+
+\par\indent 由于
+ 
+\[F[x,y,u(x,y),v(x,y)]\equiv0,\qquad G[x,y,u(x,y),v(x,y)]\equiv0,\]
+
+ 
+\par\noindent 将恒等式两边分别对 $x$ 求导，应用复合函数求导法则得\par
+
+ 
+\[\begin{cases}
+ F_x+F_u\dfrac{\partial u}{\partial x}+F_v\dfrac{\partial v}{\partial x}=0,\\[.55em]
+ G_x+G_u\dfrac{\partial u}{\partial x}+G_v\dfrac{\partial v}{\partial x}=0.
+ \end{cases}\]
+
+ 
+\par\noindent 这是关于 $\dfrac{\partial u}{\partial x}$ 和 $\dfrac{\partial v}{\partial x}$ 的线性方程组，由假设可知在点 $P(x_0,y_0,u_0,v_0)$ 的一个邻域内，系数行列式\par
+
+ 
+\[J=\begin{vmatrix}F_u&F_v\\G_u&G_v\end{vmatrix}\ne0,\]
+
+ 
+\par\noindent 从而可解出 $\dfrac{\partial u}{\partial x},\dfrac{\partial v}{\partial x}$，得\par
+
+ 
+\[\frac{\partial u}{\partial x}=-\frac1J\frac{\partial(F,G)}{\partial(x,v)},\qquad
+ \frac{\partial v}{\partial x}=-\frac1J\frac{\partial(F,G)}{\partial(u,x)}.\]
+
+ 
+\par\indent 同理，可得\par

@@ -1,0 +1,39 @@
+% 原印248：旋度物理解读毕，习题11–7第1–4(1)。
+可用向量 $\bm r=\overrightarrow{OM}=(x,y,z)$ 来确定．由力学知道，点 $M$ 的线速度 $\bm v$ 可表示为
+\[\bm v=\bm\omega\times\bm r.\]
+由此有
+\[\bm v=\begin{vmatrix}
+ \bm i&\bm j&\bm k\\
+ 0&0&\omega\\
+ x&y&z
+\end{vmatrix}=(-\omega y,\omega x,0),\]
+而
+\[\operatorname{rot}\bm v=
+\begin{vmatrix}
+ \bm i&\bm j&\bm k\\[.5ex]
+ \dfrac{\partial}{\partial x}&\dfrac{\partial}{\partial y}&\dfrac{\partial}{\partial z}\\[.5ex]
+ -\omega y&\omega x&0
+\end{vmatrix}=(0,0,2\omega)=2\bm\omega.\]
+从速度场 $\bm v$ 的旋度与旋转角速度的这个关系，可见“旋度”这一名词的由来．
+
+\Needspace{5\baselineskip}
+\begin{center}\phantomsection\label{l_x117}\textbf{习\quad 题\quad 11--7}\end{center}
+\addcontentsline{toc}{subsection}{习题 11--7}
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,leftmargin=*]
+\item\label{l_q117_1} 试对曲面 $\Sigma:z=x^2+y^2,x^2+y^2\leqslant1$，$P=y^2,Q=x,R=z^2$ 验证斯托克斯公式．
+\item\label{l_q117_2} \leavevmode\llap{\textsuperscript{*}\hspace{.22em}\hspace{\dimexpr\labelwidth+\labelsep\relax}}利用斯托克斯公式，计算下列曲线积分：
+\begin{enumerate}[label=（\arabic*）,leftmargin=*]
+\item\label{l_q117_2_1} $\displaystyle\oint_\Gamma y\,\mathrm dx+z\,\mathrm dy+x\,\mathrm dz$，其中 $\Gamma$ 为圆周 $x^2+y^2+z^2=a^2,x+y+z=0$，若从 $x$ 轴的正向看去，这圆周是取逆时针方向；
+\item\label{l_q117_2_2} $\displaystyle\oint_\Gamma(y-z)\,\mathrm dx+(z-x)\,\mathrm dy+(x-y)\,\mathrm dz$，其中 $\Gamma$ 为椭圆 $x^2+y^2=a^2,\dfrac xa+\dfrac zb=1$（$a>0,b>0$），若从 $x$ 轴正向看去，这椭圆是取逆时针方向；
+\item\label{l_q117_2_3} $\displaystyle\oint_\Gamma3y\,\mathrm dx-xz\,\mathrm dy+yz^2\,\mathrm dz$，其中 $\Gamma$ 是圆周 $x^2+y^2=2z,z=2$，若从 $z$ 轴正向看去，这圆周是取逆时针方向；
+\item\label{l_q117_2_4} $\displaystyle\oint_\Gamma2y\,\mathrm dx+3x\,\mathrm dy-z^2\,\mathrm dz$，其中 $\Gamma$ 是圆周 $x^2+y^2+z^2=9,z=0$，若从 $z$ 轴正向看去，这圆周是取逆时针方向．
+\end{enumerate}
+\item\label{l_q117_3} \leavevmode\llap{\textsuperscript{*}\hspace{.22em}\hspace{\dimexpr\labelwidth+\labelsep\relax}}求下列向量场 $\bm A$ 的旋度：
+\begin{enumerate}[label=（\arabic*）,leftmargin=*]
+\item\label{l_q117_3_1} $\bm A=(2z-3y)\bm i+(3x-z)\bm j+(y-2x)\bm k$；
+\item\label{l_q117_3_2} $\bm A=(z+\sin y)\bm i-(z-x\cos y)\bm j$；
+\item\label{l_q117_3_3} $\bm A=x^2\sin y\,\bm i+y^2\sin(xz)\bm j+xy\sin(\cos z)\bm k$．
+\end{enumerate}
+\item\label{l_q117_4} \leavevmode\llap{\textsuperscript{*}\hspace{.22em}\hspace{\dimexpr\labelwidth+\labelsep\relax}}利用斯托克斯公式把曲面积分 $\displaystyle\iint_\Sigma\operatorname{rot}\bm A\cdot\bm n\,\mathrm dS$ 化为曲线积分，并计算积分值，其中 $\bm A,\Sigma$ 及 $\bm n$ 分别如下：
+\begin{enumerate}[label=（\arabic*）,leftmargin=*]
+\item\label{l_q117_4_1} $\bm A=y^2\bm i+xy\bm j+xz\bm k$，$\Sigma$ 为上半球面 $z=\sqrt{1-x^2-y^2}$ 的上侧，$\bm n$ 是 $\Sigma$ 的单位法向量；

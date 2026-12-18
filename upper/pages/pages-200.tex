@@ -1,0 +1,18 @@
+得
+\[\cos3x\cos2x=\frac12(\cos x+\cos5x),\]
+于是
+\begin{align*}
+\int\cos3x\cos2x\mathrm{d}x&=\frac12\int(\cos x+\cos5x)\mathrm{d}x\\
+&=\frac12\left(\int\cos x\mathrm{d}x+\frac15\int\cos5x\mathrm{d}(5x)\right)\\
+&=\frac12\sin x+\frac1{10}\sin5x+C.
+\end{align*}
+\end{proof}
+上面所举的例子，可以使我们认识到公式\eqref{u_c4s2_form01}在求不定积分中所起的作用．像复合函数的求导法则在微分学中一样，公式\eqref{u_c4s2_form01}在积分学中也是经常使用的．但利用公式\eqref{u_c4s2_form01}来求不定积分，一般却比利用复合函数的求导法则求函数的导数要来得困难，因为其中需要一定的技巧，而且如何适当地选择变量代换 $u=\varphi(x)$ 没有一般规律可循，因此要掌握换元法，除了熟悉一些典型的例子外，还要做较多的练习才行．
+
+上述各例用的都是第一类换元法，即形如 $u=\varphi(x)$ 的变量代换．下面介绍另一种形式的变量代换 $x=\psi(t)$，即所谓第二类换元法．
+\subsection{第二类换元法}\label{u_c4s2_second}
+上面介绍的第一类换元法是通过变量代换 $u=\varphi(x)$，将积分 $\int f[\varphi(x)]\cdot\varphi'(x)\mathrm{d}x$ 化为积分 $\int f(u)\mathrm{d}u$．
+
+下面将介绍的第二类换元法是：适当地选择变量代换 $x=\psi(t)$，将积分 $\int f(x)\mathrm{d}x$ 化为积分 $\int f[\psi(t)]\psi'(t)\mathrm{d}t$．这是另一种形式的变量代换，换元公式可表达为
+\[\int f(x)\mathrm{d}x=\int f[\psi(t)]\psi'(t)\mathrm{d}t.\]
+这公式的成立是需要一定条件的．首先，等式右边的不定积分要存在，即 $f[\psi(t)]\psi'(t)$ 有原函数；其次，$\int f[\psi(t)]\psi'(t)\mathrm{d}t$ 求出后必须用 $x=\psi(t)$ 的反函数 $t=\psi^{-1}(x)$ 代回去，为了保证这反函数存在而且是可导的，我们假定直接函数 $x=\psi(t)$ 在 $t$ 的某一个区间（这区间和所考虑的 $x$ 的积分区间相对应）上是单调的、可导的，并且 $\psi'(t)\ne0$．

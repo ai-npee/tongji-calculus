@@ -1,0 +1,74 @@
+% 原书印页 82
+ 
+\[\begin{aligned}
+ \frac{\partial w}{\partial x}
+ &=\frac{\partial f}{\partial u}\frac{\partial u}{\partial x}+\frac{\partial f}{\partial v}\frac{\partial v}{\partial x}=f_u+yzf_v,\\
+ \frac{\partial^2 w}{\partial x\partial z}
+ &=\frac{\partial}{\partial z}(f_u+yzf_v)=\frac{\partial f_u}{\partial z}+yf_v+yz\frac{\partial f_v}{\partial z}.
+ \end{aligned}\]
+
+ 
+\par\noindent 求 $\dfrac{\partial f_u}{\partial z}$ 及 $\dfrac{\partial f_v}{\partial z}$ 时，应注意 $f_u(u,v)$ 及 $f_v(u,v)$ 中 $u,v$ 是中间变量，根据复合函数求导法则，有\par
+
+ 
+\[\begin{aligned}
+ \frac{\partial f_u}{\partial z}
+ &=\frac{\partial f_u}{\partial u}\frac{\partial u}{\partial z}+\frac{\partial f_u}{\partial v}\frac{\partial v}{\partial z}=f_{uu}+xyf_{uv},\\
+ \frac{\partial f_v}{\partial z}
+ &=\frac{\partial f_v}{\partial u}\frac{\partial u}{\partial z}+\frac{\partial f_v}{\partial v}\frac{\partial v}{\partial z}=f_{vu}+xyf_{vv},
+ \end{aligned}\]
+
+ 
+\par\noindent 于是\par
+
+ 
+\[\begin{aligned}
+ \frac{\partial^2w}{\partial x\partial z}
+ &=f_{uu}+xyf_{uv}+yf_v+yzf_{vu}+xy^2zf_{vv}\\
+ &=f_{uu}+y(x+z)f_{uv}+xy^2zf_{vv}+yf_v.
+ \end{aligned}\]
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\par\indent 有时，为表达简便起见，引入以下记号：
+ 
+\[f'_1(u,v)=f_u(u,v),\quad f'_2(u,v)=f_v(u,v),\quad f''_{12}(u,v)=f_{uv}(u,v),\]
+
+ 
+\par\noindent 这里，下标 $1$ 表示对第一个变量 $u$ 求偏导数，下标 $2$ 表示对第二个变量 $v$ 求偏导数．同理有 $f''_{11},f''_{22},f''_{21}$ 等．利用这种记号，\hyperref[l_ex94_4]{例\,4}的结果可表示成\par
+
+ 
+\[\begin{aligned}
+ \frac{\partial w}{\partial x}&=f'_1+yzf'_2,\\
+ \frac{\partial^2w}{\partial x\partial z}&=f''_{11}+y(x+z)f''_{12}+xy^2zf''_{22}+yf'_2.
+ \end{aligned}\]\par
+
+
+\begin{example}
+\label{l_ex94_5}设 $u=f(x,y)$ 的所有二阶偏导数连续，把下列表达式转换为极坐标系中的形式：
+ 
+\begin{enumerate}[label={(\arabic*)},ref=\arabic*,leftmargin=*]
+%
+ 
+\item $\left(\dfrac{\partial u}{\partial x}\right)^2+\left(\dfrac{\partial u}{\partial y}\right)^2$；
+
+ 
+\item $\dfrac{\partial^2 u}{\partial x^2}+\dfrac{\partial^2 u}{\partial y^2}$．
+\end{enumerate}
+\end{example}
+
+
+\begin{proof}[解]
+由直角坐标与极坐标间的关系式
+ 
+\[x=\rho\cos\theta,\quad y=\rho\sin\theta\]
+
+ 
+\par\noindent 可把函数 $u=f(x,y)$ 换成极坐标 $\rho$ 及 $\theta$ 的函数：\par
+
+ 
+\[u=f(x,y)=f(\rho\cos\theta,\rho\sin\theta)=F(\rho,\theta).\]
+
+ 
+\par\indent 现在要将式子 $\left(\dfrac{\partial u}{\partial x}\right)^2+\left(\dfrac{\partial u}{\partial y}\right)^2$ 及 $\dfrac{\partial^2 u}{\partial x^2}+\dfrac{\partial^2 u}{\partial y^2}$ 用 $\rho,\theta$ 及函数 $u=F(\rho,\theta)$ 对 $\rho,\theta$ 的偏导数来表达．为此，要求出 $u=f(x,y)$ 的偏导数 $\dfrac{\partial u}{\partial x},\dfrac{\partial u}{\partial y},\dfrac{\partial^2u}{\partial x^2}$ 及 $\dfrac{\partial^2u}{\partial y^2}$．这里 $u=f(x,y)$ 要看做由 $u=F(\rho,\theta)$ 及\par

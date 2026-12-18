@@ -1,0 +1,31 @@
+\begin{example}\label{u_c7s2_ex01}
+求微分方程
+\begin{equation}\frac{\mathrm{d} y}{\mathrm{d} x}=2xy\tag{2-7}\label{u_c7s2_eq07}\end{equation}
+的通解．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+方程\eqref{u_c7s2_eq07}是可分离变量的，分离变量后得
+\[\frac{\mathrm{d} y}{y}=2x\,\mathrm{d}x,\]
+两端积分
+\[\int\frac{\mathrm{d} y}{y}=\int 2x\,\mathrm{d}x,\]
+得
+\[\ln|y|=x^2+C_1,\]
+从而
+\[y=\pm\mathrm{e}^{x^2+C_1}=\pm\mathrm{e}^{C_1}\mathrm{e}^{x^2}.\]
+因 $\pm\mathrm{e}^{C_1}$ 是任意非零常数，又 $y\equiv0$ 也是方程\eqref{u_c7s2_eq07}的解，故得方程\eqref{u_c7s2_eq07}的通解
+\[y=C\mathrm{e}^{x^2}.\]
+\end{proof}
+\begin{example}\label{u_c7s2_ex02}
+放射性元素铀由于不断地有原子放射出微粒子而变成其他元素，铀的含量就不断减少，这种现象叫做\CJKunderwave{衰变}．由原子物理学知道，铀的衰变速度与当时未衰变的铀原子的含量 $M$ 成正比．已知 $t=0$ 时铀的含量为 $M_0$，求在衰变过程中铀含量 $M(t)$ 随时间 $t$ 变化的规律．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+铀的衰变速度就是 $M(t)$ 对时间 $t$ 的导数 $\dfrac{\mathrm{d} M}{\mathrm{d} t}$．由于铀的衰变速度与其含量成正比，故得微分方程
+\begin{equation}\frac{\mathrm{d} M}{\mathrm{d} t}=-\lambda M,\tag{2-8}\label{u_c7s2_eq08}\end{equation}
+其中 $\lambda$（$\lambda>0$）是常数，叫做\CJKunderwave{衰变系数}，$\lambda$ 前置负号是由于当 $t$ 增加时 $M$ 单调减少，即 $\dfrac{\mathrm{d} M}{\mathrm{d} t}<0$ 的缘故．
+
+按题意，初值条件为
+\[M\big|_{t=0}=M_0.\]
+方程\eqref{u_c7s2_eq08}是可分离变量的．分离变量后得
+\[\frac{\mathrm{d} M}{M}=-\lambda\,\mathrm{d}t.\]
+两端积分
+\[\int\frac{\mathrm{d} M}{M}=\int(-\lambda)\,\mathrm{d}t,\]

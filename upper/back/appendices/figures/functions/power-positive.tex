@@ -1,0 +1,18 @@
+\begin{scope}[shift={(-1.14,-1.01)},x=1.18cm,y=.98cm]
+ \AtlasAxes{-.04}{2.65}{-.08}{2.50}
+ \draw[atlas detail] (0,2)--(2,2)--(2,0);
+ \draw[atlas detail,dashed] (0,1)--(1,1)--(1,0);
+ \FnTickX{1}{1}\FnTickY{1}{1}
+ \foreach \ex in {3,2,1.5,1,.666666667,.5,.333333333}{
+  \pgfmathsetmacro\maxx{min(2,pow(2,1/\ex))}
+  \draw[atlas curve] plot[domain=0:1,samples=170] ({\maxx*\t^3},{pow(\maxx*\t^3,\ex)});
+ }
+ \foreach \m/\at/\labeltext in {3/1.04/3,2/1.40/2,1.5/1.75/\frac32,1/2.11/1}{
+  \pgfmathsetmacro\xend{pow(2,1/\m)}
+  \draw[atlas detail] (\xend,2)--(\at,2.19) node[above,font=\TongjiAtlasSize{.76}] {$\labeltext$};
+ }
+ \foreach \m/\lev/\labeltext in {.666666667/1.85/\frac23,.5/1.40/\frac12,.333333333/.94/\frac13}{
+  \pgfmathsetmacro\shapeY{pow(2,\m)}
+  \draw[atlas detail] (2,\shapeY)--(2.13,\lev) node[right,font=\TongjiAtlasSize{.76}] {$\labeltext$};
+ }
+\end{scope}

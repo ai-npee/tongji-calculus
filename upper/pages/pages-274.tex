@@ -1,0 +1,21 @@
+% 原印274，第六章另页起。第一节连至276上半。
+\chapter{定积分的应用}\label{u_c6}
+本章中我们将应用前面学过的定积分理论来分析和解决一些几何、物理中的问题，其目的不仅在于建立计算这些几何、物理量的公式，更重要的还在于介绍运用元素法将一个量表达成为定积分的分析方法．
+\section{定积分的元素法}\label{u_c6s1}
+在定积分的应用中，经常采用所谓\CJKunderwave{元素法}．为了说明这种方法，我们先回顾一下第五章中讨论过的曲边梯形的面积问题．
+
+设 $f(x)$ 在区间 $[a,b]$ 上连续且 $f(x)\geqslant0$，求以曲线 $y=f(x)$ 为曲边、底为 $[a,b]$ 的曲边梯形的面积 $A$．把这个面积 $A$ 表示为定积分
+\[ A=\int_a^b f(x)\,\mathrm dx \]
+的步骤是：
+\begin{enumerate}[label=(\arabic*),leftmargin=2em,itemsep=.1em]
+\item 用任意一组分点把区间 $[a,b]$ 分成长度为 $\Delta x_i$（$i=1,2,\ldots,n$）的 $n$ 个小区间，相应地把曲边梯形分成 $n$ 个窄曲边梯形，第 $i$ 个窄曲边梯形的面积设为 $\Delta A_i$，于是有
+\[ A=\sum_{i=1}^n\Delta A_i\,; \]
+\item 计算 $\Delta A_i$ 的近似值
+\[ \Delta A_i\approx f(\xi_i)\,\Delta x_i\quad(x_{i-1}\leqslant\xi_i\leqslant x_i)\,; \]
+\item 求和，得 $A$ 的近似值
+\[ A\approx\sum_{i=1}^n f(\xi_i)\,\Delta x_i\,; \]
+\item 求极限，记 $\lambda=\max\{\Delta x_1,\Delta x_2,\ldots,\Delta x_n\}$，得
+\[ A=\lim_{\lambda\to0}\sum_{i=1}^n f(\xi_i)\,\Delta x_i=\int_a^b f(x)\,\mathrm dx. \]
+\end{enumerate}
+
+在上述问题中我们注意到，所求量（即面积 $A$）与区间 $[a,b]$ 有关．如果把区间 $[a,b]$ 分成许多部分区间，那么所求量相应地分成许多部分量（即 $\Delta A_i$），而所求量等于所有部分量之和（即 $A=\sum_{i=1}^{n}\Delta A_i$），这一性质称为所求量对于区间 $[a,b]$ 具有\CJKunderwave{可加性}．此外，以 $f(\xi_i)\,\Delta x_i$ 近似代替部分量 $\Delta A_i$ 时，要求它们只相差一%

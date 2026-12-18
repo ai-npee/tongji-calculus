@@ -1,0 +1,29 @@
+相应地，在各段时间内物体经过的路程依次为
+\[\Delta s_1,\ \Delta s_2,\ \ldots,\ \Delta s_n.\]
+在时间间隔 \([t_{i-1},t_i]\) 上任取一个时刻 \(\tau_i\)（\(t_{i-1}\leq\tau_i\leq t_i\)），以 \(\tau_i\) 时的速度 \(v(\tau_i)\) 来代替 \([t_{i-1},t_i]\) 上各个时刻的速度，得到部分路程 \(\Delta s_i\) 的近似值，即
+\[\Delta s_i\approx v(\tau_i)\Delta t_i\quad(i=1,2,\ldots,n).\]
+于是这 \(n\) 段部分路程的近似值之和就是所求变速直线运动路程 \(s\) 的近似值，即
+\[s\approx v(\tau_1)\Delta t_1+v(\tau_2)\Delta t_2+\cdots+v(\tau_n)\Delta t_n=\sum_{i=1}^n v(\tau_i)\Delta t_i.\]
+记 \(\lambda=\max\{\Delta t_1,\Delta t_2,\ldots,\Delta t_n\}\)，当 \(\lambda\to0\) 时，取上述和式的极限，即得变速直线运动的路程
+\[s=\lim_{\lambda\to0}\sum_{i=1}^n v(\tau_i)\Delta t_i.\]
+\subsection{定积分的定义}\label{u_c5s1_definition}
+从上面两个例子可以看到：所要计算的量，即曲边梯形的面积 \(A\) 及变速直线运动的路程 \(s\) 的实际意义虽然不同，前者是几何量，后者是物理量，但是它们都由一个函数及其自变量的变化区间所决定，如：
+
+曲边梯形的高度 \(y=f(x)\) 及其底边上的点 \(x\) 的变化区间 \([a,b]\)，
+
+直线运动的速度 \(v=v(t)\) 及时间 \(t\) 的变化区间 \([T_1,T_2]\)．
+
+其次，计算这些量的方法与步骤都是相同的，并且它们都归结为具有相同结构的一种特定和的极限，如
+\begin{align*}
+\text{面积 } A&=\lim_{\lambda\to0}\sum_{i=1}^n f(\xi_i)\Delta x_i,\\
+\text{路程 } s&=\lim_{\lambda\to0}\sum_{i=1}^n v(\tau_i)\Delta t_i.
+\end{align*}
+抛开这些问题的具体意义，抓住它们在数量关系上共同的本质与特性加以概括，我们就可以抽象出下述定积分的定义：
+\begin{definition*}\phantomsection\label{u_c5s1_def}
+设函数 \(f(x)\) 在 \([a,b]\) 上有界，在 \([a,b]\) 中任意插入若干个分点
+\[a=x_0<x_1<x_2<\cdots<x_{n-1}<x_n=b,\]
+把区间 \([a,b]\) 分成 \(n\) 个小区间
+\[[x_0,x_1],\ [x_1,x_2],\ \ldots,\ [x_{n-1},x_n],\]
+各个小区间的长度依次为
+\[\Delta x_1=x_1-x_0,\quad\Delta x_2=x_2-x_1,\quad\ldots,\quad\Delta x_n=x_n-x_{n-1}.\]
+在每个小区间 \([x_{i-1},x_i]\) 上任取一点 \(\xi_i\)（\(x_{i-1}\leq\xi_i\leq x_i\)），作函数值 \(f(\xi_i)\) 与小区间长%

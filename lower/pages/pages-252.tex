@@ -1,0 +1,33 @@
+% 原印252：常数项级数、部分和、收敛与发散的定义，末句跨253。
+叫做（\CJKunderwave{常数项}）\CJKunderwave{无穷级数}，简称（\CJKunderwave{常数项}）\CJKunderwave{级数}，记为 $\displaystyle\sum_{i=1}^\infty u_i$，即
+\[\sum_{i=1}^\infty u_i=u_1+u_2+u_3+\cdots+u_i+\cdots,\]
+其中第 $n$ 项 $u_n$ 叫做级数的\CJKunderwave{一般项}．
+
+上述级数的定义只是一个形式上的定义．怎样理解无穷级数中无穷多个数量相加呢？联系上面关于计算圆面积的例子，我们可以从有限项的和出发，观察它们的变化趋势，由此来理解无穷多个数量相加的含义．
+
+作（常数项）级数\eqref{l_e121_1}的前 $n$ 项的和
+\begin{equation}
+ s_n=u_1+u_2+\cdots+u_n=\sum_{i=1}^n u_i,
+ \tag{1-2}\label{l_e121_2}
+\end{equation}
+$s_n$ 称为级数\eqref{l_e121_1}的\CJKunderwave{部分和}．当 $n$ 依次取 $1,2,3,\cdots$ 时，它们构成一个新的数列
+\begin{gather*}
+s_1=u_1,\quad s_2=u_1+u_2,\quad s_3=u_1+u_2+u_3,\ \cdots,\\
+s_n=u_1+u_2+\cdots+u_n,\ \cdots .
+\end{gather*}
+根据这个数列有没有极限，我们引进无穷级数\eqref{l_e121_1}的收敛与发散的概念．
+\begin{definition*}\phantomsection\label{l_d121_1}
+如果级数 $\displaystyle\sum_{i=1}^\infty u_i$ 的部分和数列 $\{s_n\}$ 有极限 $s$，即
+\[\lim_{n\to\infty}s_n=s,\]
+那么称无穷级数 $\displaystyle\sum_{i=1}^\infty u_i$ \CJKunderwave{收敛}，这时极限 $s$ 叫做这级数的\CJKunderwave{和}，并写成
+\[s=u_1+u_2+\cdots+u_i+\cdots;\]
+如果 $\{s_n\}$ 没有极限，那么称无穷级数 $\displaystyle\sum_{i=1}^\infty u_i$ \CJKunderwave{发散}．
+\end{definition*}
+显然，当级数收敛时，其部分和 $s_n$ 是级数的和 $s$ 的近似值，它们之间的差值
+\[r_n=s-s_n=u_{n+1}+u_{n+2}+\cdots\]
+叫做级数的\CJKunderwave{余项}．用近似值 $s_n$ 代替和 $s$ 所产生的误差是这个余项的绝对值，即误差是 $|r_n|$．
+
+从上述定义可知，级数与数列极限有着紧密的联系．给定级数 $\displaystyle\sum_{i=1}^\infty u_i$，就有部分和数列 $\left\{s_n=\displaystyle\sum_{i=1}^n u_i\right\}$；反之，给定数列 $\{s_n\}$，就有以 $\{s_n\}$ 为部分和数列的级数
+\[s_1+(s_2-s_1)+\cdots+(s_i-s_{i-1})+\cdots
+=s_1+\sum_{i=2}^\infty(s_i-s_{i-1})=\sum_{i=1}^\infty u_i,\]
+其中 $u_1=s_1,u_n=s_n-s_{n-1}\;(n\geqslant2)$．按定义，级数 $\displaystyle\sum_{i=1}^\infty u_i$ 与数列 $\{s_n\}$ 同时收敛或同%

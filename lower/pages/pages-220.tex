@@ -1,0 +1,28 @@
+% 原印220：公式(4–2)推导、例1题干。
+设 $\Sigma$ 上第 $i$ 小块曲面 $\Delta S_i$（它的面积也记作 $\Delta S_i$）在 $xOy$ 面上的投影区域为 $(\Delta\sigma_i)_{xy}$（它的面积也记作 $(\Delta\sigma_i)_{xy}$），则\eqref{l_e114_1}式中的 $\Delta S_i$ 可表示为二重积分
+\[\Delta S_i=\iint_{(\Delta\sigma_i)_{xy}}\sqrt{1+z_x^2(x,y)+z_y^2(x,y)}\,\mathrm dx\mathrm dy.\]
+利用二重积分的中值定理，上式又可写成
+\[\Delta S_i=\sqrt{1+z_x^2(\xi_i',\eta_i')+z_y^2(\xi_i',\eta_i')}\;(\Delta\sigma_i)_{xy},\]
+其中 $(\xi_i',\eta_i')$ 是小闭区域 $(\Delta\sigma_i)_{xy}$ 上的一点．又因 $(\xi_i,\eta_i,\zeta_i)$ 是 $\Sigma$ 上的一点，故 $\zeta_i=z(\xi_i,\eta_i)$，这里 $(\xi_i,\eta_i,0)$ 也是小闭区域 $(\Delta\sigma_i)_{xy}$ 上的点．于是
+\begin{align*}
+&\sum_{i=1}^n f(\xi_i,\eta_i,\zeta_i)\Delta S_i\\
+&=\sum_{i=1}^n f[\xi_i,\eta_i,z(\xi_i,\eta_i)]\sqrt{1+z_x^2(\xi_i',\eta_i')+z_y^2(\xi_i',\eta_i')}\;(\Delta\sigma_i)_{xy}.
+\end{align*}
+由于函数 $f[x,y,z(x,y)]$ 以及函数 $\sqrt{1+z_x^2(x,y)+z_y^2(x,y)}$ 都在闭区域 $D_{xy}$ 上连续，可以证明，当 $\lambda\to0$ 时，上式右端的极限与
+\[\sum_{i=1}^n f[\xi_i,\eta_i,z(\xi_i,\eta_i)]\sqrt{1+z_x^2(\xi_i,\eta_i)+z_y^2(\xi_i,\eta_i)}\;(\Delta\sigma_i)_{xy}\]
+的极限相等．这个极限在本目开始所给的条件下是存在的，它等于二重积分
+\[\iint_{D_{xy}} f[x,y,z(x,y)]\sqrt{1+z_x^2(x,y)+z_y^2(x,y)}\,\mathrm dx\mathrm dy,\]
+因此左端的极限即曲面积分 $\displaystyle\iint_\Sigma f(x,y,z)\,\mathrm dS$ 也存在，且有
+\begin{equation}
+\begin{aligned}
+&\iint_\Sigma f(x,y,z)\,\mathrm dS\\
+&=\iint_{D_{xy}} f[x,y,z(x,y)]\sqrt{1+z_x^2(x,y)+z_y^2(x,y)}\,\mathrm dx\mathrm dy.
+\end{aligned}
+\tag{4-2}\label{l_e114_2}
+\end{equation}
+这就是把对面积的曲面积分化为二重积分的公式．这公式是容易记忆的，因为曲面 $\Sigma$ 的方程是 $z=z(x,y)$，而曲面积分记号中的 $\mathrm dS$ 就是 $\sqrt{1+z_x^2(x,y)+z_y^2(x,y)}\,\mathrm dx\mathrm dy$．在计算时，只要把变量 $z$ 换为 $z(x,y)$，$\mathrm dS$ 换为 $\sqrt{1+z_x^2+z_y^2}\,\mathrm dx\mathrm dy$，再确定 $\Sigma$ 在 $xOy$ 面上的投影区域 $D_{xy}$，这样就把对面积的曲面积分化为二重积分了．
+
+如果积分曲面 $\Sigma$ 由方程 $x=x(y,z)$ 或 $y=y(z,x)$ 给出，也可类似地把对面积的曲面积分化为相应的二重积分．
+\begin{example}\label{l_ex114_1}
+计算曲面积分 $\displaystyle\iint_\Sigma\frac{\mathrm dS}{z}$，其中 $\Sigma$ 是球面 $x^2+y^2+z^2=a^2$ 被平面 $z=h\;(0<h<a)$ 截出的顶部（\hyperref[l_f11_20]{\mbox{图\,11--20}}）．
+\end{example}

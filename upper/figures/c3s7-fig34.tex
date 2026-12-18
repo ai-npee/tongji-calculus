@@ -1,0 +1,12 @@
+% 原印173图3-34：砂轮截面与抛物线 y=0.4x² 同比例绘制。
+\resizebox{.98\linewidth}{!}{%
+\begin{tikzpicture}[x=1cm,y=1cm,font=\scriptsize,line cap=round]
+\draw[-{Stealth[length=3pt]}] (-3.87,0)--(4.10,0) node[below]{$x$};
+\draw[-{Stealth[length=3pt]}] (0,-.52)--(0,5.19) node[left]{$y$};
+\node[below left,inner sep=1pt] at (0,0){$O$};
+\draw[very thick,domain=-3.45:3.45,samples=61,variable=\u] plot ({\u},{.4*\u*\u});
+\draw[semithick] (0,1.25) circle[radius=1.25];
+\draw[thin] (-.12,1.25)--(.10,1.25);
+\node[left,inner sep=1pt] at (-.12,1.25){$1.25$};
+\node[right,inner sep=1pt] at (3.04,2.90){$y=0.4x^2$};
+\end{tikzpicture}}

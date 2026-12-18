@@ -1,0 +1,60 @@
+% 原书印页 98
+ 
+\begin{equation}
+\begin{cases}F(x,y,z)=0,\\G(x,y,z)=0\end{cases}\tag{6-12}\label{l_e96_12}
+\end{equation}
+
+ 
+\par\noindent 的形式给出，$M(x_0,y_0,z_0)$ 是曲线 $\Gamma$ 上的一个点．又设 $F,G$ 有对各个变量的连续偏导数，且\par
+
+ 
+\[\left.\frac{\partial(F,G)}{\partial(y,z)}\right|_{(x_0,y_0,z_0)}\ne0.\]
+
+ 
+\par\noindent 这时方程组\hyperref[l_e96_12]{(6-12)}在点 $M(x_0,y_0,z_0)$ 的某一邻域内确定了一组函数 $y=\varphi(x),z=\psi(x)$．要求曲线 $\Gamma$ 在点 $M$ 处的切线方程和法平面方程，只要求出 $\varphi'(x_0),\psi'(x_0)$，然后代入\hyperref[l_e96_10]{(6-10)}、\hyperref[l_e96_11]{(6-11)}两式就行了．为此，我们在恒等式\par
+
+ 
+\[\begin{aligned}F[x,\varphi(x),\psi(x)]&\equiv0,\\G[x,\varphi(x),\psi(x)]&\equiv0\end{aligned}\]
+
+ 
+\par\noindent 两边分别对 $x$ 求全导数，得\par
+
+ 
+\[\begin{cases}
+ \dfrac{\partial F}{\partial x}+\dfrac{\partial F}{\partial y}\dfrac{\mathrm dy}{\mathrm dx}
+ +\dfrac{\partial F}{\partial z}\dfrac{\mathrm dz}{\mathrm dx}=0,\\[.48em]
+ \dfrac{\partial G}{\partial x}+\dfrac{\partial G}{\partial y}\dfrac{\mathrm dy}{\mathrm dx}
+ +\dfrac{\partial G}{\partial z}\dfrac{\mathrm dz}{\mathrm dx}=0.
+ \end{cases}\]
+
+ 
+\par\noindent 由假设可知，在点 $M$ 的某个邻域内\par
+
+ 
+\[J=\frac{\partial(F,G)}{\partial(y,z)}\ne0,\]
+
+ 
+\par\noindent 故可解得\par
+
+ 
+\[\frac{\mathrm dy}{\mathrm dx}=\varphi'(x)=
+ \frac{\begin{vmatrix}F_z&F_x\\G_z&G_x\end{vmatrix}}{\begin{vmatrix}F_y&F_z\\G_y&G_z\end{vmatrix}},\quad
+ \frac{\mathrm dz}{\mathrm dx}=\psi'(x)=
+ \frac{\begin{vmatrix}F_x&F_y\\G_x&G_y\end{vmatrix}}{\begin{vmatrix}F_y&F_z\\G_y&G_z\end{vmatrix}}.\]
+
+ 
+\par\noindent 于是 $\bm{T}=(1,\varphi'(x_0),\psi'(x_0))$ 是曲线 $\Gamma$ 在点 $M$ 处的一个切向量，这里\par
+
+ 
+\[\varphi'(x_0)=
+ \frac{{\begin{vmatrix}F_z&F_x\\G_z&G_x\end{vmatrix}}_M}{{\begin{vmatrix}F_y&F_z\\G_y&G_z\end{vmatrix}}_M},\quad
+ \psi'(x_0)=
+ \frac{{\begin{vmatrix}F_x&F_y\\G_x&G_y\end{vmatrix}}_M}{{\begin{vmatrix}F_y&F_z\\G_y&G_z\end{vmatrix}}_M},\]
+
+ 
+\par\noindent 分子分母中带下标 $M$ 的行列式表示行列式在点 $M(x_0,y_0,z_0)$ 的值．把上面的切向量 $\bm{T}$ 乘 ${\begin{vmatrix}F_y&F_z\\G_y&G_z\end{vmatrix}}_M$，得\par
+
+ 
+\[\bm{T}_1=\left({\begin{vmatrix}F_y&F_z\\G_y&G_z\end{vmatrix}}_M,\ 
+ {\begin{vmatrix}F_z&F_x\\G_z&G_x\end{vmatrix}}_M,\ 
+ {\begin{vmatrix}F_x&F_y\\G_x&G_y\end{vmatrix}}_M\right),\]

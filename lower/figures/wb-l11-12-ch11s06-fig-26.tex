@@ -1,0 +1,9 @@
+\begin{tikzpicture}[x=1.08cm,y=1.08cm,>=Stealth,inner sep=.8pt,every node/.style={font=\scriptsize},line join=round,line cap=round]
+\draw[->](0,0)--(2.02,0)node[below]{$y$};
+\draw[->](0,0)--(-1.08,-1.3)node[below]{$x$};\draw[->](0,0)--(0,3.43)node[left]{$z$};
+\shade[left color=black!77,middle color=white,right color=black!75,draw](-1.0,0)--(-1.0,2.62)arc[start angle=180,end angle=360,x radius=1.0,y radius=.36]--(1.0,0)arc[start angle=0,end angle=-180,x radius=1.0,y radius=.36]--cycle;
+\shade[left color=white,right color=black!69,draw](0,2.62)ellipse(1.0 and .36);
+\draw[dashed](-1.0,0)arc[start angle=180,end angle=0,x radius=1.0,y radius=.36];
+\draw[dashed](0,0)--(0,2.62);
+\node[above left] at(0,2.57){$3$};\node[above left]at(0,0){$O$};\node[below right]at(1.02,0){$1$};\node at(-.41,-.62){$1$};
+\end{tikzpicture}

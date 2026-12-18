@@ -1,0 +1,26 @@
+% 原印276上，仅第一节余文和本句脚注；第二节另从此叶中部接排。
+$[a,b]$ 上的一个连续函数在 $x$ 处的值 $f(x)$ 与 $\mathrm dx$ 的乘积\footnote{这里 $\Delta U$ 与 $f(x)\,\mathrm dx$ 相差一个比 $\mathrm dx$ 高阶的无穷小．}，就把 $f(x)\,\mathrm dx$ 称为量 $U$ 的元素且记作 $\mathrm dU$，即
+\[ \mathrm dU=f(x)\,\mathrm dx\,; \]
+\item 以所求量 $U$ 的元素 $f(x)\,\mathrm dx$ 为被积表达式，在区间 $[a,b]$ 上作定积分，得
+\[ U=\int_a^b f(x)\,\mathrm dx. \]
+\end{enumerate}
+这就是所求量 $U$ 的积分表达式．
+
+这个方法通常叫做\CJKunderwave{元素法}．下面两节中我们将应用这个方法来讨论几何、物理中的一些问题．
+\section{定积分在几何学上的应用}\label{u_c6s2}
+\subsection{平面图形的面积}\label{u_c6s2_area}
+\begingroup\ctexset{subsubsection={number=\arabic{subsubsection},name={,.},aftername=\enspace}}\subsubsection{直角坐标情形}\label{u_c6s2_cartesian}\endgroup
+在第五章中我们已经知道，由曲线 $y=f(x)$ $(f(x)\geqslant0)$ 及直线 $x=a$、$x=b$ $(a<b)$ 与 $x$ 轴所围成的曲边梯形的面积 $A$ 是定积分
+\[A=\int_a^b f(x)\,\mathrm{d}x,\]
+其中被积表达式 $f(x)\,\mathrm{d}x$ 就是直角坐标下的面积元素，它表示高为 $f(x)$、底为 $\mathrm{d} x$ 的一个矩形面积．
+
+应用定积分，不但可以计算曲边梯形面积，还可以计算一些比较复杂的平面图形的面积．
+\begin{example}\label{u_c6s2_ex01}
+计算由两条抛物线：$y^2=x$、$y=x^2$ 所围成的图形的面积．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+这两条抛物线所围成的图形如\hyperref[u_c6s2_fig02]{图 6-2}所示．为了具体定出图形的所在范围，先求出这两条抛物线的交点．为此，解方程组
+\begin{center}
+\adjustbox{max width=\linewidth,max height=.24\textheight}{\input{figures/figure-6-02.tex}}
+\captionsetup{hypcap=false,labelsep=space,font={small,bf}}\captionof{figure}{}\label{u_c6s2_fig02}
+\end{center}

@@ -1,0 +1,35 @@
+% Original printed folio 172. Parametric formula and examples 1–2.
+\[\begin{cases}x=\varphi(t),\\y=\psi(t)\end{cases}\]
+给出，则可利用由参数方程所确定的函数的求导法，求出 \(y'\) 及 \(y''\)，代入\eqref{u_c3s7_eq03}便得
+\begin{equation}
+K=\frac{|\varphi'(t)\psi''(t)-\varphi''(t)\psi'(t)|}{[\varphi'^2(t)+\psi'^2(t)]^{3/2}}. \tag{7-4}\label{u_c3s7_eq04}
+\end{equation}
+
+\begin{example}\label{u_c3s7_ex01}
+计算等边双曲线 \(xy=1\) 在点 \((1,1)\) 处的曲率．
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+由 \(y=\dfrac1x\)，得
+\[y'=-\frac1{x^2},\quad y''=\frac2{x^3}.\]
+因此，
+\[y'\big|_{x=1}=-1,\quad y''\big|_{x=1}=2.\]
+把它们代入公式\eqref{u_c3s7_eq03}，便得曲线 \(xy=1\) 在点 \((1,1)\) 处的曲率为
+\[K=\frac{2}{[1+(-1)^2]^{3/2}}=\frac{\sqrt2}2.\]
+\end{proof}
+\end{example}
+
+\begin{example}\label{u_c3s7_ex02}
+抛物线 \(y=ax^2+bx+c\) 上哪一点处的曲率最大？
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+由 \(y=ax^2+bx+c\)，得
+\[y'=2ax+b,\quad y''=2a,\]
+代入公式\eqref{u_c3s7_eq03}，得
+\[K=\frac{|2a|}{[1+(2ax+b)^2]^{3/2}}.\]
+因为 \(K\) 的分子是常数 \(|2a|\)，所以只要分母最小，\(K\) 就最大．容易看出，当 \(2ax+b=0\)，即 \(x=-\dfrac b{2a}\) 时，\(K\) 的分母最小，因而 \(K\) 有最大值 \(|2a|\)．而 \(x=-\dfrac b{2a}\) 所对应的点为抛物线的顶点．因此，抛物线在顶点处的曲率最大．
+\end{proof}
+\end{example}
+
+在有些实际问题中，\(|y'|\) 同 \(1\) 比较起来是很小的（有的工程技术书上把这种关系记成 \(|y'|\ll1\)），可以忽略不计．这时，由
+\[1+y'^2\approx1,\]
+而有曲率的近似计算公式
+\[K=\frac{|y''|}{(1+y'^2)^{3/2}}\approx|y''|.\]
+这就是说，当 \(|y'|\ll1\) 时，曲率 \(K\) 近似于 \(|y''|\)．经过这样简化之后，对一些复杂问题的计算和讨论就方便多了．

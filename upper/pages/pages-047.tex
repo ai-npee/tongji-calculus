@@ -1,0 +1,75 @@
+% Original printed folio 047; native LaTeX. No forced page break.
+% 原印047；原PDF物理062；须按印号拼流，不单独编译。
+% 原印 47 首行；承原印 46。
+角 $\angle AOB=x\ \left(0<x<\dfrac\pi2\right)$，点 $A$ 处的切线与 $OB$ 的延长线相交于 $D$，又 $BC\perp OA$，则
+\par
+
+% 原印 47，PDF 物理 62；开头圆心角在 circle_open.tex。
+
+\[\sin x=CB,\qquad x=\overset{\frown}{AB},\qquad \tan x=AD.\]
+
+
+\par\noindent 因为\par
+
+
+\[\triangle AOB\text{ 的面积}<\text{扇形 }AOB\text{ 的面积}<\triangle AOD\text{ 的面积},\]
+
+
+\par\noindent 所以\par
+
+
+\[\frac12\sin x<\frac12x<\frac12\tan x,\]
+
+
+\par\noindent 即\par
+
+
+\[\sin x<x<\tan x.\]
+
+
+\par\noindent 不等号各边都除以 $\sin x$，就有\par
+
+
+\[1<\frac{x}{\sin x}<\frac{1}{\cos x},\]
+
+
+\par\noindent 或\par
+
+
+\begin{equation}
+\cos x<\frac{\sin x}{x}<1.
+\tag{6-1}\label{u_c1s6_cos_bound}
+\end{equation}
+
+
+\par\noindent 因为当 $x$ 用 $-x$ 代替时，$\cos x$ 与 $\dfrac{\sin x}{x}$ 都不变，所以上面的不等式对于开区间 $\left(-\dfrac\pi2,0\right)$ 内的一切 $x$ 也是成立的．\par
+
+
+\par 为了对\hyperref[u_c1s6_cos_bound]{(6-1)}式应用\hyperref[u_c1s6_squeeze_function]{I′}，下面来证 $\displaystyle\lim_{x\to0}\cos x=1$．\par
+
+
+\par 事实上，当 $0<|x|<\dfrac\pi2$ 时，\par
+
+
+\[0<|\cos x-1|=1-\cos x=2\sin^2\frac{x}{2}<2\left(\frac{x}{2}\right)^2=\frac{x^2}{2},\]
+
+
+\par\noindent 即\par
+
+
+\[0<1-\cos x<\frac{x^2}{2}.\]
+
+
+\par\noindent 当 $x\to0$ 时，$\dfrac{x^2}{2}\to0$，由\hyperref[u_c1s6_squeeze_function]{I′}有 $\displaystyle\lim_{x\to0}(1-\cos x)=0$，所以\par
+
+
+\[\lim_{x\to0}\cos x=1.\]
+
+
+\par 由于 $\displaystyle\lim_{x\to0}\cos x=1$，$\displaystyle\lim_{x\to0}1=1$，由不等式\hyperref[u_c1s6_cos_bound]{(6-1)}及\hyperref[u_c1s6_squeeze_function]{I′}，即得\par
+
+
+\[\lim_{x\to0}\frac{\sin x}{x}=1.\]
+
+
+\par 从\hyperref[u_c1s6_sinc_figure]{图 1-31}也可以看出这个重要极限．\par

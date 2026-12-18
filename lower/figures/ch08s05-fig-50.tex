@@ -1,0 +1,14 @@
+\begin{tikzpicture}[>={Stealth[length=6.7pt,width=3.45pt,inset=.7pt]},line cap=round,line join=round,inner sep=1.15pt,line width=.85pt,x=0.88cm,y=0.88cm]
+\coordinate (O) at (0,0); \coordinate (T) at (0,2.39);
+\draw[->,thin] (O)--(0,3.94) node[left] {$z$};
+\draw[->,thin] (O)--(1.75,0) node[below left] {$y$};
+\draw[->,thin] (O)--(-1.17,-1.09) node[below right] {$x$};
+\shade[inner color=white,outer color=black!80,draw=black,line width=.87pt]
+ (-1.78,2.39).. controls (-1.78,1.24) and (-.79,0)..(O)
+ .. controls (.80,0) and (1.78,1.24)..(1.78,2.39)--cycle;
+\shade[inner color=white,outer color=black!70,draw=black,line width=.88pt] (T) ellipse [x radius=1.78,y radius=.48];
+\draw[thin] (-1.78,2.39)--(1.78,2.39) (-.74,1.96)--(.75,2.82) (0,2.39)--(0,3.94);
+\draw[line width=.69pt] (-.74,1.96).. controls (-.73,.83) and (-.35,.05)..(O);
+\draw[dashed,line width=.63pt] (O).. controls (.31,.02) and (.70,1.30)..(.75,2.82) (0,0)--(0,2.39);
+\node[below] at (O) {$O$};
+\end{tikzpicture}

@@ -1,0 +1,47 @@
+\TongjiFourFourPair{u_c4s4_q23}{\int\sqrt{\frac{1-x}{1+x}}\,\frac{\mathrm dx}{x}}{u_c4s4_q24}{\int\frac{\mathrm dx}{\sqrt[3]{(x+1)^2(x-1)^4}}}
+
+\section{积分表的使用}\label{u_c4s5}
+通过前面的讨论可以看出，积分的计算要比导数的计算来得灵活、复杂．为了实用的方便，往往把常用的积分公式汇集成表，这种表叫做\CJKunderwave{积分表}．积分表是按照被积函数的类型来排列的．求积分时，可根据被积函数的类型直接地或经过简单的变形后，在表内查得所需的结果．
+
+本书末\hyperref[u_appendix_iv]{附录 \textrm{IV}} 有一个简单的积分表，以供查阅．
+
+我们先举几个可以直接从积分表中查得结果的积分例子．
+\begin{example}\label{u_c4s5_ex01}
+求 $\displaystyle\int\frac{x}{(3x+4)^2}\mathrm{d}x$．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+被积函数含有 $ax+b$，在积分表（一）中查得\hyperref[u_app_iv_eq007]{公式 7}
+\[
+ \int\frac{x}{(ax+b)^2}\mathrm{d}x
+ =\frac{1}{a^2}\left(\ln|ax+b|+\frac{b}{ax+b}\right)+C.
+\]
+现在 $a=3,b=4$，于是
+\[
+ \int\frac{x}{(3x+4)^2}\mathrm{d}x
+ =\frac19\left(\ln|3x+4|+\frac{4}{3x+4}\right)+C.
+\]
+\end{proof}
+\begin{example}\label{u_c4s5_ex02}
+求 $\displaystyle\int\frac{\mathrm{d}x}{5-4\cos x}$．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+被积函数含有三角函数，在积分表（十一）中查得关于积分 $\displaystyle\int\frac{\mathrm{d}x}{a+b\cos x}$ 的公式，但是公式有两个，要看 \hyperref[u_app_iv_eq105]{$a^2>b^2$} 或 \hyperref[u_app_iv_eq106]{$a^2<b^2$} 而决定采用哪一个．
+
+现在 $a=5,b=-4,a^2>b^2$，所以用公式 105
+\[
+\begin{aligned}
+ &\int\frac{\mathrm{d}x}{a+b\cos x}\\
+ &=\frac{2}{a+b}\sqrt{\frac{a+b}{a-b}}\arctan\left(\sqrt{\frac{a-b}{a+b}}\tan\frac{x}{2}\right)+C
+ \quad(a^2>b^2).
+\end{aligned}
+\]
+于是
+\[
+\begin{aligned}
+ &\int\frac{\mathrm{d}x}{5-4\cos x}\\
+ &=\frac{2}{5+(-4)}\sqrt{\frac{5+(-4)}{5-(-4)}}
+ \arctan\left(\sqrt{\frac{5-(-4)}{5+(-4)}}\tan\frac{x}{2}\right)+C\\
+ &=\frac23\arctan\left(3\tan\frac{x}{2}\right)+C.
+\end{aligned}
+\]
+\end{proof}

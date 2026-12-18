@@ -1,0 +1,65 @@
+% Original printed folio 091; native LaTeX. No forced page break.
+% 原印91；例14解式续下页。
+
+\par 对复合函数的分解比较熟练后，就不必再写出中间变量，而可以采用下列例题的方式来计算．\par
+
+\setcounter{example}{10}
+\begin{example}
+\label{u_c2s2_q_ex11}设 $y=\ln\sin x$，求 $\dfrac{\mathrm dy}{\mathrm dx}$．
+
+\begin{proof}[解]
+$\displaystyle\frac{\mathrm dy}{\mathrm dx}=(\ln\sin x)'=\frac1{\sin x}(\sin x)'=\frac{\cos x}{\sin x}=\cot x$．
+\end{proof}
+
+\end{example}
+
+\setcounter{example}{11}
+\begin{example}
+\label{u_c2s2_q_ex12}设 $y=\sqrt[3]{1-2x^2}$，求 $\dfrac{\mathrm dy}{\mathrm dx}$．
+
+\begin{proof}[解]
+$\begin{aligned}[t]\frac{\mathrm dy}{\mathrm dx}&=\big[(1-2x^2)^{\frac13}\big]'=\frac13(1-2x^2)^{-\frac23}\cdot(1-2x^2)'\\&=\frac{-4x}{3\sqrt[3]{(1-2x^2)^2}}.\end{aligned}$
+\end{proof}
+
+\end{example}
+
+
+\par 复合函数的求导法则可以推广到多个中间变量的情形．我们以两个中间变量为例，设 $y=f(u),u=\varphi(v),v=\psi(x)$，则\par
+
+
+\[\frac{\mathrm dy}{\mathrm dx}=\frac{\mathrm dy}{\mathrm du}\cdot\frac{\mathrm du}{\mathrm dx},\]
+
+
+\par\noindent 而 $\dfrac{\mathrm du}{\mathrm dx}=\dfrac{\mathrm du}{\mathrm dv}\cdot\dfrac{\mathrm dv}{\mathrm dx}$，故复合函数 $y=f\{\varphi[\psi(x)]\}$ 的导数为\par
+
+
+\[\frac{\mathrm dy}{\mathrm dx}=\frac{\mathrm dy}{\mathrm du}\cdot\frac{\mathrm du}{\mathrm dv}\cdot\frac{\mathrm dv}{\mathrm dx}.\]
+
+
+\par\noindent 当然，这里假定上式右端所出现的导数在相应处都存在．\par
+
+\setcounter{example}{12}
+\begin{example}
+\label{u_c2s2_q_ex13}设 $y=\ln\cos(\mathrm e^x)$，求 $\dfrac{\mathrm dy}{\mathrm dx}$．
+
+\begin{proof}[解]
+所给函数可分解为 $y=\ln u,u=\cos v,v=\mathrm e^x$．因 $\dfrac{\mathrm dy}{\mathrm du}=\dfrac1u,\dfrac{\mathrm du}{\mathrm dv}=-\sin v,\dfrac{\mathrm dv}{\mathrm dx}=\mathrm e^x$，故
+
+\[\frac{\mathrm dy}{\mathrm dx}=\frac1u\cdot(-\sin v)\cdot\mathrm e^x=-\frac{\sin(\mathrm e^x)}{\cos(\mathrm e^x)}\cdot\mathrm e^x=-\mathrm e^x\tan(\mathrm e^x).\]
+
+
+\par 不写出中间变量，此例可这样写：\par
+
+
+\[\begin{aligned}\frac{\mathrm dy}{\mathrm dx}&=[\ln\cos(\mathrm e^x)]'=\frac1{\cos(\mathrm e^x)}[\cos(\mathrm e^x)]'\\&=\frac{-\sin(\mathrm e^x)}{\cos(\mathrm e^x)}(\mathrm e^x)'=-\mathrm e^x\tan(\mathrm e^x).\end{aligned}\]
+
+\end{proof}
+
+\end{example}
+
+\setcounter{example}{13}
+\begin{example}
+\label{u_c2s2_q_ex14}设 $y=\mathrm e^{\sin\frac1x}$，求 $y'$．
+
+\begin{proof}[解]
+$\begin{aligned}[t]y'&=(\mathrm e^{\sin\frac1x})'=\mathrm e^{\sin\frac1x}\left(\sin\frac1x\right)'\\

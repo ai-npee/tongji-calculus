@@ -1,0 +1,55 @@
+% Original printed folio 145. Continues the sentence and paragraph from 144.
+号，即 \(f'(x)<0\)，那么 \(f'(\xi)<0\)，于是 \(f(x_2)-f(x_1)<0\)，即 \(f(x_1)>f(x_2)\)，表明函数 \(y=f(x)\) 在 \([a,b]\) 上单调减少．
+
+此外，如果 \(f'(x)\) 在 \((a,b)\) 内的某点 \(x=c\) 处等于零，而在其余各点处均为正（负），那么 \(f(x)\) 在区间 \([a,c]\) 和区间 \([c,b]\) 上都是单调增加（减少）的，因此在区间 \([a,b]\) 上仍是单调增加（减少）的．显然，如果 \(f'(x)\) 在 \((a,b)\) 内等于零的点为有限多个，只要它在其余各点处保持定号，那么 \(f(x)\) 在 \([a,b]\) 上仍是单调的．
+
+归纳以上讨论，即得
+
+\begin{theorem}\label{u_c3s4_thm01}\bfseries
+设函数 \(f(x)\) 在 \([a,b]\) 上连续，在 \((a,b)\) 内可导．
+\begin{enumerate}[label=(\arabic*),ref=\arabic*]
+\item\label{u_c3s4_thm01_i} 如果在 \((a,b)\) 内 \(f'(x)\geqslant0\)，且等号仅在有限多个点处成立，那么函数 \(y=f(x)\) 在 \([a,b]\) 上单调增加；
+\item\label{u_c3s4_thm01_ii} 如果在 \((a,b)\) 内 \(f'(x)\leqslant0\)，且等号仅在有限多个点处成立，那么函数 \(y=f(x)\) 在 \([a,b]\) 上单调减少．
+\end{enumerate}
+\end{theorem}
+
+如果把这个判定法中的闭区间换成其他各种区间（对于无穷区间，要求在其任一有限的子区间上满足定理的条件），那么结论也成立，参阅本节\hyperref[u_c3s4_q08]{习题 8}．
+
+\begin{example}\label{u_c3s4_ex01}
+判定函数 \(y=x-\sin x\) 在 \([-\pi,\pi]\) 上的单调性．
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+因为所给函数在 \([-\pi,\pi]\) 上连续，在 \((-\pi,\pi)\) 内
+\[y'=1-\cos x\geqslant0,\]
+且等号仅在 \(x=0\) 处成立，所以由\hyperref[u_c3s4_thm01]{定理 1}可知，函数 \(y=x-\sin x\) 在 \([-\pi,\pi]\) 上单调增加．
+\end{proof}
+\end{example}
+
+\begin{example}\label{u_c3s4_ex02}
+讨论函数 \(y=\mathrm e^x-x-1\) 的单调性．
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+\(y'=\mathrm e^x-1\)．
+
+函数 \(y=\mathrm e^x-x-1\) 的定义域为 \((-\infty,+\infty)\)．因为在 \((-\infty,0)\) 内 \(y'<0\)，所以函数 \(y=\mathrm e^x-x-1\) 在 \((-\infty,0]\) 上单调减少；因为在 \((0,+\infty)\) 内 \(y'>0\)，所以函数 \(y=\mathrm e^x-x-1\) 在 \([0,+\infty)\) 上单调增加．
+\end{proof}
+\end{example}
+
+\begin{example}\label{u_c3s4_ex03}
+讨论函数 \(y=\sqrt[3]{x^2}\) 的单调性．
+
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+这函数的定义域为 \((-\infty,+\infty)\)．
+
+当 \(x\ne0\) 时，这函数的导数为
+\par\noindent
+\begin{minipage}[t]{.61\linewidth}
+\vspace{0pt}
+\[y'=\frac{2}{3\sqrt[3]{x}},\]
+当 \(x=0\) 时，函数的导数不存在．在 \((-\infty,0)\) 内，\(y'<0\)，因此函数 \(y=\sqrt[3]{x^2}\) 在 \((-\infty,0]\) 上单调减少．在 \((0,+\infty)\) 内，\(y'>0\)，因此函数 \(y=\sqrt[3]{x^2}\) 在 \([0,+\infty)\) 上单调增加．函数的图形如\hyperref[u_c3s4_fig05]{图 3-5}所示．
+\end{minipage}\hfill
+\begin{minipage}[t]{.36\linewidth}
+\vspace{0pt}\centering
+\input{figures/c3s4-fig05.tex}
+\captionof{figure}{}\label{u_c3s4_fig05}
+\end{minipage}\par
+\end{proof}
+\end{example}

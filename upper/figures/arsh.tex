@@ -1,0 +1,7 @@
+\begin{tikzpicture}[x=.66cm,y=.79cm,>=Stealth,font=\footnotesize,inner sep=1.2pt]
+\draw[->](-2.45,0)--(2.55,0) node[below left,xshift=-1pt,yshift=-1pt]{$x$};
+\draw[->](0,-1.98)--(0,2.46) node[left,yshift=-4pt]{$y$};
+\node[below right] at (0,0){$O$};
+\draw[line width=.8pt]plot[domain=-2.08:2.08,samples=101] (\x,{.89*ln(\x+sqrt(\x*\x+1))});
+\node at (1.65,1.58){$y=\operatorname{arsh}x$};
+\end{tikzpicture}%

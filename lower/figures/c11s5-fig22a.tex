@@ -1,0 +1,11 @@
+\begin{tikzpicture}[x=9mm,y=9mm,>=Stealth,thick]
+\shade[top color=black!7,bottom color=black!78,draw](-1.67,-2.30)--(-.85,.84)--(1.11,2.37)--(.33,-.83)--cycle;
+\begin{scope}[rotate=-20]
+\draw[very thick](-.37,-.08) ellipse (.51 and .88);
+\end{scope}
+\node at(-.44,-.26) {$A$};
+\draw[->](-.33,.25)--(1.39,.25)node[right]{$\bm n$};
+\draw[->](-.33,.25)--(2.07,1.59)node[right]{$\bm v$};
+\draw (.66,.25) arc[start angle=0,end angle=29,radius=9mm];\node at(.96,.61){$\theta$};
+\node[overlay,anchor=north west,inner sep=0pt,outer sep=0pt] at (current bounding box.north west) {\TongjiLowerSurfaceStoreAnchor{a}};
+\end{tikzpicture}

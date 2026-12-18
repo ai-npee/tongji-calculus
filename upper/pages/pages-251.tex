@@ -1,0 +1,30 @@
+\[\int_0^{n\pi}\sqrt{1+\sin2x}\,\mathrm{d}x.\]
+\end{example}
+\begin{proof}\renewcommand{\qedsymbol}{}
+（1）记 $\displaystyle\Phi(a)=\int_a^{a+T}f(x)\,\mathrm{d}x$，则
+\[\Phi'(a)=\left[\int_0^{a+T}f(x)\,\mathrm{d}x-\int_0^a f(x)\,\mathrm{d}x\right]'=f(a+T)-f(a)=0,\]
+知 $\Phi(a)$ 与 $a$ 无关，因此 $\Phi(a)=\Phi(0)$，即
+\[\int_a^{a+T} f(x)\,\mathrm{d}x=\int_0^T f(x)\,\mathrm{d}x.\]
+（2）$\displaystyle\int_a^{a+nT}f(x)\,\mathrm{d}x=\sum_{k=0}^{n-1}\int_{a+kT}^{a+kT+T}f(x)\,\mathrm{d}x$，由\hyperref[u_c5s3_ex07a]{（1）}知
+\[\int_{a+kT}^{a+kT+T} f(x)\,\mathrm{d}x=\int_0^T f(x)\,\mathrm{d}x,\]
+因此
+\[\int_a^{a+nT} f(x)\,\mathrm{d}x=n\int_0^T f(x)\,\mathrm{d}x.\]
+由于 $\sqrt{1+\sin2x}$ 是以 $\pi$ 为周期的周期函数，利用上述结论，有
+\[\begin{aligned}
+\int_0^{n\pi}\sqrt{1+\sin2x}\,\mathrm{d}x&=n\int_0^\pi\sqrt{1+\sin2x}\,\mathrm{d}x=n\int_0^\pi|\sin x+\cos x|\,\mathrm{d}x\\
+&=\sqrt{2}\,n\int_0^\pi\left|\sin\left(x+\frac\pi4\right)\right|\,\mathrm{d}x=\sqrt{2}\,n\int_{\pi/4}^{5\pi/4}|\sin t|\,\mathrm{d}t\\
+&=\sqrt{2}\,n\int_0^\pi|\sin t|\,\mathrm{d}t=\sqrt{2}\,n\int_0^\pi\sin t\,\mathrm{d}t=2\sqrt{2}\,n.
+\end{aligned}\]
+\end{proof}
+\begin{example}\label{u_c5s3_ex08}
+计算 $\displaystyle\int_0^3\frac{x^2}{(x^2-3x+3)^2}\,\mathrm{d}x$．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+$x^2-3x+3=\left(x-\dfrac32\right)^2+\dfrac34$，令 $x-\dfrac32=\dfrac{\sqrt3}{2}\tan u\ \left(|u|<\dfrac\pi2\right)$，则
+\[(x^2-3x+3)^2=\left(\frac34\sec^2 u\right)^2=\frac{9}{16}\sec^4u,\ \mathrm{d} x=\frac{\sqrt3}{2}\sec^2u\,\mathrm{d}u.\]
+\[\text{当 }x=0\text{ 时，}u=-\frac\pi3;\ x=3\text{ 时，}u=\frac\pi3.\]
+于是
+\[\begin{aligned}
+\int_0^3\frac{x^2}{(x^2-3x+3)^2}\,\mathrm{d}x&=
+\int_{-\pi/3}^{\pi/3}\left(\frac34\tan^2 u+\frac{3\sqrt3}{2}\tan u+\frac94\right)\cdot\frac{16}{9}\cdot\frac{\sqrt3}{2}\cos^2u\,\mathrm{d}u\\
+&=\frac{8}{3\sqrt3}\cdot 2\int_0^{\pi/3}\left(\frac34\tan^2u+\frac94\right)\cos^2u\,\mathrm{d}u\\

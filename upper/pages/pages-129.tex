@@ -1,0 +1,68 @@
+% Original printed folio 129; native LaTeX. No forced page break.
+% 原印129；唯一原脚注，无编号示例。柯西定理引入续130。
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{定理}]\phantomsection\label{u_c3s1_constant}
+\begingroup\bfseries 如果函数 $f(x)$ 在区间 $I$ 上连续，$I$ 内\footnote{$x$ 在区间 $I$ 内指 $x\in I$，且 $x$ 不是 $I$ 的端点．}可导且导数恒为零，那么 $f(x)$ 在区间 $I$ 上是一个常数．
+\endgroup
+\end{trivlist}
+
+
+\begin{proof}[证]
+在区间 $I$ 上任取两点 $x_1,x_2\ (x_1<x_2)$，应用\hyperref[u_c3s1_form01]{(1-1)}式就得
+
+\[f(x_2)-f(x_1)=f'(\xi)(x_2-x_1)\quad(x_1<\xi<x_2).\]
+
+
+\par\noindent 由假定 $f'(\xi)=0$，所以 $f(x_2)-f(x_1)=0$，即\par
+
+
+\[f(x_2)=f(x_1).\]
+
+
+\par\noindent 因为 $x_1,x_2$ 是 $I$ 上任意两点，所以上面的等式表明：$f(x)$ 在 $I$ 上的函数值总是相等的，这就是说，$f(x)$ 在区间 $I$ 上是一个常数．\par
+
+\end{proof}
+
+
+\par 从上述论证中可以看出，虽然拉格朗日中值定理中的 $\xi$ 的准确数值不知道，但在这里并不妨碍它的应用．\par
+
+
+\begin{example*}
+\phantomsection\label{u_c3s1_ex_inequality}证明当 $x>0$ 时，
+
+\[\frac{x}{1+x}<\ln(1+x)<x.\]
+
+
+\begin{proof}[证]
+设 $f(t)=\ln(1+t)$，显然 $f(t)$ 在区间 $[0,x]$ 上满足\hyperref[u_c3s1_lagrange]{拉格朗日中值定理}的条件，根据定理，应有
+
+\[f(x)-f(0)=f'(\xi)(x-0),\quad 0<\xi<x.\]
+
+
+\par\noindent 由于 $f(0)=0,f'(t)=\dfrac1{1+t}$，因此上式即为\par
+
+
+\[\ln(1+x)=\frac{x}{1+\xi}.\]
+
+
+\par\noindent 又由 $0<\xi<x$，有\par
+
+
+\[\frac{x}{1+x}<\frac{x}{1+\xi}<x,\]
+
+
+\par\noindent 即\par
+
+
+\[\frac{x}{1+x}<\ln(1+x)<x\ (x>0).\]
+
+\end{proof}
+
+\end{example*}
+
+
+\subsection{柯西中值定理}\label{u_c3s1_cauchy_section}
+
+
+\par 上面已经指出，如果连续曲线弧 $\overset{\frown}{AB}$ 上除端点外处处具有不垂直于横轴的切线，那么这段弧上至少有一点 $C$，使曲线在点 $C$ 处的切线平行于弦 $AB$．设 $\overset{\frown}{AB}$ 由参数方程\par

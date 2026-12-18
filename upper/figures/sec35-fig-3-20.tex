@@ -1,0 +1,25 @@
+% 图3-20，原印162。斜牵引力、重力与手轮廓。
+\begin{tikzpicture}[x=7.6mm,y=7.6mm,>=Stealth,font=\scriptsize,line cap=round]
+\draw[semithick] (-.89,0)--(4.72,0);
+\foreach \x in {-.80,-.53,...,4.62}{\draw[thin] (\x,0)--({\x-.22},-.26);}
+\draw[semithick] (.20,0) rectangle (3.36,1.75);
+\draw[thin] (1.78,.81)--(4.18,.81);
+\draw[semithick] (1.78,.81)--(4.95,3.00);
+\draw[semithick,->] (4.95,3.00)--(5.19,3.16);
+\draw[->,thin] (2.54,.81) arc[start angle=0,end angle=34.6,radius=5.776mm];
+\node[right] at (2.51,1.03) {$\alpha$};
+\draw[semithick,->] (1.78,.81)--(1.78,-1.22) node[below right,inner sep=1pt] {$P$};
+\node[below right] at (4.03,2.37) {$F$};
+\draw[semithick] (5.58,3.81)..controls(5.30,3.65)and(5.00,3.61)..(4.94,3.31)
+ ..controls(4.84,3.20)and(4.89,3.07)..(5.00,3.01)
+ ..controls(5.13,2.94)and(5.22,3.02)..(5.30,3.19)
+ ..controls(5.38,3.14)and(5.45,3.15)..(5.49,3.21)
+ ..controls(5.58,3.14)and(5.68,3.21)..(5.72,3.30)
+ ..controls(5.80,3.27)and(5.78,3.04)..(5.82,3.02)
+ ..controls(5.84,3.22)and(5.94,3.36)..(5.81,3.39)
+ ..controls(5.75,3.43)and(5.65,3.42)..(5.56,3.34);
+\draw[thin] (5.02,3.12)..controls(5.04,3.30)and(5.15,3.40)..(5.26,3.46)
+ (5.12,3.10)..controls(5.19,3.22)and(5.27,3.25)..(5.38,3.36)
+ (5.26,3.11)..controls(5.38,3.22)and(5.39,3.33)..(5.52,3.40)
+ (5.43,3.17)..controls(5.50,3.26)and(5.52,3.42)..(5.61,3.45);
+\end{tikzpicture}

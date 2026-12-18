@@ -1,0 +1,20 @@
+\item\label{u_c4s1_table09}\(\displaystyle\int\frac{\mathrm dx}{\sin^2x}=\int\csc^2x\,\mathrm dx=-\cot x+C\)，
+\item\label{u_c4s1_table10}\(\displaystyle\int\sec x\tan x\,\mathrm dx=\sec x+C\)，
+\item\label{u_c4s1_table11}\(\displaystyle\int\csc x\cot x\,\mathrm dx=-\csc x+C\)，
+\item\label{u_c4s1_table12}\(\displaystyle\int\mathrm e^x\,\mathrm dx=\mathrm e^x+C\)，
+\item\label{u_c4s1_table13}\(\displaystyle\int a^x\,\mathrm dx=\frac{a^x}{\ln a}+C\)．
+\end{enumerate}
+以上十三个基本积分公式是求不定积分的基础，必须熟记，下面举几个应用幂函数的积分公式\hyperref[u_c4s1_table02]{\TongjiPrimitiveCircle{2}}的例子．
+\begin{example}\label{u_c4s1_ex05} 求 \(\displaystyle\int\frac{\mathrm dx}{x^3}\)．
+\begin{proof}[解]\(\displaystyle\int\frac{\mathrm dx}{x^3}=\int x^{-3}\,\mathrm dx=\frac{x^{-3+1}}{-3+1}+C=-\frac1{2x^2}+C.\)\end{proof}\end{example}
+\begin{example}\label{u_c4s1_ex06} 求 \(\displaystyle\int x^2\sqrt{x}\,\mathrm dx\)．
+\begin{proof}[解]\(\displaystyle\int x^2\sqrt{x}\,\mathrm dx=\int x^{\frac52}\,\mathrm dx=\frac{x^{\frac52+1}}{\frac52+1}+C=\frac27x^{\frac72}+C=\frac27x^3\sqrt{x}+C.\)\end{proof}\end{example}
+\begin{example}\label{u_c4s1_ex07} 求 \(\displaystyle\int\frac{\mathrm dx}{x\sqrt[3]{x}}\)．
+\begin{proof}[解]\(\displaystyle\int\frac{\mathrm dx}{x\sqrt[3]{x}}=\int x^{-\frac43}\,\mathrm dx=\frac{x^{-\frac43+1}}{-\frac43+1}+C=-3x^{-\frac13}+C=-\frac3{\sqrt[3]{x}}+C.\)\end{proof}\end{example}
+上面三个例子表明，有时被积函数实际上是幂函数，但用分式或根式表示．遇此情形，应先把它化为 \(x^\mu\) 的形式，然后应用幂函数的积分公式\hyperref[u_c4s1_table02]{\TongjiPrimitiveCircle{2}}来求不定积分．
+\subsection{不定积分的性质}\label{u_c4s1_prop}
+根据不定积分的定义，可以推得它有如下两个性质：
+\begin{property}\label{u_c4s1_p1} 设函数 \(f(x)\) 及 \(g(x)\) 的原函数存在，则
+\begin{equation}\int[f(x)+g(x)]\,\mathrm dx=\int f(x)\,\mathrm dx+\int g(x)\,\mathrm dx.\tag{1-3}\label{u_c4s1_eq3}\end{equation}
+\end{property}
+\begin{proof} 将\eqref{u_c4s1_eq3}式右端求导，得

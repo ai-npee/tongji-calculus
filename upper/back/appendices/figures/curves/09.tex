@@ -1,0 +1,6 @@
+\begin{scope}[shift={(.53,0)},x=.88cm,y=.88cm]
+ \AtlasAxes{-2.33}{.88}{-1.53}{1.57}
+ \draw[atlas curve] plot[domain=0:360,samples=211] ({(1-cos(\t))*cos(\t)},{(1-cos(\t))*sin(\t)});
+ \draw[atlas detail] (-.5,0) circle[radius=.5] (-1.5,0) circle[radius=.5];
+ \foreach \x in {-.5,-1.5}{\draw[atlas detail] (\x,0)--(\x,.08); \node[above] at (\x,0) {$a$};}
+\end{scope}

@@ -1,0 +1,19 @@
+\begin{tikzpicture}[>={Stealth[length=6.7pt,width=3.45pt,inset=.7pt]},line cap=round,line join=round,inner sep=1.15pt,line width=.85pt,x=.76cm,y=.76cm]
+\coordinate (O) at (0,0);
+\draw[->,thin] (O)--(0,3.15) node[left] {$z$};
+\draw[->,thin] (O)--(-2.30,-1.38) node[below right] {$x$};
+\draw[->,thin] (O)--(2.46,-1.46) node[below left] {$y$};
+\shade[draw=black,inner color=white,outer color=black!73,line width=.83pt]
+ (-1.19,-.76).. controls (-1.65,-.63) and (-1.79,.02)..(-1.50,.78)
+ .. controls (-1.18,1.84) and (-.46,2.16)..(.16,1.67)
+ .. controls (.31,1.02) and (-.18,.12)..(.11,-.37)
+ .. controls (.25,-.86) and (-.81,-1.17)..(-1.19,-.76)--cycle;
+\draw (1.78,0) arc (0:180:1.78 and 1.80);
+\draw (1.78,0) arc (0:-180:1.78 and 1.11);
+\draw[dashed,thin] (-1.78,0) arc (180:0:1.78 and 1.04) (-2.10,0)--(1.78,0) (0,0)--(1.28,-.76);
+\draw[line width=.70pt] (-1.19,-.76).. controls (-.92,-.51) and (-.35,-.29)..(O)
+ .. controls (.13,.51) and (.31,1.27)..(.16,1.67);
+\draw[line width=.74pt] (.16,1.67) .. controls (.61,1.55) and (1.21,.73)..(1.29,-.77);
+\draw[dashed,thin] (-1.22,.8)--(.05,-.07) (-1.5,.07)--(.05,-.93) (-.77,-.35)--(-.77,.73);
+\node[above right] at (O) {$O$};
+\end{tikzpicture}

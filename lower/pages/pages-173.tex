@@ -1,0 +1,20 @@
+设有一平面薄片，占有 $xOy$ 面上的闭区域 $D$，在点 $(x,y)$ 处的面密度为 $\mu(x,y)$，假定 $\mu(x,y)$ 在 $D$ 上连续．现在要找该薄片的质心的坐标．
+
+在闭区域 $D$ 上任取一直径很小的闭区域 $\mathrm d\sigma$（这小闭区域的面积也记作 $\mathrm d\sigma$），$(x,y)$ 是这小闭区域上的一个点．因为 $\mathrm d\sigma$ 的直径很小，且 $\mu(x,y)$ 在 $D$ 上连续，所以薄片中相应于 $\mathrm d\sigma$ 的部分的质量近似等于 $\mu(x,y)\,\mathrm d\sigma$，这部分质量可近似看做集中在点 $(x,y)$ 上，于是可写出静矩元素 $\mathrm dM_y$ 及 $\mathrm dM_x$：
+\[\mathrm dM_y=x\mu(x,y)\,\mathrm d\sigma,\qquad \mathrm dM_x=y\mu(x,y)\,\mathrm d\sigma.\]
+以这些元素为被积表达式，在闭区域 $D$ 上积分，便得
+\[M_y=\iint_D x\mu(x,y)\,\mathrm d\sigma,\qquad M_x=\iint_D y\mu(x,y)\,\mathrm d\sigma.\]
+又由第一节知道，薄片的质量为
+\[M=\iint_D\mu(x,y)\,\mathrm d\sigma.\]
+所以，薄片的质心的坐标为
+\[\bar x=\frac{M_y}{M}=\frac{\displaystyle\iint_D x\mu(x,y)\,\mathrm d\sigma}{\displaystyle\iint_D\mu(x,y)\,\mathrm d\sigma},\qquad
+\bar y=\frac{M_x}{M}=\frac{\displaystyle\iint_D y\mu(x,y)\,\mathrm d\sigma}{\displaystyle\iint_D\mu(x,y)\,\mathrm d\sigma}.\]
+如果薄片是均匀的，即面密度为常量，那么上式中可把 $\mu$ 提到积分记号外面并从分子、分母中约去，这样便得均匀薄片的质心的坐标为
+\begin{equation}\label{l_e104_1}\bar x=\frac1A\iint_D x\,\mathrm d\sigma,\qquad \bar y=\frac1A\iint_D y\,\mathrm d\sigma,\tag{4-1}\end{equation}
+其中 $A=\iint_D\mathrm d\sigma$ 为闭区域 $D$ 的面积．这时薄片的质心完全由闭区域 $D$ 的形状所决定．我们把均匀平面薄片的质心叫做这平面薄片所占的平面图形的\CJKunderwave{形心}．因此，平面图形 $D$ 的形心的坐标，就可用公式 \eqref{l_e104_1} 计算．
+\begin{example}\label{l_ex104_3}求位于两圆 $\rho=2\sin\theta$ 和 $\rho=4\sin\theta$ 之间的均匀薄片的质心（\hyperref[l_f10_41]{图10-41}）．\end{example}
+\noindent\textbf{解}\quad 因为闭区域 $D$ 对称于 $y$ 轴，所以质心 $C(\bar x,\bar y)$ 必位于 $y$ 轴上，于是 $\bar x=0$．
+\begin{center}\begin{minipage}{.44\linewidth}\centering\captionsetup{type=figure}\adjustbox{max width=\linewidth}{\input{figures/ch10s04-fig-41.tex}}\caption{}\label{l_f10_41}\end{minipage}\end{center}
+再按公式
+\[\bar y=\frac1A\iint_D y\,\mathrm d\sigma\]
+计算 $\bar y$．由于闭区域 $D$ 位于半径为 $1$ 与半径为 $2$ 的两圆之间，所以它的面积等于这两个圆的面积之%

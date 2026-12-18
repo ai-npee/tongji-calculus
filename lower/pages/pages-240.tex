@@ -1,0 +1,34 @@
+的立方体的全表面的外侧．
+\end{enumerate}
+\refstepcounter{enumi}\item[\textsuperscript{*}\arabic{enumi}.]\label{l_q116_2} 求下列向量 $\bm A$ 穿过曲面 $\Sigma$ 流向指定侧的通量：
+\begin{enumerate}[label=(\arabic*),leftmargin=*]
+\item $\bm A=yz\bm i+xz\bm j+xy\bm k$，$\Sigma$ 为圆柱 $x^2+y^2\leqslant a^2\ (0\leqslant z\leqslant h)$ 的全表面，流向外侧；
+\item $\bm A=(2x-z)\bm i+x^2y\bm j-xz^2\bm k$，$\Sigma$ 为立方体 $0\leqslant x\leqslant a,0\leqslant y\leqslant a,0\leqslant z\leqslant a$ 的全表面，流向外侧；
+\item $\bm A=(2x+3z)\bm i-(xz+y)\bm j+(y^2+2z)\bm k$，$\Sigma$ 是以点 $(3,-1,2)$ 为球心，半径 $R=3$ 的球面，流向外侧．
+\end{enumerate}
+\refstepcounter{enumi}\item[\textsuperscript{*}\arabic{enumi}.]\label{l_q116_3} 求下列向量场 $\bm A$ 的散度：
+\begin{enumerate}[label=(\arabic*),leftmargin=*]
+\item $\bm A=(x^2+yz)\bm i+(y^2+xz)\bm j+(z^2+xy)\bm k$；
+\item $\bm A=e^{xy}\bm i+\cos(xy)\bm j+\cos(xz^2)\bm k$；
+\item $\bm A=y^2\bm i+xy\bm j+xz\bm k$．
+\end{enumerate}
+\item\label{l_q116_4} 设 $u(x,y,z),v(x,y,z)$ 是两个定义在闭区域 $\Omega$ 上的具有二阶连续偏导数的函数．$\dfrac{\partial u}{\partial n}$、$\dfrac{\partial v}{\partial n}$ 依次表示 $u(x,y,z),v(x,y,z)$ 沿 $\Sigma$ 的外法线方向的方向导数．证明：
+\[\iiint_\Omega(u\Delta v-v\Delta u)\,\mathrm dx\mathrm dy\mathrm dz=\TongjiGaussClosedSurface_\Sigma\left(u\frac{\partial v}{\partial n}-v\frac{\partial u}{\partial n}\right)\mathrm dS,\]
+其中 $\Sigma$ 是空间闭区域 $\Omega$ 的整个边界曲面．这个公式叫做\CJKunderwave{格林第二公式}．
+\refstepcounter{enumi}\item[\textsuperscript{*}\arabic{enumi}.]\label{l_q116_5} 利用高斯公式推证阿基米德原理：浸没在液体中的物体所受液体的压力的合力（即浮力）的方向铅直向上，其大小等于这物体所排开的液体的重力．
+\end{enumerate}
+% 原印240下：自第七节起；上半阿基米德原理习题属§11.6。
+\Needspace{6\baselineskip}
+\section[斯托克斯公式 \texorpdfstring{\textsuperscript{*}}{*}环流量与旋度]{%
+\hyperref[toc]{斯托克斯公式\quad\texorpdfstring{\textsuperscript{*}}{*}环流量与旋度}}\label{l_c11s7}
+\markright{\protect\hyperref[l_c11s7]{第七节\quad 斯托克斯公式\quad\textsuperscript{*}环流量与旋度}}
+\subsection{斯托克斯公式}\label{l_s117_1}
+斯托克斯（Stokes）公式是\ifcsname r@l_c11s3\endcsname\hyperref[l_c11s3]{格林公式}\else 格林公式\fi 的推广．格林公式表达了平面闭区域上的二重积分与其边界曲线上的曲线积分间的关系，而斯托克斯公式则把曲面 $\Sigma$ 上的曲面积分与沿着 $\Sigma$ 的边界曲线的曲线积分联系起来．这个联系可陈述如下：
+\begin{theorem}\label{l_t117_1}
+设 $\Gamma$ 为分段光滑的空间有向闭曲线，$\Sigma$ 是以 $\Gamma$ 为边界的分片光滑的有向曲面，$\Gamma$ 的正向与 $\Sigma$ 的侧符合右手规则%
+{\renewcommand{\thefootnote}{\ding{172}}\footnote{\label{l_n117_240}就是说，当右手除拇指外的四指依 $\Gamma$ 的绕行方向时，拇指所指的方向与 $\Sigma$ 上法向量的指向相同．这时称 $\Gamma$ 是有向曲面 $\Sigma$ 的\CJKunderwave{正向边界曲线}．}}，若函数 $P(x,y,z),Q(x,y,z)$ 与 $R(x,y,z)$ 在曲面 $\Sigma$（连同边界 $\Gamma$）上具有一阶连续偏导数，则有
+\[
+\iint_\Sigma\left(\frac{\partial R}{\partial y}-\frac{\partial Q}{\partial z}\right)\mathrm dy\mathrm dz+
+ \left(\frac{\partial P}{\partial z}-\frac{\partial R}{\partial x}\right)\mathrm dz\mathrm dx+
+ \left(\frac{\partial Q}{\partial x}-\frac{\partial P}{\partial y}\right)\mathrm dx\mathrm dy
+\]

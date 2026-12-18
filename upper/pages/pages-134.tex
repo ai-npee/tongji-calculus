@@ -1,0 +1,72 @@
+% Original printed folio 134; native LaTeX. No forced page break.
+% 原印134；例4的解续至135。
+
+\[\lim_{x\to a}\frac{f(x)}{F(x)}=\lim_{x\to a}\frac{f'(x)}{F'(x)}=\lim_{x\to a}\frac{f''(x)}{F''(x)}.\]
+
+
+\par\noindent 且可以以此类推．\par
+
+\setcounter{example}{0}
+\begin{example}
+\label{u_c3s2_ex01}求 $\displaystyle\lim_{x\to0}\dfrac{\sin ax}{\sin bx}\ (b\ne0)$．
+
+\begin{proof}[解]
+$\displaystyle\lim_{x\to0}\frac{\sin ax}{\sin bx}=\lim_{x\to0}\frac{a\cos ax}{b\cos bx}=\frac ab$．
+\end{proof}
+
+\end{example}
+
+\setcounter{example}{1}
+\begin{example}
+\label{u_c3s2_ex02}求 $\displaystyle\lim_{x\to1}\dfrac{x^3-3x+2}{x^3-x^2-x+1}$．
+
+\begin{proof}[解]
+$\displaystyle\lim_{x\to1}\frac{x^3-3x+2}{x^3-x^2-x+1}=\lim_{x\to1}\frac{3x^2-3}{3x^2-2x-1}=\lim_{x\to1}\frac{6x}{6x-2}=\frac32$．
+\end{proof}
+
+
+\par 注意，上式中的 $\displaystyle\lim_{x\to1}\dfrac{6x}{6x-2}$ 已不是未定式，不能对它应用洛必达法则，否则要导致错误结果．以后使用洛必达法则时应当经常注意这一点，如果不是未定式，那么就不能应用洛必达法则．\par
+
+\end{example}
+
+\setcounter{example}{2}
+\begin{example}
+\label{u_c3s2_ex03}求 $\displaystyle\lim_{x\to0}\dfrac{x-\sin x}{x^3}$．
+
+\begin{proof}[解]
+$\displaystyle\lim_{x\to0}\frac{x-\sin x}{x^3}=\lim_{x\to0}\frac{1-\cos x}{3x^2}=\lim_{x\to0}\frac{\sin x}{6x}=\frac16$．
+\end{proof}
+
+\end{example}
+
+
+\par 我们指出，对于 $x\to\infty$ 时的未定式 $\dfrac00$ 以及对于 $x\to a$ 或 $x\to\infty$ 时的未定式 $\dfrac{\infty}{\infty}$，也有相应的洛必达法则．例如，对于 $x\to\infty$ 时的未定式 $\dfrac00$ 有以下定理．\par
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{定理 2}]\phantomsection\label{u_c3s2_zero_infinite}
+\begingroup\bfseries 设
+
+\begin{enumerate}[label=(\arabic*)]
+
+
+\item 当 $x\to\infty$ 时，函数 $f(x)$ 及 $F(x)$ 都趋于零；
+
+\item 当 $|x|>N$ 时 $f'(x)$ 与 $F'(x)$ 都存在，且 $F'(x)\ne0$；
+
+\item $\displaystyle\lim_{x\to\infty}\dfrac{f'(x)}{F'(x)}$ 存在（或为无穷大），
+
+\end{enumerate}
+
+
+\par\noindent 则\par
+
+
+\[\lim_{x\to\infty}\frac{f(x)}{F(x)}=\lim_{x\to\infty}\frac{f'(x)}{F'(x)}.\]
+
+\endgroup
+\end{trivlist}
+
+\setcounter{example}{3}
+\begin{example}
+\label{u_c3s2_ex04}求 $\displaystyle\lim_{x\to+\infty}\dfrac{\dfrac{\pi}2-\arctan x}{\dfrac1x}$．

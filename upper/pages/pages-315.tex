@@ -1,0 +1,23 @@
+叫做\CJKunderwave{一阶线性微分方程}，因为它对于未知函数 $y$ 及其导数是一次方程．如果 $Q(x)\equiv0$，那么方程\eqref{u_c7s4_eq01}称为\CJKunderwave{齐次}的；如果 $Q(x)\not\equiv0$，那么方程\eqref{u_c7s4_eq01}称为\CJKunderwave{非齐次}的．
+
+设\eqref{u_c7s4_eq01}为非齐次线性方程．为了求出非齐次线性方程\eqref{u_c7s4_eq01}的解，我们先把 $Q(x)$ 换成零而写出方程
+\begin{equation}\frac{\mathrm{d} y}{\mathrm{d} x}+P(x)y=0.\tag{4-2}\label{u_c7s4_eq02}\end{equation}
+方程\eqref{u_c7s4_eq02}叫做对应于非齐次线性方程\eqref{u_c7s4_eq01}的\CJKunderwave{齐次线性方程}．方程\eqref{u_c7s4_eq02}是可分离变量的，分离变量后得
+\[\frac{\mathrm{d} y}{y}=-P(x)\,\mathrm{d}x,\]
+两端积分，得
+\[\ln|y|=-\int P(x)\,\mathrm{d}x+C_1,\]
+或
+\[y=C\mathrm{e}^{-\int P(x)\,\mathrm{d}x}\quad(C=\pm\mathrm{e}^{C_1}),\]
+这是对应的齐次线性方程\eqref{u_c7s4_eq02}的通解{\renewcommand{\thefootnote}{\ding{172}}\footnote{\label{u_n74_antiderivative}这里记号 $\int P(x)\,\mathrm{d}x$ 表示 $P(x)$ 的某个确定的原函数．}}．
+
+现在我们使用所谓\CJKunderwave{常数变易法}来求非齐次线性方程\eqref{u_c7s4_eq01}的通解．这方法是把\eqref{u_c7s4_eq02}的通解中的 $C$ 换成 $x$ 的未知函数 $u(x)$，即作变换
+\begin{equation}y=u\mathrm{e}^{-\int P(x)\,\mathrm{d}x},\tag{4-3}\label{u_c7s4_eq03}\end{equation}
+于是
+\begin{equation}\frac{\mathrm{d} y}{\mathrm{d} x}=u'\mathrm{e}^{-\int P(x)\,\mathrm{d}x}-uP(x)\mathrm{e}^{-\int P(x)\,\mathrm{d}x}.\tag{4-4}\label{u_c7s4_eq04}\end{equation}
+将\eqref{u_c7s4_eq03}和\eqref{u_c7s4_eq04}代入方程\eqref{u_c7s4_eq01}得
+\[u'\mathrm{e}^{-\int P(x)\,\mathrm{d}x}-uP(x)\mathrm{e}^{-\int P(x)\,\mathrm{d}x}+P(x)u\mathrm{e}^{-\int P(x)\,\mathrm{d}x}=Q(x),\]
+即
+\[u'\mathrm{e}^{-\int P(x)\,\mathrm{d}x}=Q(x),\quad u'=Q(x)\mathrm{e}^{\int P(x)\,\mathrm{d}x}.\]
+两端积分，得
+\[u=\int Q(x)\mathrm{e}^{\int P(x)\,\mathrm{d}x}\,\mathrm{d}x+C.\]
+把上式代入\eqref{u_c7s4_eq03}，便得非齐次线性方程\eqref{u_c7s4_eq01}的通解

@@ -1,0 +1,47 @@
+% 原印323：例1、图12-15/12-16、例2首。
+\begin{example}\label{l_ex128_1}
+设 $f(x)$ 是周期为4的周期函数，它在 $[-2,2)$ 上的表达式为
+\[f(x)=\begin{cases}
+0,&-2\leqslant x<0,\\
+h,&0\leqslant x<2
+\end{cases}\quad\text{（常数 $h\neq0$）}.\]
+将 $f(x)$ 展开成傅里叶级数，并作出级数的和函数的图形。\end{example}
+\noindent\textbf{解}\quad 这时 $l=2$，按公式 \eqref{l_e128_2} 有
+\[\begin{aligned}
+a_n&=\frac12\int_0^2h\cos\frac{n\pi x}2\,\mathrm dx
+=\left[\frac h{n\pi}\sin\frac{n\pi x}2\right]_0^2=0\quad(n\neq0);\\
+a_0&=\frac12\int_{-2}^0 0\,\mathrm dx+\frac12\int_0^2h\,\mathrm dx=h;\\
+b_n&=\frac12\int_0^2 h\sin\frac{n\pi x}2\,\mathrm dx=\left[-\frac h{n\pi}\cos\frac{n\pi x}2\right]_0^2\\
+&=\frac h{n\pi}(1-\cos n\pi)=\begin{cases}
+\dfrac{2h}{n\pi},&n=1,3,5,\cdots,\\[3pt]
+0,&n=2,4,6,\cdots.
+\end{cases}
+\end{aligned}\]
+将求得的系数 $a_n,b_n$ 代入 \eqref{l_e128_1} 式，得
+\[\begin{aligned}
+f(x)={}&\frac h2+\frac{2h}{\pi}\left(\sin\frac{\pi x}2+\frac13\sin\frac{3\pi x}2+\frac15\sin\frac{5\pi x}2+\cdots+\frac1{2n-1}\sin\frac{(2n-1)\pi x}2+\cdots\right)\\
+&\hspace{4em}(-\infty<x<+\infty;\ x\neq0,\pm2,\pm4,\cdots).
+\end{aligned}\]
+级数的和函数的图形如\hyperref[l_f12_15]{图12-15}所示。
+
+\begin{center}
+\begin{minipage}{.43\linewidth}\centering
+\captionsetup{type=figure}
+\adjustbox{max width=\linewidth}{\input{figures/ch12s08-fig-15.tex}}
+\caption{}\label{l_f12_15}
+\end{minipage}\hfill
+\begin{minipage}{.43\linewidth}\centering
+\captionsetup{type=figure}
+\adjustbox{max width=\linewidth}{\input{figures/ch12s08-fig-16.tex}}
+\caption{}\label{l_f12_16}
+\end{minipage}
+\end{center}
+
+\begin{example}\label{l_ex128_2}
+将如\hyperref[l_f12_16]{图12-16}所示的函数
+\[M(x)=\begin{cases}
+\dfrac{px}2,&0\leqslant x<\dfrac l2,\\[4pt]
+\dfrac{p(l-x)}2,&\dfrac l2\leqslant x\leqslant l
+\end{cases}\]
+分别展开成正弦级数和余弦级数。\end{example}
+\noindent\textbf{解}\quad $M(x)$ 是定义在 $[0,l]$ 上的函数，要将它展开成正弦级数，必须对 $M(x)$ 进行奇延拓。按公式 \eqref{l_e128_4} 计算延拓后的函数的傅里叶系数

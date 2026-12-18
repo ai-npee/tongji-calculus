@@ -1,0 +1,35 @@
+\[
+\begin{vmatrix}a_{11}&a_{12}&a_{13}\\a_{21}&a_{22}&a_{23}\\a_{31}&a_{32}&a_{33}\end{vmatrix}
+\]
+表示，因此
+\begin{equation}\tag{5}\label{u_det_eq_5}
+\begin{aligned}
+&\begin{vmatrix}a_{11}&a_{12}&a_{13}\\a_{21}&a_{22}&a_{23}\\a_{31}&a_{32}&a_{33}\end{vmatrix}\\
+&\quad =a_{11}a_{22}a_{33}+a_{12}a_{23}a_{31}+a_{13}a_{21}a_{32}-a_{13}a_{22}a_{31}-a_{12}a_{21}a_{33}-a_{11}a_{23}a_{32}.
+\end{aligned}
+\end{equation}
+关于三阶行列式的元素、行、列等概念，与二阶行列式的相应概念类似，不再重复．
+
+\eqref{u_det_eq_5}式右端相当复杂，我们可以借助下列图形得出它的计算法则（通常称为对角线法则）：
+\begin{center}
+\TongjiAppendixTarget{u_det_diagonals}{对角线法则图}%
+\begin{tikzpicture}[every node/.style={font=\small}]
+\input{back/appendices/figures/determinants-diagonals.tex}
+\end{tikzpicture}
+\end{center}
+
+行列式中从左上角到右下角的直线称为\CJKunderwave{主对角线}，从右上角到左下角的直线称为\CJKunderwave{次对角线}．主对角线上元素的乘积以及位于主对角线的平行线上的元素与对角上的元素的乘积，前面都取正号．次对角线上元素的乘积以及位于次对角线的平行线上的元素与对角上的元素的乘积，前面都取负号．
+
+\TongjiDetExample{u_det_example2}{例2 用对角线法则}{%
+\(\displaystyle\begin{aligned}[t]
+ &\begin{vmatrix}2&1&2\\-4&3&1\\2&3&5\end{vmatrix}\\
+ &=2\times3\times5+1\times1\times2+2\times(-4)\times3-2\times3\times2\\
+ &\quad-1\times(-4)\times5-2\times1\times3\\
+ &=30+2-24-12+20-6=10.
+\end{aligned}\)}
+利用交换律及结合律，可把\eqref{u_det_eq_5}式改写如下：
+\[\begin{aligned}
+ &\begin{vmatrix}a_{11}&a_{12}&a_{13}\\a_{21}&a_{22}&a_{23}\\a_{31}&a_{32}&a_{33}\end{vmatrix}\\
+ &\quad=a_{11}(a_{22}a_{33}-a_{23}a_{32})-a_{12}(a_{21}a_{33}-a_{23}a_{31})+a_{13}(a_{21}a_{32}-a_{22}a_{31}).
+\end{aligned}\]
+把上式右端三个括号中的式子表示为二阶行列式，则有

@@ -1,0 +1,69 @@
+% 原书印页 12
+
+\par\noindent 因点 $A$ 在第 $\mathrm{I}$ 卦限，知 $\cos\gamma>0$，故\par
+
+
+\[\cos\gamma=\frac12.\]
+
+
+\par\noindent 于是\par
+
+
+\[\overrightarrow{OA}=|\overrightarrow{OA}|\bm{e}_{\overrightarrow{OA}}=6\left(\frac12,\frac{\sqrt2}2,\frac12\right)=(3,3\sqrt2,3),\]
+
+
+\par\noindent 这就是点 $A$ 的坐标．\par
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\subsubsection{向量在轴上的投影}\label{l_c8s1e3}
+
+
+\par\indent 如果撇开 $y$ 轴和 $z$ 轴，单独考虑 $x$ 轴与向量 $\bm{r}=\overrightarrow{OM}$ 的关系，那么从\hyperref[l_f8_15]{图\,8-15}可见，过点 $M$ 作与 $x$ 轴垂直的平面，此平面与 $x$ 轴的交点即是点 $P$．作出点 $P$，即得向量 $\bm{r}$ 在 $x$ 轴上的分向量 $\overrightarrow{OP}$，进而由 $\overrightarrow{OP}=x\bm{i}$，便得向量 $\bm{r}$ 在 $x$ 轴上的坐标 $x$，且 $x=|\bm{r}|\cos\alpha$．\par
+
+
+\par\noindent\begin{minipage}[t]{.56\linewidth}\vspace{0pt}
+%
+  
+\par\indent 一般地，设点 $O$ 及单位向量 $\bm{e}$ 确定 $u$ 轴（\hyperref[l_f8_16]{图\,8-16}）．任给向量 $\bm{r}$，作 $\overrightarrow{OM}=\bm{r}$，再过点 $M$ 作与 $u$ 轴垂直的平面交 $u$ 轴于点 $M'$（点 $M'$ 叫做\CJKunderwave{点 $M$ 在 $u$ 轴上的投影}），则向量 $\overrightarrow{OM'}$ 称为向量 $\bm{r}$ 在 $u$ 轴上的分向量．设 $\overrightarrow{OM'}=\lambda \bm{e}$，则数 $\lambda$ 称为\CJKunderwave{向量 $\bm{r}$ 在 $u$ 轴上的投影}，记作 $\operatorname{Prj}_u \bm{r}$ 或 $(\bm{r})_u$．\par
+\end{minipage}\hfill\begin{minipage}[t]{.40\linewidth}\vspace{0pt}
+\captionsetup{type=figure}\centering
+\adjustbox{max width=\linewidth}{\input{figures/ch08s01-fig-16.tex}}
+\caption{}\label{l_f8_16}
+\end{minipage}\par
+
+
+\par\indent 按此定义，向量 $\bm{a}$ 在直角坐标系 $Oxyz$ 中的坐标 $a_x,a_y,a_z$ 就是 $\bm{a}$ 在三条坐标轴上的投影，即\par
+
+
+\[a_x=\operatorname{Prj}_x \bm{a},\quad a_y=\operatorname{Prj}_y \bm{a},\quad a_z=\operatorname{Prj}_z \bm{a},\]
+
+
+\par\noindent 或记作\par
+
+
+\[a_x=(\bm{a})_x,\quad a_y=(\bm{a})_y,\quad a_z=(\bm{a})_z.\]
+
+
+\par\indent 由此可知，向量的投影具有与坐标相同的性质：\par
+
+
+\begin{property}
+\label{l_pr81_1}$\operatorname{Prj}_u \bm{a}=|\bm{a}|\cos\varphi$ （即 $(\bm{a})_u=|\bm{a}|\cos\varphi$），其中 $\varphi$ 为向量 $\bm{a}$ 与 $u$ 轴的夹角；
+\end{property}
+
+
+\begin{property}
+\label{l_pr81_2}$\operatorname{Prj}_u(\bm{a}+\bm{b})=\operatorname{Prj}_u \bm{a}+\operatorname{Prj}_u \bm{b}$ （即 $(\bm{a}+\bm{b})_u=(\bm{a})_u+(\bm{b})_u$）；
+\end{property}
+
+
+\begin{property}
+\label{l_pr81_3}$\operatorname{Prj}_u(\lambda \bm{a})=\lambda\operatorname{Prj}_u \bm{a}$ （即 $(\lambda \bm{a})_u=\lambda(\bm{a})_u$）．
+\end{property}
+
+
+\begin{example}
+\label{l_ex81_9}设正方体的一条对角线为 $OM$，一条棱为 $OA$，且 $|OA|=a$，求 $\overrightarrow{OA}$ 在 $\overrightarrow{OM}$ 方向上的投影 $\operatorname{Prj}_{\overrightarrow{OM}}\overrightarrow{OA}$．\footnote{向量 $\bm{r}$ 在向量 $\bm{a}$（$\bm{a}\ne \bm{0}$）的方向上的投影 $\operatorname{Prj}_{\bm{a}}\bm{r}$ 是指 $\bm{r}$ 在某条与 $\bm{a}$ 同方向的轴上的投影．}
+\end{example}

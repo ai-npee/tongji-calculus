@@ -1,0 +1,43 @@
+% 原印213上。本叶从习题4-3第11题起，到第24题止；后接第四节。
+\par\noindent\begin{tabular}{@{}p{.46\linewidth}p{.47\linewidth}@{}}
+\TongjiLocalIntegralItem{u_c4s3_q11}{\int x^2\cos x\,\mathrm dx} &
+\TongjiLocalIntegralItem{u_c4s3_q12}{\int t\mathrm e^{-2t}\,\mathrm dt}
+\end{tabular}\par\smallskip
+\par\noindent\begin{tabular}{@{}p{.46\linewidth}p{.47\linewidth}@{}}
+\TongjiLocalIntegralItem{u_c4s3_q13}{\int \ln^2x\,\mathrm dx} &
+\TongjiLocalIntegralItem{u_c4s3_q14}{\int x\sin x\cos x\,\mathrm dx}
+\end{tabular}\par\smallskip
+\par\noindent\begin{tabular}{@{}p{.46\linewidth}p{.47\linewidth}@{}}
+\TongjiLocalIntegralItem{u_c4s3_q15}{\int x^2\cos^2\dfrac{x}{2}\,\mathrm dx} &
+\TongjiLocalIntegralItem{u_c4s3_q16}{\int x\ln(x-1)\,\mathrm dx}
+\end{tabular}\par\smallskip
+\par\noindent\begin{tabular}{@{}p{.46\linewidth}p{.47\linewidth}@{}}
+\TongjiLocalIntegralItem{u_c4s3_q17}{\int (x^2-1)\sin2x\,\mathrm dx} &
+\TongjiLocalIntegralItem{u_c4s3_q18}{\int \dfrac{\ln^3x}{x^2}\,\mathrm dx}
+\end{tabular}\par\smallskip
+\par\noindent\begin{tabular}{@{}p{.46\linewidth}p{.47\linewidth}@{}}
+\TongjiLocalIntegralItem{u_c4s3_q19}{\int \mathrm e^{\sqrt[3]{x}}\,\mathrm dx} &
+\TongjiLocalIntegralItem{u_c4s3_q20}{\int \cos\ln x\,\mathrm dx}
+\end{tabular}\par\smallskip
+\par\noindent\begin{tabular}{@{}p{.46\linewidth}p{.47\linewidth}@{}}
+\TongjiLocalIntegralItem{u_c4s3_q21}{\int (\arcsin x)^2\,\mathrm dx} &
+\TongjiLocalIntegralItem{u_c4s3_q22}{\int \mathrm e^x\sin^2x\,\mathrm dx}
+\end{tabular}\par\smallskip
+\par\noindent\begin{tabular}{@{}p{.46\linewidth}p{.47\linewidth}@{}}
+\TongjiLocalIntegralItem{u_c4s3_q23}{\int x\ln^2x\,\mathrm dx} &
+\TongjiLocalIntegralItem{u_c4s3_q24}{\int \mathrm e^{\sqrt{3x+9}}\,\mathrm dx}
+\end{tabular}\par\smallskip
+\endgroup
+
+\section{有理函数的积分}\label{u_c4s4}
+前面已经介绍了求不定积分的两个基本方法——\hyperref[u_c4s2]{换元积分法}和\hyperref[u_c4s3]{分部积分法}，下面简要地介绍有理函数的积分及可化为有理函数的积分．
+\subsection{有理函数的积分}\label{u_c4s4_rational}
+两个多项式的商 \(\dfrac{P(x)}{Q(x)}\) 称为\CJKunderwave{有理函数}，又称\CJKunderwave{有理分式}．我们总假定分子多项式 \(P(x)\) 与分母多项式 \(Q(x)\) 之间没有公因式．当分子多项式 \(P(x)\) 的次数小于分母多项式 \(Q(x)\) 的次数时，称这有理函数为\CJKunderwave{真分式}，否则称为\CJKunderwave{假分式}．
+
+利用多项式的除法，总可以将一个假分式化成一个多项式与一个真分式之和的形式，例如\hyperref[u_c4s1_ex15]{第一节例 15} 中的被积函数
+\[\frac{2x^4+x^2+3}{x^2+1}=2x^2-1+\frac4{x^2+1}.\]
+对于真分式 \(\dfrac{P(x)}{Q(x)}\)，如果分母可分解为两个多项式的乘积
+\[Q(x)=Q_1(x)\,Q_2(x),\]
+且 \(Q_1(x)\) 与 \(Q_2(x)\) 没有公因式，那么它可分拆成两个真分式之和
+\[\frac{P(x)}{Q(x)}=\frac{P_1(x)}{Q_1(x)}+\frac{P_2(x)}{Q_2(x)},\]
+上述步骤称为把真分式化成部分分式之和．如果 \(Q_1(x)\) 或 \(Q_2(x)\) 还能再分解成两个没有公因式的多项式的乘积，那么就可再分拆成更简单的部分分式．最后，%

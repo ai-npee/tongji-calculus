@@ -1,0 +1,53 @@
+% 原书印页 123
+\noindent 其中记号
+\begin{align*}
+\left(h\frac{\partial}{\partial x}+k\frac{\partial}{\partial y}\right)
+ f(x_0,y_0)&\text{表示 } hf_x(x_0,y_0)+kf_y(x_0,y_0),\\
+\left(h\frac{\partial}{\partial x}+k\frac{\partial}{\partial y}\right)^2
+ f(x_0,y_0)&\text{表示 } h^2f_{xx}(x_0,y_0)+2hkf_{xy}(x_0,y_0)+k^2f_{yy}(x_0,y_0),
+\end{align*}
+\noindent 一般地，记号
+\[
+ \left(h\frac{\partial}{\partial x}+k\frac{\partial}{\partial y}\right)^m
+ f(x_0,y_0)\text{表示 }\left.\sum_{p=0}^{m}C_m^ph^pk^{m-p}
+ \frac{\partial^m f}{\partial x^p\partial y^{m-p}}\right|_{(x_0,y_0)}.
+\]
+\end{theorem*}
+
+\begin{proof}[证]
+为了利用一元函数的泰勒公式来进行证明，我们引入函数
+\[
+ \Phi(t)=f(x_0+ht,y_0+kt)\quad(0\leqslant t\leqslant1).
+\]
+显然 $\Phi(0)=f(x_0,y_0)$，$\Phi(1)=f(x_0+h,y_0+k)$．由 $\Phi(t)$ 的定义及多元复合函数的求导法则，可得
+\begin{align*}
+\Phi'(t)&=hf_x(x_0+ht,y_0+kt)+kf_y(x_0+ht,y_0+kt)\\
+ &=\left(h\frac{\partial}{\partial x}+k\frac{\partial}{\partial y}\right)
+ f(x_0+ht,y_0+kt),\\
+\Phi''(t)&=h^2f_{xx}(x_0+ht,y_0+kt)
+     +2hkf_{xy}(x_0+ht,y_0+kt)+k^2f_{yy}(x_0+ht,y_0+kt)\\
+ &=\left(h\frac{\partial}{\partial x}+k\frac{\partial}{\partial y}\right)^2
+ f(x_0+ht,y_0+kt),\\
+ &\ldots\ldots\\
+\Phi^{(n+1)}(t)&=\left.\sum_{p=0}^{n+1}C_{n+1}^ph^pk^{n+1-p}
+ \frac{\partial^{n+1}f}{\partial x^p\partial y^{n+1-p}}\right|_{(x_0+ht,y_0+kt)}\\
+ &=\left(h\frac{\partial}{\partial x}+k\frac{\partial}{\partial y}\right)^{n+1}
+ f(x_0+ht,y_0+kt).
+\end{align*}
+\noindent 利用一元函数的麦克劳林公式，得
+\begin{align*}
+\Phi(1)&=\Phi(0)+\Phi'(0)+\frac{1}{2!}\Phi''(0)+\cdots
+ +\frac{1}{n!}\Phi^{(n)}(0)+\frac{1}{(n+1)!}\Phi^{(n+1)}(\theta),\\[-1pt]
+ &\hfill(0<\theta<1).
+\end{align*}
+\noindent 将 $\Phi(0)=f(x_0,y_0)$，$\Phi(1)=f(x_0+h,y_0+k)$ 及上面求得的 $\Phi(t)$ 直到 $n$ 阶导数在 $t=0$ 的值，以及 $\Phi^{(n+1)}(t)$ 在 $t=\theta$ 的值代入上式，即得
+\begin{equation}
+\begin{aligned}
+&f(x_0+h,y_0+k)\\
+&\quad =f(x_0,y_0)+\left(h\frac{\partial}{\partial x}+k\frac{\partial}{\partial y}\right)f(x_0,y_0)
+  +\frac{1}{2!}\left(h\frac{\partial}{\partial x}+k\frac{\partial}{\partial y}\right)^2f(x_0,y_0)
+  +\cdots+{}\\
+&\qquad \frac{1}{n!}\left(h\frac{\partial}{\partial x}+k\frac{\partial}{\partial y}\right)^nf(x_0,y_0)+R_n,
+\end{aligned}\tag{9-1}\label{l_e99_1}
+\end{equation}
+\noindent 其中

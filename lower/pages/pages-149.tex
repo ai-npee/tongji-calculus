@@ -1,0 +1,36 @@
+\begin{figure}[H]\centering
+\begin{minipage}[b]{.46\linewidth}\centering\phantomsection\label{l_f10_18a}\adjustbox{max width=\linewidth}{\input{figures/figure-10-18a.tex}}\par (a)\end{minipage}\hfill
+\begin{minipage}[b]{.46\linewidth}\centering\phantomsection\label{l_f10_18b}\adjustbox{max width=\linewidth}{\input{figures/figure-10-18b.tex}}\par (b)\end{minipage}
+\caption{}\label{l_f10_18}\end{figure}
+上式也写成
+\begin{equation}
+\iint\limits_D f(\rho\cos\theta,\rho\sin\theta)\rho\,\mathrm d\rho\,\mathrm d\theta
+=\int_\alpha^\beta\mathrm d\theta\int_{\varphi_1(\theta)}^{\varphi_2(\theta)}
+ f(\rho\cos\theta,\rho\sin\theta)\rho\,\mathrm d\rho .
+\tag{2-5$'$}\label{l_e102_5p}
+\end{equation}
+如果积分区域 $D$ 是\hyperref[l_f10_20]{图\,10--20}所示的曲边扇形，那么可以把它看做\hyperref[l_f10_18a]{图\,10--18(a)}中当 $\varphi_1(\theta)\equiv0,\varphi_2(\theta)=\varphi(\theta)$ 时的特例．这时闭区域 $D$ 可以用不等式
+\[0\leqslant\rho\leqslant\varphi(\theta),\quad\alpha\leqslant\theta\leqslant\beta\]
+来表示，而公式\eqref{l_e102_5p}成为
+\[
+\iint\limits_D f(\rho\cos\theta,\rho\sin\theta)\rho\,\mathrm d\rho\,\mathrm d\theta
+=\int_\alpha^\beta\mathrm d\theta\int_0^{\varphi(\theta)} f(\rho\cos\theta,\rho\sin\theta)\rho\,\mathrm d\rho .
+\]
+\begin{figure}[H]
+\centering
+\begin{minipage}[b]{.46\linewidth}\centering\adjustbox{max width=\linewidth}{\input{figures/figure-10-19.tex}}\caption{}\label{l_f10_19}\end{minipage}\hfill
+\begin{minipage}[b]{.46\linewidth}\centering\adjustbox{max width=\linewidth}{\input{figures/figure-10-20.tex}}\caption{}\label{l_f10_20}\end{minipage}
+\end{figure}
+如果积分区域 $D$ 如\hyperref[l_f10_21]{图\,10--21}所示，极点在 $D$ 的内部，那么可以把它看做\hyperref[l_f10_20]{图\,10--20}中当 $\alpha=0$ 且 $\beta=2\pi$ 时的特例．这时闭区域 $D$ 可以用不等式
+\[0\leqslant\rho\leqslant\varphi(\theta),\quad0\leqslant\theta\leqslant2\pi\]
+来表示，而公式\eqref{l_e102_5p}成为
+\[
+\iint\limits_D f(\rho\cos\theta,\rho\sin\theta)\rho\,\mathrm d\rho\,\mathrm d\theta
+=\int_0^{2\pi}\mathrm d\theta\int_0^{\varphi(\theta)} f(\rho\cos\theta,\rho\sin\theta)\rho\,\mathrm d\rho .
+\]
+由二重积分的性质\,3，闭区域 $D$ 的面积 $\sigma$ 可以表示为
+\[\sigma=\iint\limits_D\mathrm d\sigma.\]
+\begin{figure}[H]
+\centering
+\begin{minipage}[b]{.60\linewidth}\centering\adjustbox{max width=\linewidth}{\input{figures/figure-10-21.tex}}\caption{}\label{l_f10_21}\end{minipage}
+\end{figure}

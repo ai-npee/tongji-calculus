@@ -1,0 +1,31 @@
+% 原印292：承例2，例3，例4题干首。
+同样地，考虑到舍入误差，计算时应取五位小数：
+\[\begin{aligned}
+\frac13&\approx0.333\,33,\quad\frac13\cdot\frac1{3^3}\approx0.012\,35,\\
+\frac15\cdot\frac1{3^5}&\approx0.000\,82,\quad\frac17\cdot\frac1{3^7}\approx0.000\,07.
+\end{aligned}\]
+因此得
+\[\ln2\approx0.693\,1.\]
+\par
+
+\begin{example}\label{l_ex125_3}利用 $\sin x\approx x-\dfrac{x^3}{3!}$ 求 $\sin9^\circ$ 的近似值，并估计误差。\end{example}
+\noindent\textbf{解}\quad 
+首先把角度化成弧度，
+\[9^\circ=\frac{\pi}{180}\times9\,\text{（弧度）}=\frac{\pi}{20}\,\text{（弧度）},\]
+从而
+\[\sin\frac{\pi}{20}\approx\frac{\pi}{20}-\frac1{3!}\left(\frac{\pi}{20}\right)^3.\]
+其次估计这个近似值的精确度。在 $\sin x$ 的幂级数展开式 \TongjiPowerSeriesApplicationEqRef{l_c12s4_eq08}{4-8} 中令 $x=\dfrac{\pi}{20}$，得
+\[\sin\frac{\pi}{20}=\frac{\pi}{20}-\frac1{3!}\left(\frac{\pi}{20}\right)^3+\frac1{5!}\left(\frac{\pi}{20}\right)^5-\frac1{7!}\left(\frac{\pi}{20}\right)^7+\cdots+\frac{(-1)^n}{(2n+1)!}\left(\frac{\pi}{20}\right)^{2n+1}+\cdots,\]
+等式右端是一个收敛的交错级数，且各项的绝对值单调减少。取它的前两项之和作为 $\sin\dfrac{\pi}{20}$ 的近似值，其误差为
+\[|r_2|\leqslant\frac1{5!}\left(\frac{\pi}{20}\right)^5<\frac1{120}\cdot0.2^5<\frac1{300\,000}.\]
+因此取
+\[\frac{\pi}{20}\approx0.157\,080,\quad\frac1{3!}\left(\frac{\pi}{20}\right)^3\approx0.000\,646,\]
+于是得
+\[\sin9^\circ\approx0.156\,43,\]
+这时误差不超过 $10^{-5}$。
+\par
+
+利用幂级数不仅可计算一些函数值的近似值，而且可计算一些定积分的近似值。具体地说，如果被积函数在积分区间上能展开成幂级数，那么把这个幂级数逐项积分，用积分后的级数就可算出定积分的近似值。
+
+\begin{example}\label{l_ex125_4}计算定积分
+\[\frac2{\sqrt\pi}\int_0^{1/2}\mathrm e^{-x^2}\,\mathrm dx\]

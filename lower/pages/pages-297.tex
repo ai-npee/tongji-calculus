@@ -1,0 +1,32 @@
+% 原印297：第三目，复项级数定义与欧拉公式。
+\subsection[欧拉公式]{\hyperref[toc]{欧拉公式}}\label{l_c12s5c}
+设有复数项级数为
+\begin{equation}\label{l_e125_8}(u_1+v_1\mathrm i)+(u_2+v_2\mathrm i)+\cdots+(u_n+v_n\mathrm i)+\cdots,\tag{5-8}\end{equation}
+其中 $u_n$ 与 $v_n$（$n=1,2,3,\cdots$）为实常数或实函数。如果实部所成的级数
+\begin{equation}\label{l_e125_9}u_1+u_2+\cdots+u_n+\cdots\tag{5-9}\end{equation}
+收敛于和 $u$，并且虚部所成的级数
+\begin{equation}\label{l_e125_10}v_1+v_2+\cdots+v_n+\cdots\tag{5-10}\end{equation}
+收敛于和 $v$，那么就说级数 \eqref{l_e125_8} \CJKunderwave{收敛}且其\CJKunderwave{和}为 $u+v\mathrm i$。
+
+如果级数 \eqref{l_e125_8} 各项的模所构成的级数
+\[\sqrt{u_1^2+v_1^2}+\sqrt{u_2^2+v_2^2}+\cdots+\sqrt{u_n^2+v_n^2}+\cdots\]
+收敛，那么称级数 \eqref{l_e125_8} \CJKunderwave{绝对收敛}。如果级数 \eqref{l_e125_8} 绝对收敛，由于
+\[|u_n|\leqslant\sqrt{u_n^2+v_n^2},\ |v_n|\leqslant\sqrt{u_n^2+v_n^2}\quad(n=1,2,3,\cdots),\]
+那么级数 \eqref{l_e125_9} 与 \eqref{l_e125_10} 绝对收敛，从而级数 \eqref{l_e125_8} 收敛。
+
+考察复数项级数
+\begin{equation}\label{l_e125_11}1+z+\frac1{2!}z^2+\cdots+\frac1{n!}z^n+\cdots\quad(z=x+y\mathrm i).\tag{5-11}\end{equation}
+可以证明级数 \eqref{l_e125_11} 在整个复平面上是绝对收敛的。在 $x$ 轴上（$z=x$）它表示指数函数 $\mathrm e^x$，在整个复平面上我们用它来定义复变量指数函数，记作 $\mathrm e^z$。于是 $\mathrm e^z$ 定义为
+\begin{equation}\label{l_e125_12}\mathrm e^z=1+z+\frac1{2!}z^2+\cdots+\frac1{n!}z^n+\cdots\quad(|z|<\infty).\tag{5-12}\end{equation}
+当 $x=0$ 时，$z$ 为纯虚数 $y\mathrm i$，\eqref{l_e125_12} 式成为
+\[\begin{aligned}
+\mathrm e^{y\mathrm i}&=1+y\mathrm i+\frac1{2!}(y\mathrm i)^2+\frac1{3!}(y\mathrm i)^3+\cdots+\frac1{n!}(y\mathrm i)^n+\cdots\\
+&=1+y\mathrm i-\frac1{2!}y^2-\frac1{3!}y^3\mathrm i+\frac1{4!}y^4+\frac1{5!}y^5\mathrm i-\cdots\\
+&=\left(1-\frac1{2!}y^2+\frac1{4!}y^4-\cdots\right)+\left(y-\frac1{3!}y^3+\frac1{5!}y^5-\cdots\right)\mathrm i\\
+&=\cos y+\mathrm i\sin y.
+\end{aligned}\]
+把 $y$ 换写为 $x$，上式变为
+\begin{equation}\label{l_e125_13}\mathrm e^{x\mathrm i}=\cos x+\mathrm i\sin x,\tag{5-13}\end{equation}
+这就是\CJKunderwave{欧拉（Euler）公式}。
+
+应用公式 \eqref{l_e125_13}，复数 $z$ 可以表示为指数形式：

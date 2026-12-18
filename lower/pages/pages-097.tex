@@ -1,0 +1,78 @@
+% 原书印页 97
+
+\par\indent 设与点 $M$ 对应的参数为 $t_0$，记 $\bm{f}(t)=(\varphi(t),\psi(t),\omega(t)),t\in[\alpha,\beta]$．由向量值函数的导向量的几何意义知，向量 $\bm{T}=\bm{f}'(t_0)=(\varphi'(t_0),\psi'(t_0),\omega'(t_0))$ 就是曲线 $\Gamma$ 在点 $M$ 处的一个切向量，从而曲线 $\Gamma$ 在点 $M$ 处的\CJKunderwave{切线方程}为
+ 
+\begin{equation}
+\frac{x-x_0}{\varphi'(t_0)}=\frac{y-y_0}{\psi'(t_0)}=\frac{z-z_0}{\omega'(t_0)}.\tag{6-8}\label{l_e96_8}
+\end{equation}\par
+
+
+\par\begingroup\setlength{\emergencystretch}{3em}\indent 通过点 $M$ 且与切线垂直的平面称为曲线 $\Gamma$ 在点 $M$ 处的\CJKunderwave{法平面}，它是通过点\allowbreak\ $M(x_0,y_0,z_0)$ 且以 $\bm{T}=\bm{f}'(t_0)$ 为法向量的平面，因此\allowbreak\CJKunderwave{法平面方程}为\par\endgroup
+ 
+\begin{equation}
+\varphi'(t_0)(x-x_0)+\psi'(t_0)(y-y_0)+\omega'(t_0)(z-z_0)=0.\tag{6-9}\label{l_e96_9}
+\end{equation}\par
+
+
+\begin{example}
+\label{l_ex96_4}求曲线 $x=t,y=t^2,z=t^3$ 在点 $(1,1,1)$ 处的切线及法平面方程．
+\end{example}
+
+
+\begin{proof}[解]
+因为 $x'_t=1,y'_t=2t,z'_t=3t^2$，而点 $(1,1,1)$ 所对应的参数 $t_0=1$，所以
+ 
+\[\bm{T}=(1,2,3).\]
+
+ 
+\par\noindent 于是，切线方程为\par
+
+ 
+\[\frac{x-1}{1}=\frac{y-1}{2}=\frac{z-1}{3},\]
+
+ 
+\par\noindent 法平面方程为\par
+
+ 
+\[(x-1)+2(y-1)+3(z-1)=0,\]
+
+ 
+\par\noindent 即\par
+
+ 
+\[x+2y+3z=6.\]
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\par\indent 现在我们再来讨论空间曲线 $\Gamma$ 的方程以另外两种形式给出的情形．\par
+
+
+\par\indent 如果空间曲线 $\Gamma$ 的方程以
+ 
+\[\begin{cases}y=\varphi(x),\\z=\psi(x)\end{cases}\]
+
+ 
+\par\noindent 的形式给出，取 $x$ 为参数，它就可以表示为参数方程的形式\par
+
+ 
+\[\begin{cases}x=x,\\y=\varphi(x),\\z=\psi(x).\end{cases}\]
+
+ 
+\par\noindent 若 $\varphi(x),\psi(x)$ 都在 $x=x_0$ 处可导，则根据上面的讨论可知，$\bm{T}=(1,\varphi'(x_0),\psi'(x_0))$，因此曲线 $\Gamma$ 在点 $M(x_0,y_0,z_0)$ 处的切线方程为\par
+
+ 
+\begin{equation}
+\frac{x-x_0}{1}=\frac{y-y_0}{\varphi'(x_0)}=\frac{z-z_0}{\psi'(x_0)},\tag{6-10}\label{l_e96_10}
+\end{equation}
+
+ 
+\par\noindent 在点 $M(x_0,y_0,z_0)$ 处的法平面方程为\par
+
+ 
+\begin{equation}
+(x-x_0)+\varphi'(x_0)(y-y_0)+\psi'(x_0)(z-z_0)=0.\tag{6-11}\label{l_e96_11}
+\end{equation}\par
+
+
+\par\indent 设空间曲线 $\Gamma$ 的方程以

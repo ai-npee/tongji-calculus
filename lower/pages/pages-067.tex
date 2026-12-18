@@ -1,0 +1,77 @@
+% 原书印页 67
+% 原印67（原扫物理74）。
+常量而对 $y$ 求导数．\par
+
+
+\par\indent 偏导数的概念还可推广到二元以上的函数．例如三元函数 $u=f(x,y,z)$ 在点 $(x,y,z)$ 处对 $x$ 的偏导数定义为\par
+
+
+\[f_x(x,y,z)=\lim_{\Delta x\to0}\frac{f(x+\Delta x,y,z)-f(x,y,z)}{\Delta x},\]
+
+
+\par\noindent 其中 $(x,y,z)$ 是函数 $u=f(x,y,z)$ 的定义域的内点．它们的求法也仍旧是一元函数的微分法问题．\par
+
+
+\begin{example}
+\label{l_ex92_1}求 $z=x^2+3xy+y^2$ 在点 $(1,2)$ 处的偏导数．
+\end{example}
+
+
+\begin{proof}[解]
+把 $y$ 看做常量，得
+ 
+\[\frac{\partial z}{\partial x}=2x+3y;\]
+
+ 
+\par\noindent 把 $x$ 看做常量，得\par
+
+ 
+\[\frac{\partial z}{\partial y}=3x+2y.\]
+
+ 
+\par\noindent 将 $(1,2)$ 代入上面的结果，就得\par
+
+ 
+\[\left.\frac{\partial z}{\partial x}\right|_{\substack{x=1\\y=2}}=2\cdot1+3\cdot2=8,\quad
+ \left.\frac{\partial z}{\partial y}\right|_{\substack{x=1\\y=2}}=3\cdot1+2\cdot2=7.\]
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\begin{example}
+\label{l_ex92_2}求 $z=x^2\sin2y$ 的偏导数．
+\end{example}
+
+
+\begin{proof}[解]
+$\dfrac{\partial z}{\partial x}=2x\sin2y,\quad \dfrac{\partial z}{\partial y}=2x^2\cos2y$．\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\begin{example}
+\label{l_ex92_3}设 $z=x^y$（$x>0$，$x\ne1$），求证：
+ 
+\[\frac xy\,\frac{\partial z}{\partial x}+\frac1{\ln x}\frac{\partial z}{\partial y}=2z.\]
+\end{example}
+
+
+\begin{proof}[证]
+因为 $\dfrac{\partial z}{\partial x}=yx^{y-1},\dfrac{\partial z}{\partial y}=x^y\ln x$，所以
+ 
+\[\frac xy\,\frac{\partial z}{\partial x}+\frac1{\ln x}\frac{\partial z}{\partial y}=\frac xy\,yx^{y-1}+\frac1{\ln x}x^y\ln x=x^y+x^y=2z.\]
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\begin{example}
+\label{l_ex92_4}求 $r=\sqrt{x^2+y^2+z^2}$ 的偏导数．
+\end{example}
+
+
+\begin{proof}[解]
+把 $y$ 和 $z$ 都看做常量，得
+ 
+\[\frac{\partial r}{\partial x}=\frac{x}{\sqrt{x^2+y^2+z^2}}=\frac xr.\]
+
+ 
+\par\noindent 由于所给函数关于自变量的对称性\footnote{这就是说，当函数表达式中任意两个自变量对调后，仍表示原来的函数．}，所以\par

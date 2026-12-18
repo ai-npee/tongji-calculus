@@ -1,0 +1,37 @@
+\begin{align*}
+\left[\int f(x)\,\mathrm dx+\int g(x)\,\mathrm dx\right]'&=\left[\int f(x)\,\mathrm dx\right]'+\left[\int g(x)\,\mathrm dx\right]'\\
+&=f(x)+g(x).
+\end{align*}
+这表示，\eqref{u_c4s1_eq3}式右端是 \(f(x)+g(x)\) 的原函数，又\eqref{u_c4s1_eq3}式右端有两个积分记号，形式上含两个任意常数，由于任意常数之和仍为任意常数，故实际上含一个任意常数，因此\eqref{u_c4s1_eq3}式右端是 \(f(x)+g(x)\) 的不定积分．
+\end{proof}
+\hyperref[u_c4s1_p1]{性质 1} 对于有限个函数都是成立的．
+
+类似地可以证明不定积分的第二个性质．
+\begin{property}\label{u_c4s1_p2} 设函数 \(f(x)\) 的原函数存在，\(k\) 为非零常数，则
+\[\int kf(x)\,\mathrm dx=k\int f(x)\,\mathrm dx.\]
+\end{property}
+利用\hyperref[u_c4s1_table]{基本积分表}以及不定积分的这两个性质，可以求出一些简单函数的不定积分．
+\begin{example}\label{u_c4s1_ex08} 求 \(\displaystyle\int\sqrt{x}\,(x^2-5)\,\mathrm dx\)．
+\begin{proof}[解]
+\begin{align*}
+\int\sqrt{x}\,(x^2-5)\,\mathrm dx&=\int(x^{\frac52}-5x^{\frac12})\,\mathrm dx=\int x^{\frac52}\,\mathrm dx-\int5x^{\frac12}\,\mathrm dx\\
+&=\int x^{\frac52}\,\mathrm dx-5\int x^{\frac12}\,\mathrm dx=\frac27x^{\frac72}-5\cdot\frac23x^{\frac32}+C\\
+&=\frac27x^3\sqrt{x}-\frac{10}3x\sqrt{x}+C.
+\end{align*}
+\end{proof}\end{example}
+\noindent\textbf{注意}\quad 检验积分结果是否正确，只要对结果求导，看它的导数是否等于被积函数，相等时结果是正确的，否则结果是错误的．如就\hyperref[u_c4s1_ex08]{例 8} 的结果来看，由于
+\begin{align*}
+\left(\frac27x^3\sqrt{x}-\frac{10}3x\sqrt{x}+C\right)'
+&=\left(\frac27x^{\frac72}-\frac{10}3x^{\frac32}+C\right)'\\
+&=x^{\frac52}-5x^{\frac12}=\sqrt{x}\,(x^2-5),
+\end{align*}
+所以结果是正确的．
+\begin{example}\label{u_c4s1_ex09} 求 \(\displaystyle\int\frac{(x-1)^3}{x^2}\,\mathrm dx\)．
+\begin{proof}[解]
+\begin{align*}
+\int\frac{(x-1)^3}{x^2}\,\mathrm dx&=\int\frac{x^3-3x^2+3x-1}{x^2}\,\mathrm dx\\
+&=\int\left(x-3+\frac3x-\frac1{x^2}\right)\mathrm dx\\
+&=\int x\,\mathrm dx-3\int\mathrm dx+3\int\frac{\mathrm dx}{x}-\int\frac{\mathrm dx}{x^2}\\
+&=\frac{x^2}2-3x+3\ln|x|+\frac1x+C.
+\end{align*}
+\end{proof}\end{example}

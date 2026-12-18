@@ -1,0 +1,16 @@
+% 原印282，单拱摆线，按真实参数坐标采样；等高度对应左右两支。
+\begin{tikzpicture}[x=.61cm,y=.72cm,>=stealth,line cap=round,line join=round,font=\small]
+\draw[->] (0,0)--(7.78,0) node[below left] {$x$};
+\draw[->] (0,0)--(0,4.04) node[left] {$y$};
+\draw[thick,domain=0:6.283185,samples=115,variable=\t] plot ({\t-sin(\t r)},{.89*(1-cos(\t r))});
+\draw[dashed] (0,1.78)--(3.14159,1.78);
+\draw (3.14159,0)--(3.14159,.1);
+\node[below left,inner sep=1.3pt] at (0,0) {$O$};
+\node[left,inner sep=1.5pt] at (0,1.78) {$2a$};
+\node[above right,inner sep=1.7pt] at (0,1.78) {$C$};
+\node[above,inner sep=1.5pt] at (3.14159,1.78) {$B$};
+\node[below,inner sep=1.6pt] at (3.14159,0) {$\pi a$};
+\node[below,inner sep=1.6pt] at (6.283185,0) {$2\pi a$};
+\node[above right,inner sep=1.3pt] at (6.283185,0) {$A$};
+\node at (1.93,.98) {$x=x_1(y)$};\node[right,inner sep=1.5pt] at (5.55,1.07) {$x=x_2(y)$};
+\end{tikzpicture}

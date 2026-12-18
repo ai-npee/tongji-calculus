@@ -1,0 +1,48 @@
+% Original printed folio 105; native LaTeX. No forced page break.
+% 原印105；本叶唯一原脚注。
+
+\[y=\frac{v_2}{v_1}x-\frac{g}{2v_1^2}x^2.\]
+
+
+\par\noindent 这是因变量 $y$ 与自变量 $x$ 直接联系的式子，也是参数方程\hyperref[u_c2s4_form02]{(4-2)}所确定的函数的显式表示．\par
+
+
+\par 一般地，若\CJKunderwave{参数方程}\par
+
+
+\begin{equation}
+\begin{cases}x=\varphi(t),\\ y=\psi(t)\end{cases}
+\tag{4-3}\label{u_c2s4_form03}
+\end{equation}
+
+
+\par\noindent 确定 $y$ 与 $x$ 间的函数关系，则称此函数关系所表达的函数为由参数方程\hyperref[u_c2s4_form03]{(4-3)}所确定的函数．\par
+
+
+\par 在实际问题中，需要计算由参数方程\hyperref[u_c2s4_form03]{(4-3)}所确定的函数的导数．但从\hyperref[u_c2s4_form03]{(4-3)}中消去参数 $t$ 有时会有困难．因此，我们希望有一种方法能直接由参数方程\hyperref[u_c2s4_form03]{(4-3)}算出它所确定的函数的导数来．下面就来讨论由参数方程\hyperref[u_c2s4_form03]{(4-3)}所确定的函数的求导方法．\par
+
+
+\par 在\hyperref[u_c2s4_form03]{(4-3)}式中，如果函数 $x=\varphi(t)$ 具有单调连续反函数 $t=\varphi^{-1}(x)$，且此反函数能与函数 $y=\psi(t)$ 构成复合函数，那么由参数方程\hyperref[u_c2s4_form03]{(4-3)}所确定的函数可以看成是由函数 $y=\psi(t),t=\varphi^{-1}(x)$ 复合而成的函数 $y=\psi[\varphi^{-1}(x)]$．现在，要计算这个复合函数的导数．为此再假定函数 $x=\varphi(t),y=\psi(t)$ 都可导，而且 $\varphi'(t)\ne0$．于是根据复合函数的求导法则与反函数的求导法则，就有\par
+
+
+\[\frac{\mathrm dy}{\mathrm dx}=\frac{\mathrm dy}{\mathrm dt}\cdot\frac{\mathrm dt}{\mathrm dx}=\frac{\mathrm dy}{\mathrm dt}\cdot\frac1{\dfrac{\mathrm dx}{\mathrm dt}}=\frac{\psi'(t)}{\varphi'(t)},\]
+
+
+\par\noindent 即\par
+
+
+\begin{equation}
+\frac{\mathrm dy}{\mathrm dx}=\frac{\psi'(t)}{\varphi'(t)}.
+\tag{4-4}\label{u_c2s4_form04}
+\end{equation}
+
+
+\par\noindent 上式也可写成\par
+
+
+\[\frac{\mathrm dy}{\mathrm dx}=\frac{\dfrac{\mathrm dy}{\mathrm dt}}{\dfrac{\mathrm dx}{\mathrm dt}}.\]
+
+
+\par\noindent \hyperref[u_c2s4_form04]{(4-4)}式就是由参数方程\hyperref[u_c2s4_form03]{(4-3)}所确定的 $x$ 的函数的导数公式\footnote{作为 $x$ 的函数，$\dfrac{\mathrm dy}{\mathrm dx}$ 应表示为
+\[\begin{cases}x=\varphi(t),\\ \dfrac{\mathrm dy}{\mathrm dx}=\dfrac{\psi'(t)}{\varphi'(t)},\end{cases}\]
+但为了方便起见，通常把 $x=\varphi(t)$ 省去．后面的公式\hyperref[u_c2s4_form05]{(4-5)}也作类似的理解．}．\par

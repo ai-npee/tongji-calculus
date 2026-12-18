@@ -1,0 +1,59 @@
+% 原书印页 69
+% 原印69（原扫物理76）。
+
+\[z=f(x,y)=\begin{cases}\dfrac{xy}{x^2+y^2},&x^2+y^2\ne0,\\[4pt]0,&x^2+y^2=0\end{cases}\]
+
+
+\par\noindent 在点 $(0,0)$ 对 $x$ 的偏导数为\par
+
+
+\[f_x(0,0)=\lim_{\Delta x\to0}\frac{f(0+\Delta x,0)-f(0,0)}{\Delta x}=\lim_{\Delta x\to0}0=0;\]
+
+
+\par\noindent 同样有\par
+
+
+\[f_y(0,0)=\lim_{\Delta y\to0}\frac{f(0,0+\Delta y)-f(0,0)}{\Delta y}=\lim_{\Delta y\to0}0=0.\]
+
+
+\par\noindent 但是在\hyperref[l_c9s1]{第一节}中已经知道这函数在点 $(0,0)$ 并不连续．\par
+
+
+\subsection[高阶偏导数]{\hyperref[toc]{高阶偏导数}}\label{l_c9s2b}
+
+
+\par\indent 设函数 $z=f(x,y)$ 在区域 $D$ 内具有偏导数\par
+
+
+\[\frac{\partial z}{\partial x}=f_x(x,y),\quad \frac{\partial z}{\partial y}=f_y(x,y),\]
+
+
+\par\noindent 于是在 $D$ 内 $f_x(x,y),f_y(x,y)$ 都是 $x,y$ 的函数．如果这两个函数的偏导数也存在，那么称它们是函数 $z=f(x,y)$ 的\CJKunderwave{二阶偏导数}．按照对变量求导次序的不同有下列四个二阶偏导数：\par
+
+
+\[\begin{aligned}
+ \frac{\partial}{\partial x}\left(\frac{\partial z}{\partial x}\right)&=\frac{\partial^2z}{\partial x^2}=f_{xx}(x,y),&
+ \frac{\partial}{\partial y}\left(\frac{\partial z}{\partial x}\right)&=\frac{\partial^2z}{\partial x\partial y}=f_{xy}(x,y),\\
+ \frac{\partial}{\partial x}\left(\frac{\partial z}{\partial y}\right)&=\frac{\partial^2z}{\partial y\partial x}=f_{yx}(x,y),&
+ \frac{\partial}{\partial y}\left(\frac{\partial z}{\partial y}\right)&=\frac{\partial^2z}{\partial y^2}=f_{yy}(x,y).
+ \end{aligned}\]
+
+
+\par\noindent 其中第二、三个偏导数称为\CJKunderwave{混合偏导数}．同样可得三阶、四阶……以及 $n$ 阶偏导数．二阶及二阶以上的偏导数统称为\CJKunderwave{高阶偏导数}．\par
+
+
+\begin{example}
+\label{l_ex92_6}设 $z=x^3y^2-3xy^3-xy+1$，求 $\dfrac{\partial^2z}{\partial x^2},\dfrac{\partial^2z}{\partial y\partial x},\dfrac{\partial^2z}{\partial x\partial y},\dfrac{\partial^2z}{\partial y^2}$ 及 $\dfrac{\partial^3z}{\partial x^3}$．
+\end{example}
+
+
+\begin{proof}[解]
+
+\[\begin{aligned}
+ \frac{\partial z}{\partial x}&=3x^2y^2-3y^3-y,&\frac{\partial z}{\partial y}&=2x^3y-9xy^2-x;\\
+ \frac{\partial^2 z}{\partial x^2}&=6xy^2,&\frac{\partial^2z}{\partial y\partial x}&=6x^2y-9y^2-1;\\
+ \frac{\partial^2 z}{\partial x\partial y}&=6x^2y-9y^2-1,&\frac{\partial^2 z}{\partial y^2}&=2x^3-18xy;\\
+ \frac{\partial^3z}{\partial x^3}&=6y^2.
+\end{aligned}\]
+\renewcommand{\qedsymbol}{}
+\end{proof}

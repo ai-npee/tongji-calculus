@@ -1,0 +1,31 @@
+\item\label{u_c7s6_q04_p06} $y=C_1\mathrm{e}^x+C_2\mathrm{e}^{-x}+C_3\cos x+C_4\sin x-x^2$（$C_1,C_2,C_3,C_4$ 是任意常数）是方程 $y^{(4)}-y=x^2$ 的通解．
+\end{enumerate}
+\item\label{u_c7s6_q05}\makebox[0pt][r]{\raisebox{.45ex}{\scriptsize *}\hspace{2.0em}} 已知 $y_1(x)=\mathrm{e}^x$ 是齐次线性方程
+\[(2x-1)y''-(2x+1)y'+2y=0\]
+的一个解，求此方程的通解．
+\item\label{u_c7s6_q06}\makebox[0pt][r]{\raisebox{.45ex}{\scriptsize *}\hspace{2.0em}} 已知 $y_1(x)=x$ 是齐次线性方程 $x^2y''-2xy'+2y=0$ 的一个解，求非齐次线性方程 $x^2y''-2xy'+2y=2x^3$ 的通解．
+\item\label{u_c7s6_q07}\makebox[0pt][r]{\raisebox{.45ex}{\scriptsize *}\hspace{2.0em}} 已知齐次线性方程 $y''+y=0$ 的通解为 $Y(x)=C_1\cos x+C_2\sin x$，求非齐次线性方程 $y''+y=\sec x$ 的通解．
+\item\label{u_c7s6_q08}\makebox[0pt][r]{\raisebox{.45ex}{\scriptsize *}\hspace{2.0em}} 已知齐次线性方程 $x^2y''-xy'+y=0$ 的通解为 $Y(x)=C_1x+C_2x\ln|x|$，求非齐次线性方程 $x^2y''-xy'+y=x$ 的通解．
+\end{enumerate}
+% 原印338下，习题7-6星号第8题后起；本页原脚注归本节。
+\section{常系数齐次线性微分方程}\label{u_c7s7}
+先讨论二阶常系数齐次线性微分方程的解法，再把二阶方程的解法推广到 $n$ 阶方程．
+
+在二阶齐次线性微分方程
+\begin{equation}y''+P(x)y'+Q(x)y=0\tag{7-1}\label{u_c7s7_eq01}\end{equation}
+中，如果 $y',y$ 的系数 $P(x),Q(x)$ 均为常数，即 \eqref{u_c7s7_eq01} 式成为
+\begin{equation}y''+py'+qy=0,\tag{7-2}\label{u_c7s7_eq02}\end{equation}
+其中 $p,q$ 是常数，那么称 \eqref{u_c7s7_eq02} 为\CJKunderwave{二阶常系数齐次线性微分方程}．如果 $p,q$ 不全为常数，称 \eqref{u_c7s7_eq01} 为\CJKunderwave{二阶变系数齐次线性微分方程}．
+
+由\ifcsname r@u_c7s6_thm02\endcsname\hyperref[u_c7s6_thm02]{上节讨论}\else 上节讨论\fi 可知，要找微分方程 \eqref{u_c7s7_eq02} 的通解，可以先求出它的两个解 $y_1,y_2$，如果它们之比不为常数，即 $y_1$ 与 $y_2$ 线性无关，那么 $y=C_1y_1+C_2y_2$ 就是方程 \eqref{u_c7s7_eq02} 的通解．
+
+当 $r$ 为常数时，指数函数 $y=\mathrm e^{rx}$ 和它的各阶导数都只相差一个常数因子．由于指数函数有这个特点，因此我们用 $y=\mathrm e^{rx}$ 来尝试，看能否选取适当的常数 $r$，使 $y=\mathrm e^{rx}$ 满足方程 \eqref{u_c7s7_eq02}．
+
+将 $y=\mathrm e^{rx}$ 求导{\renewcommand{\thefootnote}{\ding{172}}\footnote{\label{u_n77_euler_exp}当 $r$ 为复数 $a+b\mathrm i$，$x$ 为实变量时，导数公式 $\dfrac{\mathrm d}{\mathrm dx}\mathrm e^{rx}=r\mathrm e^{rx}$ 仍成立．事实上，对欧拉公式
+\[\mathrm e^{(a+b\mathrm i)x}=\mathrm e^{ax}(\cos bx+\mathrm i\sin bx)\]
+两端求导，得
+\begin{align*}
+\frac{\mathrm d}{\mathrm dx}\mathrm e^{(a+b\mathrm i)x}
+&=a\mathrm e^{ax}(\cos bx+\mathrm i\sin bx)+\mathrm e^{ax}(-b\sin bx+\mathrm i b\cos bx)\\
+&=(a+b\mathrm i)\mathrm e^{ax}(\cos bx+\mathrm i\sin bx)=(a+b\mathrm i)\mathrm e^{(a+b\mathrm i)x}.
+\end{align*}}}，得到

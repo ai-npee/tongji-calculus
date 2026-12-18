@@ -1,0 +1,77 @@
+% 原书印页 19
+
+\par\indent 由于可以认为零向量与任何向量都平行，因此，上述结论可叙述为：向量 $\bm{a}\parallel\bm{b}$ 的充分必要条件是 $\bm{a}\times \bm{b}=\bm{0}$．\par
+
+
+\par\indent 向量积符合下列运算规律：\par
+
+
+\begin{enumerate}[label={(\arabic*)},ref=\arabic*,leftmargin=*]
+
+  
+\item $\bm{b}\times \bm{a}=-\bm{a}\times \bm{b}$．
+    
+\par\indent 这是因为按右手规则从 $\bm{b}$ 转向 $\bm{a}$ 定出的方向恰好与按右手规则从 $\bm{a}$ 转向 $\bm{b}$ 定出的方向相反．它表明交换律对向量积不成立．\par
+
+  
+\item \CJKunderwave{分配律}\quad $(\bm{a}+\bm{b})\times \bm{c}=\bm{a}\times \bm{c}+\bm{b}\times \bm{c}$．
+
+  
+\item 向量积还符合如下的结合律：
+    
+\[(\lambda \bm{a})\times \bm{b}=\bm{a}\times (\lambda \bm{b})=\lambda(\bm{a}\times \bm{b})\quad(\lambda\text{ 为数}).\]
+\end{enumerate}
+
+
+\par\indent 这两个规律这里不予证明．\par
+
+
+\par\indent 下面来推导向量积的坐标表示式．\par
+
+
+\par\indent 设 $\bm{a}=a_x\bm{i}+a_y\bm{j}+a_z\bm{k},\bm{b}=b_x\bm{i}+b_y\bm{j}+b_z\bm{k}$．那么，按上述运算规律，得\par
+
+
+\[\begin{aligned}
+  \bm{a}\times \bm{b}&=(a_x\bm{i}+a_y\bm{j}+a_z\bm{k})\times (b_x\bm{i}+b_y\bm{j}+b_z\bm{k})\\
+  &=a_x\bm{i}\times (b_x\bm{i}+b_y\bm{j}+b_z\bm{k})+{}\\
+  &\quad a_y\bm{j}\times (b_x\bm{i}+b_y\bm{j}+b_z\bm{k})+a_z\bm{k}\times (b_x\bm{i}+b_y\bm{j}+b_z\bm{k})\\
+  &=a_x b_x(\bm{i}\times \bm{i})+a_x b_y(\bm{i}\times \bm{j})+a_x b_z(\bm{i}\times \bm{k})+{}\\
+  &\quad a_y b_x(\bm{j}\times \bm{i})+a_y b_y(\bm{j}\times \bm{j})+a_y b_z(\bm{j}\times \bm{k})+{}\\
+  &\quad a_z b_x(\bm{k}\times \bm{i})+a_z b_y(\bm{k}\times \bm{j})+a_z b_z(\bm{k}\times \bm{k}).
+\end{aligned}\]
+
+
+\par\noindent 因为 $\bm{i}\times \bm{i}=\bm{j}\times \bm{j}=\bm{k}\times \bm{k}=\bm{0}$、$\bm{i}\times \bm{j}=\bm{k}$、$\bm{j}\times \bm{k}=\bm{i}$、$\bm{k}\times \bm{i}=\bm{j}$、$\bm{j}\times \bm{i}=-\bm{k}$、$\bm{k}\times \bm{j}=-\bm{i}$ 和 $\bm{i}\times \bm{k}=-\bm{j}$，所以\par
+
+
+\[\bm{a}\times \bm{b}=(a_y b_z-a_z b_y)\bm{i}+(a_z b_x-a_x b_z)\bm{j}+(a_x b_y-a_y b_x)\bm{k}.\]
+
+
+\par\indent 为了帮助记忆，利用三阶行列式，上式可写成\par
+
+
+\[\bm{a}\times \bm{b}=\begin{vmatrix} \bm{i}&\bm{j}&\bm{k}\\a_x&a_y&a_z\\b_x&b_y&b_z \end{vmatrix}.\]
+
+
+\begin{example}
+\label{l_ex82_4}设 $\bm{a}=(2,1,-1),\bm{b}=(1,-1,2)$，计算 $\bm{a}\times \bm{b}$．
+\end{example}
+
+
+\begin{proof}[解]
+$\displaystyle \bm{a}\times \bm{b}=\begin{vmatrix} \bm{i}&\bm{j}&\bm{k}\\2&1&-1\\1&-1&2 \end{vmatrix}=\bm{i}-5\bm{j}-3\bm{k}.$\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\begin{example}
+\label{l_ex82_5}已知三角形 $ABC$ 的顶点分别是 $A(1,2,3)$、$B(3,4,5)$ 和 $C(2,4,7)$，求三角形 $ABC$ 的面积．
+\end{example}
+
+
+\begin{proof}[解]
+根据向量积的定义，可知三角形 $ABC$ 的面积
+  
+\[S_{\triangle ABC}=\frac12|\overrightarrow{AB}|\,|\overrightarrow{AC}|\sin\angle A=\frac12|\overrightarrow{AB}\times \overrightarrow{AC}|.\]
+
+  %

@@ -1,0 +1,60 @@
+% 原书印页 32
+
+\par\noindent 即 $(1,0,-2)$ 是这直线上的一点．\par
+
+
+\par\begingroup\setlength{\emergencystretch}{3em}\indent 下面再找出这直线的方向向量 $\bm{s}$．因为两平面的交线与这两平面的法线向量 $\bm{n}_1=(1,1,1),\allowbreak\bm{n}_2=(2,-1,3)$ 都垂直，所以可取\par\par\endgroup
+
+
+\[\bm{s}=\bm{n}_1\times \bm{n}_2=\begin{vmatrix} \bm{i}&\bm{j}&\bm{k}\\1&1&1\\2&-1&3 \end{vmatrix}=4\bm{i}-\bm{j}-3\bm{k}.\]
+
+
+\par\noindent 因此，所给直线的对称式方程为\par
+
+
+\[\frac{x-1}{4}=\frac{y}{-1}=\frac{z+2}{-3}.\]
+
+
+\par\indent 令 $\dfrac{x-1}{4}=\dfrac{y}{-1}=\dfrac{z+2}{-3}=t$，得所给直线的参数方程为\par
+
+
+\[\begin{cases}x=1+4t,\\y=-t,\\z=-2-3t.\end{cases}\]
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\subsection[两直线的夹角]{\hyperref[toc]{两直线的夹角}}\label{l_c8s4c}
+
+
+\par\indent 两直线的方向向量的夹角（通常指锐角或直角）叫做\CJKunderwave{两直线的夹角}．\par
+
+
+\par\indent 设直线 $L_1$ 和 $L_2$ 的方向向量依次为 $\bm{s}_1=(m_1,n_1,p_1)$ 和 $\bm{s}_2=(m_2,n_2,p_2)$，则 $L_1$ 和 $L_2$ 的夹角 $\varphi$ 应是 $(\widehat{\bm{s}_1,\bm{s}_2})$ 和 $(\widehat{-\bm{s}_1,\bm{s}_2})=\pi-(\widehat{\bm{s}_1,\bm{s}_2})$ 两者中的锐角或直角，因此 $\cos\varphi=|\cos(\widehat{\bm{s}_1,\bm{s}_2})|$．按两向量的夹角的余弦公式，直线 $L_1$ 和直线 $L_2$ 的夹角 $\varphi$ 可由\par
+
+
+\begin{equation}
+\cos\varphi=\frac{|m_1m_2+n_1n_2+p_1p_2|}{\sqrt{m_1^2+n_1^2+p_1^2}\sqrt{m_2^2+n_2^2+p_2^2}}\tag{4-5}\label{l_e84_5}
+\end{equation}
+
+
+\par\noindent 来确定．\par
+
+
+\par\indent 从两向量垂直、平行的充分必要条件立即推得下列结论：\par
+
+
+\par\indent 两直线 $L_1$ 和 $L_2$ 互相垂直相当于 $m_1m_2+n_1n_2+p_1p_2=0$；\par
+
+
+\par\indent 两直线 $L_1$ 和 $L_2$ 互相平行或重合相当于 $\dfrac{m_1}{m_2}=\dfrac{n_1}{n_2}=\dfrac{p_1}{p_2}$．\par
+
+
+\begin{example}
+\label{l_ex84_2}求直线 $L_1\colon\dfrac{x-1}{1}=\dfrac{y}{-4}=\dfrac{z+3}{1}$ 和 $L_2\colon\dfrac{x}{2}=\dfrac{y+2}{-2}=\dfrac{z}{-1}$ 的夹角．
+\end{example}
+
+
+\begin{proof}[解]
+直线 $L_1$ 的方向向量为 $\bm{s}_1=(1,-4,1)$，直线 $L_2$ 的方向向量为 $\bm{s}_2=(2,-2,-1)$．设直线 $L_1$ 和 $L_2$ 的夹角为 $\varphi$，则由公式\hyperref[l_e84_5]{(4-5)}有
+  
+\[\cos\varphi=\frac{|1\times 2+(-4)\times (-2)+1\times (-1)|}{\sqrt{1^2+(-4)^2+1^2}\sqrt{2^2+(-2)^2+(-1)^2}}=\frac1{\sqrt2},\]

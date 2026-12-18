@@ -1,0 +1,25 @@
+% 原印293；习题6-3第3题（1）题干跨下一叶。
+\begin{example}\label{u_c6s3_ex05}
+设有一长度为 $l$、线密度为 $\mu$ 的均匀细直棒，在其中垂线上距棒 $a$ 单位处有一质量为 $m$ 的质点 $M$．试计算该棒对质点 $M$ 的引力．
+\input{figures/s63-fig31.tex}%
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+取坐标系如\hyperref[u_c6s3_fig31]{图6-31}所示，使棒位于 $y$ 轴上，质点 $M$ 位于 $x$ 轴上，棒的中点为原点 $O$．取 $y$ 为积分变量，它的变化区间为 $\left[-\dfrac l2,\dfrac l2\right]$．设 $[y,y+\mathrm dy]$ 为 $\left[-\dfrac l2,\dfrac l2\right]$ 上任一小区间，把细直棒上相应于 $[y,y+\mathrm dy]$ 的一小段近似地看成质点，其质量为 $\mu\,\mathrm dy$，与 $M$ 相距 $r=\sqrt{a^2+y^2}$．因此可以按照两质点间的引力计算公式求出这小段细直棒对质点 $M$ 的引力 $\Delta F$ 的大小为
+\[\Delta F\approx G\frac{m\mu\,\mathrm dy}{a^2+y^2},\]
+从而求出 $\Delta F$ 在水平方向分力 $\Delta F_x$ 的近似值，即细直棒对质点 $M$ 的引力在水平方向分力 $F_x$ 的元素为
+\[\mathrm dF_x=-G\frac{am\mu\,\mathrm dy}{(a^2+y^2)^{3/2}}.\]
+于是得引力在水平方向分力为
+\[F_x=-\int_{-l/2}^{l/2}\frac{Gam\mu}{(a^2+y^2)^{3/2}}\,\mathrm dy=-\frac{2Gm\mu l}{a}\cdot\frac{1}{\sqrt{4a^2+l^2}}.\]
+由对称性知，引力在铅直方向分力为 $F_y=0$．
+
+当细直棒的长度 $l$ 很大时，可视 $l$ 趋于无穷．此时，引力的大小为 $\dfrac{2Gm\mu}{a}$，方向与细棒垂直且由 $M$ 指向细棒．
+\end{proof}\end{example}
+\phantomsection\addcontentsline{toc}{subsection}{习题 6-3}\label{u_c6s3_exercises}
+\begin{center}\bfseries\large 习\quad 题\quad 6-3\end{center}
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,leftmargin=2em,itemsep=.5em]
+\item\label{u_c6s3_q01} 由实验知道，弹簧在拉伸过程中，需要的力 $F$（单位：$\mathrm N$）与伸长量 $s$（单位：$\mathrm{cm}$）成正比，即
+\[F=ks\quad(k\text{ 是比例常数}).\]
+如果把弹簧由原长拉伸 $6\ \mathrm{cm}$，计算所作的功．
+\item\label{u_c6s3_q02} 直径为 $20\ \mathrm{cm}$、高为 $80\ \mathrm{cm}$ 的圆筒内充满压强为 $10\ \mathrm{N/cm^2}$ 的蒸汽．设温度保持不变，要使蒸汽体积缩小一半，问需要作多少功？
+\item\label{u_c6s3_q03}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*]
+\item\label{u_c6s3_q03a} 证明：把质量为 $m$ 的物体从地球表面升高到 $h$ 处所作的功是

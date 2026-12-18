@@ -1,0 +1,15 @@
+% 题面专用：原图中由解答求出的切线和中间结果不印。
+\begin{tikzpicture}[x=7.2mm,y=7.2mm,>=latex,line cap=round,line join=round,font=\scriptsize]
+\def\AA{2.65}\def\BB{1.83}
+\draw[->,thin] (-3.35,0)--(4.4,0) node[below left] {$x$};
+\draw[->,thin] (0,-3.25)--(0,3.6) node[left] {$y$};
+\draw[thin] (0,0) circle[radius=\AA];\draw[thin] (0,0) circle[radius=\BB];
+\draw[semithick] (0,0) ellipse[x radius=\AA,y radius=\BB];
+\draw[thin] (0,0)--(1.8738,1.8738)--(1.8738,0);
+\draw[thin] (1.294,1.294)--(1.8738,1.294);
+\draw[thin] (.65,0) arc[start angle=0,end angle=45,radius=4.68mm];
+\node[right=1pt] at (.55,.25) {$t=\frac{\pi}4$};\node[below left] at (0,0) {$O$};
+\node[above left=-1pt] at (0,1.83) {$b$};\node[below right] at (2.65,0) {$a$};
+\fill (1.8738,1.294) circle[radius=.33mm];
+\draw[thin] (1.8738,1.294)--(2.50,1.73) node[right] {$M_0$};
+\end{tikzpicture}

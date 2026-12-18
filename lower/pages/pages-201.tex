@@ -1,0 +1,40 @@
+% 原印201：例3解(3)、例4、例5开头，例5等式跨202。
+\hyperref[l_ex112_3_3]{（3）}
+\[
+ \int_L2xy\,\mathrm dx+x^2\,\mathrm dy
+ =\int_{OA}2xy\,\mathrm dx+x^2\,\mathrm dy+\int_{AB}2xy\,\mathrm dx+x^2\,\mathrm dy,
+\]
+在 $OA$ 上，$y=0$，$x$ 从 0 变到 1，所以
+\[\int_{OA}2xy\,\mathrm dx+x^2\,\mathrm dy=\int_0^1(2x\cdot0+x^2\cdot0)\,\mathrm dx=0.\]
+在 $AB$ 上，$x=1$，$y$ 从 0 变到 1，所以
+\[\int_{AB}2xy\,\mathrm dx+x^2\,\mathrm dy=\int_0^1(2y\cdot0+1)\,\mathrm dy=1.\]
+从而
+\[\int_L 2xy\,\mathrm dx+x^2\,\mathrm dy=0+1=1.\]
+\end{proof}
+从\hyperref[l_ex112_3]{例3}可以看出，虽然沿不同路径，曲线积分的值可以相等．
+\begin{example}\label{l_ex112_4}
+计算 $\displaystyle\int_\Gamma x^3\,\mathrm dx+3zy^2\,\mathrm dy-x^2y\,\mathrm dz$，其中 $\Gamma$ 是从点 $A(3,2,1)$ 到点 $B(0,0,0)$ 的直线段 $AB$．
+\end{example}
+\begin{proof}[解]\renewcommand{\qed}{}
+直线段 $AB$ 的方程是
+\[\frac x3=\frac y2=\frac z1,\]
+化为参数方程得
+\[x=3t,\ y=2t,\ z=t,\ t\text{ 从 1 变到 0．}\]
+所以
+\begin{align*}
+&\int_\Gamma x^3\,\mathrm dx+3zy^2\,\mathrm dy-x^2y\,\mathrm dz\\
+&=\int_1^0[(3t)^3\cdot3+3t(2t)^2\cdot2-(3t)^2\cdot2t]\,\mathrm dt
+=87\int_1^0t^3\,\mathrm dt=-\frac{87}{4}.
+\end{align*}
+\end{proof}
+\begin{example}\label{l_ex112_5}
+设一个质点在点 $M(x,y)$ 处受到力 $\bm F$ 的作用，$\bm F$ 的大小与点 $M$ 到原点 $O$ 的距离成正比，$\bm F$ 的方向恒指向原点．此质点由点 $A(a,0)$ 沿椭圆 $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$ 按逆时针方向移动到点 $B(0,b)$，求力 $\bm F$ 所作的功 $W$．
+\end{example}
+\begin{proof}[解]\renewcommand{\qed}{}
+\[\overrightarrow{OM}=x\bm i+y\bm j,\quad |\overrightarrow{OM}|=\sqrt{x^2+y^2}.\]
+由假设有 $\bm F=-k(x\bm i+y\bm j)$，其中 $k>0$ 是比例常数．于是
+\[W=\int_{\TongjiArcChXI{AB}}\bm F\cdot\mathrm d\bm r
+=\int_{\TongjiArcChXI{AB}}-kx\,\mathrm dx-ky\,\mathrm dy
+=-k\int_{\TongjiArcChXI{AB}}x\,\mathrm dx+y\,\mathrm dy.\]
+利用椭圆的参数方程 $\begin{cases}x=a\cos t,\\y=b\sin t,\end{cases}$ 起点 $A$、终点 $B$ 分别对应参数 $t=0,\dfrac{\pi}{2}$．于是
+\[W=-k\int_0^{\frac\pi2}(-a^2\cos t\sin t+b^2\sin t\cos t)\,\mathrm dt\]

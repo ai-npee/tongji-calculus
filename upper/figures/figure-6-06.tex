@@ -1,0 +1,10 @@
+\begin{tikzpicture}[x=.61cm,y=.61cm,>=Latex,font=\small]
+\fill[black!35] (0,0)--plot[domain=199:211,variable=\v,samples=18] ({\v/360*3.45*cos(\v)},{\v/360*3.45*sin(\v)})--cycle;
+\draw (0,0)--plot[domain=199:211,variable=\v,samples=18] ({\v/360*3.45*cos(\v)},{\v/360*3.45*sin(\v)})--cycle;
+\draw[thick] plot[domain=0:360,samples=132,variable=\t] ({\t/360*3.45*cos(\t)},{\t/360*3.45*sin(\t)});
+\draw[->] (0,0)--(4.43,0) node[below]{$x$};
+\draw[->] (.66,0) arc[start angle=0,end angle=194,radius=.66];
+\node[below,inner sep=1pt] at (0,0){$O$};
+\node[right] at (.1,.99){$\theta$};\node[above] at (3.45,0){$2\pi a$};
+\node at (-1.38,-.64){$\mathrm{d}\theta$};\node[right] at (2.0,-2.00){$\rho=a\theta$};
+\end{tikzpicture}

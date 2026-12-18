@@ -1,0 +1,26 @@
+% 原印275，沿原叶析出固有段落及图6-1。
+个比 $\Delta x_i$ 高阶的无穷小，以使和式 $\sum_{i=1}^n f(\xi_i)\,\Delta x_i$ 的极限是 $A$ 的精确值，从而 $A$ 可以表示为定积分
+\[ A=\int_a^b f(x)\,\mathrm dx. \]
+
+在引出 $A$ 的积分表达式的四个步骤中，主要的是第二步，这一步是要确定 $\Delta A_i$ 的近似值 $f(\xi_i)\,\Delta x_i$，使得
+\[ A=\lim_{\lambda\to0}\sum_{i=1}^n f(\xi_i)\,\Delta x_i=\int_a^b f(x)\,\mathrm dx. \]
+在实用上，为了简便起见，省略下标 $i$，用 $\Delta A$ 表示任一小区间 $[x,x+\mathrm dx]$ 上的窄曲边梯形的面积，这样，
+\[ A=\sum\Delta A. \]
+取 $[x,x+\mathrm dx]$ 的左端点 $x$ 为 $\xi$，以点 $x$ 处的函数值 $f(x)$ 为高、$\mathrm dx$ 为底的矩形的面积 $f(x)\,\mathrm dx$ 为 $\Delta A$ 的近似值（如\hyperref[u_c6s1_fig01]{图6-1}阴影部分所示），即
+\[ \Delta A\approx f(x)\,\mathrm dx. \]
+上式右端 $f(x)\,\mathrm dx$ 叫做\CJKunderwave{面积元素}，记为 $\mathrm dA=f(x)\,\mathrm dx$．于是
+\[ A\approx\sum f(x)\,\mathrm dx, \]
+因此
+\[ A=\lim\sum f(x)\,\mathrm dx=\int_a^b f(x)\,\mathrm dx. \]
+
+\input{figures/s61-fig01.tex}%
+一般地，如果某一实际问题中的所求量 $U$ 符合下列条件：
+\begin{enumerate}[label=(\arabic*),leftmargin=2em,itemsep=.1em]
+\item $U$ 是与一个变量 $x$ 的变化区间 $[a,b]$ 有关的量；
+\item $U$ 对于区间 $[a,b]$ 具有可加性，就是说，如果把区间 $[a,b]$ 分成许多部分区间，则 $U$ 相应地分成许多部分量，而 $U$ 等于所有部分量之和；
+\item 部分量 $\Delta U_i$ 的近似值可表示为 $f(\xi_i)\,\Delta x_i$，
+\end{enumerate}
+那么就可考虑用定积分来表达这个量 $U$．通常写出这个量 $U$ 的积分表达式的步骤是：
+\begin{enumerate}[label=\arabic*),leftmargin=2em,itemsep=.1em]
+\item 根据问题的具体情况，选取一个变量例如 $x$ 为积分变量，并确定它的变化区间 $[a,b]$；
+\item 设想把区间 $[a,b]$ 分成 $n$ 个小区间，取其中任一小区间并记作 $[x,x+\mathrm dx]$，求出相应于这个小区间的部分量 $\Delta U$ 的近似值．如果 $\Delta U$ 能近似地表示为

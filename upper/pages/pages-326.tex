@@ -1,0 +1,29 @@
+% 原印326，例4结束；小节三及例5至分离变量。
+将条件 $\left.y\right|_{x=0}=a$ 代入 \eqref{u_c7s5_eq10} 式，得
+\[C_2=0.\]
+于是该绳索的形状可由曲线方程
+\[y=\frac a2\left(\mathrm e^{x/a}+\mathrm e^{-x/a}\right)\]
+来表示．这曲线叫做\CJKunderwave{悬链线}．
+\end{proof}\end{example}
+\subsection{\texorpdfstring{$y''=f(y,y')$}{y″=f(y,y′)} 型的微分方程}\label{u_c7s5_type3}
+方程
+\begin{equation}y''=f(y,y')\tag{5-11}\label{u_c7s5_eq11}\end{equation}
+中不明显地含自变量 $x$．为了求出它的解，我们令 $y'=p$，并利用复合函数的求导法则把 $y''$ 化为对 $y$ 的导数，即
+\[y''=\frac{\mathrm dp}{\mathrm dx}=\frac{\mathrm dp}{\mathrm dy}\cdot\frac{\mathrm dy}{\mathrm dx}=p\frac{\mathrm dp}{\mathrm dy}.\]
+这样，方程 \eqref{u_c7s5_eq11} 就成为
+\[p\frac{\mathrm dp}{\mathrm dy}=f(y,p).\]
+这是一个关于变量 $y,p$ 的一阶微分方程．设它的通解为
+\[y'=p=\varphi(y,C_1),\]
+分离变量并积分，便得方程 \eqref{u_c7s5_eq11} 的通解为
+\[\int\frac{\mathrm dy}{\varphi(y,C_1)}=x+C_2.\]
+\begin{example}\label{u_c7s5_ex05}
+求微分方程
+\begin{equation}yy''-y'^2=0\tag{5-12}\label{u_c7s5_eq12}\end{equation}
+的通解．
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+方程 \eqref{u_c7s5_eq12} 不明显地含自变量 $x$，设
+\[y'=p,\]
+则 $y''=p\dfrac{\mathrm dp}{\mathrm dy}$，代入方程 \eqref{u_c7s5_eq12}，得
+\[yp\frac{\mathrm dp}{\mathrm dy}-p^2=0.\]
+在 $y\ne0,p\ne0$ 时，约去 $p$ 并分离变量，得
+\[\frac{\mathrm dp}{p}=\frac{\mathrm dy}{y}.\]

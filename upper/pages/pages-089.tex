@@ -1,0 +1,70 @@
+% Original printed folio 089; native LaTeX. No forced page break.
+% 原印89，物理104；续例8，定理3证明跨至90。
+
+\[(a^y)'=a^y\ln a\ne0.\]
+
+
+\par\noindent 因此，由公式\hyperref[u_c2s2_inverse_eq]{(2-1)}，在对应区间 $I_x=(0,+\infty)$ 内有\par
+
+
+\[(\log_a x)'=\frac1{(a^y)'}=\frac1{a^y\ln a}.\]
+
+
+\par\noindent 但 $a^y=x$，从而得到\hyperref[u_c2s1]{第一节}\hyperref[u_c2s1_q_ex6]{例 6}中已求得的对数函数的导数公式\par
+
+
+\[(\log_a x)'=\frac1{x\ln a}.\]
+
+\end{example}
+
+
+\subsection{复合函数的求导法则}\label{u_c2s2_composite}
+
+
+\par 到目前为止，对于\par
+
+
+\[\ln\tan x,\quad\mathrm e^{x^3},\quad\sin\frac{2x}{1+x^2}\]
+
+
+\par\noindent 那样的函数，我们还不知道它们是否可导，可导的话如何求它们的导数．这些问题借助于下面的重要法则可以得到解决，从而使可以求得导数的函数的范围得到很大扩充．\par
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{定理 3}]\phantomsection\label{u_c2s2_chain_thm}
+\begingroup\bfseries 如果 $u=g(x)$ 在点 $x$ 可导，而 $y=f(u)$ 在点 $u=g(x)$ 可导，那么复合函数 $y=f[g(x)]$ 在点 $x$ 可导，且其导数为
+
+\begin{equation}
+\frac{\mathrm dy}{\mathrm dx}=f'(u)\cdot g'(x)\quad\text{或}\quad\frac{\mathrm dy}{\mathrm dx}=\frac{\mathrm dy}{\mathrm du}\cdot\frac{\mathrm du}{\mathrm dx}.
+\tag{2-6}\label{u_c2s2_chain_eq}
+\end{equation}
+
+\endgroup
+\end{trivlist}
+
+
+\begin{proof}[证]
+由于 $y=f(u)$ 在点 $u$ 可导，因此
+
+\[\lim_{\Delta u\to0}\frac{\Delta y}{\Delta u}=f'(u)\]
+
+
+\par\noindent 存在，于是根据极限与无穷小的关系有\par
+
+
+\[\frac{\Delta y}{\Delta u}=f'(u)+\alpha(\Delta u),\]
+
+
+\par\noindent 其中 $\alpha(\Delta u)$ 是 $\Delta u\to0$ 时的无穷小．上式中 $\Delta u\ne0$，用 $\Delta u$ 乘上式两边，得\par
+
+
+\begin{equation}
+\Delta y=f'(u)\Delta u+\alpha(\Delta u)\cdot\Delta u.
+\tag{2-7}\label{u_c2s2_change}
+\end{equation}
+
+
+\par\noindent 当 $\Delta u=0$ 时，规定 $\alpha(\Delta u)=0$\footnote{这时，$\alpha(\Delta u)=\begin{cases}\dfrac{\Delta y}{\Delta u}-f'(u),&\Delta u\ne0,\\0,&\Delta u=0,\end{cases}$ 函数 $\alpha(\Delta u)$ 在 $\Delta u=0$ 处连续，即 $\displaystyle\lim_{\Delta u\to0}\alpha(\Delta u)=0=\alpha(0)$．}，这时因 $\Delta y=f(u+\Delta u)-f(u)=0$，而\hyperref[u_c2s2_change]{(2-7)}式右端亦为零，故\hyperref[u_c2s2_change]{(2-7)}式对 $\Delta u=0$ 也成立．用 $\Delta x\ne0$ 除\hyperref[u_c2s2_change]{(2-7)}式两边，得\par
+
+
+\[\frac{\Delta y}{\Delta x}=f'(u)\frac{\Delta u}{\Delta x}+\alpha(\Delta u)\cdot\frac{\Delta u}{\Delta x},\]

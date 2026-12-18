@@ -1,0 +1,16 @@
+% 图1-35（原印59）：由真实函数 y=sin(1/x) 分别取样，x=0 不连线。
+\begin{tikzpicture}[x=4.6mm,y=12.2mm,>=Latex,inner sep=1pt,font=\scriptsize]
+  \draw[->] (-4.5,0)--(7.0,0) node[below]{$x$};
+  \draw[->] (0,-1.29)--(0,1.46) node[left]{$y$};
+  \draw[dashed] (-4.4,1)--(6.4,1) (-4.38,-1)--(6.38,-1);
+  \draw[dashed] (-2,0)--(-2,-1) (2,0)--(2,1);
+  \foreach \j in {1,...,6}{
+    \draw (\j,0)--(\j,.053);
+    \node[below] at (\j,0){$\dfrac{\j}{\pi}$};
+  }
+  \draw[thick,samples=237,domain=-4.36:-.245,variable=\u] plot (\u,{sin(180/\u)});
+  \draw[thick,samples=236,domain=.245:6.66,variable=\u] plot (\u,{sin(180/\u)});
+  \node[left] at (0,1.12){$1$};
+  \node[below left] at (0,-.98){$-1$};
+  \node[below left] at (0,-.11){$O$};
+\end{tikzpicture}

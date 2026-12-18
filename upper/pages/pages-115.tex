@@ -1,0 +1,94 @@
+% Original printed folio 115; native LaTeX. No forced page break.
+% 原印115；例5解续至116。
+
+\par 现在我们以乘积的微分法则为例加以证明．\par
+
+
+\par 根据函数微分的表达式，有\par
+
+
+\[\mathrm d(uv)=(uv)'\mathrm dx.\]
+
+
+\par\noindent 再根据乘积的求导法则，有\par
+
+
+\[(uv)'=u'v+uv'.\]
+
+
+\par\noindent 于是\par
+
+
+\[\mathrm d(uv)=(u'v+uv')\mathrm dx=u'v\mathrm dx+uv'\mathrm dx.\]
+
+
+\par\noindent 由于\par
+
+
+\[u'\mathrm dx=\mathrm du,\quad v'\mathrm dx=\mathrm dv,\]
+
+
+\par\noindent 所以\par
+
+
+\[\mathrm d(uv)=v\mathrm du+u\mathrm dv.\]
+
+
+\par 其他法则都可以用类似方法证明．\par
+
+
+\subsubsection{复合函数的微分法则}\label{u_c2s5_chain_rule}
+
+
+\par 与复合函数的求导法则相应的复合函数的微分法则可推导如下：\par
+
+
+\par 设 $y=f(u)$ 及 $u=g(x)$ 都可导，则复合函数 $y=f[g(x)]$ 的微分为\par
+
+
+\[\mathrm dy=y'_x\mathrm dx=f'(u)g'(x)\mathrm dx.\]
+
+
+\par 由于 $g'(x)\mathrm dx=\mathrm du$，所以，复合函数 $y=f[g(x)]$ 的微分公式也可以写成\par
+
+
+\[\mathrm dy=f'(u)\mathrm du\quad\text{或}\quad \mathrm dy=y'_u\mathrm du.\]
+
+
+\par 由此可见，无论 $u$ 是自变量还是中间变量，微分形式 $\mathrm dy=f'(u)\mathrm du$ 保持不变．这一性质称为\CJKunderwave{微分形式不变性}．这性质表示，当变换自变量时，微分形式 $\mathrm dy=f'(u)\mathrm du$ 并不改变．\par
+
+\setcounter{example}{2}
+\begin{example}
+\label{u_c2s5_ex03}$y=\sin(2x+1)$，求 $\mathrm dy$．
+
+\begin{proof}[解]
+把 $2x+1$ 看成中间变量 $u$，则
+
+\[\begin{aligned}
+\mathrm dy&=\mathrm d(\sin u)=\cos u\mathrm du=\cos(2x+1)\mathrm d(2x+1)\\
+&=\cos(2x+1)\cdot2\mathrm dx=2\cos(2x+1)\,\mathrm dx.
+\end{aligned}\]
+
+\end{proof}
+
+\end{example}
+
+
+\par 在求复合函数的导数时，可以不写出中间变量．在求复合函数的微分时，类似地也可以不写出中间变量．下面我们用这种方法来求函数的微分．\par
+
+\setcounter{example}{3}
+\begin{example}
+\label{u_c2s5_ex04}$y=\ln(1+\mathrm e^{x^2})$，求 $\mathrm dy$．
+
+\begin{proof}[解]
+$\begin{aligned}[t]
+\mathrm dy&=\mathrm d(\ln(1+\mathrm e^{x^2}))=\frac1{1+\mathrm e^{x^2}}\mathrm d(1+\mathrm e^{x^2})=\frac1{1+\mathrm e^{x^2}}\cdot\mathrm e^{x^2}\mathrm d(x^2)\\
+&=\frac{\mathrm e^{x^2}}{1+\mathrm e^{x^2}}\cdot2x\mathrm dx=\frac{2x\mathrm e^{x^2}}{1+\mathrm e^{x^2}}\mathrm dx.
+\end{aligned}$
+\end{proof}
+
+\end{example}
+
+\setcounter{example}{4}
+\begin{example}
+\label{u_c2s5_ex05}$y=\mathrm e^{1-3x}\cos x$，求 $\mathrm dy$．

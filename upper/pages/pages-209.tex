@@ -1,0 +1,55 @@
+% 原印209。末尾一个等式跨源叶。
+公式 \eqref{u_c4s3_eq01} 称为\CJKunderwave{分部积分公式}．如果求 $\int uv'\,\mathrm dx$ 有困难，而求 $\int u'v\,\mathrm dx$ 比较容易时，分部积分公式就可以发挥作用了．
+
+为简便起见，也可把公式 \eqref{u_c4s3_eq01} 写成下面的形式：
+\begin{equation}
+ \int u\,\mathrm dv=uv-\int v\,\mathrm du .
+ \tag{3-2}\label{u_c4s3_eq02}
+\end{equation}
+
+现在通过例子说明如何运用这个重要公式．
+
+\begin{example}\label{u_c4s3_ex01}
+求 $\displaystyle\int x\cos x\,\mathrm dx$．
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+这个积分用换元积分法不易求得结果，现在试用分部积分法来求它．但是怎样选取 $u$ 和 $\mathrm dv$ 呢？如果设 $u=x,\mathrm dv=\cos x\,\mathrm dx$，则 $\mathrm du=\mathrm dx,v=\sin x$，代入分部积分公式 \eqref{u_c4s3_eq02}，得
+\[
+ \int x\cos x\,\mathrm dx=x\sin x-\int\sin x\,\mathrm dx,
+\]
+而 $\int v\,\mathrm du=\int\sin x\,\mathrm dx$ 容易积出，所以
+\[
+ \int x\cos x\,\mathrm dx=x\sin x+\cos x+C.
+\]
+
+求这个积分时，如果设 $u=\cos x,\mathrm dv=x\,\mathrm dx$，则
+\[
+ \mathrm du=-\sin x\,\mathrm dx,\quad v=\frac{x^2}{2}.
+\]
+于是
+\[
+ \int x\cos x\,\mathrm dx=\frac{x^2}{2}\cos x+\int\frac{x^2}{2}\sin x\,\mathrm dx.
+\]
+上式右端的积分比原积分更不容易求出．
+\end{proof}
+\end{example}
+
+由此可见，如果 $u$ 和 $\mathrm dv$ 选取不当，就求不出结果，所以应用分部积分法时，恰当选取 $u$ 和 $\mathrm dv$ 是一个关键．选取 $u$ 和 $\mathrm dv$ 一般要考虑下面两点：
+\begin{enumerate}[label=(\arabic*),ref=\arabic*]
+\item $v$ 要容易求得；
+\item $\int v\,\mathrm du$ 要比 $\int u\,\mathrm dv$ 容易积出．
+\end{enumerate}
+
+\begin{example}\label{u_c4s3_ex02}
+求 $\displaystyle\int x\mathrm e^x\,\mathrm dx$．
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+设 $u=x,\mathrm dv=\mathrm e^x\,\mathrm dx$，则 $\mathrm du=\mathrm dx,v=\mathrm e^x$．于是
+\[
+ \int x\mathrm e^x\,\mathrm dx=x\mathrm e^x-\int\mathrm e^x\,\mathrm dx=x\mathrm e^x-\mathrm e^x+C=\mathrm e^x(x-1)+C.
+\]
+\end{proof}
+\end{example}
+
+运用分部积分公式 \eqref{u_c4s3_eq02} 的形式，\hyperref[u_c4s3_ex01]{例~\ref*{u_c4s3_ex01}}、\hyperref[u_c4s3_ex02]{例~\ref*{u_c4s3_ex02}} 的求解过程也可表述为
+\[
+\begin{aligned}
+ \int x\cos x\,\mathrm dx &=\int x\,\mathrm d(\sin x)=x\sin x-\int\sin x\,\mathrm dx\\

@@ -1,0 +1,27 @@
+\begin{example}\label{u_c4s4_ex05} 求 \(\displaystyle\int\frac{\sqrt{x-1}}x\,\mathrm dx\)．
+\begin{proof}[解] 为了去掉根号，可以设 \(\sqrt{x-1}=u\)，于是 \(x=u^2+1,\ \mathrm dx=2u\,\mathrm du\)，从而所求积分为
+\begin{align*}
+\int\frac{\sqrt{x-1}}x\,\mathrm dx&=\int\frac u{u^2+1}\cdot2u\,\mathrm du=2\int\frac{u^2}{u^2+1}\,\mathrm du\\
+&=2\int\left(1-\frac1{1+u^2}\right)\,\mathrm du=2(u-\arctan u)+C\\
+&=2(\sqrt{x-1}-\arctan\sqrt{x-1})+C.
+\end{align*}
+\end{proof}\end{example}
+\begin{example}\label{u_c4s4_ex06} 求 \(\displaystyle\int\frac{\mathrm dx}{1+\sqrt[3]{x+2}}\)．
+\begin{proof}[解] 为了去掉根号，可以设 \(\sqrt[3]{x+2}=u\)．于是 \(x=u^3-2,\ \mathrm dx=3u^2\,\mathrm du\)，从而所求积分为
+\begin{align*}
+\int\frac{\mathrm dx}{1+\sqrt[3]{x+2}}&=\int\frac{3u^2}{1+u}\,\mathrm du\\
+&=3\int\left(u-1+\frac1{1+u}\right)\,\mathrm du=3\left(\frac{u^2}2-u+\ln|1+u|\right)+C\\
+&=\frac32\sqrt[3]{(x+2)^2}-3\sqrt[3]{x+2}+3\ln\big|1+\sqrt[3]{x+2}\big|+C.
+\end{align*}
+\end{proof}\end{example}
+\begin{example}\label{u_c4s4_ex07} 求 \(\displaystyle\int\frac{\mathrm dx}{(1+\sqrt[3]{x})\sqrt x}\)．
+\begin{proof}[解] 被积函数中出现了两个根式 \(\sqrt{x}\) 及 \(\sqrt[3]{x}\)，为了能同时消去这两个根式，可令 \(x=u^6\)，于是 \(\mathrm dx=6u^5\,\mathrm du\)，从而所求积分为
+\begin{align*}
+\int\frac{\mathrm dx}{(1+\sqrt[3]{x})\sqrt{x}}
+&=\int\frac{6u^5}{(1+u^2)u^3}\,\mathrm du=6\int\frac{u^2}{1+u^2}\,\mathrm du\\
+&=6\int\left(1-\frac1{1+u^2}\right)\,\mathrm du=6(u-\arctan u)+C\\
+&=6(\sqrt[6]{x}-\arctan\sqrt[6]{x})+C.
+\end{align*}
+\end{proof}\end{example}
+\begin{example}\label{u_c4s4_ex08} 求 \(\displaystyle\int\frac1x\sqrt{\frac{1+x}{x}}\,\mathrm dx\)．
+\begin{proof}[解] 为了去掉根号，可以设 \(\sqrt{\dfrac{1+x}x}=u\)，于是 \(\dfrac{1+x}x=u^2,\ x=\dfrac1{u^2-1},\ \mathrm dx=-\dfrac{2u\,\mathrm du}{(u^2-1)^2}\)，从而所求积分为

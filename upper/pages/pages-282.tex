@@ -1,0 +1,32 @@
+用与上面类似的方法可以推出：由曲线 $x=\varphi(y)$、直线 $y=c$、$y=d$ $(c<d)$ 与 $y$ 轴所围成的曲边梯形，绕 $y$ 轴旋转一周而成的旋转体（\hyperref[u_c6s2_fig11]{图 6-11}）的体积为
+\[V=\pi\int_c^d[\varphi(y)]^2\,\mathrm{d}y.\]
+\begin{example}\label{u_c6s2_ex08}
+计算由摆线 $x=a(t-\sin t)$、$y=a(1-\cos t)$ 相应于 $0\leqslant t\leqslant2\pi$ 的一拱与直线 $y=0$ 所围成的图形分别绕 $x$ 轴、$y$ 轴旋转而成的旋转体的体积．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+按旋转体的体积公式，所述图形绕 $x$ 轴旋转而成的旋转体的体积为
+\[\begin{aligned}
+V_x&=\int_0^{2\pi a}\pi y^2(x)\,\mathrm{d}x=\pi\int_0^{2\pi}a^2(1-\cos t)^2\cdot a(1-\cos t)\,\mathrm{d}t\\
+&=\pi a^3\int_0^{2\pi}(1-3\cos t+3\cos^2 t-\cos^3t)\,\mathrm{d}t=5\pi^2a^3.
+\end{aligned}\]
+所述图形绕 $y$ 轴旋转而成的旋转体的体积可看成平面图形 $OABC$ 与 $OBC$（\hyperref[u_c6s2_fig12]{图 6-12}）分别绕 $y$ 轴旋转而成的旋转体的体积之差．因此所求的体积为
+\[\begin{aligned}
+V_y&=\int_0^{2a}\pi x_2^2(y)\,\mathrm{d}y-\int_0^{2a}\pi x_1^2(y)\,\mathrm{d}y\\
+&=\pi\int_{2\pi}^\pi a^2(t-\sin t)^2\cdot a\sin t\,\mathrm{d}t
+ -\pi\int_0^\pi a^2(t-\sin t)^2\cdot a\sin t\,\mathrm{d}t\\
+&=-\pi a^3\int_0^{2\pi}(t-\sin t)^2\sin t\,\mathrm{d}t=6\pi^3a^3.
+\end{aligned}\]
+\end{proof}
+\par\noindent
+\begin{minipage}[t]{.48\linewidth}\centering
+\adjustbox{max width=\linewidth,max height=.24\textheight}{\input{figures/figure-6-11.tex}}
+\captionsetup{hypcap=false,labelsep=space,font={small,bf}}\captionof{figure}{}\label{u_c6s2_fig11}
+\end{minipage}\hfill
+\begin{minipage}[t]{.48\linewidth}\centering
+\adjustbox{max width=\linewidth,max height=.24\textheight}{\input{figures/figure-6-12.tex}}
+\captionsetup{hypcap=false,labelsep=space,font={small,bf}}\captionof{figure}{}\label{u_c6s2_fig12}
+\end{minipage}\par
+\begingroup\ctexset{subsubsection={number=\arabic{subsubsection},name={,.},aftername=\enspace}}\subsubsection{平行截面面积为已知的立体的体积}\label{u_c6s2_crosssection}\endgroup
+从计算旋转体体积的过程中可以看出：如果一个立体不是旋转体，但却知道该立体上垂直于一定轴的各个截面的面积，那么，这个立体的体积也可以用定积分来计算．
+
+如\hyperref[u_c6s2_fig13]{图 6-13}所示，取上述定轴为 $x$ 轴，并设该立体在过点 $x=a$、$x=b$ 且垂直于 $x$ 轴的两个平面之间．以 $A(x)$ 表示过点 $x$ 且垂直于 $x$ 轴的截面面积．假定 $A(x)$

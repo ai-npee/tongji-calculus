@@ -1,0 +1,36 @@
+% 原印345，例5续；n阶方程与原四类根表，末句“每个根”跨346。
+从而可以看出，当 $t\to+\infty$ 时，$x\to0$．因此，在临界阻尼情形，物体也随时间 $t$ 的增大而趋于平衡位置．
+\end{enumerate}
+\end{proof}\end{example}
+上面讨论二阶常系数齐次线性微分方程所用的方法以及方程的通解的形式，可推广到 $n$ 阶常系数齐次线性微分方程上去，对此我们不再详细讨论，只简单地叙述于下：
+
+\CJKunderwave{$n$ 阶常系数齐次线性微分方程}的一般形式是
+\begin{equation}y^{(n)}+p_1y^{(n-1)}+p_2y^{(n-2)}+\cdots+p_{n-1}y'+p_ny=0,\tag{7-12}\label{u_c7s7_eq12}\end{equation}
+其中 $p_1,p_2,\ldots,p_{n-1},p_n$ 都是常数．
+
+有时我们用记号 $D$（叫做\CJKunderwave{微分算子}）表示对 $x$ 求导的运算 $\dfrac{\mathrm d}{\mathrm dx}$，把 $\dfrac{\mathrm dy}{\mathrm dx}$ 记作 $Dy$，把 $\dfrac{\mathrm d^ny}{\mathrm dx^n}$ 记作 $D^ny$，并把方程 \eqref{u_c7s7_eq12} 记作
+\begin{equation}(D^n+p_1D^{n-1}+\cdots+p_{n-1}D+p_n)y=0.\tag{7-13}\label{u_c7s7_eq13}\end{equation}
+记
+\[L(D)=D^n+p_1D^{n-1}+\cdots+p_{n-1}D+p_n,\]
+$L(D)$ 叫做\CJKunderwave{微分算子 $D$ 的 $n$ 次多项式}．于是方程 \eqref{u_c7s7_eq13} 可记作
+\[L(D)y=0.\]
+如同讨论二阶常系数齐次线性微分方程那样，令 $y=\mathrm e^{rx}$．由于 $D\mathrm e^{rx}=r\mathrm e^{rx}$，$\ldots$，$D^n\mathrm e^{rx}=r^n\mathrm e^{rx}$，故 $L(D)\mathrm e^{rx}=L(r)\mathrm e^{rx}$．因此把 $y=\mathrm e^{rx}$ 代入方程 \eqref{u_c7s7_eq13}，得
+\[L(r)\mathrm e^{rx}=0.\]
+由此可见，如果选取 $r$ 是 $n$ 次代数方程 $L(r)=0$，即
+\begin{equation}r^n+p_1r^{n-1}+p_2r^{n-2}+\cdots+p_{n-1}r+p_n=0\tag{7-14}\label{u_c7s7_eq14}\end{equation}
+的根，那么作出的函数 $y=\mathrm e^{rx}$ 就是方程 \eqref{u_c7s7_eq13} 的一个解．
+
+方程 \eqref{u_c7s7_eq14} 叫做方程 \eqref{u_c7s7_eq13} 的\CJKunderwave{特征方程}．
+
+根据特征方程的根，可以写出其对应的微分方程的解如下：
+\par\medskip\noindent
+\begin{tabularx}{\linewidth}{@{\hspace{.35em}}p{.20\linewidth}|X@{\hspace{.35em}}}
+\hline
+\multicolumn{1}{c|}{特征方程的根}&\multicolumn{1}{c}{微分方程通解中的对应项}\\ \hline
+单实根 $r$ & 给出一项：$C\mathrm e^{rx}$\\[.28em]
+一对单复根\newline $r_{1,2}=\alpha\pm\beta\mathrm i$ & 给出两项：$\mathrm e^{\alpha x}(C_1\cos\beta x+C_2\sin\beta x)$\\[.28em]
+$k$ 重实根 $r$ & 给出 $k$ 项：$\mathrm e^{rx}(C_1+C_2x+\cdots+C_kx^{k-1})$\\[.28em]
+一对 $k$ 重复根\newline $r_{1,2}=\alpha\pm\beta\mathrm i$ & 给出 $2k$ 项：$\mathrm e^{\alpha x}\big[(C_1+C_2x+\cdots+C_kx^{k-1})\cos\beta x
++(D_1+D_2x+\cdots+D_kx^{k-1})\sin\beta x\big]$\\ \hline
+\end{tabularx}\par\medskip
+从代数学知道，$n$ 次代数方程有 $n$ 个根（重根按重数计算），而特征方程的每%

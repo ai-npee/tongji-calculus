@@ -1,0 +1,8 @@
+% 原书图10-33，可编辑几何图，不载入扫描位图。
+\begin{tikzpicture}[x=.88cm,y=.88cm,>=Stealth,line cap=round,line join=round,inner sep=.6pt,every node/.style={font=\scriptsize}]
+\coordinate(O)at(0,0);\coordinate(P)at(1.6,-.67);\coordinate(M)at(1.6,1.7);
+\shade[draw,left color=white,right color=black!55](O)--(P)--(M)--(0,2.37)--cycle;
+\draw[->](O)--(-1.18,-1.13)node[below]{$x$};\draw[->](O)--(2.5,0)node[right]{$y$};\draw[->](O)--(0,2.88)node[above]{$z$};\node[above left] at(O){$O$};
+\draw[->](-.42,-.40) .. controls(-.1,-.55)and(.22,-.54)..(.59,-.25);\node at (.25,-.60){$\theta$};
+\node at(1.06,-.21){$\rho$};\node[right]at(1.6,.56){$z$};\node[right]at(M){$M(x,y,z)$};\node[right]at(P){$P(\rho,\theta)$};
+\end{tikzpicture}

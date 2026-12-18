@@ -1,0 +1,31 @@
+对 \eqref{l_c12s4_eq08} 式两边求导，即得
+\begin{equation}
+\cos x=\sum_{n=0}^\infty\frac{(-1)^n}{(2n)!}x^{2n}\quad(-\infty<x<+\infty);\tag{4-11}\label{l_c12s4_eq11}\end{equation}
+把 \eqref{l_c12s4_eq07} 式中的 \(x\) 换成 \(x\ln a\)，可得
+\[a^x=\mathrm e^{x\ln a}=\sum_{n=0}^\infty\frac{(\ln a)^n}{n!}x^n\quad(-\infty<x<+\infty);\]
+把 \eqref{l_c12s4_eq09} 式中的 \(x\) 换成 \(x^2\)，可得
+\[\frac1{1+x^2}=\sum_{n=0}^\infty(-1)^n x^{2n}\quad(-1<x<1);\]
+对上式从 \(0\) 到 \(x\) 积分，可得
+\[\arctan x=\sum_{n=0}^\infty\frac{(-1)^n}{2n+1}x^{2n+1}\quad(-1\leq x\leq1).\]
+\eqref{l_c12s4_eq07}、\eqref{l_c12s4_eq08}、\eqref{l_c12s4_eq09}、\eqref{l_c12s4_eq10}、\eqref{l_c12s4_eq11} 等五个幂级数展开式是最常用的，记住前三个，后两个也就掌握了．
+
+下面再举几个用间接法把函数展开成幂级数的例子．
+\begin{example}\label{l_c12s4_ex03} 把函数 \(f(x)=(1-x)\ln(1+x)\) 展开成 \(x\) 的幂级数．
+\begin{proof}[解] 由 \(\displaystyle\ln(1+x)=\sum_{n=1}^\infty\frac{(-1)^{n-1}}n x^n\quad(-1<x\leq1)\) 得
+\begin{align*}
+f(x)&=(1-x)\sum_{n=1}^\infty\frac{(-1)^{n-1}}n x^n\\
+&=\sum_{n=1}^\infty\frac{(-1)^{n-1}}n x^n
+-\sum_{n=1}^\infty\frac{(-1)^{n-1}}n x^{n+1}\\
+&=\sum_{n=1}^\infty\frac{(-1)^{n-1}}n x^n
+-\sum_{n=2}^\infty\frac{(-1)^n}{n-1}x^n\\
+&=x+\sum_{n=2}^\infty\frac{(-1)^{n-1}(2n-1)}{n(n-1)}x^n\quad(-1<x\leq1).
+\end{align*}
+\end{proof}\end{example}
+\begin{example}\label{l_c12s4_ex04} 将函数 \(\sin x\) 展开成 \(\left(x-\dfrac\pi4\right)\) 的幂级数．
+\begin{proof}[解] 因为
+\begin{align*}
+\sin x&=\sin\left[\frac\pi4+\left(x-\frac\pi4\right)\right]\\
+&=\sin\frac\pi4\cos\left(x-\frac\pi4\right)+\cos\frac\pi4\sin\left(x-\frac\pi4\right)\\
+&=\frac1{\sqrt2}\left[\cos\left(x-\frac\pi4\right)+\sin\left(x-\frac\pi4\right)\right],
+\end{align*}
+并且有

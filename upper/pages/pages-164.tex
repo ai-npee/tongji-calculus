@@ -1,0 +1,62 @@
+% 原印164，五步法第五项从上一叶续。
+图形上相应的点；为了把图形描绘得准确些，有时还需要补充一些点，然后结合第三、四步中得到的结果，联结这些点画出函数 $y=f(x)$ 的图形．
+\end{enumerate}
+
+\input{figures/curve-sign-arrows.tex}
+\begin{example}\label{u_c3s6_ex01}
+画出函数 $y=x^3-x^2-x+1$ 的图形．
+\begin{proof}[解]
+\renewcommand{\qedsymbol}{}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*]
+\item\leavevmode\phantomsection\label{u_c3s6_ex01_p1}
+所给函数 $y=f(x)$ 的定义域为 $(-\infty,+\infty)$，而
+\[
+\begin{gathered}
+f'(x)=3x^2-2x-1=(3x+1)(x-1),\\
+f''(x)=6x-2=2(3x-1).
+\end{gathered}
+\]
+\item\leavevmode\phantomsection\label{u_c3s6_ex01_p2}
+$f'(x)$ 的零点为 $x=-\dfrac13$ 和 $1$；$f''(x)$ 的零点为 $x=\dfrac13$．将点
+$x=-\dfrac13,\dfrac13,1$ 由小到大排列，依次把定义域 $(-\infty,+\infty)$ 划分成四个部分区间
+\[
+\left(-\infty,-\frac13\right],\quad
+\left[-\frac13,\frac13\right],\quad
+\left[\frac13,1\right],\quad [1,+\infty).
+\]
+\item\leavevmode\phantomsection\label{u_c3s6_ex01_p3}
+在 $\left(-\infty,-\dfrac13\right)$ 内，$f'(x)>0,f''(x)<0$，所以在 $\left(-\infty,-\dfrac13\right]$ 上的曲线弧上升而且是凸的．
+
+在 $\left(-\dfrac13,\dfrac13\right)$ 内，$f'(x)<0,f''(x)<0$，所以在 $\left[-\dfrac13,\dfrac13\right]$ 上的曲线弧下降而且是凸的．
+
+同样，可以讨论在区间 $\left[\dfrac13,1\right]$ 及区间 $[1,+\infty)$ 上相应的曲线弧的升降和凹凸．为了明确起见，我们把所得的结论列成下表：
+
+\begin{center}
+\renewcommand{\arraystretch}{1.45}
+\setlength{\tabcolsep}{4.8pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{c|c|c|c|c|c|c|c}
+\hline
+$x$ & $\left(-\infty,-\dfrac13\right)$ & $-\dfrac13$ & $\left(-\dfrac13,\dfrac13\right)$ & $\dfrac13$ & $\left(\dfrac13,1\right)$ & $1$ & $(1,+\infty)$\\
+\hline
+$f'(x)$  & $+$ & $0$ & $-$ & $-$ & $-$ & $0$ & $+$\\
+\hline
+$f''(x)$ & $-$ & $-$ & $-$ & $0$ & $+$ & $+$ & $+$\\
+\hline
+$y=f(x)$ 的图形 & \TongjiCurveUpConvex & & \TongjiCurveDownConvex & 拐点 & \TongjiCurveDownConcave & & \TongjiCurveUpConcave\\
+\hline
+\end{tabular}
+\end{adjustbox}
+\end{center}
+
+这里记号 \TongjiCurveUpConvex{} 表示曲线弧上升而且是凸的，\TongjiCurveDownConvex{} 表示曲线弧下降而且是凸的，\TongjiCurveDownConcave{} 表示曲线弧下降而且是凹的，\TongjiCurveUpConcave{} 表示曲线弧上升而且是凹的．
+\item\leavevmode\phantomsection\label{u_c3s6_ex01_p4}
+当 $x\to+\infty$ 时，$y\to+\infty$；当 $x\to-\infty$ 时，$y\to-\infty$．
+\item\leavevmode\phantomsection\label{u_c3s6_ex01_p5}
+算出 $x=-\dfrac13,\dfrac13,1$ 处的函数值
+\[
+f\left(-\frac13\right)=\frac{32}{27},\quad
+f\left(\frac13\right)=\frac{16}{27},\quad
+f(1)=0.
+\]
+从而得到函数 $y=x^3-x^2-x+1$ 图形上的三个点

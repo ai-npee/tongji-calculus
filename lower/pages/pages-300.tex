@@ -1,0 +1,21 @@
+收敛于 \(s(x_0)\)，即级数的部分和所成的数列
+\[s_n(x_0)=\sum_{i=1}^{n}u_i(x_0)\to s(x_0)\quad(n\to\infty).\]
+按数列极限的定义，对于任意给定的正数 \(\varepsilon\) 以及区间 \(I\) 上的每一个值 \(x_0\)，都存在着一个正整数 \(N\)，使得当 \(n>N\) 时，有不等式
+\[|s(x_0)-s_n(x_0)|<\varepsilon,\]
+即
+\[|r_n(x_0)|=\left|\sum_{i=n+1}^{\infty}u_i(x_0)\right|<\varepsilon.\]
+这个数 \(N\) 一般说来不仅依赖于 \(\varepsilon\)，而且也依赖于 \(x_0\)，我们记它为 \(N(x_0,\varepsilon)\)．如果对于某一函数项级数能够找到这样一个正整数 \(N\)，它只依赖于 \(\varepsilon\) 而不依赖于 \(x_0\)，也就是对区间 \(I\) 上的每一个值 \(x_0\) 都能适用的 \(N(\varepsilon)\)，对这类级数我们给一个特殊的名称以区别于一般的收敛级数，这就是下面的一致收敛的定义．
+
+\begin{definition*}\phantomsection\label{l_c12s6_def} 设有函数项级数 \(\displaystyle\sum_{n=1}^{\infty}u_n(x)\)．如果对于任意给定的正数 \(\varepsilon\)，都存在着一个只依赖于 \(\varepsilon\) 的正整数 \(N\)，使得当 \(n>N\) 时，对区间 \(I\) 上的一切 \(x\)，都有不等式
+\[|r_n(x)|=|s(x)-s_n(x)|<\varepsilon\]
+成立，那么称函数项级数 \(\displaystyle\sum_{n=1}^{\infty}u_n(x)\) 在区间 \(I\) 上\CJKunderwave{一致收敛}于和 \(s(x)\)，也称函数序列 \(\{s_n(x)\}\) 在区间 \(I\) 上一致收敛于 \(s(x)\)．
+\end{definition*}
+以上函数项级数一致收敛的定义在几何上可解释为：只要 \(n\) 充分大（\(n>N\)），在区间 \(I\) 上的所有曲线 \(y=s_n(x)\) 将位于曲线
+\[y=s(x)+\varepsilon\qquad\text{与}\qquad y=s(x)-\varepsilon\]
+之间（\hyperref[l_c12s6_fig06]{图 12-6}）．
+\begin{center}
+\begin{minipage}{.68\linewidth}\centering\captionsetup{type=figure}
+\input{figures/c12s6-fig06.tex}
+\caption{}\label{l_c12s6_fig06}
+\end{minipage}
+\end{center}

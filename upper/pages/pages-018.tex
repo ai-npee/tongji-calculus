@@ -1,0 +1,59 @@
+% Original printed folio 018; native LaTeX. No forced page break.
+% 原印018；原PDF物理033；须按印号拼流，不单独编译。
+% pages-018: exercise continues, no second number.
+
+\begin{enumerate}[label=(\arabic*)]
+
+
+\item $90\,^\circ\mathrm F$ 的等价摄氏温度和 $-5\,^\circ\mathrm C$ 的等价华氏温度；
+
+\item 是否存在一个温度值，使华氏温度计和摄氏温度计的读数是一样的？如果存在，那么该温度值是多少？
+
+\end{enumerate}
+
+
+\end{enumerate}
+
+% pages-018: exercise 16 begins on pages-017 and continues in temperature.tex.
+
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,start=17]
+\ifcsname r@answer:u_c1s1_q17\endcsname\item[{\hyperref[answer:u_c1s1_q17]{17.}}]\refstepcounter{enumi}\leavevmode\phantomsection\label{u_c1s1_q17}\else\item\leavevmode\phantomsection\label{u_c1s1_q17}\fi{} 已知 $\mathit{Rt}\triangle ABC$ 中，直角边 $AC,BC$ 的长度分别为 $20,15$，动点 $P$ 从 $C$ 出发，沿三角形边界按 $C\to B\to A$ 方向移动；动点 $Q$ 从 $C$ 出发，沿三角形边界按 $C\to A\to B$ 方向移动，移动到两动点相遇时为止，且点 $Q$ 移动的速度是点 $P$ 移动的速度的 $2$ 倍．设动点 $P$ 移动的距离为 $x$，$\triangle CPQ$ 的面积为 $y$，试求 $y$ 与 $x$ 之间的函数关系．
+\end{enumerate}
+
+
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,start=18]
+\ifcsname r@answer:u_c1s1_q18\endcsname\item[{\hyperref[answer:u_c1s1_q18]{18.}}]\refstepcounter{enumi}\leavevmode\phantomsection\label{u_c1s1_q18}\else\item\leavevmode\phantomsection\label{u_c1s1_q18}\fi{} 利用以下美国人口普查局提供的世界人口数据\footnote{这里世界人口数据是指每年年中的人口数．}以及指数模型来推测 $2020$ 年的世界人口．
+
+
+\begin{center}
+
+\begin{tabular}{c|c|c}
+\hline
+年份 & 人口数/百万 & 年增长率/\% \\\hline
+2008 & 6708.2 & 1.166 \\\hline
+2009 & 6786.4 & 1.140 \\\hline
+2010 & 6863.8 & 1.121 \\\hline
+2011 & 6940.7 & 1.107 \\\hline
+2012 & 7017.5 & 1.107 \\\hline
+2013 & 7095.2 &  \\\hline
+\end{tabular}
+
+\end{center}
+
+\end{enumerate}
+
+
+\section{数列的极限}\label{u_c1s2}
+
+
+\subsection{数列极限的定义}\label{u_c1s2_definition}
+
+
+\par 极限概念是在探求某些实际问题的精确解答过程中产生的．例如，我国古代数学家刘徽（公元 $3$ 世纪）利用圆内接正多边形来推算圆面积的方法——割圆术，就是极限思想在几何学上的应用．\par
+
+
+\par 设有一圆，首先作内接正六边形，把它的面积记为 $A_1$；再作内接正十二边形，其面积记为 $A_2$；再作内接正二十四边形，其面积记为 $A_3$；如此下去，每次边数加倍，一般地，把内接正 $6\times2^{n-1}$ 边形的面积记为 $A_n$（$n\in\mathbf N_+$）．这样，就得到一系列内接正多边形的面积
+
+\[A_1,A_2,A_3,\ldots,A_n,\ldots,\]
+
+它们构成一列有次序的数．当 $n$ 越大，内接正多边形与圆的差别就越小，从而以%

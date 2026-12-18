@@ -1,0 +1,51 @@
+下面再举一个需要先进行变量代换，然后再查表求积分的例子．
+\begin{example}\label{u_c4s5_ex03}
+求 $\displaystyle\int\frac{\mathrm{d}x}{x\sqrt{4x^2+9}}$．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+这个积分不能在表中直接查到，需要先进行变量代换．
+
+令 $2x=u$，那么 $\sqrt{4x^2+9}=\sqrt{u^2+3^2}$，$x=\dfrac{u}{2}$，$\mathrm{d}x=\dfrac12\mathrm{d}u$．于是
+\[
+ \int\frac{\mathrm{d}x}{x\sqrt{4x^2+9}}=
+ \int\frac{\dfrac12\mathrm{d}u}{\dfrac{u}{2}\sqrt{u^2+3^2}}=
+ \int\frac{\mathrm{d}u}{u\sqrt{u^2+3^2}}.
+\]
+被积函数中含有 $\sqrt{u^2+3^2}$，在积分表（六）中查到\hyperref[u_app_iv_eq037]{公式 37}
+\[
+ \int\frac{\mathrm{d}x}{x\sqrt{x^2+a^2}}=
+ \frac1a\ln\frac{\sqrt{x^2+a^2}-a}{|x|}+C.
+\]
+现在 $a=3$，$x$ 相当于 $u$，于是
+\[
+ \int\frac{\mathrm{d}u}{u\sqrt{u^2+3^2}}=
+ \frac13\ln\frac{\sqrt{u^2+3^2}-3}{|u|}+C.
+\]
+再把 $u=2x$ 代入，最后得到
+\[
+\begin{aligned}
+ \int\frac{\mathrm{d}x}{x\sqrt{4x^2+9}}
+ &=\int\frac{\mathrm{d}u}{u\sqrt{u^2+3^2}}
+ =\frac13\ln\frac{\sqrt{u^2+3^2}-3}{|u|}+C,\\
+ &=\frac13\ln\frac{\sqrt{4x^2+9}-3}{2|x|}+C.
+\end{aligned}
+\]
+\end{proof}
+最后，举一个用递推公式求积分的例子．
+\begin{example}\label{u_c4s5_ex04}
+求 $\displaystyle\int\sin^4 x\mathrm{d}x$．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+在积分表（十一）中查到\hyperref[u_app_iv_eq095]{公式 95}
+\[
+ \int\sin^n x\mathrm{d}x=-\frac{\sin^{n-1}x\cos x}{n}
+ +\frac{n-1}{n}\int\sin^{n-2}x\mathrm{d}x.
+\]
+利用这个公式可以使被积函数中正弦的幂次减少两次，只要重复使用这个公式，可以使正弦的幂次继续减少，直到求出最后结果为止，这种公式叫做\CJKunderwave{递推公式}．
+
+现在 $n=4$，于是
+\[
+ \int\sin^4x\mathrm{d}x=-\frac{\sin^3x\cos x}{4}+
+ \frac34\int\sin^2x\mathrm{d}x.
+\]
+对积分 $\displaystyle\int\sin^2 x\mathrm{d}x$ 用公式 93

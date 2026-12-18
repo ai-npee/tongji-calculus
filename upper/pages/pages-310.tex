@@ -1,0 +1,30 @@
+% 原印310；例1承上，例2及图7-4，例2证明跨311。
+\[y^2+x^2\frac{\mathrm dy}{\mathrm dx}=xy\frac{\mathrm dy}{\mathrm dx}.\]
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+原方程可写成
+\[\frac{\mathrm dy}{\mathrm dx}=\frac{y^2}{xy-x^2}=\frac{\left(\dfrac yx\right)^2}{\dfrac yx-1},\]
+因此是齐次方程．令 $\dfrac yx=u$，则
+\[y=xu,\quad \frac{\mathrm dy}{\mathrm dx}=u+x\frac{\mathrm du}{\mathrm dx},\]
+于是原方程变为
+\[u+x\frac{\mathrm du}{\mathrm dx}=\frac{u^2}{u-1},\]
+即
+\[x\frac{\mathrm du}{\mathrm dx}=\frac{u}{u-1}.\]
+分离变量，得
+\[\left(1-\frac1u\right)\,\mathrm du=\frac{\mathrm dx}{x}.\]
+两端积分，得
+\[u-\ln|u|+C_1=\ln|x|,\]
+或写为
+\[\ln|xu|=u+C_1.\]
+以 $\dfrac yx$ 代上式中的 $u$，便得所给方程的通解为
+\[\ln|y|=\frac yx+C_1\quad\text{或}\quad y=C\mathrm e^{y/x}\ \ (C=\pm\mathrm e^{C_1}).\]
+\end{proof}\end{example}
+\begin{example}\label{u_c7s3_ex02}
+探照灯的聚光镜的镜面是一张旋转曲面，它的形状由 $xOy$ 坐标面上的一条曲线 $L$ 绕 $x$ 轴旋转而成．按聚光镜性能的要求，在其旋转轴（$x$ 轴）上一点 $O$ 处发出的一切光线，经它反射后都与旋转轴平行．求曲线 $L$ 的方程．
+\begin{figure}[H]\centering
+\input{figures/figure-7-04.tex}%
+\caption{}\label{u_c7s3_fig04}
+\end{figure}
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+将光源所在之 $O$ 点取作坐标原点（如\hyperref[u_c7s3_fig04]{图7-4}），且曲线 $L$ 位于 $y\geqslant0$ 范围内．
+
+设点 $M(x,y)$ 为 $L$ 上的任一点，点 $O$ 发出的某条光%

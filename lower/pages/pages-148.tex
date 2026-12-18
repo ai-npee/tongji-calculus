@@ -1,0 +1,43 @@
+闭区域外，小闭区域的面积 $\Delta\sigma_i$ 可计算如下：
+\begin{align*}
+\Delta\sigma_i&=\tfrac12(\rho_i+\Delta\rho_i)^2\cdot\Delta\theta_i
+-\tfrac12\rho_i^2\cdot\Delta\theta_i
+=\tfrac12(2\rho_i+\Delta\rho_i)\Delta\rho_i\cdot\Delta\theta_i\\
+&=\frac{\rho_i+(\rho_i+\Delta\rho_i)}2\cdot\Delta\rho_i\cdot\Delta\theta_i
+=\bar\rho_i\cdot\Delta\rho_i\cdot\Delta\theta_i,
+\end{align*}
+其中 $\bar\rho_i$ 表示相邻两圆弧的半径的平均值．在这小闭区域内取圆周 $\rho=\bar\rho_i$ 上的一点 $(\bar\rho_i,\bar\theta_i)$，该点的直角坐标设为 $(\xi_i,\eta_i)$，则由直角坐标与极坐标之间的关系有 $\xi_i=\bar\rho_i\cos\bar\theta_i,\eta_i=\bar\rho_i\sin\bar\theta_i$，于是
+\[
+\lim_{\lambda\to0}\sum_{i=1}^nf(\xi_i,\eta_i)\Delta\sigma_i
+=\lim_{\lambda\to0}\sum_{i=1}^n f(\bar\rho_i\cos\bar\theta_i,\bar\rho_i\sin\bar\theta_i)
+\bar\rho_i\cdot\Delta\rho_i\cdot\Delta\theta_i,
+\]
+即
+\[
+\iint\limits_D f(x,y)\,\mathrm d\sigma
+=\iint\limits_D f(\rho\cos\theta,\rho\sin\theta)\rho\,\mathrm d\rho\,\mathrm d\theta .
+\]
+这里我们把点 $(\rho,\theta)$ 看做是在同一平面上的点 $(x,y)$ 的极坐标表示，所以上式右端的积分区域仍然记作 $D$．因为在直角坐标系中 $\iint\limits_D f(x,y)\,\mathrm d\sigma$ 也常记作 $\iint\limits_D f(x,y)\,\mathrm dx\,\mathrm dy$，所以上式又可写成
+\begin{equation}
+\iint\limits_D f(x,y)\,\mathrm dx\,\mathrm dy=\iint\limits_D f(\rho\cos\theta,\rho\sin\theta)\rho\,\mathrm d\rho\,\mathrm d\theta .
+\tag{2-4}\label{l_e102_4}
+\end{equation}
+这就是二重积分的变量从直角坐标变换为极坐标的变换公式，其中 $\rho\,\mathrm d\rho\,\mathrm d\theta$ 就是\CJKunderwave{极坐标系中的面积元素}．
+
+公式\eqref{l_e102_4}表明，要把二重积分中的变量从直角坐标变换为极坐标，只要把被积函数中的 $x$ 与 $y$ 分别换成 $\rho\cos\theta$ 与 $\rho\sin\theta$，并把直角坐标系中的面积元素 $\mathrm dx\,\mathrm dy$ 换成极坐标系中的面积元素 $\rho\,\mathrm d\rho\,\mathrm d\theta$．
+
+极坐标系中的二重积分，同样可以化为二次积分来计算．
+
+设积分区域 $D$ 可以用不等式
+\[
+ \varphi_1(\theta)\leqslant\rho\leqslant\varphi_2(\theta),\quad \alpha\leqslant\theta\leqslant\beta
+\]
+来表示（\hyperref[l_f10_18]{图\,10--18}），其中函数 $\varphi_1(\theta)$、$\varphi_2(\theta)$ 在区间 $[\alpha,\beta]$ 上连续．
+
+先在区间 $[\alpha,\beta]$ 上任意取定一个 $\theta$ 值．对应于这个 $\theta$ 值，$D$ 上的点（\hyperref[l_f10_19]{图\,10--19}中这些点在线段 $EF$ 上）的极径 $\rho$ 从 $\varphi_1(\theta)$ 变到 $\varphi_2(\theta)$．又 $\theta$ 是在 $[\alpha,\beta]$ 上任意取定的，所以 $\theta$ 的变化范围是区间 $[\alpha,\beta]$．这样就可看出，极坐标系中的二重积分化为二次积分的公式为
+\begin{equation}
+\iint\limits_D f(\rho\cos\theta,\rho\sin\theta)\rho\,\mathrm d\rho\,\mathrm d\theta
+=\int_\alpha^\beta\left[\int_{\varphi_1(\theta)}^{\varphi_2(\theta)}
+ f(\rho\cos\theta,\rho\sin\theta)\rho\,\mathrm d\rho\right]\mathrm d\theta .
+\tag{2-5}\label{l_e102_5}
+\end{equation}

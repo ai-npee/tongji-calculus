@@ -1,0 +1,30 @@
+% 原印324：例2续，正弦级数及余弦级数。
+\[\begin{aligned}
+b_n&=\frac2l\int_0^l M(x)\sin\frac{n\pi x}l\,\mathrm dx\\
+&=\frac2l\left[\int_0^{l/2}\frac{px}2\sin\frac{n\pi x}l\,\mathrm dx+\int_{l/2}^l\frac{p(l-x)}2\sin\frac{n\pi x}l\,\mathrm dx\right].
+\end{aligned}\]
+对上式右端的第二项，令 $t=l-x$，则
+\[\begin{aligned}
+b_n&=\frac pl\left[\int_0^{l/2}x\sin\frac{n\pi x}l\,\mathrm dx+\int_{l/2}^0t\sin\frac{n\pi(l-t)}l\,(-\mathrm dt)\right]\\
+&=\frac pl\left[\int_0^{l/2}x\sin\frac{n\pi x}l\,\mathrm dx+(-1)^{n+1}\int_0^{l/2}t\sin\frac{n\pi t}l\,\mathrm dt\right].
+\end{aligned}\]
+当 $n=2k$ 为偶数时，$b_{2k}=0$；当 $n=2k-1$ 为奇数时，
+\[\begin{aligned}
+b_{2k-1}&=\frac{2p}l\int_0^{l/2}x\sin\frac{(2k-1)\pi x}l\,\mathrm dx=\frac{2pl}{(2k-1)^2\pi^2}\sin\frac{2k-1}2\pi\\
+&=\frac{2pl(-1)^{k-1}}{(2k-1)^2\pi^2}.
+\end{aligned}\]
+将求得的 $b_n$ 代入 \eqref{l_e128_3} 式，得 $M(x)$ 的正弦级数展开式为
+\[M(x)=\frac{2pl}{\pi^2}\sum_{k=1}^\infty\frac{(-1)^{k-1}}{(2k-1)^2}\sin\frac{(2k-1)\pi x}l\quad(0\leqslant x\leqslant l).\]
+再求 $M(x)$ 的余弦级数展开式。为此对 $M(x)$ 作偶延拓，再作周期延拓。注意到延拓所得周期函数的周期为 $l$，知 $M(x)$ 可展开成周期为 $l$ 的余弦级数。按公式 \eqref{l_e128_6}（将 \eqref{l_e128_6} 中的 $l$ 换成 $\dfrac l2$）计算傅里叶系数：
+\[\begin{aligned}
+a_n&=\frac4l\int_0^{l/2}M(x)\cos\frac{2n\pi x}l\,\mathrm dx
+=\frac4l\int_0^{l/2}\frac{px}2\cos\frac{2n\pi x}l\,\mathrm dx\\
+&=\frac{2p}l\left[\frac l{2n\pi}x\sin\frac{2n\pi x}l+\left(\frac l{2n\pi}\right)^2\cos\frac{2n\pi x}l\right]_0^{l/2}\\
+&=\frac{pl}{2n^2\pi^2}(\cos n\pi-1)=\begin{cases}
+-\dfrac{pl}{n^2\pi^2},& n=1,3,5,\cdots,\\[4pt]
+0,& n=2,4,6,\cdots.
+\end{cases}\\
+a_0&=\frac4l\int_0^{l/2}\frac{px}2\,\mathrm dx=\frac{pl}4.
+\end{aligned}\]
+将求得的 $a_n$ 代入 \eqref{l_e128_5} 式，得
+\[M(x)=\frac{pl}8-\frac{pl}{\pi^2}\sum_{k=1}^\infty\frac1{(2k-1)^2}\cos\frac{2(2k-1)\pi x}l\quad(0\leqslant x\leqslant l).\]

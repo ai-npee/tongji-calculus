@@ -1,0 +1,9 @@
+\begin{scope}[shift={(-.60,0)},x=.68cm,y=.68cm]
+ \AtlasAxes{-.54}{2.61}{-2.03}{2.08}
+ \draw[atlas detail] (1,0) circle[radius=1];
+ \draw[atlas detail] (2,-2.04)--(2,2.03);
+ \draw[atlas curve] plot[domain=-1.53:1.53,samples=160] ({2*(\t)^2/(1+(\t)^2)},{2*(\t)^3/(1+(\t)^2)});
+ \draw[atlas detail] (1,0)--(1,.10);
+ \node[above] at (.68,.03) {$a$};
+ \node[above] at (1.60,.03) {$a$};
+\end{scope}

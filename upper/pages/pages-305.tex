@@ -1,0 +1,32 @@
+以 $\ln C$ 表示任意常数，考虑到 $M>0$，得
+\[\ln M=-\lambda t+\ln C,\]
+即
+\[M=C\mathrm{e}^{-\lambda t}.\]
+这就是方程\eqref{u_c7s2_eq08}的通解．以初值条件代入上式，得
+\[M_0=C\mathrm{e}^{0}=C,\]
+所以
+\[M=M_0\mathrm{e}^{-\lambda t},\]
+这就是所求铀的衰变规律．由此可见，铀的含量随时间的增加而按指数规律衰减（\hyperref[u_c7s2_fig01]{图 7-1}）．
+\end{proof}
+\begin{example}\label{u_c7s2_ex03}
+设降落伞从跳伞塔下落后，所受空气阻力与速度成正比，并设降落伞离开跳伞塔时（$t=0$）速度为零，求降落伞下落速度与时间的函数关系．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+设降落伞下落速度为 $v(t)$．降落伞在空中下落时，同时受到重力 $P$ 与阻力 $R$ 的作用（\hyperref[u_c7s2_fig02]{图 7-2}）．重力大小为 $mg$，方向与 $v$ 一致；阻力大小为 $kv$（$k$ 为比例系数），方向与 $v$ 相反，从而降落伞所受外力为
+\[F=mg-kv.\]
+根据牛顿第二运动定律
+\[F=ma\]
+（其中 $a$ 为加速度），得函数 $v(t)$ 应满足的方程为
+\begin{equation}m\frac{\mathrm{d} v}{\mathrm{d} t}=mg-kv.\tag{2-9}\label{u_c7s2_eq09}\end{equation}
+按题意，初值条件为
+\[v\big|_{t=0}=0.\]
+\par\noindent
+\begin{minipage}[b]{.48\linewidth}\centering
+\adjustbox{max width=\linewidth,max height=.25\textheight}{\input{figures/figure-7-01.tex}}
+\captionsetup{hypcap=false,labelsep=space,font={small,bf}}\captionof{figure}{}\label{u_c7s2_fig01}
+\end{minipage}\hfill
+\begin{minipage}[b]{.48\linewidth}\centering
+\adjustbox{max width=\linewidth,max height=.25\textheight}{\input{figures/figure-7-02.tex}}
+\captionsetup{hypcap=false,labelsep=space,font={small,bf}}\captionof{figure}{}\label{u_c7s2_fig02}
+\end{minipage}\par
+方程\eqref{u_c7s2_eq09}是可分离变量的．分离变量后得

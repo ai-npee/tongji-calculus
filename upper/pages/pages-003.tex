@@ -1,0 +1,52 @@
+% Original printed folio 003; native LaTeX. No forced page break.
+% 原印003；原PDF物理018；须按印号拼流，不单独编译。
+% pages-003: continuation of the paragraph on pages-002.
+
+\[g\colon X\to Y_1,\qquad f\colon Y_2\to Z,\]
+
+其中 $Y_1\subset Y_2$，则由映射 $g$ 和 $f$ 可以定出一个从 $X$ 到 $Z$ 的对应法则，它将每个 $x\in X$ 映成 $f[g(x)]\in Z$．显然，这个对应法则确定了一个从 $X$ 到 $Z$ 的映射，这个映射称为映射 $g$ 和 $f$ 构成的\CJKunderwave{复合映射}，记作 $f\circ g$，即
+
+\[f\circ g\colon X\to Z,\ (f\circ g)(x)=f[g(x)], x\in X.\]
+
+\par
+
+% pages-003: initial continuation in composition.tex
+
+\par 由复合映射的定义可知，映射 $g$ 和 $f$ 构成复合映射的条件是：$g$ 的值域 $R_g$ 必须包含在 $f$ 的定义域内，即 $R_g\subset D_f$．否则，不能构成复合映射．由此可以知道，映射 $g$ 和 $f$ 的复合是有顺序的，$f\circ g$ 有意义并不表示 $g\circ f$ 也有意义．即使 $f\circ g$ 与 $g\circ f$ 都有意义，复合映射 $f\circ g$ 与 $g\circ f$ 也未必相同．\par
+
+\setcounter{example}{3}
+\begin{example}
+\label{u_c1s1_composite}设有映射 $g\colon\mathbf R\to[-1,1]$，对每个 $x\in\mathbf R$，$g(x)=\sin x$，映射 $f\colon[-1,1]\to[0,1]$，对每个 $u\in[-1,1]$，$f(u)=\sqrt{1-u^2}$，则映射 $g$ 和 $f$ 构成的复合映射 $f\circ g\colon\mathbf R\to[0,1]$，对每个 $x\in\mathbf R$，有
+
+\[(f\circ g)(x)=f[g(x)]=f(\sin x)=\sqrt{1-\sin^2 x}=|\cos x|.\]
+
+\end{example}
+
+
+\subsection{函数}\label{u_c1s1_function}
+
+
+\subsubsection{函数的概念}\label{u_c1s1_function_concept}
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{定义}]\phantomsection\label{u_c1s1_realfunction}
+\begingroup\bfseries 设数集 $D\subset\mathbf R$，则称映射 $f\colon D\to\mathbf R$ 为定义在 $D$ 上的\CJKunderwave{函数}，通常简记为
+
+\[y=f(x),\ x\in D,\]
+
+其中 $x$ 称为\CJKunderwave{自变量}，$y$ 称为\CJKunderwave{因变量}，$D$ 称为\CJKunderwave{定义域}，记作 $D_f$，即 $D_f=D$．
+\endgroup
+\end{trivlist}
+
+
+\par 函数的定义中，对每个 $x\in D$，按对应法则 $f$，总有唯一确定的值 $y$ 与之对应，这个值称为函数 $f$ 在 $x$ 处的\CJKunderwave{函数值}，记作 $f(x)$，即 $y=f(x)$．因变量 $y$ 与自变量 $x$ 之间的这种依赖关系，通常称为\CJKunderwave{函数关系}．函数值 $f(x)$ 的全体所构成的集合称为函数 $f$ 的\CJKunderwave{值域}，记作 $R_f$ 或 $f(D)$，即
+
+\[R_f=f(D)=\{y\mid y=f(x),x\in D\}.\]
+\par
+
+
+\par 需要指出，按照上述定义，记号 $f$ 和 $f(x)$ 的含义是有区别的：前者表示自变量 $x$ 和因变量 $y$ 之间的对应法则，而后者表示与自变量 $x$ 对应的函数值．但为了叙述方便，习惯上常用记号“$f(x),x\in D$”或“$y=f(x),x\in D$”来表示定义在 $D$ 上的函数，这时应理解为由它所确定的函数 $f$．\par
+
+
+\par 表示函数的记号是可以任意选取的，除了常用的 $f$ 外，还可用其他的英文字母或希腊字母，如“$g$”“$F$”“$\varphi$”等．相应地，函数可记作 $y=g(x)$，$y=F(x)$，$y=\varphi(x)$ 等．有时还直接用因变量的记号来表示函数，即把函数记作%

@@ -1,0 +1,69 @@
+% 原书印页 84
+ 
+\par\noindent 如果 $u$ 和 $v$ 又是中间变量，即 $u=\varphi(x,y),v=\psi(x,y)$，且这两个函数也具有连续偏导数，那么复合函数\par
+
+ 
+\[z=f[\varphi(x,y),\psi(x,y)]\]
+
+ 
+\par\noindent 的全微分为\par
+
+ 
+\[\mathrm dz=\frac{\partial z}{\partial x}\mathrm dx+\frac{\partial z}{\partial y}\mathrm dy,\]
+
+ 
+\par\noindent 其中 $\dfrac{\partial z}{\partial x}$ 及 $\dfrac{\partial z}{\partial y}$ 分别由公式\hyperref[l_e94_3]{(4-3)}及\hyperref[l_e94_4]{(4-4)}给出．把公式\hyperref[l_e94_3]{(4-3)}及\hyperref[l_e94_4]{(4-4)}中的 $\dfrac{\partial z}{\partial x}$ 及 $\dfrac{\partial z}{\partial y}$ 代入上式，得\par
+
+ 
+\[\begin{aligned}
+ \mathrm dz&=\left(\frac{\partial z}{\partial u}\frac{\partial u}{\partial x}+\frac{\partial z}{\partial v}\frac{\partial v}{\partial x}\right)\mathrm dx
+ +\left(\frac{\partial z}{\partial u}\frac{\partial u}{\partial y}+\frac{\partial z}{\partial v}\frac{\partial v}{\partial y}\right)\mathrm dy\\
+ &=\frac{\partial z}{\partial u}\left(\frac{\partial u}{\partial x}\mathrm dx+\frac{\partial u}{\partial y}\mathrm dy\right)
+ +\frac{\partial z}{\partial v}\left(\frac{\partial v}{\partial x}\mathrm dx+\frac{\partial v}{\partial y}\mathrm dy\right)\\
+ &=\frac{\partial z}{\partial u}\mathrm du+\frac{\partial z}{\partial v}\mathrm dv.
+ \end{aligned}\]
+
+ 
+\par\noindent 由此可见，无论 $u$ 和 $v$ 是自变量还是中间变量，函数 $z=f(u,v)$ 的全微分形式是一样的．这个性质叫做\CJKunderwave{全微分形式不变性}．\par\par
+
+
+\begin{example}
+\label{l_ex94_6}利用全微分形式不变性解本节的\hyperref[l_ex94_1]{例\,1}．
+\end{example}
+
+
+\begin{proof}[解]
+\(\mathrm dz=\mathrm d(\mathrm e^u\sin v)=\mathrm e^u\sin v\,\mathrm du+\mathrm e^u\cos v\,\mathrm dv,\)
+ 
+\par\noindent 因\par
+
+ 
+\[\mathrm du=\mathrm d(xy)=y\,\mathrm dx+x\,\mathrm dy,\quad
+ \mathrm dv=\mathrm d(x+y)=\mathrm dx+\mathrm dy,\]
+
+ 
+\par\noindent 代入后归并含 $\mathrm dx$ 及 $\mathrm dy$ 的项，得\par
+
+ 
+\[\mathrm dz=(\mathrm e^u\sin v\cdot y+\mathrm e^u\cos v)\,\mathrm dx+(\mathrm e^u\sin v\cdot x+\mathrm e^u\cos v)\,\mathrm dy,\]
+
+ 
+\par\noindent 即\par
+
+ 
+\[\begin{aligned}
+ &\frac{\partial z}{\partial x}\mathrm dx+\frac{\partial z}{\partial y}\mathrm dy\\
+ &=\mathrm e^{xy}[y\sin(x+y)+\cos(x+y)]\,\mathrm dx+\mathrm e^{xy}[x\sin(x+y)+\cos(x+y)]\,\mathrm dy.
+ \end{aligned}\]
+
+ 
+\par\noindent 比较上式两边的 $\mathrm dx$ 和 $\mathrm dy$ 的系数，就同时得到两个偏导数 $\dfrac{\partial z}{\partial x}$ 和 $\dfrac{\partial z}{\partial y}$，它们与\hyperref[l_ex94_1]{例\,1}的结果一样．\par
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\Needspace{5\baselineskip}\subsection*{\hyperref[toc]{习题9-4}}\label{l_c9s4ex}\addcontentsline{toc}{subsection}{习题9-4}
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,leftmargin=*]
+
+
+\item\label{l_q94_1} 设 $z=u^2+v^2$，而 $u=x+y,v=x-y$，求 $\dfrac{\partial z}{\partial x},\dfrac{\partial z}{\partial y}$．

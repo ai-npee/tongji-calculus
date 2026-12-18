@@ -1,0 +1,42 @@
+% 原印144上。习题3-3第10题续；下半的第四节由另一授权单元接续。
+\par\noindent
+\begin{minipage}[t]{.54\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=3,leftmargin=*,nosep,topsep=0pt]
+\item\leavevmode\phantomsection\label{u_c3s3_q10_p03}
+$\displaystyle\lim_{x\to0}\frac{1+\frac12 x^2-\sqrt{1+x^2}}{(\cos x-\mathrm e^{x^2})\sin x^2}$；
+\end{enumerate}
+\end{minipage}\hfill
+\begin{minipage}[t]{.44\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=4,leftmargin=*,nosep,topsep=0pt]
+\item\leavevmode\phantomsection\label{u_c3s3_q10_p04}
+$\displaystyle\lim_{x\to\infty}\left[x-x^2\ln\left(1+\frac1x\right)\right]$．
+\end{enumerate}
+\end{minipage}\par
+\end{enumerate}
+
+% Original printed folio 144, lower portion only. Merge after §3.3 exercise 10(4).
+\section{函数的单调性与曲线的凹凸性}\label{u_c3s4}
+\subsection{函数单调性的判定法}\label{u_c3s4_mono}
+
+第一章第一节中已经介绍了函数在区间上单调的概念．下面利用导数来对函数的单调性进行研究．
+
+如果函数 \(y=f(x)\) 在 \([a,b]\) 上单调增加（单调减少），那么它的图形是一条沿 \(x\) 轴正向上升（下降）的曲线．这时，如\hyperref[u_c3s4_fig04]{图 3-4}，曲线上各点处的切线斜率是非负的（是非正的），即 \(y'=f'(x)\geqslant0\)（\(y'=f'(x)\leqslant0\)）．由此可见，函数的单调性与导数的符号有着密切的联系．
+
+\begin{center}
+\setcounter{figure}{3}
+\input{figures/c3s4-fig04.tex}
+\captionof{figure}{}\label{u_c3s4_fig04}
+\end{center}
+
+反过来，能否用导数的符号来判定函数的单调性呢？
+
+下面我们利用\ifcsname r@u_c3s1_lagrange\endcsname\hyperref[u_c3s1_lagrange]{拉格朗日中值定理}\else 拉格朗日中值定理\fi 来进行讨论．
+
+设函数 \(f(x)\) 在 \([a,b]\) 上连续，在 \((a,b)\) 内可导，在 \([a,b]\) 上任取两点 \(x_1,x_2\ (x_1<x_2)\)，应用拉格朗日中值定理，得到
+\[f(x_2)-f(x_1)=f'(\xi)(x_2-x_1)\quad(x_1<\xi<x_2).\]
+
+由于在上式中，\(x_2-x_1>0\)，因此，如果在 \((a,b)\) 内导数 \(f'(x)\) 保持正号，即 \(f'(x)>0\)，那么也有 \(f'(\xi)>0\)．于是
+\[f(x_2)-f(x_1)=f'(\xi)(x_2-x_1)>0,\]
+即
+\[f(x_1)<f(x_2),\]
+表明函数 \(y=f(x)\) 在 \([a,b]\) 上单调增加．同理，如果在 \((a,b)\) 内导数 \(f'(x)\) 保持负%

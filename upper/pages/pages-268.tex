@@ -1,0 +1,39 @@
+\begin{proof}[解] 因为
+\[\left|\frac1{\sqrt x}\sin\frac1x\right|\leq\frac1{\sqrt x},\]
+而 \(\displaystyle\int_0^1\frac{\mathrm dx}{\sqrt x}\) 收敛，根据\hyperref[u_c5s5_thm06]{比较审敛法 2}，反常积分 \(\displaystyle\int_0^1\left|\frac1{\sqrt x}\sin\frac1x\right|\,\mathrm dx\) 收敛，从而反常积分 \(\displaystyle\int_0^1\frac1{\sqrt x}\sin\frac1x\,\mathrm dx\) 也收敛．
+\end{proof}\end{example}
+\subsection{\texorpdfstring{\(\Gamma\)}{Γ}函数}\label{u_c5s5_gamma}
+下面介绍在理论上和应用上都有重要意义的 \(\Gamma\) 函数．这函数的定义是
+\begin{equation}\Gamma(s)=\int_0^{+\infty}\mathrm e^{-x}x^{s-1}\,\mathrm dx\quad(s>0).\tag{5-1}\label{u_c5s5_eq01}\end{equation}
+首先讨论 \eqref{u_c5s5_eq01} 式右端积分的收敛性问题．这个积分的积分区间为无穷，又当 \(s-1<0\) 时 \(x=0\) 是被积函数的瑕点．为此，分别讨论下列两个积分
+\[I_1=\int_0^1\mathrm e^{-x}x^{s-1}\,\mathrm dx,\quad
+ I_2=\int_1^{+\infty}\mathrm e^{-x}x^{s-1}\,\mathrm dx\]
+的收敛性．
+
+先讨论 \(I_1\)．当 \(s\geq1\) 时，\(I_1\) 是定积分；当 \(0<s<1\) 时，因为
+\[\mathrm e^{-x}\cdot x^{s-1}=\frac1{\mathrm e^x x^{1-s}}<\frac1{x^{1-s}},\]
+而 \(1-s<1\)，根据\hyperref[u_c5s5_thm06]{比较审敛法 2}，反常积分 \(I_1\) 收敛．
+
+\noindent\begin{minipage}[t]{.68\linewidth}\vspace{0pt}
+再讨论 \(I_2\)．因为
+\[\lim_{x\to+\infty}x^2\cdot(\mathrm e^{-x}x^{s-1})=\lim_{x\to+\infty}\frac{x^{s+1}}{\mathrm e^x}=0,\]
+根据\hyperref[u_c5s5_thm04]{极限审敛法 1}，\(I_2\) 也收敛．
+
+由以上讨论即得反常积分 \(\displaystyle\int_0^{+\infty}\mathrm e^{-x}x^{s-1}\,\mathrm dx\) 对 \(s>0\) 均收敛．\(\Gamma\) 函数的图形如\hyperref[u_c5s5_fig11]{图 5-11} 所示．
+\end{minipage}\hfill
+\begin{minipage}[t]{.28\linewidth}\vspace{0pt}\centering
+\adjustbox{max width=.985\linewidth}{\input{figures/c5s5-fig11.tex}}\captionof{figure}{}\label{u_c5s5_fig11}
+\end{minipage}\par
+其次讨论 \(\Gamma\) 函数的几个重要性质．
+\begin{enumerate}[label=\arabic*.,leftmargin=2em]
+\item\label{u_c5s5_gamma01}\textbf{递推公式}\quad \(\Gamma(s+1)=s\Gamma(s)\quad(s>0)\)．
+\begin{proof} 应用分部积分法，有
+\begin{align*}
+\Gamma(s+1)&=\int_0^{+\infty}\mathrm e^{-x}x^s\,\mathrm dx
+=-\int_0^{+\infty}x^s\,\mathrm d(\mathrm e^{-x})\\
+&=\left[-x^s\mathrm e^{-x}\right]_0^{+\infty}+s\int_0^{+\infty}\mathrm e^{-x}x^{s-1}\,\mathrm dx
+=s\Gamma(s),
+\end{align*}
+其中 \(\displaystyle\lim_{x\to+\infty}x^s\mathrm e^{-x}=0\) 可由洛必达法则求得．
+\end{proof}
+显然，\(\Gamma(1)=\displaystyle\int_0^{+\infty}\mathrm e^{-x}\,\mathrm dx=1\)．

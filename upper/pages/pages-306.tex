@@ -1,0 +1,27 @@
+\[\frac{\mathrm{d} v}{mg-kv}=\frac{\mathrm{d} t}{m},\]
+两端积分
+\[\int\frac{\mathrm{d} v}{mg-kv}=\int\frac{\mathrm{d} t}{m},\]
+考虑到 $mg-kv>0$，得
+\[-\frac1k\ln(mg-kv)=\frac tm+C_1,\]
+即
+\[mg-kv=\mathrm{e}^{-\frac{k}{m}t-kC_1},\]
+或
+\begin{equation}v=\frac{mg}{k}+C\mathrm{e}^{-\frac{k}{m}t}\quad\left(C=-\frac{\mathrm{e}^{-kC_1}}{k}\right),\tag{2-10}\label{u_c7s2_eq10}\end{equation}
+这就是方程\eqref{u_c7s2_eq09}的通解．
+
+将初值条件 $v\big|_{t=0}=0$ 代入\eqref{u_c7s2_eq10}式，得
+\[C=-\frac{mg}{k}.\]
+于是所求的特解为
+\begin{equation}v=\frac{mg}{k}(1-\mathrm{e}^{-\frac{k}{m}t}).\tag{2-11}\label{u_c7s2_eq11}\end{equation}
+由\eqref{u_c7s2_eq11}可以看出，随着时间 $t$ 的增大，速度 $v$ 逐渐接近于常数 $\dfrac{mg}{k}$，且不会超过 $\dfrac{mg}{k}$，也就是说，跳伞后开始阶段是加速运动，但以后逐渐接近于等速运动．
+\end{proof}
+\begin{example}\label{u_c7s2_ex04}
+有高为 $1\,\mathrm{m}$ 的半球形容器，水从它的底部小孔流出，小孔横截面面积为 $1\,\mathrm{cm}^2$（\hyperref[u_c7s2_fig03]{图 7-3}）．开始时容器内盛满了水，求水从小孔流出过程中容器里水面的高度 $h$（水面与孔口中心间的距离）随时间 $t$ 变化的规律，并求水流完所需的时间．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+由力学知道，水从孔口流出的流量（即通过孔口横截面的水的体积 $V$ 对时间 $t$ 的变化率）$Q$ 可用下列公式计算：
+\begin{equation}Q=\frac{\mathrm{d} V}{\mathrm{d} t}=kS\sqrt{2gh},\tag{2-12}\label{u_c7s2_eq12}\end{equation}
+其中 $k$ 为流量系数，由实验测得 $k=0.62$，$S$ 为孔口横截面面积，$g$ 为重力加速度．
+
+另一方面，设在微小时间间隔 $[t,t+\mathrm{d} t]$ 内，水面高度由 $h$ 降至 $h+\mathrm{d} h$（$\mathrm{d} h<0$），则又可得到
+\begin{equation}\mathrm{d} V=-\pi r^2\,\mathrm{d}h,\tag{2-13}\label{u_c7s2_eq13}\end{equation}

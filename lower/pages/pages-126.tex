@@ -1,0 +1,47 @@
+% 原书印页 126
+次记为 $f_{xx},f_{xy},f_{yy}$．由\eqref{l_e99_7}式可知，当 $(x_0+h,y_0+k)\in U_2(P_0)$ 时，$f_{xx}$ 及 $f_{yy}$ 都不等于零且两者同号，于是\eqref{l_e99_5}式可写成
+\[
+ \Delta f=\frac1{2f_{xx}}\bigl[(hf_{xx}+kf_{xy})^2+k^2(f_{xx}f_{yy}-f_{xy}^2)\bigr].
+\]
+\noindent 当 $h,k$ 不同时为零且 $(x_0+h,y_0+k)\in U_2(P_0)$ 时，上式右端方括号内的值为正，所以 $\Delta f$ 异于零且与 $f_{xx}$ 同号．又由 $f(x,y)$ 的二阶偏导数的连续性知 $f_{xx}$ 与 $A$ 同号，因此 $\Delta f$ 与 $A$ 同号．所以，当 $A>0$ 时 $f(x_0,y_0)$ 为极小值，当 $A<0$ 时 $f(x_0,y_0)$ 为极大值．
+
+\noindent\hspace{2em}(2) 设 $AC-B^2<0$，即
+\begin{equation}
+ f_{xx}(x_0,y_0)f_{yy}(x_0,y_0)-\bigl[f_{xy}(x_0,y_0)\bigr]^2<0.
+ \tag{9-8}\label{l_e99_8}
+\end{equation}
+先假定 $f_{xx}(x_0,y_0)=f_{yy}(x_0,y_0)=0$，于是由\eqref{l_e99_8}式可知这时 $f_{xy}(x_0,y_0)\ne0$．现在分别令 $k=h$ 及 $k=-h$，则由\eqref{l_e99_5}式分别得
+\begin{align*}
+ \Delta f&=\frac{h^2}{2}\bigl[f_{xx}(x_0+\theta_1h,y_0+\theta_1h)
+      +2f_{xy}(x_0+\theta_1h,y_0+\theta_1h)+{}\\
+ &\qquad f_{yy}(x_0+\theta_1h,y_0+\theta_1h)\bigr]
+\end{align*}
+\noindent 及
+\begin{align*}
+ \Delta f&=\frac{h^2}{2}\bigl[f_{xx}(x_0+\theta_2h,y_0-\theta_2h)
+      -2f_{xy}(x_0+\theta_2h,y_0-\theta_2h)+{}\\
+ &\qquad f_{yy}(x_0+\theta_2h,y_0-\theta_2h)\bigr],
+\end{align*}
+\noindent 其中 $0<\theta_1,\theta_2<1$．当 $h\to0$ 时，以上两式中方括号内的式子分别趋于极限
+\[
+ 2f_{xy}(x_0,y_0)\quad\text{及}\quad-2f_{xy}(x_0,y_0),
+\]
+\noindent 从而当 $h$ 充分接近零时，两式中方括号内的值有相反的符号，因此 $\Delta f$ 可取不同符号的值，所以 $f(x_0,y_0)$ 不是极值．
+
+再证 $f_{xx}(x_0,y_0)$ 和 $f_{yy}(x_0,y_0)$ 不同时为零的情形．不妨假定 $f_{xx}(x_0,y_0)\ne0$．先取 $k=0$，于是由\eqref{l_e99_5}式得
+\[
+ \Delta f=\frac12h^2f_{xx}(x_0+\theta h,y_0).
+\]
+\noindent 由此看出，当 $h$ 充分接近零时，$\Delta f$ 与 $f_{xx}(x_0,y_0)$ 同号．
+
+但如果取
+\begin{equation}
+ h=-f_{xy}(x_0,y_0)s,\qquad k=f_{xx}(x_0,y_0)s,
+ \tag{9-9}\label{l_e99_9}
+\end{equation}
+\noindent 其中 $s$ 是异于零但充分接近零的数，则可发现，当 $|s|$ 充分小时，$\Delta f$ 与 $f_{xx}(x_0,y_0)$ 异号．事实上，在\eqref{l_e99_5}式中将 $h$ 及 $k$ 用\eqref{l_e99_9}式给定的值代入，得
+\begin{equation}
+\begin{aligned}
+ \Delta f={}&\frac12s^2\bigl\{\bigl[f_{xy}(x_0,y_0)\bigr]^2
+                       f_{xx}(x_0+\theta h,y_0+\theta k)-{}\\
+  &\quad 2f_{xy}(x_0,y_0)f_{xx}(x_0,y_0)f_{xy}(x_0+\theta h,y_0+\theta k)+{}\\

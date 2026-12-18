@@ -1,0 +1,94 @@
+% Original printed folio 116; native LaTeX. No forced page break.
+% 原印116，续例5；最后一段接117。
+
+\begin{proof}[解]
+应用积的微分法则，得
+
+\[\begin{aligned}
+\mathrm dy&=\mathrm d(\mathrm e^{1-3x}\cos x)=\cos x\mathrm d(\mathrm e^{1-3x})+\mathrm e^{1-3x}\mathrm d(\cos x)\\
+&=(\cos x)\mathrm e^{1-3x}(-3\mathrm dx)+\mathrm e^{1-3x}(-\sin x\mathrm dx)\\
+&=-\mathrm e^{1-3x}(3\cos x+\sin x)\,\mathrm dx.
+\end{aligned}\]
+
+\end{proof}
+
+\end{example}
+
+\setcounter{example}{5}
+\begin{example}
+\label{u_c2s5_ex06}在下列等式左端的括号中填入适当的函数，使等式成立．
+
+
+\par\noindent \begin{minipage}[t]{.49\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=1,leftmargin=*,nosep,topsep=0pt]
+
+\item $\mathrm d(\ \ )=x\mathrm dx$；
+\end{enumerate}
+\end{minipage}\unskip\hfill\begin{minipage}[t]{.49\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=2,leftmargin=*,nosep,topsep=0pt]
+
+\item $\mathrm d(\ \ )=\cos\omega t\mathrm dt\quad(\omega\ne0)$．
+\end{enumerate}
+\end{minipage}\par
+
+
+
+\begin{proof}[解]
+（1）我们知道，
+
+\[\mathrm d(x^2)=2x\mathrm dx.\]
+
+
+\par\noindent 可见\par
+
+
+\[x\mathrm dx=\frac12\mathrm d(x^2)=\mathrm d\left(\frac{x^2}2\right),\]
+
+
+\par\noindent 即\par
+
+
+\[\mathrm d\left(\frac{x^2}2\right)=x\mathrm dx.\]
+
+
+\par 一般地，有\par
+
+
+\[\mathrm d\left(\frac{x^2}2+C\right)=x\mathrm dx\quad(C\text{ 为任意常数}).\]
+
+
+\par （2）因为\par
+
+
+\[\mathrm d(\sin\omega t)=\omega\cos\omega t\mathrm dt,\]
+
+
+\par\noindent 可见\par
+
+
+\[\cos\omega t\mathrm dt=\frac1\omega\mathrm d(\sin\omega t)=\mathrm d\left(\frac1\omega\sin\omega t\right),\]
+
+
+\par\noindent 即\par
+
+
+\[\mathrm d\left(\frac1\omega\sin\omega t\right)=\cos\omega t\mathrm dt.\]
+
+
+\par 一般地，有\par
+
+
+\[\mathrm d\left(\frac1\omega\sin\omega t+C\right)=\cos\omega t\mathrm dt\quad(C\text{ 为任意常数},\omega\ne0).\]
+
+\end{proof}
+
+\end{example}
+
+
+\subsection{微分在近似计算中的应用}\label{u_c2s5_application}
+
+
+\subsubsection{函数的近似计算}\label{u_c2s5_approximation}
+
+
+\par 在工程问题中，经常会遇到一些复杂的计算公式．如果直接用这些公式进行

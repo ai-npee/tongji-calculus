@@ -1,0 +1,10 @@
+\begin{tikzpicture}[x=0.89cm,y=0.89cm,>=stealth,font=\scriptsize,line join=round,line cap=round]
+\begin{scope}[x={(-.72cm,-.80cm)},y={(1.40cm,0cm)},z={(0cm,1.26cm)}]
+\filldraw[fill=gray!23,thick]plot[domain=0:45,samples=32]({2*cos(\x)},{2*sin(\x)},0)
+ plot[domain=0:90,samples=40]({2*cos(\x)*cos(45)},{2*cos(\x)*sin(45)},{2*sin(\x)})
+ plot[domain=90:0,samples=40]({2*cos(\x)},0,{2*sin(\x)})--cycle;
+\draw[dashed](0,0,0)--(2,0,0) (0,0,0)--(0,0,2) (0,0,0)--(1.414,1.414,0) (0,0,0)--(0,1.18,0);
+\draw[->](2,0,0)--(2.65,0,0)node[right]{$x$};\draw[->](0,1.18,0)--(0,2.53,0)node[below]{$y$};\draw[->](0,0,2)--(0,0,2.66)node[left]{$z$};
+\draw[->]plot[domain=0:45,samples=17]({.66*cos(\x)},{.66*sin(\x)},0);
+\node[below right]at(.72,.18,0){$\alpha=\arctan k$};\node at(1.61,.56,0){$D$};\node[left]at(0,0,0){$O$};\end{scope}
+\end{tikzpicture}

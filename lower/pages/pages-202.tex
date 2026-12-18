@@ -1,0 +1,28 @@
+% 原印202：例5末行、第三目两类曲线积分之间的联系。
+\[{}=k(a^2-b^2)\int_0^{\frac\pi2}\sin t\cos t\,\mathrm dt=\frac{k}{2}(a^2-b^2).\]
+\end{proof}
+\subsection{两类曲线积分之间的联系}\label{l_s112_3}
+设有向曲线弧 $L$ 的起点为 $A$，终点为 $B$．曲线弧 $L$ 由参数方程
+\[\begin{cases}
+x=\varphi(t),\\
+y=\psi(t)
+\end{cases}\]
+给出，起点 $A$ 与终点 $B$ 分别对应参数 $\alpha$ 与 $\beta$．不妨设 $\alpha<\beta$（若 $\alpha>\beta$，可令 $s=-t$，$A,B$ 对应 $s=-\alpha,s=-\beta$，就有 $(-\alpha)<(-\beta)$，把下面的讨论对参数 $s$ 进行即可），并设函数 $\varphi(t)$ 与 $\psi(t)$ 在闭区间 $[\alpha,\beta]$ 上具有一阶连续导数，且 $\varphi'^2(t)+\psi'^2(t)\ne0$，又函数 $P(x,y)$ 与 $Q(x,y)$ 在 $L$ 上连续．于是，由对坐标的曲线积分计算公式\eqref{l_e112_1}有
+\begin{align*}
+&\int_L P(x,y)\,\mathrm dx+Q(x,y)\,\mathrm dy\\
+&=\int_\alpha^\beta\{P[\varphi(t),\psi(t)]\varphi'(t)+Q[\varphi(t),\psi(t)]\psi'(t)\}\,\mathrm dt .
+\end{align*}
+我们知道，向量 $\bm\tau=\varphi'(t)\bm i+\psi'(t)\bm j$ 是曲线弧 $L$ 在点 $M(\varphi(t),\psi(t))$ 处的一个切向量，它的指向与参数 $t$ 的增长方向一致，当 $\alpha<\beta$ 时，这个指向就是有向曲线弧 $L$ 的方向．以后，我们称这种指向与有向曲线弧的方向一致的切向量为\CJKunderwave{有向曲线弧的切向量}．于是，有向曲线弧 $L$ 的切向量为
+\[\bm\tau=\varphi'(t)\bm i+\psi'(t)\bm j,\]
+它的方向余弦为
+\[\cos\alpha=\frac{\varphi'(t)}{\sqrt{\varphi'^2(t)+\psi'^2(t)}},\quad
+\cos\beta=\frac{\psi'(t)}{\sqrt{\varphi'^2(t)+\psi'^2(t)}}.\]
+由对弧长的曲线积分的计算公式可得
+\begin{align*}
+&\int_L[P(x,y)\cos\alpha+Q(x,y)\cos\beta]\,\mathrm ds\\
+&=\int_\alpha^\beta\Biggl\{P[\varphi(t),\psi(t)]\frac{\varphi'(t)}{\sqrt{\varphi'^2(t)+\psi'^2(t)}}+{}\\
+&\quad Q[\varphi(t),\psi(t)]\frac{\psi'(t)}{\sqrt{\varphi'^2(t)+\psi'^2(t)}}\Biggr\}
+ \sqrt{\varphi'^2(t)+\psi'^2(t)}\,\mathrm dt\\
+&=\int_\alpha^\beta\{P[\varphi(t),\psi(t)]\varphi'(t)+Q[\varphi(t),\psi(t)]\psi'(t)\}\,\mathrm dt .
+\end{align*}
+由此可见，平面曲线弧 $L$ 上的两类曲线积分之间有如下联系：

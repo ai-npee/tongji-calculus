@@ -1,0 +1,20 @@
+% 原印326图12-17：周期 T 的矩形波，左闭右开，宽度 tau 高度 h。
+\begin{tikzpicture}[x=1.03cm,y=1.14cm,>=stealth,line cap=round,line join=round,
+ every node/.style={font=\small,inner sep=1pt}]
+\draw[->,line width=.52pt] (-3.35,0)--(3.64,0) node[below left] {$t$};
+\draw[->,line width=.52pt] (0,-.76)--(0,1.93) node[left] {$u$};
+\draw[line width=.76pt] (-3.1,0)--(-2.4,0) (-1.6,0)--(-.4,0) (.4,0)--(1.6,0) (2.4,0)--(3.2,0);
+\foreach \a/\b in {-2.40/-1.60,-.40/.40,1.60/2.40}{
+ \draw[line width=.76pt] (\a,1.15)--(\b,1.15);
+ \draw[dashed,line width=.46pt,dash pattern=on 2.2pt off 1.8pt] (\a,0)--(\a,1.15) (\b,0)--(\b,1.15);
+ \draw[fill=white,line width=.47pt] (\a,0) circle[radius=1.7pt];
+ \draw[fill=white,line width=.47pt] (\b,1.15) circle[radius=1.7pt];
+}
+\draw[line width=.46pt] (-1,0)--(-1,.10) (1,0)--(1,.10);
+\node[above left] at (0,0) {$O$};
+\node[above left] at (.04,1.15) {$h$};
+\node[below=2pt] at (-1,0) {$-\frac T2$};
+\node[below=2pt] at (-.38,0) {$-\frac{\tau}2$};
+\node[below=2pt] at (.38,0) {$\frac{\tau}2$};
+\node[below=2pt] at (1,0) {$\frac T2$};
+\end{tikzpicture}

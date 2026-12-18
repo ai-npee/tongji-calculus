@@ -1,0 +1,5 @@
+\begin{tikzpicture}[x=0.85cm,y=0.85cm,>=stealth,font=\scriptsize,line join=round,line cap=round]
+\filldraw[thick,fill=gray!23] plot[domain=-1:2,samples=50,variable=\t] ({\t*\t},\t)--cycle;\draw[->] (0,0)--(4.5,0) node[below]{$x$};\draw[->](0,-1.45)--(0,2.6) node[left]{$y$};\node[below left] at (0,0){$O$};
+\draw[dashed](0,2)node[left]{$2$}--(4,2) (0,-1)node[left]{$-1$}--(1,-1) (0,.85)node[left]{$y$}--(.7225,.85);
+\node[right]at(4,2){$(4,2)$};\node[below]at(1,-1){$(1,-1)$};\node[above left]at(1.7,1.3){$x=y^2$};\node[below right]at(2.55,.55){$x=y+2$};\node at(1.55,.55){$D$};
+\end{tikzpicture}

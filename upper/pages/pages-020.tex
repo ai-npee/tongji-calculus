@@ -1,0 +1,45 @@
+% Original printed folio 020; native LaTeX. No forced page break.
+% 原印020；原PDF物理035；须按印号拼流，不单独编译。
+% pages-020
+
+\par 我们对数列
+
+\begin{equation}
+2,\frac12,\frac43,\ldots,\frac{n+(-1)^{n-1}}{n},\ldots
+\tag{2-1}\label{u_c1s2_example_sequence}
+\end{equation}
+
+进行分析．在这数列中，
+
+\[x_n=\frac{n+(-1)^{n-1}}n=1+(-1)^{n-1}\frac1n.\]
+\par
+
+
+\par 我们知道，两个数 $a$ 与 $b$ 之间的接近程度可以用这两个数之差的绝对值 $|b-a|$ 来度量（在数轴上 $|b-a|$ 表示点 $a$ 与点 $b$ 之间的距离），$|b-a|$ 越小，$a$ 与 $b$ 就越接近．\par
+
+
+\par 就数列\hyperref[u_c1s2_example_sequence]{(2-1)}来说，因为
+
+\[|x_n-1|=\left|(-1)^{n-1}\frac1n\right|=\frac1n,\]
+
+由此可见，当 $n$ 越来越大时，$\dfrac1n$ 越来越小，从而 $x_n$ 就越来越接近于 $1$．因为只要 $n$ 足够大，$|x_n-1|$ 即 $\dfrac1n$ 可以小于任意给定的正数，所以说，当 $n$ 无限增大时，$x_n$ 无限接近于 $1$．例如，给定 $\dfrac1{100}$，欲使 $\dfrac1n<\dfrac1{100}$，只要 $n>100$，即从第 $101$ 项起，都能使不等式
+
+\[|x_n-1|<\frac1{100}\]
+
+成立．同样地，如果给定 $\dfrac1{10\,000}$，那么从第 $10\,001$ 项起，都能使不等式
+
+\[|x_n-1|<\frac1{10\,000}\]
+
+成立．一般地，不论给定的正数 $\varepsilon$ 多么小，总存在着一个正整数 $N$，使得当 $n>N$ 时，不等式
+
+\[|x_n-1|<\varepsilon\]
+
+都成立．这就是数列 $x_n=\dfrac{n+(-1)^{n-1}}n\ (n=1,2,\ldots)$ 当 $n\to\infty$ 时无限接近于 $1$ 这件事的实质．这样的一个数 $1$，叫做数列 $x_n=\dfrac{n+(-1)^{n-1}}n\ (n=1,2,\ldots)$ 当 $n\to\infty$ 时的\CJKunderwave{极限}．\par
+
+
+\par 一般地，有如下数列极限的定义：\par
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{定义}]\phantomsection\label{u_c1s2_epsilon}
+\begingroup\bfseries 设 $\{x_n\}$ 为一数列，如果存在常数 $a$，对于任意给定的正数 $\varepsilon$（不论它多么小），总存在正整数 $N$，使得当 $n>N$ 时，不等式

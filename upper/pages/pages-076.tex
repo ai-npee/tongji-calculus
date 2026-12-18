@@ -1,0 +1,56 @@
+% Original printed folio 076; native LaTeX. No forced page break.
+% 原印76，物理91。
+
+\par\noindent 和\par
+
+
+\begin{equation}
+f'(x_0)=\lim_{x\to x_0}\frac{f(x)-f(x_0)}{x-x_0}.
+\tag{1-6}\label{u_c2s1_derivative_x}
+\end{equation}
+
+
+\par \hyperref[u_c2s1_derivative_h]{(1-5)}式中的 $h$ 即自变量的增量 $\Delta x$．\par
+
+
+\par 在实际中，需要讨论各种具有不同意义的变量的变化“快慢”问题，在数学上就是所谓\CJKunderwave{函数的变化率问题}．导数概念就是函数变化率这一概念的精确描述．它撇开了自变量和因变量所代表的几何或物理等方面的特殊意义，纯粹从数量方面来刻画变化率的本质：因变量增量与自变量增量之比 $\dfrac{\Delta y}{\Delta x}$ 是因变量 $y$ 在以 $x_0$ 和 $x_0+\Delta x$ 为端点的区间上的平均变化率，而导数 $f'(x_0)$ 则是因变量 $y$ 在点 $x_0$ 处的变化率，它反映了因变量随自变量的变化而变化的快慢程度．\par
+
+
+\par 如果极限\hyperref[u_c2s1_derivative_delta]{(1-4)}不存在，就说函数 $y=f(x)$ 在点 $x_0$ 处不可导．如果不可导的原因是由于 $\Delta x\to0$ 时，比式 $\dfrac{\Delta y}{\Delta x}\to\infty$，为了方便起见，也往往说函数 $y=f(x)$ 在点 $x_0$ 处的导数为无穷大．\par
+
+
+\par 上面讲的是函数在一点处可导．如果函数 $y=f(x)$ 在开区间 $I$ 内的每点处都可导，那么就称函数 $f(x)$ 在开区间 $I$ 内可导．这时，对于任一 $x\in I$，都对应着 $f(x)$ 的一个确定的导数值．这样就构成了一个新的函数，这个函数叫做原来函数 $y=f(x)$ 的\CJKunderwave{导函数}，记作 $y'$，$f'(x)$，$\dfrac{\mathrm dy}{\mathrm dx}$ 或 $\dfrac{\mathrm df(x)}{\mathrm dx}$．\par
+
+
+\par 在\hyperref[u_c2s1_derivative_delta]{(1-4)}式或\hyperref[u_c2s1_derivative_h]{(1-5)}式中把 $x_0$ 换成 $x$，即得导函数的定义式\par
+
+
+\[y'=\lim_{\Delta x\to0}\frac{f(x+\Delta x)-f(x)}{\Delta x}\]
+
+
+\par\noindent 或\par
+
+
+\[f'(x)=\lim_{h\to0}\frac{f(x+h)-f(x)}h.\]
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{注意}]
+\begingroup\bfseries 在以上两式中，虽然 $x$ 可以取区间 $I$ 内的任何数值，但在极限过程中，$x$ 是常量，$\Delta x$ 或 $h$ 是变量．
+\endgroup
+\end{trivlist}
+
+
+\par 显然，函数 $f(x)$ 在点 $x_0$ 处的导数 $f'(x_0)$ 就是导函数 $f'(x)$ 在点 $x=x_0$ 处的函数值，即\par
+
+
+\[f'(x_0)=\left.f'(x)\right|_{x=x_0}.\]
+
+
+\par 导函数 $f'(x)$ 简称导数，而 $f'(x_0)$ 是 $f(x)$ 在 $x_0$ 处的导数或导数 $f'(x)$ 在 $x_0$ 处的值．\par
+
+
+\subsubsection{求导数举例}\label{u_c2s1_derivative_examples}
+
+
+\par 下面根据导数定义求一些简单函数的导数．\par

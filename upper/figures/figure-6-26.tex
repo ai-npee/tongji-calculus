@@ -1,0 +1,12 @@
+\begin{tikzpicture}[x=.77cm,y=.77cm,>=Latex,font=\small]
+\draw[->] (-4.85,0)--(2.45,0) node[below]{$x$};
+\draw[->] (0,-1.35)--(0,3.31) node[left]{$y$};
+\draw (0,0) circle[radius=1];
+\draw[dashed,thick] plot[domain=206:258,samples=40,variable=\t] ({cos(\t)+\t*pi/180*sin(\t)},{sin(\t)-\t*pi/180*cos(\t)});
+\draw[thick] plot[domain=0:206,samples=88,variable=\t] ({cos(\t)+\t*pi/180*sin(\t)},{sin(\t)-\t*pi/180*cos(\t)});
+\foreach \t in {35,63,91,119,148,178,201}{
+  \draw ({cos(\t)},{sin(\t)})--({cos(\t)+\t*pi/180*sin(\t)},{sin(\t)-\t*pi/180*cos(\t)});}
+\draw (.57,0) arc[start angle=0,end angle=34,radius=.57];
+\node at (.73,.20){$t$};\node[below left,inner sep=.8pt] at (0,0){$O$};
+\node[below left] at (-.19,-1.08){$\begin{cases}x=a(\cos t+t\sin t)\\y=a(\sin t-t\cos t)\end{cases}$};
+\end{tikzpicture}

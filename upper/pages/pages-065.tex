@@ -1,0 +1,96 @@
+% Original printed folio 065; native LaTeX. No forced page break.
+% 原印65，物理80。
+\setcounter{example}{5}
+\begin{example}
+\label{u_c1s9_q_ex6}求 $\displaystyle\lim_{x\to0}\frac{a^x-1}{x}$．
+
+\begin{proof}[解]
+令 $a^x-1=t$，则 $x=\log_a(1+t)$，当 $x\to0$ 时 $t\to0$，于是
+
+\[\lim_{x\to0}\frac{a^x-1}{x}=\lim_{t\to0}\frac{t}{\log_a(1+t)}=\ln a.\]
+
+\end{proof}
+
+\end{example}
+
+\setcounter{example}{6}
+\begin{example}
+\label{u_c1s9_q_ex7}求 $\displaystyle\lim_{x\to0}\frac{(1+x)^\alpha-1}{x}$（$\alpha\in\mathbf R$）．
+
+\begin{proof}[解]
+令 $(1+x)^\alpha-1=t$，则当 $x\to0$ 时，$t\to0$，于是
+
+\[\begin{aligned}
+\lim_{x\to0}\frac{(1+x)^\alpha-1}{x}
+&=\lim_{x\to0}\left[\frac{(1+x)^\alpha-1}{\ln(1+x)^\alpha}\cdot\frac{\alpha\ln(1+x)}{x}\right]\\
+&=\lim_{t\to0}\frac{t}{\ln(1+t)}\cdot\lim_{x\to0}\frac{\alpha\ln(1+x)}{x}=\alpha.
+\end{aligned}\]
+
+\end{proof}
+
+\end{example}
+
+
+\par 由\hyperref[u_c1s9_q_ex5]{例 5}、\hyperref[u_c1s9_q_ex6]{例 6}、\hyperref[u_c1s9_q_ex7]{例 7}可得下列三个常用的等价无穷小关系式：\par
+
+
+\[\begin{gathered}
+\ln(1+x)\sim x\quad(x\to0),\\
+\mathrm e^x-1\sim x\quad(x\to0),\\
+(1+x)^\alpha-1\sim\alpha x\quad(x\to0).
+\end{gathered}\]
+
+\setcounter{example}{7}
+\begin{example}
+\label{u_c1s9_q_ex8}求 $\displaystyle\lim_{x\to0}(1+2x)^{\frac{3}{\sin x}}$．
+
+\begin{proof}[解]
+因为
+
+\[(1+2x)^{\frac{3}{\sin x}}
+=(1+2x)^{\frac1{2x}\cdot\frac{x}{\sin x}\cdot6}
+=\mathrm e^{6\cdot\frac{x}{\sin x}\ln(1+2x)^{\frac1{2x}}},\]
+
+
+\par\noindent 利用\hyperref[u_c1s9_outer_thm]{定理 3}及极限的运算法则，便有\par
+
+
+\[\lim_{x\to0}(1+2x)^{\frac{3}{\sin x}}
+=\mathrm e^{\lim\limits_{x\to0}\left[6\cdot\frac{x}{\sin x}\cdot\ln(1+2x)^{\frac1{2x}}\right]}=\mathrm e^6.\]
+
+\end{proof}
+
+\end{example}
+
+
+\par 一般地，对于形如 $u(x)^{v(x)}$（$u(x)>0$，$u(x)\ne1$）的函数（通常称为\CJKunderwave{幂指函数}），如果\par
+
+
+\[\lim u(x)=a>0,\qquad \lim v(x)=b,\]
+
+
+\par\noindent 那么\par
+
+
+\[\lim u(x)^{v(x)}=a^b.\]
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{注意}]
+\begingroup\bfseries 这里三个 $\lim$ 都表示在同一自变量变化过程中的极限．
+\endgroup
+\end{trivlist}
+
+
+\subsection*{习题 1-9}\phantomsection\label{u_c1s9_exercises}\addcontentsline{toc}{subsection}{习题 1-9}
+
+
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,start=1]
+\ifcsname r@answer:u_c1s9_q01\endcsname\item[{\hyperref[answer:u_c1s9_q01]{1.}}]\refstepcounter{enumi}\leavevmode\phantomsection\label{u_c1s9_q01}\else\item\leavevmode\phantomsection\label{u_c1s9_q01}\fi{} 求函数$f(x)=\dfrac{x^3+3x^2-x-3}{x^2+x-6}$的连续区间，并求极限$\displaystyle\lim_{x\to0}f(x)$，$\displaystyle\lim_{x\to-3}f(x)$及$\displaystyle\lim_{x\to2}f(x)$．
+\end{enumerate}
+
+
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,start=2]
+\ifcsname r@answer:u_c1s9_q02\endcsname\item[{\hyperref[answer:u_c1s9_q02]{2.}}]\refstepcounter{enumi}\leavevmode\phantomsection\label{u_c1s9_q02}\else\item\leavevmode\phantomsection\label{u_c1s9_q02}\fi{} 设函数 $f(x)$ 与 $g(x)$ 在点 $x_0$ 连续，证明函数
+
+\[\varphi(x)=\max\{f(x),g(x)\},\quad \psi(x)=\min\{f(x),g(x)\}\]

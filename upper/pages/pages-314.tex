@@ -1,0 +1,40 @@
+% 原印314，习题7-3第4题(4)止；第四节另属后续共叶。
+或
+\[C_2=X^2(u^2+2u+2)\quad(C_2=C_1^2),\]
+即
+\[Y^2+2XY+2X^2=C_2.\]
+以 $X=x-3,Y=y+2$ 代入上式并化简，得
+\[2x^2+2xy+y^2-8x-2y=C\quad(C=C_2-10).\]
+\end{proof}\end{example}
+\phantomsection\addcontentsline{toc}{subsection}{习题 7-3}\label{u_c7s3_exercises}
+\begin{center}\bfseries\large 习\quad 题\quad 7-3\end{center}
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,leftmargin=2em,itemsep=.35em]
+\item\label{u_c7s3_q01} 求下列齐次方程的通解：
+\begingroup\setcounter{enumii}{0}\renewcommand{\theenumii}{\arabic{enumii}}
+\def\TJSSevenThreePart#1#2{\refstepcounter{enumii}\label{#1}(\arabic{enumii})\enspace$\displaystyle #2$}
+\def\TJSSevenThreeRow#1#2{\par\noindent\begin{tabular}{@{}p{.48\linewidth}@{\hspace{.02\linewidth}}p{.49\linewidth}@{}}#1&#2\end{tabular}\par\smallskip}
+\TJSSevenThreeRow{\TJSSevenThreePart{u_c7s3_q01a}{xy'-y-\sqrt{y^2-x^2}=0\,;}}{\TJSSevenThreePart{u_c7s3_q01b}{x\frac{\mathrm dy}{\mathrm dx}=y\ln\frac yx\,;}}
+\TJSSevenThreeRow{\TJSSevenThreePart{u_c7s3_q01c}{(x^2+y^2)\,\mathrm dx-xy\,\mathrm dy=0\,;}}{\TJSSevenThreePart{u_c7s3_q01d}{(x^3+y^3)\,\mathrm dx-3xy^2\,\mathrm dy=0\,;}}
+\TJSSevenThreePart{u_c7s3_q01e}{\left(2x\sin\frac yx+3y\cos\frac yx\right)\,\mathrm dx-3x\cos\frac yx\,\mathrm dy=0\,;}\par\smallskip
+\TJSSevenThreePart{u_c7s3_q01f}{(1+2\mathrm e^{x/y})\,\mathrm dx+2\mathrm e^{x/y}\left(1-\frac xy\right)\,\mathrm dy=0.}
+\endgroup
+\item\label{u_c7s3_q02} 求下列齐次方程满足所给初值条件的特解：
+\begin{enumerate}[label=(\arabic*),ref=\arabic*]
+\item\label{u_c7s3_q02a} $(y^2-3x^2)\,\mathrm dy+2xy\,\mathrm dx=0,\left.y\right|_{x=0}=1$；
+\item\label{u_c7s3_q02b} $y'=\dfrac{x}{y}+\dfrac{y}{x},\left.y\right|_{x=1}=2$；
+\item\label{u_c7s3_q02c} $(x^2+2xy-y^2)\,\mathrm dx+(y^2+2xy-x^2)\,\mathrm dy=0,\left.y\right|_{x=1}=1$．
+\end{enumerate}
+\item\label{u_c7s3_q03} 设有联结点 $O(0,0)$ 和 $A(1,1)$ 的一段向上凸的曲线弧 $\overset{\frown}{OA}$，对于 $\overset{\frown}{OA}$ 上任一点 $P(x,y)$，曲线弧 $\overset{\frown}{OP}$ 与直线段 $\overline{OP}$ 所围图形的面积为 $x^2$，求曲线弧 $\overset{\frown}{OA}$ 的方程．
+\def\labelenumi{\textsuperscript{*}\arabic{enumi}.}
+\item\label{u_c7s3_q04} 化下列方程为齐次方程，并求出通解：
+\begin{enumerate}[label=(\arabic*),ref=\arabic*]
+\item\label{u_c7s3_q04a} $(2x-5y+3)\,\mathrm dx-(2x+4y-6)\,\mathrm dy=0$；
+\item\label{u_c7s3_q04b} $(x-y-1)\,\mathrm dx+(4y+x-1)\,\mathrm dy=0$；
+\item\label{u_c7s3_q04c} $(3y-7x+7)\,\mathrm dx+(7y-3x+3)\,\mathrm dy=0$；
+\item\label{u_c7s3_q04d} $(x+y)\,\mathrm dx+(3x+3y-4)\,\mathrm dy=0$．
+\end{enumerate}
+\end{enumerate}
+\section{一阶线性微分方程}\label{u_c7s4}
+\subsection{线性方程}\label{u_c7s4_linear}
+方程
+\begin{equation}\frac{\mathrm{d} y}{\mathrm{d} x}+P(x)y=Q(x)\tag{4-1}\label{u_c7s4_eq01}\end{equation}

@@ -1,0 +1,35 @@
+% 原印141，图10-5：z=f(x,y)之下的曲顶柱体，截面x=x0在yOz平面方向。
+\begin{tikzpicture}[x=.95cm,y=.95cm,>=Latex,font=\small,line cap=round,line join=round]
+ \draw[->,thin] (0,0)--(4.40,0) node[below left]{$x$};
+ \draw[->,thin] (0,0)--(0,3.94) node[below left]{$z$};
+ \draw[->,thin] (0,0)--(-.95,.87) node[above right]{$y$};
+ \node[below] at (0,0){$O$};
+ \coordinate (Lb) at (.38,1.01); \coordinate (Lt) at (.38,2.88);
+ \coordinate (Ab) at (1.03,.34); \coordinate (At) at (1.03,2.26);
+ \coordinate (Kb) at (1.14,1.22); \coordinate (Kt) at (1.14,3.22);
+ \coordinate (Sb) at (2.12,.21); \coordinate (St) at (2.12,2.65);
+ \coordinate (Bb) at (3.20,.55); \coordinate (Bt) at (3.20,2.38);
+ \coordinate (Rb) at (2.57,1.16); \coordinate (Rt) at (2.57,2.95);
+ \path[shade,left color=black!18,right color=black!66]
+ (Kb)--(Kt) .. controls (1.54,3.78) and (2.04,3.51) .. (St)--(Sb)--cycle;
+ \draw[densely dashed] (Lb) .. controls (1.06,1.39) and (1.87,1.34) .. (Rb) -- (Bb);
+ \draw[densely dashed] (Kb)--(Kt) (Rb)--(Rt);
+ \draw[densely dashed] (Lt) .. controls (1.17,3.40) and (1.96,3.43) .. (Rt) .. controls (2.86,3.02) and (3.10,2.73) .. (Bt);
+ \draw[densely dashed] (Kb)--(Sb) (Ab)--(1.39,0) (Sb)--(2.35,0) (Bb)--(3.79,0);
+ \draw[thick] (Lt) .. controls (1.19,3.87) and (2.18,3.70) .. (2.84,3.23)
+                    .. controls (3.04,3.03) and (3.17,2.74) .. (Bt);
+ \draw[thick] (Lt)--(Lb)--(Ab)--(At) .. controls (1.55,2.82) and (2.56,2.89) .. (Bt)--(Bb)
+                    .. controls (2.56,.19) and (1.67,.09) .. (Ab);
+ \draw[thick] (Lt) .. controls (.76,2.81) and (1.01,2.59) .. (At);
+ \draw[thick] (1.53,3.50) .. controls (1.95,3.52) and (2.13,3.14) .. (St)--(Sb);
+ \node[below] at (1.39,0){$a$};
+ \node[below] at (2.35,0){$x_0$};
+ \node[below] at (3.79,0){$b$};
+ \node at (1.61,2.02){$A(x_0)$};
+ \draw[->] (3.20,3.62)--(2.46,3.31);
+ \node[above right] at (3.15,3.52){$z=f(x,y)$};
+ \draw[->] (3.57,1.84)--(2.36,1.28);
+ \node[right] at (3.53,1.84){$y=\varphi_2(x)$};
+ \draw[->] (3.97,.37)--(2.79,.36);
+ \node[right] at (3.94,.37){$y=\varphi_1(x)$};
+\end{tikzpicture}

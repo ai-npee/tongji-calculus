@@ -1,0 +1,16 @@
+% 原印142图3-3。四条真实解析曲线，各线型可独立编辑。
+\begin{tikzpicture}[x=13.0mm,y=13.0mm,>=latex,thin,line cap=round,font=\footnotesize]
+  \draw[->](-.25,0)--(4.15,0) node[below left] {$x$};
+  \draw[->](0,-1.10)--(0,1.86) node[left] {$y$};
+  \node[below left,inner sep=1.6pt] at(0,0) {$O$};
+  \node[below,inner sep=1.5pt] at(3.14159,0) {$\pi$};
+  \draw(0,0)--(1.72,1.72);
+  \draw[dashed] plot[domain=0:2.90,samples=76] (\x,{\x-\x^3/6});
+  \draw[dash dot] plot[domain=0:3.94,samples=88] (\x,{\x-\x^3/6+\x^5/120});
+  \draw[semithick] plot[domain=0:3.98,samples=92] (\x,{sin(deg(\x))});
+  \node[anchor=south east,inner sep=1pt] at(1.41,1.34) {$y=x$};
+  \node[anchor=north west,inner sep=1pt] at(.92,.46) {$y=x-\dfrac16x^3$};
+  \node[anchor=south west,inner sep=1pt] at(1.72,1.15) {$y=x-\dfrac16x^3+\dfrac1{120}x^5$};
+  \node[anchor=south west,inner sep=1pt] at(3.10,.18) {$y=\sin x$};
+\end{tikzpicture}
+

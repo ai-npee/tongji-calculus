@@ -1,0 +1,12 @@
+% 三组列间连线各给出一个乘积，右图是左图的水平翻转。
+\begin{scope}[x=.60cm,y=.52cm]
+ \foreach \shift/\xs/\sign in {-2.19/1/+,2.19/-1/-}{
+  \begin{scope}[shift={(\shift,0)},xscale=\xs]
+    \draw[atlas detail] (-1.44,-1.36)--(-1.44,1.35) (1.44,-1.36)--(1.44,1.35);
+    \draw[line width=.66bp] (-1,1)--(0,0)--(1,-1)
+      (-1,0)--(0,-1)--(1,1) (-1,-1)--(0,1)--(1,0);
+    \foreach \x in {-1,0,1}{\foreach \y in {-1,0,1}{\fill (\x,\y) circle[radius=1.55bp];}}
+  \end{scope}
+ }
+ \node at (-2.19,-1.70) {$+$}; \node at (2.19,-1.70) {$-$};
+\end{scope}

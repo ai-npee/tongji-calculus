@@ -1,0 +1,29 @@
+\[f(x)\leq\frac M{(x-a)^q}\quad(a<x\leq b),\]
+那么反常积分 \(\displaystyle\int_a^b f(x)\,\mathrm dx\) 收敛；如果存在常数 \(N>0\)，使得
+\[f(x)\geq\frac N{x-a}\quad(a<x\leq b),\]
+那么反常积分 \(\displaystyle\int_a^b f(x)\,\mathrm dx\) 发散．
+\end{theorem}
+\begin{theorem}[极限审敛法 2]\label{u_c5s5_thm07} 设函数 \(f(x)\) 在区间 \((a,b]\) 上连续，且 \(f(x)\geq0\)，\(x=a\) 为 \(f(x)\) 的瑕点．如果存在常数 \(0<q<1\)，使得
+\[\lim_{x\to a^+}(x-a)^q f(x)\]
+存在，那么反常积分 \(\displaystyle\int_a^b f(x)\,\mathrm dx\) 收敛；如果
+\[\lim_{x\to a^+}(x-a)f(x)=d>0\quad\left(\text{或 }\lim_{x\to a^+}(x-a)f(x)=+\infty\right),\]
+那么反常积分 \(\displaystyle\int_a^b f(x)\,\mathrm dx\) 发散．
+\end{theorem}
+\begin{example}\label{u_c5s5_ex06} 判定反常积分 \(\displaystyle\int_1^3\frac{\mathrm dx}{\ln x}\) 的收敛性．
+\begin{proof}[解] 这里 \(x=1\) 是被积函数的瑕点．由洛必达法则知
+\[\lim_{x\to1^+}(x-1)\frac1{\ln x}=\lim_{x\to1^+}\frac1{\frac1x}=1>0,\]
+根据\hyperref[u_c5s5_thm07]{极限审敛法 2}，所给反常积分发散．
+\end{proof}\end{example}
+\begin{example}\label{u_c5s5_ex07} 判定椭圆积分
+\[\int_0^1\frac{\mathrm dx}{\sqrt{(1-x^2)(1-k^2x^2)}}\quad(k^2<1)\]
+的收敛性．
+\begin{proof}[解] 这里 \(x=1\) 是被积函数的瑕点．由于
+\begin{align*}
+\lim_{x\to1^-}(1-x)^{\frac12}\frac1{\sqrt{(1-x^2)(1-k^2x^2)}}
+&=\lim_{x\to1^-}\frac1{\sqrt{(1+x)(1-k^2x^2)}}\\
+&=\frac1{\sqrt{2(1-k^2)}},
+\end{align*}
+根据\hyperref[u_c5s5_thm07]{极限审敛法 2}，所给反常积分收敛．
+\end{proof}\end{example}
+对于无界函数的反常积分，当被积函数在所讨论的区间上可取正值也可取负值时，有与\hyperref[u_c5s5_thm05]{定理 5} 相类似的结论，在此不再详述．
+\begin{example}\label{u_c5s5_ex08} 判定反常积分 \(\displaystyle\int_0^1\frac1{\sqrt{x}}\sin\frac1x\,\mathrm dx\) 的收敛性．

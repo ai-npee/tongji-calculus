@@ -1,0 +1,45 @@
+% Original printed folio 027; native LaTeX. No forced page break.
+% 原印027；原PDF物理042；须按印号拼流，不单独编译。
+% pages-027
+
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,start=6]
+\ifcsname r@answer:u_c1s2_q06\endcsname\item[{\hyperref[answer:u_c1s2_q06]{6.}}]\refstepcounter{enumi}\leavevmode\phantomsection\label{u_c1s2_q06}\else\item\leavevmode\phantomsection\label{u_c1s2_q06}\fi{} \optionalmark{} 若 $\displaystyle\lim_{n\to\infty}u_n=a$，证明 $\displaystyle\lim_{n\to\infty}|u_n|=|a|$．并举例说明：如果数列 $\{|x_n|\}$ 有极限，但数列 $\{x_n\}$ 未必有极限．
+\end{enumerate}
+
+
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,start=7]
+\ifcsname r@answer:u_c1s2_q07\endcsname\item[{\hyperref[answer:u_c1s2_q07]{7.}}]\refstepcounter{enumi}\leavevmode\phantomsection\label{u_c1s2_q07}\else\item\leavevmode\phantomsection\label{u_c1s2_q07}\fi{} \optionalmark{} 设数列 $\{x_n\}$ 有界，又 $\displaystyle\lim_{n\to\infty}y_n=0$，证明：$\displaystyle\lim_{n\to\infty}x_ny_n=0$．
+\end{enumerate}
+
+
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,start=8]
+\ifcsname r@answer:u_c1s2_q08\endcsname\item[{\hyperref[answer:u_c1s2_q08]{8.}}]\refstepcounter{enumi}\leavevmode\phantomsection\label{u_c1s2_q08}\else\item\leavevmode\phantomsection\label{u_c1s2_q08}\fi{} \optionalmark{} 对于数列 $\{x_n\}$，若 $x_{2k-1}\to a\ (k\to\infty),x_{2k}\to a\ (k\to\infty)$，证明：$x_n\to a\ (n\to\infty)$．
+\end{enumerate}
+
+
+\section{函数的极限}\label{u_c1s3}
+
+
+\subsection{函数极限的定义}\label{u_c1s3_definition}
+
+
+\par 因为数列 $\{x_n\}$ 可看作自变量为 $n$ 的函数：$x_n=f(n),n\in\mathbf N_+$，所以，数列 $\{x_n\}$ 的极限为 $a$，就是：当自变量 $n$ 取正整数而无限增大（即 $n\to\infty$）时，对应的函数值 $f(n)$ 无限接近于确定的数 $a$．把数列极限概念中的函数为 $f(n)$ 而自变量的变化过程为 $n\to\infty$ 等特殊性撇开，这样可以引出函数极限的一般概念：在自变量的某个变化过程中，如果对应的函数值无限接近于某个确定的数，那么这个确定的数就叫做在这一变化过程中\CJKunderwave{函数的极限}．这个极限是与自变量的变化过程密切相关的，由于自变量的变化过程不同，函数的极限就表现为不同的形式．数列极限看作函数 $f(n)$ 当 $n\to\infty$ 时的极限，这里自变量的变化过程是 $n\to\infty$．下面讲述自变量的变化过程为其他情形时函数 $f(x)$ 的极限，主要研究两种情形：\par
+
+
+\begin{enumerate}[label=(\arabic*)]
+
+
+\item 自变量 $x$ 任意地接近于有限值 $x_0$ 或者说趋于有限值 $x_0$（记作 $x\to x_0$）时，对应的函数值 $f(x)$ 的变化情形；
+
+\item 自变量 $x$ 的绝对值 $|x|$ 无限增大即趋于无穷大（记作 $x\to\infty$）时，对应的函数值 $f(x)$ 的变化情形．
+
+\end{enumerate}
+
+
+\subsubsection{自变量趋于有限值时函数的极限}\label{u_c1s3_finite}
+
+
+\par 现在考虑自变量 $x$ 的变化过程为 $x\to x_0$．如果在 $x\to x_0$ 的过程中，对应的函数值 $f(x)$ 无限接近于确定的数值 $A$，那么就说 $A$ 是函数 $f(x)$ 当 $x\to x_0$ 时的极限．当然，这里我们首先假定函数 $f(x)$ 在点 $x_0$ 的某个去心邻域\footnote{以 $x_0$ 为中心的任何开区间称为点 $x_0$ 的邻域，记作 $U(x_0)$；在 $U(x_0)$ 中去掉中心 $x_0$ 后，称为点 $x_0$ 的去心邻域，记作 $\mathring U(x_0)$．}内是有定义的．\par
+
+
+\par 在 $x\to x_0$ 的过程中，对应的函数值 $f(x)$ 无限接近于 $A$，就是 $|f(x)-A|$ 能任意小．如数列极限概念所述，$|f(x)-A|$ 能任意小这件事可以用 $|f(x)-A|<\varepsilon$ 来表达，其中 $\varepsilon$ 是任意给定的正数．因为函数值 $f(x)$ 无限接近于 $A$ 是在 $x\to x_0$ 的过程中实现的，所以对于任意给定的正数 $\varepsilon$，只要求充分接近于 $x_0$ 的 $x$ 所对应的函数值%

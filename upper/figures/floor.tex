@@ -1,0 +1,17 @@
+\begin{tikzpicture}[x=.52cm,y=.52cm,>=Stealth,font=\footnotesize,inner sep=1pt]
+\draw[->](-4.85,0)--(5.08,0) node[below left,xshift=-1pt,yshift=-1.7pt]{$x$};
+\draw[->](0,-5.17)--(0,5.15) node[left,xshift=-1.7pt,yshift=-4pt]{$y$};
+\foreach \i in {-4,-3,-2,-1,1,2,3,4}{
+ \draw(\i,.15)--(\i,0)node[below=1.3pt]{$\i$};
+ \ifnum\i=-1\relax
+  \node[below left=1.1pt] at (0,\i){$\i$};
+ \else\draw(.15,\i)--(0,\i)node[left=1.3pt]{$\i$};\fi}
+\foreach \i in {-4,-3,...,3}{
+ \draw[line width=.86pt](\i,\i)--({\i+1},\i);
+ \fill(\i,\i) circle[radius=1.45pt];
+ \draw[fill=white,line width=.52pt]({\i+1},\i) circle[radius=1.36pt];}
+\draw[line width=.86pt](4,4)--(4.6,4);
+\fill (4,4) circle[radius=1.45pt];
+\node[below right=1pt] at (0,0){$O$};
+\node at (-2.26,2.48){$y=[x]$};
+\end{tikzpicture}%

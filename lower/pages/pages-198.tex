@@ -1,0 +1,27 @@
+% 原印198：计算公式证明续，推论导语跨至199；原印脚注①。
+\[\alpha=t_0,t_1,t_2,\cdots,t_{n-1},t_n=\beta.\]
+根据对坐标的曲线积分的定义，有
+\[\int_L P(x,y)\,\mathrm dx=\lim_{\lambda\to0}\sum_{i=1}^nP(\xi_i,\eta_i)\Delta x_i.\]
+设点 $(\xi_i,\eta_i)$ 对应于参数值 $\tau_i$，即 $\xi_i=\varphi(\tau_i),\eta_i=\psi(\tau_i)$，这里 $\tau_i$ 在 $t_{i-1}$ 与 $t_i$ 之间．由于
+\[\Delta x_i=x_i-x_{i-1}=\varphi(t_i)-\varphi(t_{i-1}),\]
+应用微分中值定理，有
+\[\Delta x_i=\varphi'(\tau_i')\Delta t_i,\]
+其中 $\Delta t_i=t_i-t_{i-1}$，$\tau_i'$ 在 $t_{i-1}$ 与 $t_i$ 之间．于是
+\[\int_L P(x,y)\,\mathrm dx=\lim_{\lambda\to0}\sum_{i=1}^nP[\varphi(\tau_i),\psi(\tau_i)]\varphi'(\tau_i')\Delta t_i.\]
+因为函数 $\varphi'(t)$ 在闭区间 $[\alpha,\beta]$（或 $[\beta,\alpha]$）上连续，我们可以把上式中的 $\tau_i'$ 换成 $\tau_i$%
+{\renewcommand{\thefootnote}{\ding{172}}\footnote{\label{l_n112_198}它的证明要用到函数 $\varphi'(t)$ 在闭区间上的一致连续性，这里从略．}}，从而
+\[\int_L P(x,y)\,\mathrm dx=\lim_{\lambda\to0}\sum_{i=1}^n P[\varphi(\tau_i),\psi(\tau_i)]\varphi'(\tau_i)\Delta t_i.\]
+上式右端的和的极限就是定积分 $\displaystyle\int_\alpha^\beta P[\varphi(t),\psi(t)]\varphi'(t)\,\mathrm dt$，由于函数 $P[\varphi(t),\psi(t)]\varphi'(t)$ 连续，这个定积分是存在的，因此上式左端的曲线积分 $\displaystyle\int_L P(x,y)\,\mathrm dx$ 也存在，并且有
+\[\int_L P(x,y)\,\mathrm dx=\int_\alpha^\beta P[\varphi(t),\psi(t)]\varphi'(t)\,\mathrm dt.\]
+同理可证
+\[\int_L Q(x,y)\,\mathrm dy=\int_\alpha^\beta Q[\varphi(t),\psi(t)]\psi'(t)\,\mathrm dt,\]
+把以上两式相加，得
+\begin{align*}
+&\int_L P(x,y)\,\mathrm dx+Q(x,y)\,\mathrm dy\\
+&=\int_\alpha^\beta\{P[\varphi(t),\psi(t)]\varphi'(t)+Q[\varphi(t),\psi(t)]\psi'(t)\}\,\mathrm dt,
+\end{align*}
+这里下限 $\alpha$ 对应于 $L$ 的起点，上限 $\beta$ 对应于 $L$ 的终点．
+\end{proof}
+
+公式\eqref{l_e112_1}表明，计算对坐标的曲线积分
+\[\int_L P(x,y)\,\mathrm dx+Q(x,y)\,\mathrm dy\]

@@ -1,0 +1,17 @@
+\begin{tikzpicture}[x=1.18cm,y=.56cm,>=Stealth,font=\scriptsize,line cap=round]
+\draw[->] (-2.58,0)--(2.9,0) node[below] {$x$};
+\draw[->] (0,-2.48)--(0,2.83) node[left] {$y$};
+\draw[line width=.75pt] (-2.44,-1)--(-2,-1) (-2,1)--(-1,1) (-1,-1)--(0,-1)
+ (0,1)--(1,1) (1,-1)--(2,-1) (2,1)--(2.46,1);
+\foreach \a in {-2,-1,0,1,2}{
+ \ifnum\a=0\else\draw[dashed,thin] (\a,-1)--(\a,1);\fi
+ \foreach \s in {-1,1}{\draw[fill=white,line width=.52pt] (\a,\s) circle (1.4pt);}
+ \fill (\a,0) circle (1.25pt);
+}
+\foreach \a/\v in {-2/-2\pi,-1/-\pi,1/\pi,2/2\pi}{
+ \node[below left,inner sep=1pt] at (\a,0) {$\v$};
+}
+\node[below left,inner sep=1pt] at (0,0) {$O$};
+\node[left,inner sep=2pt] at (0,1) {$1$};
+\node[below left,inner sep=2pt] at (0,-1) {$-1$};
+\end{tikzpicture}

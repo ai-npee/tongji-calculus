@@ -1,0 +1,52 @@
+% 原书印页 68
+% 原印68（原扫物理75）。
+ 
+\[\frac{\partial r}{\partial y}=\frac yr,\quad\frac{\partial r}{\partial z}=\frac zr.\]
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\begin{example}
+\label{l_ex92_5}已知理想气体的状态方程 $pV=RT$（$R$ 为常量），求证：
+ 
+\[\frac{\partial p}{\partial V}\cdot\frac{\partial V}{\partial T}\cdot\frac{\partial T}{\partial p}=-1.\]
+\end{example}
+
+
+\begin{proof}[证]
+因为
+ 
+\[\begin{aligned}
+ p&=\frac{RT}{V},&\frac{\partial p}{\partial V}&=-\frac{RT}{V^2};\\
+ V&=\frac{RT}{p},&\frac{\partial V}{\partial T}&=\frac Rp;\\
+ T&=\frac{pV}{R},&\frac{\partial T}{\partial p}&=\frac VR,
+ \end{aligned}\]
+
+ 
+\par\noindent 所以\par
+
+ 
+\[\frac{\partial p}{\partial V}\cdot\frac{\partial V}{\partial T}\cdot\frac{\partial T}{\partial p}
+ =-\frac{RT}{V^2}\cdot\frac Rp\cdot\frac VR=-\frac{RT}{pV}=-1.\]
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\par\indent 我们知道，对一元函数来说，$\dfrac{\mathrm dy}{\mathrm dx}$ 可看做函数的微分 $\mathrm dy$ 与自变量的微分 $\mathrm dx$ 之商．而上式表明，偏导数的记号是一个整体记号，不能看做分子与分母之商．\par
+
+
+\par\indent 二元函数 $z=f(x,y)$ 在点 $(x_0,y_0)$ 的偏导数有下述几何意义．\par
+
+
+\par\noindent\begin{minipage}[t]{.56\linewidth}\vspace{0pt}
+%
+ 
+\par\indent 设 $M_0(x_0,y_0,f(x_0,y_0))$ 为曲面 $z=f(x,y)$ 上的一点，过 $M_0$ 作平面 $y=y_0$，截此曲面得一曲线，此曲线在平面 $y=y_0$ 上的方程为 $z=f(x,y_0)$，则导数 $\left.\dfrac{\mathrm d}{\mathrm dx}f(x,y_0)\right|_{x=x_0}$，即偏导数 $f_x(x_0,y_0)$，就是这曲线在点 $M_0$ 处的切线 $M_0T_x$ 对 $x$ 轴的斜率（见\hyperref[l_f9_5]{图\,9-5}）．同样，偏导数 $f_y(x_0,y_0)$ 的几何意义是曲面被平面 $x=x_0$ 所截得的曲线在点 $M_0$ 处的切线 $M_0T_y$ 对 $y$ 轴的斜率．\par
+\end{minipage}\hfill\begin{minipage}[t]{.40\linewidth}\vspace{0pt}
+\captionsetup{type=figure}\centering
+\adjustbox{max width=\linewidth}{\input{figures/ch09s02-fig-05.tex}}
+\caption{}\label{l_f9_5}
+\end{minipage}\par
+
+
+\par\indent 我们已经知道，如果一元函数在某点具有导数，那么它在该点必定连续．但对于多元函数来说，即使各偏导数在某点都存在，也不能保证函数在该点连续．这是因为各偏导数存在只能保证点 $P$ 沿着平行于坐标轴的方向趋于 $P_0$ 时，函数值 $f(P)$ 趋于 $f(P_0)$，但不能保证点 $P$ 按任何方式趋于 $P_0$ 时，函数值 $f(P)$ 都趋于 $f(P_0)$．例如，函数\par

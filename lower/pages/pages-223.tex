@@ -1,0 +1,24 @@
+% 原印223上：习题11–4第6题的四问至第8题；同页第五节标题另接。
+\item\label{l_q114_6_1} $\displaystyle\iint_\Sigma\left(z+2x+\frac43y\right)\,\mathrm dS$，其中 $\Sigma$ 为平面 $\dfrac x2+\dfrac y3+\dfrac z4=1$ 在第一卦限中的部分；
+\item\label{l_q114_6_2} $\displaystyle\iint_\Sigma(2xy-2x^2-x+z)\,\mathrm dS$，其中 $\Sigma$ 为平面 $2x+2y+z=6$ 在第一卦限中的部分；
+\item\label{l_q114_6_3} $\displaystyle\iint_\Sigma(x+y+z)\,\mathrm dS$，其中 $\Sigma$ 为球面 $x^2+y^2+z^2=a^2$ 上 $z\geqslant h\;(0<h<a)$ 的部分；
+\item\label{l_q114_6_4} $\displaystyle\iint_\Sigma(xy+yz+zx)\,\mathrm dS$，其中 $\Sigma$ 为锥面 $z=\sqrt{x^2+y^2}$ 被柱面 $x^2+y^2=2ax$ 所截得的有限部分．
+\end{enumerate}
+\item\label{l_q114_7} 求抛物面壳 $z=\dfrac12(x^2+y^2)\;(0\leqslant z\leqslant1)$ 的质量，此壳的面密度为 $\mu=z$．
+\item\label{l_q114_8} 求面密度为 $\mu_0$ 的均匀半球壳 $x^2+y^2+z^2=a^2\;(z\geqslant0)$ 对于 $z$ 轴的转动惯量．
+\end{enumerate}
+\section{对坐标的曲面积分}\label{l_c11s5}
+\subsection{对坐标的曲面积分的概念与性质}\label{l_c11s5_concept}
+我们对曲面作一些说明，这里假定曲面是光滑的．
+
+通常我们遇到的曲面都是双侧的．例如由方程 \(z=z(x,y)\) 表示的曲面，有\CJKunderwave{上侧}与\CJKunderwave{下侧}之分\footnote[1]{按惯例，这里假定 \(z\) 轴铅直向上．}；又例如，一张包围某一空间区域的闭曲面，有\CJKunderwave{外侧}与\CJKunderwave{内侧}之分．以后我们总假定所考虑的曲面是双侧的．
+
+在讨论对坐标的曲面积分时，需要指定曲面的侧．我们可以通过曲面上法向量的指向来定出曲面的侧．例如，对于曲面 \(z=z(x,y)\)，如果取它的法向量 \(\bm n\) 的指向朝上，我们就认为取定曲面的上侧；又如，对于闭曲面如果取它的法向量的指向朝外，我们就认为取定曲面的外侧．这种取定了法向量亦即选定了侧的曲面，就称为\CJKunderwave{有向曲面}．
+
+设 \(\Sigma\) 是有向曲面．在 \(\Sigma\) 上取一小块曲面 \(\Delta S\)，把 \(\Delta S\) 投影到 \(xOy\) 面上得一投影区域，这投影区域的面积记为 \((\Delta\sigma)_{xy}\)．假定 \(\Delta S\) 上各点处的法向量与 \(z\) 轴的夹角 \(\gamma\) 的余弦 \(\cos\gamma\) 有相同的符号（即 \(\cos\gamma\) 都是正的或都是负的）．我们规定 \(\Delta S\) 在 \(xOy\) 面上的\CJKunderwave{投影} \((\Delta S)_{xy}\) 为
+\[(\Delta S)_{xy}=\begin{cases}
+(\Delta\sigma)_{xy},&\cos\gamma>0,\\
+-(\Delta\sigma)_{xy},&\cos\gamma<0,\\
+0,&\cos\gamma\equiv0.
+\end{cases}\]
+其中 \(\cos\gamma\equiv0\) 也就是 \((\Delta\sigma)_{xy}=0\) 的情形．\(\Delta S\) 在 \(xOy\) 面上的投影 \((\Delta S)_{xy}\) 实际就是 \(\Delta S\) 在 \(xOy\) 面上的投影区域的面积附以一定的正负号．类似地可以定义 \(\Delta S\) 在

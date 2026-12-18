@@ -1,0 +1,33 @@
+\begin{tikzpicture}[>={Stealth[length=6.7pt,width=3.45pt,inset=.7pt]},line cap=round,line join=round,inner sep=1.15pt,line width=.85pt,x=.73cm,y=.73cm]
+\coordinate (O) at (0,0); \coordinate (T) at (0,3.98);
+\draw[->,thin] (O)--(0,5.6) node[left] {$z$};
+\draw[->,thin] (O)--(-2.20,-1.38) node[below right] {$x$};
+\draw[->,thin] (O)--(2.20,-1.38) node[below left] {$y$};
+\shade[inner color=white,outer color=black!88,draw=black]
+ (-1.20,3.98)--(-1.20,0) arc (180:360:1.20 and .47)--(1.20,3.98)--cycle;
+\shade[draw=black,bottom color=black!83,top color=white,shading angle=-27]
+ (T) ellipse [x radius=1.20,y radius=.54];
+\draw[dashed,thin] (-1.20,0) arc (180:0:1.20 and .47) (0,0)--(0,3.98);
+\draw[dashed,thin] (-.93,-.31)--(O)--(.82,-.35);
+\draw[line width=.63pt] (-.92,-.31)--(-.92,1.34);
+\draw[line width=.66pt] (-1.20,0.93) arc (180:360:1.20 and .45);
+\draw[dashed,thin] (-1.20,1.49) arc (180:0:1.20 and .45);
+\draw[domain=215:360,samples=42,smooth,line width=.83pt]
+ plot ({1.20*cos(\x)},{.00585*(\x-215)+.44*sin(\x)});
+\draw[domain=0:180,samples=46,smooth,dashed,line width=.67pt]
+ plot ({1.20*cos(\x)},{.845+.00585*\x+.44*sin(\x)});
+\draw[domain=180:360,samples=46,smooth,line width=.83pt]
+ plot ({1.20*cos(\x)},{.845+.00585*\x+.44*sin(\x)});
+\draw[domain=0:180,samples=46,smooth,dashed,line width=.67pt]
+ plot ({1.20*cos(\x)},{2.951+.00585*\x+.44*sin(\x)});
+\draw[domain=180:344,samples=36,smooth,line width=.83pt]
+ plot ({1.20*cos(\x)},{2.951+.00585*\x+.44*sin(\x)});
+\coordinate (M) at (.84853,.27387); \coordinate (P) at (.84853,-.31113);
+\draw[thin] (M)--(P) node[below] {$M'$};
+\fill (M) circle (1pt) node[above right] {$M$};
+\node[below] at (-.92,-.31) {$A$}; \node[above right] at (O) {$O$};
+\draw[->,thin] (-.62,-.22).. controls (-.43,-.50) and (.1,-.38)..(.25,-.21);
+\node at (-.45,.16) {$\omega t$};
+\draw[<->,thin] (-1.66,-1.00)--(-1.66,1.05);
+\node[left] at (-1.67,-.03) {$h$};
+\end{tikzpicture}

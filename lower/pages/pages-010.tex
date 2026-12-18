@@ -1,0 +1,107 @@
+% 原书印页 10
+
+\[\bm{r}=\overrightarrow{OM}=\overrightarrow{OP}+\overrightarrow{OQ}+\overrightarrow{OR},\]
+
+
+\par\noindent 按勾股定理可得\par
+
+
+\[|\bm{r}|=|OM|=\sqrt{|OP|^2+|OQ|^2+|OR|^2}.\]
+
+
+\par\noindent 由 $\overrightarrow{OP}=x\bm{i}$，$\overrightarrow{OQ}=y\bm{j}$，$\overrightarrow{OR}=z\bm{k}$，有\par
+
+
+\[|OP|=|x|,\quad |OQ|=|y|,\quad |OR|=|z|,\]
+
+
+\par\noindent 于是得向量模的坐标表示式\par
+
+
+\[|\bm{r}|=\sqrt{x^2+y^2+z^2}.\]
+
+
+\par\indent 设有点 $A(x_1,y_1,z_1)$ 和点 $B(x_2,y_2,z_2)$，则点 $A$ 与点 $B$ 间的距离 $|AB|$ 就是向量 $\overrightarrow{AB}$ 的模．由\par
+
+
+\[
+  \begin{aligned}
+    \overrightarrow{AB}&=\overrightarrow{OB}-\overrightarrow{OA}=(x_2,y_2,z_2)-(x_1,y_1,z_1)\\
+       &=(x_2-x_1,y_2-y_1,z_2-z_1),
+  \end{aligned}
+\]
+
+
+\par\noindent 即得 $A$、$B$ 两点间的距离\par
+
+
+\[|AB|=|\overrightarrow{AB}|=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}.\]
+
+
+
+\begin{example}
+\label{l_ex81_4}求证以 $M_1(4,3,1)$、$M_2(7,1,2)$、$M_3(5,2,3)$ 三点为顶点的三角形是一个等腰三角形．
+\end{example}
+
+
+\begin{proof}[解]
+因为
+  
+\[
+    \begin{aligned}
+      |M_1M_2|^2&=(7-4)^2+(1-3)^2+(2-1)^2=14,\\
+      |M_2M_3|^2&=(5-7)^2+(2-1)^2+(3-2)^2=6,\\
+      |M_3M_1|^2&=(4-5)^2+(3-2)^2+(1-3)^2=6,
+    \end{aligned}
+  \]
+
+  
+\par\noindent 所以 $|M_2M_3|=|M_3M_1|$，即 $\triangle M_1M_2M_3$ 为等腰三角形．\par
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+
+\begin{example}
+\label{l_ex81_5}在 $z$ 轴上求与两点 $A(-4,1,7)$ 和 $B(3,5,-2)$ 等距离的点．
+\end{example}
+
+
+\begin{proof}[解]
+因为所求的点 $M$ 在 $z$ 轴上，所以设该点为 $M(0,0,z)$，依题意有
+  
+\[|MA|=|MB|,\]
+
+  
+\par\noindent 即\par
+
+  
+\[\sqrt{(0+4)^2+(0-1)^2+(z-7)^2}=\sqrt{(3-0)^2+(5-0)^2+(-2-z)^2}.\]
+
+  
+\par\noindent 两边平方，解得\par
+
+  
+\[z=\frac{14}{9},\]
+
+  
+\par\noindent 因此，所求的点为 $M\left(0,0,\dfrac{14}9\right)$．\par
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+
+\begin{example}
+\label{l_ex81_6}已知两点 $A(4,0,5)$ 和 $B(7,1,3)$，求与 $\overrightarrow{AB}$ 方向相同的单位向量 $\bm{e}_{\overrightarrow{AB}}$．
+\end{example}
+
+
+\begin{proof}[解]
+因为
+  
+\[\overrightarrow{AB}=\overrightarrow{OB}-\overrightarrow{OA}=(7,1,3)-(4,0,5)=(3,1,-2),\]
+
+  
+\par\noindent 所以\par
+
+  %

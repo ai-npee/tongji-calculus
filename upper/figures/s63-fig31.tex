@@ -1,0 +1,11 @@
+\begin{figure}[H]\centering
+\begin{tikzpicture}[x=1.08cm,y=1cm,>=stealth,line cap=round,font=\small]
+\draw[->] (0,0)--(3.64,0) node[below left] {$x$};\draw[->] (0,-2.12)--(0,2.50) node[left] {$y$};
+\draw[line width=1.12pt] (0,-1.75)--(0,1.88);
+\draw[->] (1.90,0)--(0,.78) node[midway,above] {$r$};
+\fill (1.90,0) circle(1.6pt) node[below] {$M$};
+\node[below left,inner sep=1pt] at (0,0) {$O$};\node[below] at (.94,0) {$a$};
+\foreach \yy/\tag in {-1.75/{-\frac l2},.78/y,1.19/{y+\mathrm dy},1.88/{\frac l2}}{
+\draw (0,\yy)--(.12,\yy);\node[left,inner sep=2pt] at (0,\yy) {$\tag$};}
+\end{tikzpicture}\caption{}\label{u_c6s3_fig31}
+\end{figure}

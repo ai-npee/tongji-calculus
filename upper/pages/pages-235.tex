@@ -1,0 +1,23 @@
+这个公式叫做\CJKunderwave{积分中值公式}\footnote{可以证明 \(\xi\in(a,b)\)，参阅同济大学数学系编《高等数学附册\quad 学习辅导与习题选解\quad 同济·第七版》第五章第一节释疑解难 2．}．
+\begin{proof} 把\hyperref[u_c5s1_prop05]{性质 5} 中的不等式两边各除以 \(b-a\)，得
+\[m\leq\frac1{b-a}\int_a^b f(x)\,\mathrm dx\leq M.\]
+这表明，确定的数值 \(\dfrac1{b-a}\displaystyle\int_a^b f(x)\,\mathrm dx\in[m,M]\)．根据闭区间上连续函数的介值定理（\hyperref[u_c1s10_intermediate_thm]{第一章第十节定理 3}）的推论，在 \([a,b]\) 上至少存在一点 \(\xi\)，使得函数 \(f(x)\) 在点 \(\xi\) 处的值与这个确定的数值相等，即应有
+\[\frac1{b-a}\int_a^b f(x)\,\mathrm dx=f(\xi)\quad(a\leq\xi\leq b).\]
+两端各乘 \(b-a\)，即得所要证的等式．
+\end{proof}
+显然，积分中值公式
+\[\int_a^b f(x)\,\mathrm dx=f(\xi)(b-a)\quad(\xi\text{ 在 }a\text{ 与 }b\text{ 之间})\]
+不论 \(a<b\) 或 \(a>b\) 都是成立的．
+
+\noindent\begin{minipage}[t]{.59\linewidth}\vspace{0pt}
+积分中值公式有如下的几何解释：在区间 \([a,b]\) 上至少存在一点 \(\xi\)，使得以区间 \([a,b]\) 为底边、以曲线 \(y=f(x)\) 为曲边的曲边梯形的面积等于同一底边而高为 \(f(\xi)\) 的一个矩形的面积（\hyperref[u_c5s1_fig05]{图 5-5}）．
+
+按积分中值公式所得
+\[f(\xi)=\frac1{b-a}\int_a^b f(x)\,\mathrm dx\]
+\end{minipage}\hfill
+\begin{minipage}[t]{.38\linewidth}\vspace{0pt}\centering
+\adjustbox{max width=.985\linewidth}{\input{figures/c5s1-fig05.tex}}\captionof{figure}{}\label{u_c5s1_fig05}
+\end{minipage}\par
+称为\CJKunderwave{函数 \(f(x)\) 在区间 \([a,b]\) 上的平均值}．例如按\hyperref[u_c5s1_fig05]{图 5-5}，\(f(\xi)\) 可看作图中曲边梯形的平均高度．又如物体以变速 \(v(t)\) 做直线运动，在时间区间 \([T_1,T_2]\) 上经过的路程为 \(\displaystyle\int_{T_1}^{T_2}v(t)\,\mathrm dt\)，因此，
+\[v(\xi)=\frac1{T_2-T_1}\int_{T_1}^{T_2} v(t)\,\mathrm dt,\quad \xi\in[T_1,T_2]\]
+便是运动物体在 \([T_1,T_2]\) 这段时间内的平均速度．

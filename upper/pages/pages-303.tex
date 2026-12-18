@@ -1,0 +1,23 @@
+方程\eqref{u_c7s2_eq03}变为
+\[\frac{\mathrm{d} y}{y^2}=2x\,\mathrm{d}x,\]
+这样，变量 $x$ 与 $y$ 已分离在等式的两端，然后两端积分得
+\[-\frac1y=x^2+C,\]
+或
+\begin{equation}y=-\frac{1}{x^2+C},\tag{2-4}\label{u_c7s2_eq04}\end{equation}
+其中 $C$ 是任意常数．
+
+可以验证，函数\eqref{u_c7s2_eq04}确实满足一阶微分方程\eqref{u_c7s2_eq03}，且含有一个任意常数，所以它是方程\eqref{u_c7s2_eq03}的通解．
+
+一般地，如果一个一阶微分方程能写成
+\begin{equation}g(y)\,\mathrm{d}y=f(x)\,\mathrm{d}x\tag{2-5}\label{u_c7s2_eq05}\end{equation}
+的形式，就是说，能把微分方程写成一端只含 $y$ 的函数和 $\mathrm{d} y$，另一端只含 $x$ 的函数和 $\mathrm{d} x$，那么原方程就称为\CJKunderwave{可分离变量的微分方程}．
+
+假定方程\eqref{u_c7s2_eq05}中的函数 $g(y)$ 和 $f(x)$ 是连续的．设 $y=\varphi(x)$ 是方程\eqref{u_c7s2_eq05}的解，将它代入\eqref{u_c7s2_eq05}中得到恒等式
+\[g[\varphi(x)]\varphi'(x)\,\mathrm{d}x=f(x)\,\mathrm{d}x.\]
+将上式两端积分，并由 $y=\varphi(x)$ 引进变量 $y$，得
+\[\int g(y)\,\mathrm{d}y=\int f(x)\,\mathrm{d}x.\]
+设 $G(y)$ 及 $F(x)$ 依次为 $g(y)$ 及 $f(x)$ 的原函数，于是有
+\begin{equation}G(y)=F(x)+C.\tag{2-6}\label{u_c7s2_eq06}\end{equation}
+因此，方程\eqref{u_c7s2_eq05}的解满足关系式\eqref{u_c7s2_eq06}．反之，如果 $y=\Phi(x)$ 是由关系式\eqref{u_c7s2_eq06}所确定的隐函数，那么在 $g(y)\ne0$ 的条件下，$y=\Phi(x)$ 也是方程\eqref{u_c7s2_eq05}的解，事实上，由隐函数的求导法可知，当 $g(y)\ne0$ 时，
+\[\Phi'(x)=\frac{F'(x)}{G'(y)}=\frac{f(x)}{g(y)},\]
+这就表示函数 $y=\Phi(x)$ 满足方程\eqref{u_c7s2_eq05}．所以，如果已分离变量的方程\eqref{u_c7s2_eq05}中，$g(y)$ 和 $f(x)$ 是连续的，且 $g(y)\ne0$，那么\eqref{u_c7s2_eq05}式两端积分后得到的关系式\eqref{u_c7s2_eq06}，就用隐式给出了方程\eqref{u_c7s2_eq05}的解，\eqref{u_c7s2_eq06}式就叫做微分方程\eqref{u_c7s2_eq05}的\CJKunderwave{隐式解}．又由于关系式\eqref{u_c7s2_eq06}中含有任意常数，因此\eqref{u_c7s2_eq06}式所确定的隐函数是方程\eqref{u_c7s2_eq05}的通解，所以\eqref{u_c7s2_eq06}式叫做微分方程\eqref{u_c7s2_eq05}的\CJKunderwave{隐式通解}（当 $f(x)\ne0$ 时，\eqref{u_c7s2_eq06}式所确定的隐函数 $x=\Psi(y)$ 也可认为是方程\eqref{u_c7s2_eq05}的解）．

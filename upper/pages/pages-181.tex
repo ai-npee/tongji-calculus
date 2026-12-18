@@ -1,0 +1,38 @@
+来近似代替\eqref{u_c3s8_form01}式中的 $f'(x_n)$，这时的迭代公式成为
+\begin{equation}
+x_{n+1}=x_n-\frac{x_n-x_{n-1}}{f(x_n)-f(x_{n-1})}\cdot f(x_n),\tag{8-2}\label{u_c3s8_form02}
+\end{equation}
+\noindent\begin{minipage}[t]{.63\linewidth}\vspace{0pt}\parindent=2em
+其中，$x_0,x_1$ 为初始值．迭代公式\eqref{u_c3s8_form02}的几何意义是用过点 $(x_{n-1},f(x_{n-1}))$ 和点 $(x_n,f(x_n))$ 的割线来近似代替点 $(x_n,f(x_n))$ 处的切线，将这条割线与 $x$ 轴交点的横坐标作为新的近似值（见\hyperref[u_c3s8_fig40]{图 3-40}）．因此，这个方法叫做\CJKunderwave{割线法}或\CJKunderwave{弦截法}．
+\end{minipage}\hfill\begin{minipage}[t]{.35\linewidth}\vspace{0pt}\centering
+\resizebox{\linewidth}{!}{\input{figures/sec38-fig-3-40.tex}}\captionof{figure}{}\label{u_c3s8_fig40}
+\end{minipage}
+
+以下用割线法对\hyperref[u_c3s8_ex02]{例 2}中的方程求近似解．
+
+取 $x_0=1,x_1=0.8$．连续用迭代公式\eqref{u_c3s8_form02}，得
+\begin{align*}
+x_2&=x_1-\frac{x_1-x_0}{f(x_1)-f(x_0)}\cdot f(x_1)\approx0.699,\\
+x_3&=x_2-\frac{x_2-x_1}{f(x_2)-f(x_1)}\cdot f(x_2)\approx0.672,\\
+x_4&=x_3-\frac{x_3-x_2}{f(x_3)-f(x_2)}\cdot f(x_3)\approx0.671,\\
+x_5&=x_4-\frac{x_4-x_3}{f(x_4)-f(x_3)}\cdot f(x_4)\approx0.671.
+\end{align*}
+至此，计算不能再继续．因 $x_4$ 与 $x_5$ 小数前三位数字相同，故以 $0.671$ 作为根的近似值其误差小于 $10^{-3}$．
+
+\subsection*{习题 3-8}\phantomsection\label{u_c3s8_exercises}\addcontentsline{toc}{subsection}{习题 3-8}
+\begin{enumerate}[label=\arabic*.,ref=\arabic*]
+\item\phantomsection\label{u_c3s8_q01} 试证明方程 $x^3-3x^2+6x-1=0$ 在区间 $(0,1)$ 内有唯一的实根，并用二分法求这个根的近似值，使误差不超过 $0.01$．
+\item\phantomsection\label{u_c3s8_q02} 试证明方程 $x^5+5x+1=0$ 在区间 $(-1,0)$ 内有唯一的实根，并用切线法求这个根的近似值，使误差不超过 $0.01$．
+\item\phantomsection\label{u_c3s8_q03} 用割线法求方程 $x^3+3x-1=0$ 的近似根，使误差不超过 $0.01$．
+\item\phantomsection\label{u_c3s8_q04} 求方程 $x\lg x=1$ 的近似根，使误差不超过 $0.01$．
+\end{enumerate}
+
+% 原印181下。上接习题3-8第4题；总习题第2题跨到182。
+\Needspace{7\baselineskip}
+\subsection*{总习题三}\phantomsection\label{u_c3ex}\addcontentsline{toc}{subsection}{总习题三}
+\begin{enumerate}[label=\arabic*.,ref=\arabic*]
+\let\TongjiReviewOrdinaryLabel\labelenumi
+\item\label{u_c3ex_q01} 填空：
+
+设常数 $k>0$，函数 $f(x)=\ln x-\dfrac{x}{\mathrm e}+k$ 在 $(0,+\infty)$ 内零点的个数为\answerblank[5em]．
+\item\label{u_c3ex_q02} 以下两题中给出了四个结论，从中选出一个正确的结论：

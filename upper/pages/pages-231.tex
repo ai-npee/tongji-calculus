@@ -1,0 +1,47 @@
+得，以此抛物线弧段为曲边、以 \([x_{i-1},x_{i+1}]\) 为底的曲边梯形面积为
+\[\frac16(y_{i-1}+4y_i+y_{i+1})\cdot2\Delta x
+=\frac{b-a}{3n}(y_{i-1}+4y_i+y_{i+1}).\]
+
+\makeatletter
+\def\TongjiCfiveStoreAnchor#1{\phantomsection\expandafter\xdef\csname TongjiCfiveHref#1\endcsname{\@currentHref}}
+\def\TongjiCfiveLabelAtAnchor#1#2{\begingroup\edef\@currentHref{\csname TongjiCfiveHref#1\endcsname}\label{#2}\endgroup}
+\makeatother
+\begin{center}
+\captionsetup{type=figure}
+\begin{subfigure}[t]{.46\linewidth}\centering
+\input{figures/c5s1-fig04a.tex}\caption{}\TongjiCfiveLabelAtAnchor{a}{u_c5s1_fig04a}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{.46\linewidth}\centering
+\input{figures/c5s1-fig04b.tex}\caption{}\TongjiCfiveLabelAtAnchor{b}{u_c5s1_fig04b}
+\end{subfigure}
+\caption{}\label{u_c5s1_fig04}
+\end{center}
+取 \(n\) 为偶数，得到定积分的近似值为
+\begin{equation}\tag{1-6}\label{u_c5s1_eq06}
+\begin{aligned}
+\int_a^b f(x)\,\mathrm dx
+&\approx\frac{b-a}{3n}\big[(y_0+4y_1+y_2)+(y_2+4y_3+y_4)+\cdots\\
+&\hphantom{\approx\frac{b-a}{3n}\big[}+(y_{n-2}+4y_{n-1}+y_n)\big]\\
+&=\frac{b-a}{3n}\big[y_0+y_n+4(y_1+y_3+\cdots+y_{n-1})\\
+&\hphantom{=\frac{b-a}{3n}\big[}+2(y_2+y_4+\cdots+y_{n-2})\big].
+\end{aligned}
+\end{equation}
+\begin{example}\label{u_c5s1_ex02} 按梯形法公式 \eqref{u_c5s1_eq05} 和抛物线法公式 \eqref{u_c5s1_eq06} 计算定积分 \(\displaystyle\int_0^1\frac4{1+x^2}\,\mathrm dx\) 的近似值（取 \(n=10\)，计算时取 5 位小数）．
+\begin{proof}[解] 计算 \(y_i\) 并列表：
+\begin{center}
+\begin{tabular}{>{\centering\arraybackslash}p{.25\linewidth}|>{\centering\arraybackslash}p{.25\linewidth}|>{\centering\arraybackslash}p{.37\linewidth}}
+\hline
+\(i\)&\(x_i\)&\(y_i\)\\\hline
+0&0.0&\(4.000\,00\)\\\hline
+1&0.1&\(3.960\,40\)\\\hline
+2&0.2&\(3.846\,15\)\\\hline
+3&0.3&\(3.669\,72\)\\\hline
+4&0.4&\(3.448\,28\)\\\hline
+5&0.5&\(3.200\,00\)\\\hline
+6&0.6&\(2.941\,18\)\\\hline
+7&0.7&\(2.684\,56\)\\\hline
+8&0.8&\(2.439\,02\)\\\hline
+9&0.9&\(2.209\,94\)\\\hline
+10&1.0&\(2.000\,00\)\\\hline
+\end{tabular}
+\end{center}

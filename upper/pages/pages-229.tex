@@ -1,0 +1,32 @@
+\begin{align*}
+\TongjiFirstQuadratureRows\\
+&=\frac1{n^3}\cdot\frac16n(n+1)(2n+1)\text{\usebox{\TongjiFiveOneFootBox}}\\
+&=\frac16\left(1+\frac1n\right)\left(2+\frac1n\right).
+\end{align*}
+\footnotetext{利用恒等式 \((n+1)^3=n^3+3n^2+3n+1\)，得
+\[
+\begin{cases}
+(n+1)^3-n^3=3n^2+3n+1,\\
+n^3-(n-1)^3=3(n-1)^2+3(n-1)+1,\\
+\ldots\ldots\\
+3^3-2^3=3\cdot2^2+3\cdot2+1,\\
+2^3-1^3=3\cdot1^2+3\cdot1+1.
+\end{cases}
+\]
+把这 \(n\) 个等式两端分别相加，得
+\[(n+1)^3-1=3(1^2+2^2+\cdots+n^2)+3(1+2+\cdots+n)+n.\]
+由于 \(1+2+\cdots+n=\dfrac12n(n+1)\)，代入上式，得
+\[n^3+3n^2+3n=3(1^2+2^2+\cdots+n^2)+\frac32n(n+1)+n.\]
+整理后，得
+\[1^2+2^2+\cdots+n^2=\frac16n(n+1)(2n+1).\]}
+当 \(\lambda\to0\) 即 \(n\to\infty\) 时，取上式右端的极限．由定积分的定义，即得所要计算的积分为
+\[\int_0^1 x^2\,\mathrm dx=\lim_{\lambda\to0}\sum_{i=1}^n \xi_i^2\Delta x_i
+=\lim_{n\to\infty}\frac16\left(1+\frac1n\right)\left(2+\frac1n\right)=\frac13.\]
+\end{proof}\end{example}
+\subsection{定积分的近似计算}\label{u_c5s1_quadrature}
+从\hyperref[u_c5s1_ex01]{例 1} 的计算过程中可以看到，对于任一确定的正整数 \(n\)，积分和
+\[\sum_{i=1}^n f(\xi_i)\Delta x_i=\frac16\left(1+\frac1n\right)\left(2+\frac1n\right)\]
+都是定积分 \(\displaystyle\int_0^1 x^2\,\mathrm dx\) 的近似值．当 \(n\) 取不同值时，可得到定积分 \(\displaystyle\int_0^1 x^2\,\mathrm dx\) 精度不同的近似值．一般说来，\(n\) 取得越大，近似程度越好．
+
+下面就一般情形，讨论定积分的近似计算问题．设 \(f(x)\) 在 \([a,b]\) 上连续，这时定积分 \(\displaystyle\int_a^b f(x)\,\mathrm dx\) 存在．如同\hyperref[u_c5s1_ex01]{例 1}，采取把区间 \([a,b]\) 等分的分法，即用分点 \(a=x_0,x_1,x_2,\ldots,x_n=b\) 将 \([a,b]\) 分成 \(n\) 个长度相等的小区间，每个小区间的长为
+\[\Delta x=\frac{b-a}{n},\]

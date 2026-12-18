@@ -1,0 +1,19 @@
+\begin{tikzpicture}[x=.80cm,y=.80cm,>=Stealth,font=\scriptsize,line cap=round,line join=round]
+\draw[->] (0,0)--(-1.48,-1.80) node[below right,inner sep=0pt] {$x$};
+\draw[->] (0,0)--(3.78,0) node[below,inner sep=1pt] {$y$};
+\draw[->] (0,0)--(0,3.66) node[left,inner sep=1pt] {$z$};
+\node[below right,inner sep=1pt] at (0,0) {$O$};
+\draw[dashed] (.66,2.19)--(.66,-1.21) (2.50,2.64)--(2.50,-1.21);
+\draw[line width=.72pt,postaction={decorate},decoration={markings,mark=at position .27 with {\arrow{>}}}]
+ (1.57,-1.21) ellipse[x radius=.92,y radius=.55];
+\node[below,inner sep=1pt] at (1.67,-1.78) {$C$};
+\node at (1.58,-1.20) {$D_{xy}$};
+\begin{scope}[shift={(1.58,2.50)},rotate=22]
+\shade[left color=gray!65,right color=gray!22] (0,0) ellipse[x radius=1.02,y radius=.65];
+\draw[line width=.72pt,postaction={decorate},decoration={markings,mark=at position .25 with {\arrow{>}}}]
+ (0,0) ellipse[x radius=1.02,y radius=.65];
+\end{scope}
+\draw[->,line width=.64pt] (1.42,2.87)--(.95,3.97) node[above,inner sep=1pt] {$\bm n$};
+\node[above right,inner sep=1pt] at (1.58,3.13) {$\Sigma:z=f(x,y)$};
+\node[below,inner sep=0pt] at (1.62,1.82) {$\Gamma$};
+\end{tikzpicture}

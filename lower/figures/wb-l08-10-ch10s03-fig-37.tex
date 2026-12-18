@@ -1,0 +1,9 @@
+% 原书图10-37，可编辑几何图，不载入扫描位图。
+\begin{tikzpicture}[x=.88cm,y=.88cm,>=Stealth,line cap=round,line join=round,inner sep=.6pt,every node/.style={font=\scriptsize}]
+\coordinate(O)at(0,0);
+\draw[->](O)--(-1.04,-.98)node[below]{$x$};\draw[->](O)--(2.20,0)node[right]{$y$};\draw[->](0,2.90)--(0,3.52)node[above]{$z$};
+\path[shade,draw,left color=white,right color=black!38] (-1.19,.69) ..controls(-1.89,2.37)and(-.87,3.09)..(0,3.09)..controls(.87,3.09)and(1.89,2.37)..(1.19,.69)--(O)--cycle;
+\draw(-1.19,.69) ..controls(-.69,.28)and(.69,.28)..(1.19,.69);
+\draw[dashed](-1.19,.69)..controls(-.64,1.1)and(.64,1.1)..(1.19,.69) (O)--(0,3.09);
+\draw[->](-.50,.29)arc[start angle=150,end angle=90,radius=.58];\node[left]at(-.22,.50){$\alpha$};\node[left]at(0,1.75){$2a$};\node[below right]at(O){$O$};
+\end{tikzpicture}

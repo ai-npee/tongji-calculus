@@ -1,0 +1,31 @@
+\section{函数展开成幂级数}\label{l_c12s4}
+\hyperref[l_c12s3]{前面讨论了幂级数的收敛域及其和函数的性质}．但在许多应用中，我们遇到的却是相反的问题：给定函数 \(f(x)\)，要考虑它是否能在某个区间内“展开成幂级数”，就是说，是否能找到这样一个幂级数，它在某区间内收敛，且其和恰好就是给定的函数 \(f(x)\)．如果能找到这样的幂级数，我们就说，\CJKunderwave{函数 \(f(x)\) 在该区间内能展开成幂级数}，而这个幂级数在该区间内就表达了函数 \(f(x)\)．
+
+假设函数 \(f(x)\) 在点 \(x_0\) 的某邻域 \(U(x_0)\) 内能展开成幂级数，即有
+\begin{equation}\tag{4-1}\label{l_c12s4_eq01}
+\begin{aligned}
+f(x)&=a_0+a_1(x-x_0)+a_2(x-x_0)^2+\cdots+a_n(x-x_0)^n+\cdots,\\
+&\hspace{10em}x\in U(x_0),
+\end{aligned}
+\end{equation}
+则根据\hyperref[l_p123_diff]{和函数的性质}，可知 \(f(x)\) 在 \(U(x_0)\) 内应具有任意阶导数，且
+\[f^{(n)}(x)=n!\,a_n+(n+1)!\,a_{n+1}(x-x_0)+\frac{(n+2)!}{2!}a_{n+2}(x-x_0)^2+\cdots,\]
+由此可得
+\[f^{(n)}(x_0)=n!\,a_n,\]
+于是
+\begin{equation}a_n=\frac1{n!}f^{(n)}(x_0)\quad(n=0,1,2,\ldots).\tag{4-2}\label{l_c12s4_eq02}\end{equation}
+这就表明，如果函数 \(f(x)\) 有幂级数展开式 \eqref{l_c12s4_eq01}，那么该幂级数的系数 \(a_n\) 由公式 \eqref{l_c12s4_eq02} 确定，即该幂级数必为
+\begin{equation}\tag{4-3}\label{l_c12s4_eq03}
+\begin{aligned}
+&f(x_0)+f'(x_0)(x-x_0)+\cdots+\frac1{n!}f^{(n)}(x_0)(x-x_0)^n+\cdots\\
+&\qquad=\sum_{n=0}^{\infty}\frac1{n!}f^{(n)}(x_0)(x-x_0)^n,
+\end{aligned}
+\end{equation}
+而展开式必为
+\begin{equation}f(x)=\sum_{n=0}^{\infty}\frac1{n!}f^{(n)}(x_0)(x-x_0)^n,\quad x\in U(x_0).\tag{4-4}\label{l_c12s4_eq04}\end{equation}
+幂级数 \eqref{l_c12s4_eq03} 叫做函数 \(f(x)\) 在点 \(x_0\) 处的\CJKunderwave{泰勒级数}．展开式 \eqref{l_c12s4_eq04} 叫做函数 \(f(x)\) 在点 \(x_0\) 处的\CJKunderwave{泰勒展开式}．
+
+由以上讨论可知，函数 \(f(x)\) 在 \(U(x_0)\) 内能展开成幂级数的充分必要条件是泰勒展开式 \eqref{l_c12s4_eq04} 成立，也就是泰勒级数 \eqref{l_c12s4_eq03} 在 \(U(x_0)\) 内收敛，且收敛到 \(f(x)\)．
+
+下面讨论泰勒展开式 \eqref{l_c12s4_eq04} 成立的条件．
+\begin{theorem*}\phantomsection\label{l_c12s4_thm} 设函数 \(f(x)\) 在点 \(x_0\) 的某一邻域 \(U(x_0)\) 内具有各阶导数，则 \(f(x)\) 在该邻域内能展开成泰勒级数的充分必要条件是在该邻域内 \(f(x)\) 的泰勒公式中的

@@ -1,0 +1,16 @@
+% 原印141，图10-4(a)：X型区域，a/b处边界为竖直线段。
+\begin{tikzpicture}[x=1.02cm,y=.95cm,>=Latex,font=\small]
+ \draw[->,thin] (0,0)--(3.40,0) node[below left]{$x$};
+ \draw[->,thin] (0,0)--(0,3.03) node[below left]{$y$};
+ \node[below left] at (0,0){$O$};
+ \draw[dashed] (.70,0)--(.70,1.25) (2.70,0)--(2.70,1.33);
+ \path[fill=black!28,draw=black,thick]
+ (.70,1.25) .. controls (1.15,.68) and (1.98,.85) .. (2.70,1.33)
+ -- (2.70,2.62)
+ .. controls (2.29,2.40) and (1.98,2.20) .. (1.77,2.55)
+ .. controls (1.53,3.14) and (1.05,2.84) .. (.70,2.38) -- cycle;
+ \node[below] at (.70,0){$a$}; \node[below] at (2.70,0){$b$};
+ \node at (1.69,1.81){$D$};
+ \node[above] at (1.74,2.88){$y=\varphi_2(x)$};
+ \node[below] at (1.74,.83){$y=\varphi_1(x)$};
+\end{tikzpicture}

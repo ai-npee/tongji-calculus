@@ -1,0 +1,38 @@
+\[\int_0^\pi\frac{x\sin x}{1+\cos^2x}\,\mathrm{d}x.\]
+\end{example}
+\begin{proof}\renewcommand{\qedsymbol}{}
+（1）设 $x=\dfrac\pi2-t$，则 $\mathrm{d} x=-\mathrm{d} t$，且
+\[\text{当 }x=0\text{ 时，}t=\frac\pi2;\ \text{当 }x=\frac\pi2\text{ 时，}t=0.\]
+于是
+\[\begin{aligned}
+\int_0^{\pi/2}f(\sin x)\,\mathrm{d}x
+&=-\int_{\pi/2}^0 f\left[\sin\left(\frac\pi2-t\right)\right]\,\mathrm{d}t\\
+&=\int_0^{\pi/2} f(\cos t)\,\mathrm{d}t=\int_0^{\pi/2}f(\cos x)\,\mathrm{d}x.
+\end{aligned}\]
+（2）设 $x=\pi-t$，则 $\mathrm{d} x=-\mathrm{d} t$，且
+\[\text{当 }x=0\text{ 时，}t=\pi;\ \text{当 }x=\pi\text{ 时，}t=0.\]
+于是
+\[\begin{aligned}
+\int_0^\pi x f(\sin x)\,\mathrm{d}x
+&=-\int_\pi^0(\pi-t)f[\sin(\pi-t)]\,\mathrm{d}t\\
+&=\int_0^\pi(\pi-t)f(\sin t)\,\mathrm{d}t\\
+&=\pi\int_0^\pi f(\sin t)\,\mathrm{d}t-\int_0^\pi t f(\sin t)\,\mathrm{d}t\\
+&=\pi\int_0^\pi f(\sin x)\,\mathrm{d}x-\int_0^\pi x f(\sin x)\,\mathrm{d}x,
+\end{aligned}\]
+所以
+\[\int_0^\pi x f(\sin x)\,\mathrm{d}x=\frac\pi2\int_0^\pi f(\sin x)\,\mathrm{d}x.\]
+利用上述结论，即得
+\[\begin{aligned}
+\int_0^\pi\frac{x\sin x}{1+\cos^2x}\,\mathrm{d}x
+&=\frac\pi2\int_0^\pi\frac{\sin x}{1+\cos^2x}\,\mathrm{d}x
+=-\frac\pi2\int_0^\pi\frac{\mathrm{d}(\cos x)}{1+\cos^2 x}\\
+&=-\frac\pi2\left[\arctan(\cos x)\right]_0^\pi\\
+&=-\frac\pi2\left(-\frac\pi4-\frac\pi4\right)=\frac{\pi^2}{4}.
+\end{aligned}\]
+\end{proof}
+\begin{example}\label{u_c5s3_ex07}
+设 $f(x)$ 是连续的周期函数，周期为 $T$，证明：
+
+\phantomsection\label{u_c5s3_ex07a}（1）$\displaystyle\int_a^{a+T} f(x)\,\mathrm{d}x=\int_0^T f(x)\,\mathrm{d}x$；
+
+\phantomsection\label{u_c5s3_ex07b}（2）$\displaystyle\int_a^{a+nT} f(x)\,\mathrm{d}x=n\int_0^T f(x)\,\mathrm{d}x\ (n\in\mathbf{N})$，由此计算

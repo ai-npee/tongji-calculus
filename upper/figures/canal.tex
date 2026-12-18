@@ -1,0 +1,20 @@
+% Survey section: gray hatch foreground, lighter water, vertex labels preserved.
+\begin{tikzpicture}[x=.80cm,y=.75cm,>=Stealth,font=\footnotesize,inner sep=1.2pt]
+\fill[black!33](-4,1.43)--(-3.23,1.43)--(-.88,-.46)--(.88,-.46)--(3.23,1.43)--(4,1.43)--(4,-1.02)--(-4,-1.02)--cycle;
+\fill[pattern=north east lines,pattern color=black!48](-4,1.43)--(-3.23,1.43)--(-.88,-.46)--(.88,-.46)--(3.23,1.43)--(4,1.43)--(4,-1.02)--(-4,-1.02)--cycle;
+\fill[black!13](-2.77,1.06)--(-.88,-.46)--(.88,-.46)--(2.77,1.06)--cycle;
+\fill[pattern=north west lines,pattern color=black!20](-2.77,1.06)--(-.88,-.46)--(.88,-.46)--(2.77,1.06)--cycle;
+\draw[line width=.85pt](-4,1.43)--(-3.23,1.43)--(-.88,-.46)--(.88,-.46)--(3.23,1.43)--(4,1.43);
+\draw[line width=.65pt](-2.77,1.06)..controls(-2.35,1.01)and(-1.88,1.11)..(-1.39,1.06)
+ ..controls(-1,1.02)and(-.39,1.08)..(.08,1.06)
+ ..controls(.72,1.1)and(1.08,1.01)..(1.52,1.06)
+ ..controls(1.86,1.08)and(2.27,1.03)..(2.77,1.06);
+\draw[<->,line width=.60pt](0,-.4)--(0,1.02)node[midway,left,fill=white]{$h$};
+\draw(.88,-.46)--(2.87,-.46);
+\draw[->](1.70,-.45)arc[start angle=0,end angle=39,radius=.8cm];
+\node[fill=white] at (2.16,-.20){$\varphi=40^\circ$};
+\draw(1.35,1.25)--(1.62,1.25)--(1.485,1.11)--cycle;
+\draw(1.37,1.0)--(1.60,1.0) (1.40,.95)--(1.58,.95) (1.44,.90)--(1.54,.90);
+\node[above] at (-2.77,1.08){$A$}; \node[above] at (2.77,1.08){$D$};
+\node[below,fill=white] at (-.88,-.50){$B$}; \node[below,fill=white] at (.88,-.50){$C$};
+\end{tikzpicture}%

@@ -1,0 +1,41 @@
+现在令 \(\varphi(x)=\dfrac{F(x)}{(1+x)^m}\)，于是 \(\varphi(0)=F(0)=1\)，且
+\begin{align*}
+\varphi'(x)&=\frac{(1+x)^m F'(x)-m(1+x)^{m-1}F(x)}{(1+x)^{2m}}\\
+&=\frac{(1+x)^{m-1}[(1+x)F'(x)-mF(x)]}{(1+x)^{2m}}=0,
+\end{align*}
+所以 \(\varphi(x)=c\)（常数）．但是 \(\varphi(0)=1\)，从而 \(\varphi(x)=1\)，即
+\[F(x)=(1+x)^m.\]
+因此在区间 \((-1,1)\) 内有展开式
+\begin{equation}\tag{4-12}\label{l_c12s4_eq12}
+\begin{aligned}
+(1+x)^m&=1+mx+\frac{m(m-1)}{2!}x^2+\cdots+\frac{m(m-1)\cdots(m-n+1)}{n!}x^n+\cdots\\
+&\hspace{15em}(-1<x<1).
+\end{aligned}
+\end{equation}
+在区间的端点，展开式是否成立要看 \(m\) 的数值而定．
+\end{proof}\end{example}
+公式 \eqref{l_c12s4_eq12} 叫做\CJKunderwave{二项展开式}．特殊地，当 \(m\) 为正整数时，级数为 \(x\) 的 \(m\) 次多项式，这就是代数学中的二项式定理．
+
+对应于 \(m=\dfrac12\) 与 \(-\dfrac12\) 的二项展开式分别为
+\begin{align*}
+\sqrt{1+x}&=1+\frac12x-\frac1{2\cdot4}x^2+\frac{1\cdot3}{2\cdot4\cdot6}x^3
+ -\frac{1\cdot3\cdot5}{2\cdot4\cdot6\cdot8}x^4+\cdots\\
+&\quad{}+(-1)^{n-1}\frac{1\cdot3\cdot5\cdots(2n-3)}{2\cdot4\cdot6\cdots(2n)}x^n+\cdots
+\quad(-1\leq x\leq1),\\
+\frac1{\sqrt{1+x}}&=1-\frac12x+\frac{1\cdot3}{2\cdot4}x^2-\frac{1\cdot3\cdot5}{2\cdot4\cdot6}x^3
+ +\frac{1\cdot3\cdot5\cdot7}{2\cdot4\cdot6\cdot8}x^4-\cdots\\
+&\quad{}+(-1)^n\frac{1\cdot3\cdot5\cdots(2n-1)}{2\cdot4\cdot6\cdots(2n)}x^n+\cdots
+\quad(-1<x\leq1).
+\end{align*}
+
+\subsection*{习题 12-4}\phantomsection\label{l_c12s4_exercises}\addcontentsline{toc}{subsection}{习题 12-4}
+\newcounter{tjLowerTwelveFourPart}
+\providecommand{\TongjiTwelveFourPair}[4]{\par\noindent\begin{minipage}[t]{.48\linewidth}\refstepcounter{tjLowerTwelveFourPart}\label{#1}（\arabic{tjLowerTwelveFourPart}）#2\end{minipage}\hfill\begin{minipage}[t]{.48\linewidth}\refstepcounter{tjLowerTwelveFourPart}\label{#3}（\arabic{tjLowerTwelveFourPart}）#4\end{minipage}\par\smallskip}
+\begin{enumerate}[label=\arabic*.,leftmargin=2em]
+\item\label{l_c12s4_q01} 求函数 \(f(x)=\cos x\) 的泰勒级数，并验证它在整个数轴上收敛于这个函数．
+\item\label{l_c12s4_q02} 将下列函数展开成 \(x\) 的幂级数，并求展开式成立的区间：
+\setcounter{tjLowerTwelveFourPart}{0}
+\TongjiTwelveFourPair{l_c12s4_q02a01}{\(\operatorname{sh}x=\dfrac{\mathrm e^x-\mathrm e^{-x}}2\)；}{l_c12s4_q02a02}{\(\ln(a+x)\quad(a>0)\)；}
+\TongjiTwelveFourPair{l_c12s4_q02a03}{\(a^x\)；}{l_c12s4_q02a04}{\(\sin^2x\)；}
+\TongjiTwelveFourPair{l_c12s4_q02a05}{\((1+x)\ln(1+x)\)；}{l_c12s4_q02a06}{\(\dfrac{x}{\sqrt{1+x^2}}\)．}
+\item\label{l_c12s4_q03} 将下列函数展开成 \((x-1)\) 的幂级数，并求展开式成立的区间：

@@ -1,0 +1,66 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{classical}[2026/12/17 Independent Tongji page typography]
+\RequirePackage{fontspec}
+\IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{}
+\IfFontExistsTF{SimSun}{%
+  \setCJKmainfont{SimSun}[AutoFakeBold=2.2]%
+  \IfFontExistsTF{SimHei}{\setCJKsansfont{SimHei}}{}%
+}{%
+  \setCJKmainfont{FandolSong-Regular.otf}[BoldFont=FandolSong-Bold.otf]%
+  \setCJKsansfont{FandolHei-Regular.otf}[BoldFont=FandolHei-Bold.otf]%
+}
+\RequirePackage{amsmath,amssymb,amsthm,bm,empheq,xeCJKfntef,pifont}
+\RequirePackage{mathtools,xcolor,graphicx,tikz,float,caption,subcaption,fancyhdr,etoolbox,needspace,tabularx,adjustbox}
+\RequirePackage[inline]{enumitem}
+\usetikzlibrary{arrows.meta,calc,patterns,positioning,intersections,decorations.markings,decorations.pathreplacing}
+\RequirePackage[unicode,hidelinks,hypertexnames=false,bookmarksopen=true,bookmarksnumbered=false,pdfstartview=FitH]{hyperref}
+\RequirePackage{bookmark}
+\setcounter{tocdepth}{2}
+\setcounter{secnumdepth}{3}
+\setlength{\parindent}{2em}
+\setlength{\parskip}{0pt}
+\setlist[enumerate]{itemsep=.35\baselineskip,topsep=.25\baselineskip}
+\ctexset{
+ chapter = {name={第,章},format={\centering\sffamily\bfseries\Large},beforeskip=1ex,afterskip=2ex},
+ section = {name={第,节},number=\chinese{section},format={\centering\sffamily\bfseries\large},
+            beforeskip=1.75ex,afterskip=1.5ex},
+ subsection = {name={,、},number=\chinese{subsection},format={\sffamily\bfseries},beforeskip=1.25ex,afterskip=.5ex},
+ subsubsection = {format={\sffamily\bfseries},beforeskip=.8ex,afterskip=.35ex}
+}
+\renewcommand{\thefigure}{\arabic{chapter}-\arabic{figure}}
+\renewcommand{\thetable}{\arabic{chapter}-\arabic{table}}
+\captionsetup{font=small,labelfont=bf,labelsep=space}
+\theoremstyle{definition}
+\newtheorem{example}{例}[section]
+\newtheorem*{example*}{例}
+\newtheorem{definition}{定义}[section]
+\newtheorem*{definition*}{定义}
+\theoremstyle{plain}
+\newtheorem{theorem}{定理}[section]
+\newtheorem*{theorem*}{定理}
+\newtheorem{implicitfunctiontheorem}[theorem]{隐函数存在定理}
+\newtheorem*{implicitfunctiontheorem*}{隐函数存在定理}
+\newtheorem{lemma}{引理}[section]
+\newtheorem*{lemma*}{引理}
+\newtheorem{property}{性质}[section]
+\newtheorem*{property*}{性质}
+\newtheorem{corollary}{推论}[section]
+\newtheorem*{corollary*}{推论}
+\renewcommand{\theexample}{\arabic{example}}
+\renewcommand{\thedefinition}{\arabic{definition}}
+\renewcommand{\thetheorem}{\arabic{theorem}}
+\renewcommand{\thelemma}{\arabic{lemma}}
+\renewcommand{\theproperty}{\arabic{property}}
+\renewcommand{\thecorollary}{\arabic{corollary}}
+\renewcommand{\proofname}{证}
+\renewcommand{\thefootnote}{\ifnum\value{footnote}<11\ding{\number\numexpr171+\value{footnote}\relax}\else\arabic{footnote}\fi}
+\newcommand{\optionalmark}{\leavevmode\llap{\textsuperscript{*}\hspace{.3em}}}
+\newcommand{\answerblank}[1][3.4em]{\leavevmode\underline{\makebox[#1]{}}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[LE]{\small\leftmark}
+\fancyhead[RO]{\small\rightmark}
+\fancyfoot[LE,RO]{\small\textperiodcentered\ \thepage\ \textperiodcentered}
+\setlength{\headheight}{14pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[LE,RO]{\small\textperiodcentered\ \thepage\ \textperiodcentered}\renewcommand{\headrulewidth}{0pt}}
+\endinput

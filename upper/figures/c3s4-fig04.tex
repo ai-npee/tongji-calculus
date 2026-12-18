@@ -1,0 +1,34 @@
+% 图3-4，原印144。两面板示切线斜率，不加入额外刻度。
+\resizebox{.95\linewidth}{!}{%
+\begin{tikzpicture}[x=1cm,y=1cm,font=\small,line cap=round,line join=round]
+\begin{scope}
+\node[anchor=west,inner sep=0pt] at (0,2.65) {\phantomsection\label{u_c3s4_fig04_a}};
+\draw[-{Stealth[length=3pt]}] (0,0)--(4.37,0) node[below] {$x$};
+\draw[-{Stealth[length=3pt]}] (0,0)--(0,2.72) node[left] {$y$};
+\node[below left,inner sep=1pt] at (0,0) {$O$};
+\draw[densely dashed,thin] (.52,0)--(.52,.33) (3.49,0)--(3.49,2.46);
+\node[below] at (.52,0) {$a$};\node[below] at (3.49,0) {$b$};
+\draw[semithick] (.52,.33) .. controls (1.08,.35) and (1.78,.550) .. (2.35,.922)
+ .. controls (2.655,1.121) and (3.18,1.54) .. (3.49,2.46);
+\draw (.94,0)--(3.92,1.95);
+\fill (2.35,.922) circle (1.35pt);
+\node[left] at (.57,.44) {$A$};\node[right] at (3.49,2.58) {$B$};
+\node at (2.55,1.56) {$y=f(x)$};
+\node[anchor=north,font=\footnotesize] at (2.15,-.40) {(a) 函数图形上升时切线斜率非负};
+\end{scope}
+\begin{scope}[xshift=5.12cm]
+\node[anchor=west,inner sep=0pt] at (0,2.65) {\phantomsection\label{u_c3s4_fig04_b}};
+\draw[-{Stealth[length=3pt]}] (0,0)--(4.35,0) node[below] {$x$};
+\draw[-{Stealth[length=3pt]}] (0,0)--(0,2.72) node[left] {$y$};
+\node[below left,inner sep=1pt] at (0,0) {$O$};
+\draw[densely dashed,thin] (.70,0)--(.70,2.14) (2.50,0)--(2.50,1.00);
+\node[below] at (.70,0) {$a$};\node[below] at (2.50,0) {$b$};
+\draw[semithick] (.70,2.14) .. controls (1.11,2.10) and (1.68,1.830) .. (2.009,1.561)
+ .. controls (2.139,1.455) and (2.37,1.29) .. (2.50,1.00);
+\draw (.72,2.62)--(3.91,0);
+\fill (2.009,1.561) circle (1.35pt);
+\node[above left,inner sep=1pt] at (.70,2.14) {$A$};\node[right,inner sep=1pt] at (2.50,.83) {$B$};
+\node at (1.80,1.22) {$y=f(x)$};
+\node[anchor=north,font=\footnotesize] at (2.13,-.40) {(b) 函数图形下降时切线斜率非正};
+\end{scope}
+\end{tikzpicture}}

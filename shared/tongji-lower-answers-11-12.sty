@@ -1,0 +1,146 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{tongji-lower-answers-11-12}[2026/12/18 Native lower printed rear answer styling]
+\RequirePackage{amsmath}
+\RequirePackage{tabularx}
+\RequirePackage{needspace}
+\RequirePackage{hyperref}
+\makeatletter
+\newenvironment{TJRRearAnswer}{\par\begingroup}{\par\endgroup}
+\newcommand\TJRRearPageSpacing[1]{\par\setlength{\parskip}{#1}}
+\newcommand\TJRPrintLink[2]{\ifcsname r@#1\endcsname\hyperref[#1]{#2}\else#2\fi}
+\newcommand\TJRAnswerChapter[2]{%
+ \par\Needspace{3.2\baselineskip}\phantomsection\label{l_ans_ch#1}%
+ \addcontentsline{toc}{section}{#2}%
+ \begin{center}\bfseries\large\TJRPrintLink{l_c#1}{#2}\end{center}\medskip}
+\newcommand\TJRAnswerBodyMap[2]{\expandafter\def\csname TJRBody@#1\endcsname{#2}}
+\newcommand\TJRAnswerGroup[5]{% numeric key, printed group title, body anchor, original print page, bookmark caption
+ \par\smallskip\Needspace{2.3\baselineskip}\phantomsection\label{l_ans_g#1}%
+ \addcontentsline{toc}{subsection}{#5}\def\TJRActiveGroup{#1}%
+ \noindent\textbf{\TJRPrintLink{#3}{#2（第 #4 页）}}\par\medskip}
+\newcommand\TJRAnswerLabel[1]{%
+ \phantomsection\label{l_ans_\TJRActiveGroup _#1}%
+ \ifcsname TJRBody@\TJRActiveGroup _#1\endcsname
+  \label{answer:\csname TJRBody@\TJRActiveGroup _#1\endcsname}%
+ \fi}
+\newcommand\TJRAnswerNumber[1]{\ifcsname TJRBody@\TJRActiveGroup _#1\endcsname
+ \TJRPrintLink{\csname TJRBody@\TJRActiveGroup _#1\endcsname}{#1.}\else #1.\fi}
+\NewDocumentCommand\TJRAnswer{s m}{%
+ \par\addvspace{.30\baselineskip}\noindent\hangindent=2.1em\hangafter=1%
+ \TJRAnswerLabel{#2}\makebox[2em][r]{\IfBooleanT{#1}{\textsuperscript{*}}\TJRAnswerNumber{#2}\enspace}\ignorespaces}
+\newcommand\TJRAnswerRange[3]{%
+ \par\addvspace{.30\baselineskip}\noindent\hangindent=2.1em\hangafter=1%
+ \TJRAnswerLabel{#1}\TJRAnswerLabel{#2}#1—#2.\enspace #3\par}
+\newcommand\TJRAnsPart[1]{\textup{（#1）}\ignorespaces}
+\newcommand\TJRAnsGap{\hspace{1.22em plus .18em minus .12em}\allowbreak}
+\makeatother
+% Genuine reverse labels use the verified lower native body coordinates.
+\TJRAnswerBodyMap{111_1}{l_q111_1}
+\TJRAnswerBodyMap{111_2}{l_q111_2}
+\TJRAnswerBodyMap{111_3}{l_q111_3}
+\TJRAnswerBodyMap{111_4}{l_q111_4}
+\TJRAnswerBodyMap{111_5}{l_q111_5}
+\TJRAnswerBodyMap{112_1}{l_q112_1}
+\TJRAnswerBodyMap{112_2}{l_q112_2}
+\TJRAnswerBodyMap{112_3}{l_q112_3}
+\TJRAnswerBodyMap{112_4}{l_q112_4}
+\TJRAnswerBodyMap{112_5}{l_q112_5}
+\TJRAnswerBodyMap{112_6}{l_q112_6}
+\TJRAnswerBodyMap{112_7}{l_q112_7}
+\TJRAnswerBodyMap{112_8}{l_q112_8}
+\TJRAnswerBodyMap{113_1}{l_q113_1}
+\TJRAnswerBodyMap{113_2}{l_q113_2}
+\TJRAnswerBodyMap{113_3}{l_q113_3}
+\TJRAnswerBodyMap{113_4}{l_q113_4}
+\TJRAnswerBodyMap{113_5}{l_q113_5}
+\TJRAnswerBodyMap{113_6}{l_q113_6}
+\TJRAnswerBodyMap{113_7}{l_q113_7}
+\TJRAnswerBodyMap{113_8}{l_q113_8}
+\TJRAnswerBodyMap{113_9}{l_q113_9}
+\TJRAnswerBodyMap{113_10}{l_q113_10}
+\TJRAnswerBodyMap{113_11}{l_q113_11}
+\TJRAnswerBodyMap{114_1}{l_q114_1}
+\TJRAnswerBodyMap{114_2}{l_q114_2}
+\TJRAnswerBodyMap{114_3}{l_q114_3}
+\TJRAnswerBodyMap{114_4}{l_q114_4}
+\TJRAnswerBodyMap{114_5}{l_q114_5}
+\TJRAnswerBodyMap{114_6}{l_q114_6}
+\TJRAnswerBodyMap{114_7}{l_q114_7}
+\TJRAnswerBodyMap{114_8}{l_q114_8}
+\TJRAnswerBodyMap{115_1}{l_c11s5_q01}
+\TJRAnswerBodyMap{115_2}{l_c11s5_q02}
+\TJRAnswerBodyMap{115_3}{l_c11s5_q03}
+\TJRAnswerBodyMap{115_4}{l_c11s5_q04}
+\TJRAnswerBodyMap{116_1}{l_q116_1}
+\TJRAnswerBodyMap{116_2}{l_q116_2}
+\TJRAnswerBodyMap{116_3}{l_q116_3}
+\TJRAnswerBodyMap{116_4}{l_q116_4}
+\TJRAnswerBodyMap{116_5}{l_q116_5}
+\TJRAnswerBodyMap{117_1}{l_q117_1}
+\TJRAnswerBodyMap{117_2}{l_q117_2}
+\TJRAnswerBodyMap{117_3}{l_q117_3}
+\TJRAnswerBodyMap{117_4}{l_q117_4}
+\TJRAnswerBodyMap{117_5}{l_q117_5}
+\TJRAnswerBodyMap{117_6}{l_q117_6}
+\TJRAnswerBodyMap{117_7}{l_q117_7}
+\TJRAnswerBodyMap{11review_1}{l_c11_review_q01}
+\TJRAnswerBodyMap{11review_2}{l_c11_review_q02}
+\TJRAnswerBodyMap{11review_3}{l_c11_review_q03}
+\TJRAnswerBodyMap{11review_4}{l_c11_review_q04}
+\TJRAnswerBodyMap{11review_5}{l_c11_review_q05}
+\TJRAnswerBodyMap{11review_6}{l_c11_review_q06}
+\TJRAnswerBodyMap{11review_7}{l_c11_review_q07}
+\TJRAnswerBodyMap{11review_8}{l_c11_review_q08}
+\TJRAnswerBodyMap{11review_9}{l_c11_review_q09}
+\TJRAnswerBodyMap{11review_10}{l_c11_review_q10}
+\TJRAnswerBodyMap{11review_11}{l_c11_review_q11}
+\TJRAnswerBodyMap{121_1}{l_q121_1}
+\TJRAnswerBodyMap{121_2}{l_q121_2}
+\TJRAnswerBodyMap{121_3}{l_q121_3}
+\TJRAnswerBodyMap{121_4}{l_q121_4}
+\TJRAnswerBodyMap{122_1}{l_q122_1}
+\TJRAnswerBodyMap{122_2}{l_q122_2}
+\TJRAnswerBodyMap{122_3}{l_q122_3}
+\TJRAnswerBodyMap{122_4}{l_q122_4}
+\TJRAnswerBodyMap{122_5}{l_q122_5}
+\TJRAnswerBodyMap{123_1}{l_q123_1}
+\TJRAnswerBodyMap{123_2}{l_q123_2}
+\TJRAnswerBodyMap{124_1}{l_c12s4_q01}
+\TJRAnswerBodyMap{124_2}{l_c12s4_q02}
+\TJRAnswerBodyMap{124_3}{l_c12s4_q03}
+\TJRAnswerBodyMap{124_4}{l_c12s4_q04}
+\TJRAnswerBodyMap{124_5}{l_c12s4_q05}
+\TJRAnswerBodyMap{124_6}{l_c12s4_q06}
+\TJRAnswerBodyMap{125_1}{l_q125_1}
+\TJRAnswerBodyMap{125_2}{l_q125_2}
+\TJRAnswerBodyMap{125_3}{l_q125_3}
+\TJRAnswerBodyMap{125_4}{l_q125_4}
+\TJRAnswerBodyMap{125_5}{l_q125_5}
+\TJRAnswerBodyMap{125_6}{l_q125_6}
+\TJRAnswerBodyMap{126_1}{l_c12s6_q01}
+\TJRAnswerBodyMap{126_2}{l_c12s6_q02}
+\TJRAnswerBodyMap{126_3}{l_c12s6_q03}
+\TJRAnswerBodyMap{126_4}{l_c12s6_q04}
+\TJRAnswerBodyMap{127_1}{l_q127_1}
+\TJRAnswerBodyMap{127_2}{l_q127_2}
+\TJRAnswerBodyMap{127_3}{l_q127_3}
+\TJRAnswerBodyMap{127_4}{l_q127_4}
+\TJRAnswerBodyMap{127_5}{l_q127_5}
+\TJRAnswerBodyMap{127_6}{l_q127_6}
+\TJRAnswerBodyMap{127_7}{l_q127_7}
+\TJRAnswerBodyMap{128_1}{l_q128_1}
+\TJRAnswerBodyMap{128_2}{l_q128_2}
+\TJRAnswerBodyMap{128_3}{l_q128_3}
+\TJRAnswerBodyMap{128_4}{l_q128_4}
+\TJRAnswerBodyMap{12review_1}{l_c12_review_q01}
+\TJRAnswerBodyMap{12review_2}{l_c12_review_q02}
+\TJRAnswerBodyMap{12review_3}{l_c12_review_q03}
+\TJRAnswerBodyMap{12review_4}{l_c12_review_q04}
+\TJRAnswerBodyMap{12review_5}{l_c12_review_q05}
+\TJRAnswerBodyMap{12review_6}{l_c12_review_q06}
+\TJRAnswerBodyMap{12review_7}{l_c12_review_q07}
+\TJRAnswerBodyMap{12review_8}{l_c12_review_q08}
+\TJRAnswerBodyMap{12review_9}{l_c12_review_q09}
+\TJRAnswerBodyMap{12review_10}{l_c12_review_q10}
+\TJRAnswerBodyMap{12review_11}{l_c12_review_q11}
+\TJRAnswerBodyMap{12review_12}{l_c12_review_q12}
+\TJRAnswerBodyMap{12review_13}{l_c12_review_q13}

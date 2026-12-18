@@ -1,0 +1,35 @@
+按梯形法公式 \eqref{u_c5s1_eq05} 求得近似值为
+\[S_1=3.139\,93,\]
+按抛物线法公式 \eqref{u_c5s1_eq06} 求得近似值为
+\[S_2=3.141\,59.\]
+本例所给积分的精确值为
+\[\int_0^1\frac4{1+x^2}\,\mathrm dx=\pi=3.141\,592\,6\cdots,\]
+用 \(S_2\) 作为所给积分的近似值，误差小于 \(10^{-5}\)．
+\end{proof}\end{example}
+计算定积分的近似值的方法很多，这里不再作介绍．随着计算机应用的普及，定积分的近似计算已变得更为方便，现在已有很多现成的数学软件可用于定积分的近似计算．
+
+\subsection{定积分的性质}\label{u_c5s1_properties}
+为了以后计算及应用方便起见，对定积分作以下两点补充规定：
+\begin{enumerate}[label=（\arabic*）]
+\item\label{u_c5s1_convention01} 当 \(b=a\) 时，\(\displaystyle\int_a^a f(x)\,\mathrm dx=0\)；
+\item\label{u_c5s1_convention02} 当 \(a>b\) 时，\(\displaystyle\int_a^b f(x)\,\mathrm dx=-\int_b^a f(x)\,\mathrm dx\)．
+\end{enumerate}
+由上式可知，交换定积分的上下限时，定积分的绝对值不变而符号相反．
+
+下面讨论定积分的性质．下列各性质中积分上下限的大小，如不特别指明，均不加限制，并假定各性质中所列出的定积分都是存在的．
+\begin{property}\label{u_c5s1_prop01} 设 \(\alpha\) 与 \(\beta\) 均为常数，则
+\[\int_a^b[\alpha f(x)+\beta g(x)]\,\mathrm dx
+=\alpha\int_a^b f(x)\,\mathrm dx+\beta\int_a^b g(x)\,\mathrm dx.\]
+\end{property}
+\begin{proof}
+\begin{align*}
+\int_a^b[\alpha f(x)+\beta g(x)]\,\mathrm dx
+&=\lim_{\lambda\to0}\sum_{i=1}^n[\alpha f(\xi_i)+\beta g(\xi_i)]\Delta x_i\\
+&=\lim_{\lambda\to0}\alpha\sum_{i=1}^n f(\xi_i)\Delta x_i+\lim_{\lambda\to0}\beta\sum_{i=1}^n g(\xi_i)\Delta x_i\\
+&=\alpha\int_a^b f(x)\,\mathrm dx+\beta\int_a^b g(x)\,\mathrm dx.
+\end{align*}
+\end{proof}
+\hyperref[u_c5s1_prop01]{性质 1} 对于任意有限个函数的线性组合也是成立的．
+\begin{property}\label{u_c5s1_prop02} 设 \(a<c<b\)，则
+\[\int_a^b f(x)\,\mathrm dx=\int_a^c f(x)\,\mathrm dx+\int_c^b f(x)\,\mathrm dx.\]
+\end{property}

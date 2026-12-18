@@ -1,0 +1,59 @@
+% Original printed folio 060; native LaTeX. No forced page break.
+% 原印60，物理75；开头仍属例4。
+
+\par\noindent 这里 $\displaystyle\lim_{x\to1}f(x)=\lim_{x\to1}x=1$，但 $f(1)=\dfrac12$，所以\par
+
+
+\[\lim_{x\to1}f(x)\ne f(1).\]
+
+
+\par\noindent 因此，点 $x=1$ 是函数 $f(x)$ 的间断点（\hyperref[u_c1s8_redefined_curve]{图 1-37}）．但如果改变函数 $f(x)$ 在 $x=1$ 处的定义：令 $f(1)=1$，那么 $f(x)$ 在 $x=1$ 成为连续．所以 $x=1$ 也称为该函数的可去间断点．\par
+
+\end{example}
+
+
+\par\noindent \begin{minipage}[t]{0.4700\linewidth}
+
+\centering
+\setcounter{figure}{36}
+\input{figures/redefined-hole.tex}
+\captionof{figure}{}\label{u_c1s8_redefined_curve}
+
+\end{minipage}\hfill\begin{minipage}[t]{0.4700\linewidth}
+
+\centering
+\setcounter{figure}{37}
+\input{figures/01f1371679-jump.tex}
+\captionof{figure}{}\label{u_c1s8_jump_curve}
+
+\end{minipage}\hfill\par
+%
+
+
+
+\setcounter{example}{4}
+\begin{example}
+\label{u_c1s8_q_ex5}函数
+
+\[f(x)=\begin{cases}
+x-1,&x<0,\\
+0,&x=0,\\
+x+1,&x>0.
+\end{cases}\]
+
+
+\par\noindent 这里，当 $x\to0$ 时，\par
+
+
+\[\begin{aligned}
+\lim_{x\to0^-}f(x)&=\lim_{x\to0^-}(x-1)=-1,\\
+\lim_{x\to0^+}f(x)&=\lim_{x\to0^+}(x+1)=1.
+\end{aligned}\]
+
+
+\par\noindent 左极限与右极限虽都存在，但不相等，故极限 $\displaystyle\lim_{x\to0}f(x)$ 不存在，所以点 $x=0$ 是函数 $f(x)$ 的间断点（\hyperref[u_c1s8_jump_curve]{图 1-38}）．因 $y=f(x)$ 的图形在 $x=0$ 处产生跳跃现象，我们称 $x=0$ 为函数 $f(x)$ 的\CJKunderwave{跳跃间断点}．\par
+
+\end{example}
+
+
+\par 上面举了一些间断点的例子．通常把间断点分成两类：如果 $x_0$ 是函数 $f(x)$ 的间断点，但左极限 $f(x_0^-)$ 及右极限 $f(x_0^+)$ 都存在，那么 $x_0$ 称为函数 $f(x)$ 的\CJKunderwave{第一类间断点}．不是第一类间断点的任何间断点，称为\CJKunderwave{第二类间断点}．在第一类间断点中，左、右极限相等者称为可去间断点，不相等者称为跳跃间断点．无穷间断点和振荡间断点显然是第二类间断点．\par

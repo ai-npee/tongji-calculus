@@ -1,0 +1,42 @@
+% 原印325：带星第二目；复数形式的逐步推导。
+{\ctexset{subsection/name={\texorpdfstring{\textsuperscript{*}}{*},、}}
+\subsection[* 傅里叶级数的复数形式]{\hyperref[toc]{傅里叶级数的复数形式}}\label{l_c12s8b}}
+傅里叶级数还可以用复数形式表示。在电子技术中，经常应用这种形式。
+
+设周期为 $2l$ 的周期函数 $f(x)$ 的傅里叶级数为
+\begin{equation}\label{l_e128_7}
+\frac{a_0}2+\sum_{n=1}^\infty\left(a_n\cos\frac{n\pi x}l+b_n\sin\frac{n\pi x}l\right),\tag{8-7}
+\end{equation}
+其中系数 $a_n$ 与 $b_n$ 为
+\begin{equation}\label{l_e128_8}
+\left.\begin{aligned}
+a_n&=\frac1l\int_{-l}^l f(x)\cos\frac{n\pi x}l\,\mathrm dx\quad(n=0,1,2,\cdots),\\
+b_n&=\frac1l\int_{-l}^l f(x)\sin\frac{n\pi x}l\,\mathrm dx\quad(n=1,2,3,\cdots).
+\end{aligned}\right\}\tag{8-8}
+\end{equation}
+利用\TongjiFourierExternal{l_e125_15}{欧拉公式}
+\[\cos t=\frac{\mathrm e^{t\mathrm i}+\mathrm e^{-t\mathrm i}}2,\quad
+\sin t=\frac{\mathrm e^{t\mathrm i}-\mathrm e^{-t\mathrm i}}{2\mathrm i},\]
+把 \eqref{l_e128_7} 式化为
+\begin{equation}\label{l_e128_9}
+\begin{aligned}
+&\frac{a_0}2+\sum_{n=1}^\infty\left[\frac{a_n}2\left(\mathrm e^{\frac{n\pi x}l\mathrm i}+\mathrm e^{-\frac{n\pi x}l\mathrm i}\right)-\frac{b_n\mathrm i}2\left(\mathrm e^{\frac{n\pi x}l\mathrm i}-\mathrm e^{-\frac{n\pi x}l\mathrm i}\right)\right]\\
+={}&\frac{a_0}2+\sum_{n=1}^\infty\left[\frac{a_n-b_n\mathrm i}2\mathrm e^{\frac{n\pi x}l\mathrm i}+\frac{a_n+b_n\mathrm i}2\mathrm e^{-\frac{n\pi x}l\mathrm i}\right].
+\end{aligned}\tag{8-9}
+\end{equation}
+记
+\begin{equation}\label{l_e128_10}
+\frac{a_0}2=c_0,\quad\frac{a_n-b_n\mathrm i}2=c_n,\quad\frac{a_n+b_n\mathrm i}2=c_{-n}\quad(n=1,2,3,\cdots),\tag{8-10}
+\end{equation}
+则 \eqref{l_e128_9} 式就表示为
+\[\begin{aligned}
+&c_0+\sum_{n=1}^\infty\left(c_n\mathrm e^{\frac{n\pi x}l\mathrm i}+c_{-n}\mathrm e^{-\frac{n\pi x}l\mathrm i}\right)\\
+={}&\left(c_n\mathrm e^{\frac{n\pi x}l\mathrm i}\right)_{n=0}+\sum_{n=1}^\infty\left(c_n\mathrm e^{\frac{n\pi x}l\mathrm i}+c_{-n}\mathrm e^{-\frac{n\pi x}l\mathrm i}\right).
+\end{aligned}\]
+即得\CJKunderwave{傅里叶级数的复数形式}为
+\begin{equation}\label{l_e128_11}\sum_{n=-\infty}^\infty c_n\mathrm e^{\frac{n\pi x}l\mathrm i}.\tag{8-11}\end{equation}
+为得出系数 $c_n$ 的表达式，把 \eqref{l_e128_8} 式代入 \eqref{l_e128_10} 式，得
+\[\begin{aligned}
+c_0&=\frac{a_0}2=\frac1{2l}\int_{-l}^l f(x)\,\mathrm dx;\\
+c_n&=\frac{a_n-b_n\mathrm i}2
+\end{aligned}\]

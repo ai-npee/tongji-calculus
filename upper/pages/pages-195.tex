@@ -1,0 +1,36 @@
+再以 $u=2x$ 代入，即得
+\[\int2\cos2x\mathrm{d}x=\sin2x+C.\]
+\end{proof}
+\begin{example}\label{u_c4s2_ex02}
+求 $\displaystyle\int\frac1{3+2x}\mathrm{d}x$．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{} 被积函数 $\dfrac1{3+2x}=\dfrac1u,u=3+2x$．这里缺少 $\dfrac{\mathrm{d}u}{\mathrm{d}x}=2$ 这样一个因子，但由于 $\dfrac{\mathrm{d}u}{\mathrm{d}x}$ 是个常数，故可改变系数凑出这个因子：
+\[ \frac1{3+2x}=\frac12\cdot\frac1{3+2x}\cdot2=\frac12\cdot\frac1{3+2x}(3+2x)',\]
+从而令 $u=3+2x$，便有
+\begin{align*}
+\int\frac1{3+2x}\mathrm{d}x&=\int\frac12\cdot\frac1{3+2x}(3+2x)'\mathrm{d}x=\int\frac12\cdot\frac1u\mathrm{d}u\\
+&=\frac12\ln|u|+C=\frac12\ln|3+2x|+C.
+\end{align*}
+\end{proof}
+一般地，对于积分 $\int f(ax+b)\mathrm{d}x$（$a\ne0$），总可作变换 $u=ax+b$，把它化为
+\[\int f(ax+b)\mathrm{d}x=\int\frac1a f(ax+b)\mathrm{d}(ax+b)=\frac1a\left[\int f(u)\mathrm{d}u\right]_{u=ax+b}.\]
+\begin{example}\label{u_c4s2_ex03}
+求 $\displaystyle\int\frac{x^2}{(x+2)^3}\mathrm{d}x$．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{} 令 $u=x+2$，则 $x=u-2,\mathrm{d}x=\mathrm{d}u$．于是
+\begin{align*}
+\int\frac{x^2}{(x+2)^3}\mathrm{d}x&=\int\frac{(u-2)^2}{u^3}\mathrm{d}u=\int (u^2-4u+4)u^{-3}\mathrm{d}u\\
+&=\int(u^{-1}-4u^{-2}+4u^{-3})\mathrm{d}u\\
+&=\ln|u|+4u^{-1}-2u^{-2}+C\\
+&=\ln|x+2|+\frac4{x+2}-\frac2{(x+2)^2}+C.
+\end{align*}
+\end{proof}
+\begin{example}\label{u_c4s2_ex04}
+求 $\displaystyle\int2xe^{x^2}\mathrm{d}x$．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{} 被积函数中的一个因子为 $e^{x^2}=e^u,u=x^2$，剩下的因子 $2x$ 恰好是中间变量 $u=x^2$ 的导数，于是有
+\[ \int2xe^{x^2}\mathrm{d}x=\int e^{x^2}\mathrm{d}(x^2)=\int e^u\mathrm{d}u=e^u+C=e^{x^2}+C. \]
+\end{proof}
+\begin{example}\label{u_c4s2_ex05}
+求 $\displaystyle\int x\sqrt{1-x^2}\mathrm{d}x$．
+\end{example}

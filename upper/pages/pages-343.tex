@@ -1,0 +1,29 @@
+% 原印343，图7-10紧随例4对曲线说明，不断开跨印词“周期”。
+期为 $T=\dfrac{2\pi}{k}$，角频率为 $k$．
+\begin{figure}[H]\centering
+\input{figures/figure-7-10.tex}%
+\caption{}\label{u_c7s7_fig10}
+\end{figure}
+由于 $k=\sqrt{\dfrac cm}$（见\ifcsname r@u_c7s6_ex01\endcsname\hyperref[u_c7s6_ex01]{第六节例1}\else 第六节例1\fi），它与初值条件无关，而完全由振动系统（在本例中就是弹簧和物体所组成的系统）本身所确定．因此，$k$ 又叫做系统的\CJKunderwave{固有频率}．固有频率是反映振动系统特性的一个重要参数．
+\end{proof}\end{example}
+\begin{example}\label{u_c7s7_ex05}
+在\ifcsname r@u_c7s6_ex01\endcsname\hyperref[u_c7s6_ex01]{第六节例1}\else 第六节例1\fi 中，设物体受弹簧的恢复力 $f$ 和阻力 $R$ 的作用，且在初始时刻 $t=0$ 的位置 $x=x_0$，初始速度 $\left.\dfrac{\mathrm dx}{\mathrm dt}\right|_{t=0}=v_0$，求反映物体运动规律的函数 $x=x(t)$．
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+这就是要找满足有阻尼的自由振动方程
+\begin{equation}\frac{\mathrm d^2x}{\mathrm dt^2}+2n\frac{\mathrm dx}{\mathrm dt}+k^2x=0\tag{7-7}\label{u_c7s7_eq07}\end{equation}
+及初值条件
+\[\left.x\right|_{t=0}=x_0,\ \left.\frac{\mathrm dx}{\mathrm dt}\right|_{t=0}=v_0\]
+的特解．
+
+方程 \eqref{u_c7s7_eq07} 的特征方程为 $r^2+2nr+k^2=0$，其根为
+\[r=\frac{-2n\pm\sqrt{4n^2-4k^2}}2=-n\pm\sqrt{n^2-k^2}.\]
+以下按 $n<k,n>k$ 及 $n=k$ 三种不同情形分别进行讨论．
+\begin{enumerate}[label=(\roman*),leftmargin=2em,itemsep=.1em]
+\item\label{u_c7s7_damp01} 小阻尼情形：$n<k$．
+
+特征方程的根 $r=-n\pm\omega\mathrm i$（$\omega=\sqrt{k^2-n^2}$）是一对共轭复根，所以方程 \eqref{u_c7s7_eq07} 的通解为
+\[x=\mathrm e^{-nt}(C_1\cos\omega t+C_2\sin\omega t).\]
+应用初值条件定出 $C_1=x_0,C_2=\dfrac{v_0+nx_0}{\omega}$，因此所求特解为
+\begin{equation}x=\mathrm e^{-nt}\left(x_0\cos\omega t+\frac{v_0+nx_0}{\omega}\sin\omega t\right).\tag{7-8}\label{u_c7s7_eq08}\end{equation}
+如\hyperref[u_c7s7_ex04]{例4}中所做的那样，令
+\begin{equation}x_0=A\sin\varphi,\quad \frac{v_0+nx_0}{\omega}=A\cos\varphi\ (0\leqslant\varphi<2\pi),\tag{7-9}\label{u_c7s7_eq09}\end{equation}

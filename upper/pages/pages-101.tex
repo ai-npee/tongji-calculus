@@ -1,0 +1,37 @@
+% Original printed folio 101; native LaTeX. No forced page break.
+% 原印101；例1的解续至102。
+
+\section{隐函数及由参数方程所确定的函数的导数　相关变化率}\label{u_c2s4}
+
+
+\subsection{隐函数的导数}\label{u_c2s4_implicit}
+
+
+\par 函数 $y=f(x)$ 表示两个变量 $y$ 与 $x$ 之间的对应关系，这种对应关系可以用各种不同方式表达．前面我们遇到的函数，例如 $y=\sin x$，$y=\ln x+\sqrt{1-x^2}$ 等，这种函数表达方式的特点是：等号左端是因变量的符号，而右端是含有自变量的式子，当自变量取定义域内任一值时，由这式子能确定对应的函数值．用这种方式表达的函数叫做\CJKunderwave{显函数}．有些函数的表达方式却不是这样，例如，方程\par
+
+
+\[x+y^3-1=0\]
+
+
+\par\noindent 表示一个函数，因为当变量 $x$ 在 $(-\infty,+\infty)$ 内取值时，变量 $y$ 有确定的值与之对应．例如，当 $x=0$ 时，$y=1$；当 $x=-1$ 时，$y=\sqrt[3]{2}$，等等．这样的函数称为\CJKunderwave{隐函数}．\par
+
+
+\par 一般地，如果变量 $x$ 和 $y$ 满足一个方程 $F(x,y)=0$，在一定条件下，当 $x$ 取某区间内的任一值时，相应地总有满足这方程的唯一的 $y$ 值存在，那么就说方程 $F(x,y)=0$ 在该区间内确定了一个隐函数．\par
+
+
+\par 把一个隐函数化成显函数，叫做\CJKunderwave{隐函数的显化}．例如从方程 $x+y^3-1=0$ 解出 $y=\sqrt[3]{1-x}$，就把隐函数化成了显函数．隐函数的显化有时是有困难的，甚至是不可能的．但在实际问题中，有时需要计算隐函数的导数，因此，我们希望有一种方法，不管隐函数能否显化，都能直接由方程算出它所确定的隐函数的导数来．下面通过具体例子来说明这种方法．\par
+
+\setcounter{example}{0}
+\begin{example}
+\label{u_c2s4_ex01}求由方程 $\mathrm e^y+xy-\mathrm e=0$ 所确定的隐函数的导数 $\dfrac{\mathrm dy}{\mathrm dx}$．
+
+\begin{proof}[解]
+我们把方程两边分别对 $x$ 求导数\footnote{假设方程 $F(x,y)=0$ 确定一个函数 $y=y(x)$，把 $y=y(x)$ 代入方程便得恒等式 $F[x,y(x)]\equiv0$．因此，这里说的方程两边对 $x$ 求导，是指恒等式两边对 $x$ 求导．}，注意 $y=y(x)$．方程左边对 $x$ 求导得
+
+\[\frac{\mathrm d}{\mathrm dx}(\mathrm e^y+xy-\mathrm e)=\mathrm e^y\frac{\mathrm dy}{\mathrm dx}+y+x\frac{\mathrm dy}{\mathrm dx},\]
+
+
+\par\noindent 方程右边对 $x$ 求导得\par
+
+
+\[(0)'=0.\]

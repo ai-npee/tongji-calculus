@@ -1,0 +1,57 @@
+% Original printed folio 030; native LaTeX. No forced page break.
+% 原印030；原PDF物理045；须按印号拼流，不单独编译。
+% pages-030: the example 5 proof continues without restarting.
+要使 $|f(x)-A|<\varepsilon$，只要 $|x-x_0|<\sqrt{x_0}\,\varepsilon$ 且 $x\geqslant0$，而 $x\geqslant0$ 可用 $|x-x_0|\leqslant x_0$ 保证，因此取 $\delta=\min\{x_0,\sqrt{x_0}\,\varepsilon\}$（这式子表示，$\delta$ 是 $x_0$ 和 $\sqrt{x_0}\,\varepsilon$ 两个数中较小的那个数），则当 $x$ 适合不等式 $0<|x-x_0|<\delta$ 时，对应的函数值 $\sqrt x$ 就满足不等式
+
+\[|\sqrt x-\sqrt{x_0}|<\varepsilon.\]
+
+所以
+
+\[\lim_{x\to x_0}\sqrt x=\sqrt{x_0}.\]
+
+
+\end{proof}
+
+\end{example}
+
+% pages-030: opens with root_limit.tex.
+
+\par 上述 $x\to x_0$ 时函数 $f(x)$ 的极限概念中，$x$ 是既从 $x_0$ 的左侧也从 $x_0$ 的右侧趋于 $x_0$ 的．但有时只能或只需考虑 $x$ 仅从 $x_0$ 的左侧趋于 $x_0$（记作 $x\to x_0^-$）的情形，或 $x$ 仅从 $x_0$ 的右侧趋于 $x_0$（记作 $x\to x_0^+$）的情形．在 $x\to x_0^-$ 的情形，$x$ 在 $x_0$ 的左侧，$x<x_0$．在 $\displaystyle\lim_{x\to x_0}f(x)=A$ 的定义中，把 $0<|x-x_0|<\delta$ 改为 $x_0-\delta<x<x_0$，那么 $A$ 就叫做函数 $f(x)$ 当 $x\to x_0$ 时的\CJKunderwave{左极限}，记作
+
+\[\lim_{x\to x_0^-}f(x)=A\quad\text{或}\quad f(x_0^-)=A.\]
+\par
+
+
+\par 类似地，在 $\displaystyle\lim_{x\to x_0}f(x)=A$ 的定义中，把 $0<|x-x_0|<\delta$ 改为 $x_0<x<x_0+\delta$，那么 $A$ 就叫做函数 $f(x)$ 当 $x\to x_0$ 时的\CJKunderwave{右极限}，记作
+
+\[\lim_{x\to x_0^+}f(x)=A\quad\text{或}\quad f(x_0^+)=A.\]
+\par
+
+
+\par 左极限与右极限统称为\CJKunderwave{单侧极限}．\par
+
+
+\par 根据 $x\to x_0$ 时函数 $f(x)$ 的极限的定义以及左极限和右极限的定义，容易证明：函数 $f(x)$ 当 $x\to x_0$ 时极限存在的充分必要条件是左极限及右极限各自存在并且相等，即
+
+\[f(x_0^-)=f(x_0^+).\]
+
+因此，即使 $f(x_0^-)$ 和 $f(x_0^+)$ 都存在，但若不相等，则 $\displaystyle\lim_{x\to x_0}f(x)$ 也不存在．\par
+
+\setcounter{example}{5}
+\begin{example}
+\label{u_c1s3_x6}设
+
+\[f(x)=\begin{cases}x-1,&x<0,\\0,&x=0,\\x+1,&x>0.\end{cases}\]
+
+证明：当 $x\to0$ 时 $f(x)$ 的极限不存在．
+
+\begin{proof}[证]
+仿\hyperref[u_c1s3_x3]{例 3}可证当 $x\to0$ 时 $f(x)$ 的左极限
+
+\[\lim_{x\to0^-}f(x)=\lim_{x\to0^-}(x-1)=-1,\]
+
+而右极限
+
+\[\lim_{x\to0^+}f(x)=\lim_{x\to0^+}(x+1)=1,\]
+
+因为左极限和右极限存在但不相等，所以

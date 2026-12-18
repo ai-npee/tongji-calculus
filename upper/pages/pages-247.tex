@@ -1,0 +1,33 @@
+\[\Phi(\beta)-\Phi(\alpha)=F[\varphi(\beta)]-F[\varphi(\alpha)]=F(b)-F(a).\]
+所以
+\[\begin{aligned}
+\int_a^b f(x)\,\mathrm{d}x&=F(b)-F(a)=\Phi(\beta)-\Phi(\alpha)\\
+&=\int_\alpha^\beta f[\varphi(t)]\varphi'(t)\,\mathrm{d}t.
+\end{aligned}\]
+这就证明了换元公式．
+\end{proof}
+在定积分 $\displaystyle\int_a^b f(x)\,\mathrm{d}x$ 中的 $\mathrm{d} x$，本来是整个定积分记号中不可分割的一部分，但由上述定理可知，在一定条件下，它确实可以作为微分记号来对待．这就是说，应用换元公式时，如果把 $\displaystyle\int_a^b f(x)\,\mathrm{d}x$ 中的 $x$ 换成 $\varphi(t)$，则 $\mathrm{d} x$ 就换成 $\varphi'(t)\,\mathrm{d}t$，这正好是 $x=\varphi(t)$ 的微分 $\mathrm{d} x$．
+
+应用换元公式时有两点值得注意：（1）用 $x=\varphi(t)$ 把原来变量 $x$ 代换成新变量 $t$ 时，积分限也要换成相应于新变量 $t$ 的积分限；（2）求出 $f[\varphi(t)]\varphi'(t)$ 的一个原函数 $\Phi(t)$ 后，不必像计算不定积分那样再要把 $\Phi(t)$ 变换成原来变量 $x$ 的函数，而只要把新变量 $t$ 的上、下限分别代入 $\Phi(t)$ 中然后相减就行了．
+\begin{example}\label{u_c5s3_ex01}
+计算 $\displaystyle\int_0^a\sqrt{a^2-x^2}\,\mathrm{d}x\quad(a>0)$．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+设 $x=a\sin t$，则 $\mathrm{d} x=a\cos t\,\mathrm{d}t$，
+\[\text{当 }x=0\text{ 时，取 }t=0;\quad \text{当 }x=a\text{ 时，取 }t=\frac{\pi}{2}.\]
+于是
+\[\begin{aligned}
+\int_0^a\sqrt{a^2-x^2}\,\mathrm{d}x&=a^2\int_0^{\pi/2}\cos^2 t\,\mathrm{d}t
+=\frac{a^2}{2}\int_0^{\pi/2}(1+\cos2t)\,\mathrm{d}t\\
+&=\frac{a^2}{2}\left[t+\frac12\sin2t\right]_0^{\pi/2}=\frac{\pi a^2}{4}.
+\end{aligned}\]
+\end{proof}
+换元公式也可反过来使用．为使用方便起见，把换元公式中左右两边对调位置，同时把 $t$ 改记为 $x$，而 $x$ 改记为 $t$，得
+\[\int_a^b f[\varphi(x)]\varphi'(x)\,\mathrm{d}x=\int_\alpha^\beta f(t)\,\mathrm{d}t.\]
+这样，我们可用 $t=\varphi(x)$ 来引入新变量 $t$，而 $\alpha=\varphi(a),\beta=\varphi(b)$．
+\begin{example}\label{u_c5s3_ex02}
+计算 $\displaystyle\int_0^{\pi/2}\cos^5 x\sin x\,\mathrm{d}x$．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+设 $t=\cos x$，则 $\mathrm{d} t=-\sin x\,\mathrm{d}x$，且
+\[\text{当 }x=0\text{ 时，}t=1;\quad\text{当 }x=\frac{\pi}{2}\text{ 时，}t=0.\]

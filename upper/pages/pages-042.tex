@@ -1,0 +1,75 @@
+% Original printed folio 042; native LaTeX. No forced page break.
+% 原印042；原PDF物理057；须按印号拼流，不单独编译。
+% pages-042: exact algebraic calculation continued on the same example.
+
+\[
+\begin{aligned}
+\lim_{x\to2}\frac{x^3-1}{x^2-5x+3}
+&=\frac{\lim_{x\to2}(x^3-1)}{\lim_{x\to2}(x^2-5x+3)}\\
+&=\frac{\lim_{x\to2}x^3-\lim_{x\to2}1}{\lim_{x\to2}x^2-5\lim_{x\to2}x+\lim_{x\to2}3}
+=\frac{(\lim_{x\to2}x)^3-1}{(\lim_{x\to2}x)^2-5\cdot2+3}\\
+&=\frac{2^3-1}{2^2-10+3}=\frac7{-3}=-\frac73.
+\end{aligned}
+\]
+
+
+\end{proof}
+
+\end{example}
+
+% pages-042: opening calculation in quotient_calc.tex.
+
+\par 从上面两个例题可以看出，求有理整函数（多项式）或有理分式函数当 $x\to x_0$ 的极限时，只要把 $x_0$ 代替函数中的 $x$ 就行了（对于有理分式函数，需假定这样代入后分母不等于零）．\par
+
+
+\par 事实上，设多项式
+
+\[f(x)=a_0x^n+a_1x^{n-1}+\cdots+a_n,\]
+
+则
+
+\[
+\begin{aligned}
+\lim_{x\to x_0}f(x)&=\lim_{x\to x_0}(a_0x^n+a_1x^{n-1}+\cdots+a_n)\\
+&=a_0\bigl(\lim_{x\to x_0}x\bigr)^n+a_1\bigl(\lim_{x\to x_0}x\bigr)^{n-1}+\cdots+\lim_{x\to x_0}a_n\\
+&=a_0x_0^n+a_1x_0^{n-1}+\cdots+a_n=f(x_0).
+\end{aligned}\]
+\par
+
+
+\par 又设有理分式函数
+
+\[F(x)=\frac{P(x)}{Q(x)},\]
+
+其中 $P(x),Q(x)$ 都是多项式，于是
+
+\[\lim_{x\to x_0}P(x)=P(x_0),\quad\lim_{x\to x_0}Q(x)=Q(x_0);\]
+
+如果 $Q(x_0)\ne0$，那么
+
+\[\lim_{x\to x_0}F(x)=\lim_{x\to x_0}\frac{P(x)}{Q(x)}
+=\frac{\lim_{x\to x_0}P(x)}{\lim_{x\to x_0}Q(x)}=\frac{P(x_0)}{Q(x_0)}=F(x_0).\]
+\par
+
+
+\par 但必须
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{结论}]
+\begingroup\bfseries 注意
+\endgroup
+\end{trivlist}
+：若 $Q(x_0)=0$，则关于商的极限的运算法则不能应用，那就需要特别考虑．下面我们举两个属于这种情形的例题．\par
+
+\setcounter{example}{2}
+\begin{example}
+\label{u_c1s5_e03}求 $\displaystyle\lim_{x\to3}\frac{x-3}{x^2-9}$．
+
+\begin{proof}[解]
+当 $x\to3$ 时，分子及分母的极限都是零，于是分子、分母不能分别取极限．因分子及分母有公因子 $x-3$，而 $x\to3$ 时，$x\ne3,x-3\ne0$，可约去这个不为零的公因子．所以
+
+\[\lim_{x\to3}\frac{x-3}{x^2-9}=\lim_{x\to3}\frac1{x+3}
+=\frac{\lim_{x\to3}1}{\lim_{x\to3}(x+3)}=\frac16.\]
+
+\end{proof}
+
+\end{example}

@@ -1,0 +1,71 @@
+% 原书印页 70
+% 原印70（原扫物理77）。
+
+\par\indent 我们看到\hyperref[l_ex92_6]{例\,6}中两个二阶混合偏导数相等，即 $\dfrac{\partial^2z}{\partial y\partial x}=\dfrac{\partial^2z}{\partial x\partial y}$．这不是偶然的，事实上，有下述定理．\par
+
+
+\begin{theorem*}
+\label{l_th92_mixed}如果函数 $z=f(x,y)$ 的两个二阶混合偏导数 $\dfrac{\partial^2z}{\partial y\partial x}$ 及 $\dfrac{\partial^2z}{\partial x\partial y}$ 在区域 $D$ 内连续，那么在该区域内这两个二阶混合偏导数必相等．
+\end{theorem*}
+
+
+\par\indent 换句话说，二阶混合偏导数在连续的条件下与求导的次序无关．这定理的证明从略．\par
+
+
+\par\indent 对于二元以上的函数，也可以类似地定义高阶偏导数，而且高阶混合偏导数在偏导数连续的条件下也与求导的次序无关．\par
+
+
+\begin{example}
+\label{l_ex92_7}验证函数 $z=\ln\sqrt{x^2+y^2}$ 满足方程
+ 
+\[\frac{\partial^2z}{\partial x^2}+\frac{\partial^2z}{\partial y^2}=0.\]
+\end{example}
+
+
+\begin{proof}[证]
+因为 $z=\ln\sqrt{x^2+y^2}=\dfrac12\ln(x^2+y^2)$，所以
+ 
+\[\frac{\partial z}{\partial x}=\frac{x}{x^2+y^2},\quad
+ \frac{\partial z}{\partial y}=\frac{y}{x^2+y^2},\]
+
+ 
+\[\begin{aligned}
+ \frac{\partial^2 z}{\partial x^2}&=\frac{(x^2+y^2)-x\cdot2x}{(x^2+y^2)^2}=\frac{y^2-x^2}{(x^2+y^2)^2},\\
+ \frac{\partial^2 z}{\partial y^2}&=\frac{(x^2+y^2)-y\cdot2y}{(x^2+y^2)^2}=\frac{x^2-y^2}{(x^2+y^2)^2}.
+ \end{aligned}\]
+
+ 
+\par\noindent 因此\par
+
+ 
+\[\frac{\partial^2z}{\partial x^2}+\frac{\partial^2z}{\partial y^2}=\frac{y^2-x^2}{(x^2+y^2)^2}+\frac{x^2-y^2}{(x^2+y^2)^2}=0.\]
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\begin{example}
+\label{l_ex92_8}证明函数 $u=\dfrac1r$ 满足方程
+ 
+\[\frac{\partial^2u}{\partial x^2}+\frac{\partial^2u}{\partial y^2}+\frac{\partial^2u}{\partial z^2}=0,\]
+
+ 
+\par\noindent 其中 $r=\sqrt{x^2+y^2+z^2}$．\par
+\end{example}
+
+
+\begin{proof}[证]
+
+\[\begin{aligned}
+ \frac{\partial u}{\partial x}&=-\frac1{r^2}\frac{\partial r}{\partial x}=-\frac1{r^2}\cdot\frac xr=-\frac x{r^3},\\
+ \frac{\partial^2 u}{\partial x^2}&=-\frac1{r^3}+\frac{3x}{r^4}\cdot\frac{\partial r}{\partial x}=-\frac1{r^3}+\frac{3x^2}{r^5},
+ \end{aligned}\]
+
+ 
+\par\noindent 因为函数关于自变量的对称性，所以\par
+
+ 
+\[\frac{\partial^2u}{\partial y^2}=-\frac1{r^3}+\frac{3y^2}{r^5},\quad
+ \frac{\partial^2u}{\partial z^2}=-\frac1{r^3}+\frac{3z^2}{r^5}.\]
+
+ 
+\par\noindent 因此\par

@@ -1,0 +1,36 @@
+% 原印322：承定理，(8-2)–(8-6)及证明。
+其中
+\begin{equation}\label{l_e128_2}
+\left.\begin{aligned}
+a_n&=\frac1l\int_{-l}^l f(x)\cos\frac{n\pi x}l\,\mathrm dx\quad(n=0,1,2,\cdots),\\
+b_n&=\frac1l\int_{-l}^l f(x)\sin\frac{n\pi x}l\,\mathrm dx\quad(n=1,2,3,\cdots),
+\end{aligned}\right\}\tag{8-2}
+\end{equation}
+\[C=\left\{x\,\left|\, f(x)=\frac12[f(x^-)+f(x^+)]\right.\right\}.\]
+当 $f(x)$ 为奇函数时，
+\begin{equation}\label{l_e128_3}
+f(x)=\sum_{n=1}^\infty b_n\sin\frac{n\pi x}l\quad(x\in C),\tag{8-3}
+\end{equation}
+其中
+\begin{equation}\label{l_e128_4}
+b_n=\frac2l\int_0^l f(x)\sin\frac{n\pi x}l\,\mathrm dx\quad(n=1,2,3,\cdots).\tag{8-4}
+\end{equation}
+当 $f(x)$ 为偶函数时，
+\begin{equation}\label{l_e128_5}
+f(x)=\frac{a_0}2+\sum_{n=1}^\infty a_n\cos\frac{n\pi x}l\quad(x\in C),\tag{8-5}
+\end{equation}
+其中
+\begin{equation}\label{l_e128_6}
+a_n=\frac2l\int_0^l f(x)\cos\frac{n\pi x}l\,\mathrm dx\quad(n=0,1,2,\cdots).\tag{8-6}
+\end{equation}
+\end{theorem*}
+\begin{proof}
+作变量代换 $z=\dfrac{\pi x}l$，于是区间 $-l\leqslant x\leqslant l$ 就变换成 $-\pi\leqslant z\leqslant\pi$。设函数 $f(x)=f\left(\dfrac{lz}{\pi}\right)=F(z)$，从而 $F(z)$ 是周期为 $2\pi$ 的周期函数，并且它满足\TongjiFourierExternal{l_t127_dirichlet}{收敛定理}的条件，将 $F(z)$ 展开成傅里叶级数
+\[F(z)=\frac{a_0}2+\sum_{n=1}^\infty(a_n\cos nz+b_n\sin nz),\]
+其中
+\[a_n=\frac1\pi\int_{-\pi}^\pi F(z)\cos nz\,\mathrm dz,\quad b_n=\frac1\pi\int_{-\pi}^\pi F(z)\sin nz\,\mathrm dz.\]
+在以上式子中令 $z=\dfrac{\pi x}l$，并注意到 $F(z)=f(x)$，于是有
+\[f(x)=\frac{a_0}2+\sum_{n=1}^\infty\left(a_n\cos\frac{n\pi x}l+b_n\sin\frac{n\pi x}l\right),\]
+而且
+\[a_n=\frac1l\int_{-l}^l f(x)\cos\frac{n\pi x}l\,\mathrm dx,\quad b_n=\frac1l\int_{-l}^l f(x)\sin\frac{n\pi x}l\,\mathrm dx.\]
+类似地，可以证明定理的其余部分。\renewcommand{\qedsymbol}{}\end{proof}

@@ -1,0 +1,27 @@
+\begin{tikzpicture}[x=.84cm,y=.84cm,>=Stealth,line cap=round,line join=round,font=\scriptsize]
+\draw[->] (0,0)--(4.48,0) node[below] {$x$};
+\draw[->] (0,0)--(0,4.04) node[left] {$y$};
+\node[below left,inner sep=1pt] at (0,0) {$O$};
+\coordinate (a) at (1.04,.86);
+\coordinate (one) at (1.20,1.24);
+\coordinate (two) at (1.42,1.67);
+\coordinate (i0) at (2.20,2.55);
+\coordinate (i) at (2.92,2.99);
+\coordinate (nm) at (3.72,3.25);
+\coordinate (b) at (4.29,3.31);
+\draw[line width=.65pt] plot[smooth] coordinates {(a) (one) (two) (1.69,2.04) (i0) (i) (nm) (b)};
+\draw[line width=.45pt] (i0)--(i0-|i)--(i);
+\node[below,inner sep=1pt] at (2.55,2.55) {$\Delta x_i$};
+\node[right,inner sep=1pt] at (2.92,2.71) {$\Delta y_i$};
+\coordinate (q) at (2.68,2.87);
+\draw[->,line width=.65pt] (q)--(3.04,4.07) node[above,inner sep=1pt] {$\bm F(\xi_i,\eta_i)$};
+\foreach \p in {a,one,two,i0,i,nm,b}{\fill (\p) circle (1pt);}
+\node[below,inner sep=1pt] at (a) {$A=M_0$};
+\node[right,inner sep=1pt] at (one) {$M_1$};
+\node[right,inner sep=1pt] at (two) {$M_2$};
+\node[above left,inner sep=1pt] at (i0) {$M_{i-1}$};
+\node[above,inner sep=1.2pt,yshift=1.5pt] at (i) {$M_i$};
+\node[below,inner sep=1.5pt,xshift=1.5pt] at (nm) {$M_{n-1}$};
+\node[right,inner sep=1pt] at (b) {$B=M_n$};
+\node[left,inner sep=1pt] at (1.65,1.99) {$L$};
+\end{tikzpicture}

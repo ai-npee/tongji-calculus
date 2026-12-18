@@ -1,0 +1,81 @@
+% Original printed folio 112; native LaTeX. No forced page break.
+% 原印112；主部的脚注。
+
+\par\noindent 即 $\mathrm dy$ 是 $\Delta y$ 的\CJKunderwave{主部}\footnote{设 $\alpha$ 及 $\beta$ 都是在同一个自变量的变化过程中的无穷小，如果 $\beta=\alpha+o(\alpha)$，则称 $\alpha$ 是 $\beta$ 的主部．}．又由于 $\mathrm dy=f'(x_0)\Delta x$ 是 $\Delta x$ 的线性函数，所以在 $f'(x_0)\ne0$ 的条件下，我们说 $\mathrm dy$ 是 $\Delta y$ 的\CJKunderwave{线性主部}（当 $\Delta x\to0$）．于是我们得到结论：在 $f'(x_0)\ne0$ 的条件下，以微分 $\mathrm dy=f'(x_0)\Delta x$ 近似代替增量 $\Delta y=f(x_0+\Delta x)-f(x_0)$ 时，其误差为 $o(\mathrm dy)$．因此，在 $|\Delta x|$ 很小时，有近似等式\par
+
+
+\[\Delta y\approx\mathrm dy.\]
+
+\setcounter{example}{0}
+\begin{example}
+\label{u_c2s5_ex01}求函数 $y=x^2$ 在 $x=1$ 和 $x=3$ 处的微分．
+
+\begin{proof}[解]
+函数 $y=x^2$ 在 $x=1$ 处的微分为
+
+\[\mathrm dy=\left.(x^2)'\right|_{x=1}\Delta x=2\Delta x,\]
+
+
+\par\noindent 在 $x=3$ 处的微分为\par
+
+
+\[\mathrm dy=\left.(x^2)'\right|_{x=3}\Delta x=6\Delta x.\]
+
+\end{proof}
+
+\end{example}
+
+
+\par 函数 $y=f(x)$ 在任意点 $x$ 的微分，称为\CJKunderwave{函数的微分}，记作 $\mathrm dy$ 或 $\mathrm df(x)$，即\par
+
+
+\[\mathrm dy=f'(x)\Delta x.\]
+
+
+\par 例如，函数 $y=\cos x$ 的微分为\par
+
+
+\[\mathrm dy=(\cos x)'\Delta x=-\sin x\Delta x,\]
+
+
+\par\noindent 函数 $y=\mathrm e^x$ 的微分为\par
+
+
+\[\mathrm dy=(\mathrm e^x)'\Delta x=\mathrm e^x\Delta x.\]
+
+
+\par 显然，函数的微分 $\mathrm dy=f'(x)\Delta x$ 与 $x$ 和 $\Delta x$ 有关．\par
+
+\setcounter{example}{1}
+\begin{example}
+\label{u_c2s5_ex02}求函数 $y=x^3$ 当 $x=2,\Delta x=0.02$ 时的微分．
+
+\begin{proof}[解]
+先求函数在任意点 $x$ 的微分
+
+\[\mathrm dy=(x^3)'\Delta x=3x^2\Delta x.\]
+
+
+\par\noindent 再求函数当 $x=2,\Delta x=0.02$ 时的微分\par
+
+
+\[\left.\mathrm dy\right|_{\substack{x=2\\\Delta x=0.02}}=\left.(3x^2\Delta x)\right|_{\substack{x=2\\\Delta x=0.02}}=3\cdot2^2\cdot0.02=0.24.\]
+
+\end{proof}
+
+\end{example}
+
+
+\par 通常把自变量 $x$ 的增量 $\Delta x$ 称为\CJKunderwave{自变量的微分}，记作 $\mathrm dx$，即 $\mathrm dx=\Delta x$．于是函数 $y=f(x)$ 的微分又可记作\par
+
+
+\[\mathrm dy=f'(x)\mathrm dx.\]
+
+
+\par\noindent 从而有\par
+
+
+\[\frac{\mathrm dy}{\mathrm dx}=f'(x).\]
+
+
+\par\noindent 这就是说，函数的微分 $\mathrm dy$ 与自变量的微分 $\mathrm dx$ 之商等于该函数的导数．因此，导数也叫做“\CJKunderwave{微商}”．\par

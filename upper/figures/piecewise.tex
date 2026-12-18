@@ -1,0 +1,9 @@
+\begin{tikzpicture}[x=.76cm,y=.76cm,>=Stealth,font=\footnotesize,inner sep=1pt]
+\draw[->](-.5,0)--(4.56,0) node[below left,xshift=-1pt,yshift=-1.7pt]{$x$};
+\draw[->](0,-.62)--(0,5.28) node[left,xshift=-1.7pt,yshift=-4pt]{$y$};
+\node[below left] at (0,0){$O$};
+\draw[dash pattern=on 4pt off 2pt](1,2)--(1,1.18) (1,.56)--(1,0) node[below=1pt]{$1$};
+\draw[line width=.85pt]plot[domain=0:1,samples=81,variable=\t]({\t*\t},{2*\t})--(4,5);
+\node at (1.11,.87){$y=2\sqrt{x}$};
+\node at (1.95,3.97){$y=1+x$};
+\end{tikzpicture}%

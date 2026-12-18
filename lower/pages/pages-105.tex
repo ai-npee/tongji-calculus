@@ -1,0 +1,78 @@
+% 原书印页 105
+ 
+\begin{equation}
+\left.\frac{\partial f}{\partial l}\right|_{(x_0,y_0)}
+ =f_x(x_0,y_0)\cos\alpha+f_y(x_0,y_0)\cos\beta,\tag{7-2}\label{l_e97_2}
+\end{equation}
+
+ 
+\par\noindent 其中 $\cos\alpha$ 和 $\cos\beta$ 是方向 $l$ 的方向余弦．\par
+\end{theorem*}
+
+
+\begin{proof}[证]
+由假设，$f(x,y)$ 在点 $(x_0,y_0)$ 可微分，故有
+ 
+\[\begin{aligned}
+ &f(x_0+\Delta x,y_0+\Delta y)-f(x_0,y_0)\\
+ &\qquad =f_x(x_0,y_0)\Delta x+f_y(x_0,y_0)\Delta y
+ +o\left(\sqrt{(\Delta x)^2+(\Delta y)^2}\right).
+ \end{aligned}\]
+
+ 
+\par\noindent 但点 $(x_0+\Delta x,y_0+\Delta y)$ 在以 $(x_0,y_0)$ 为始点的射线 $l$ 上时，应有 $\Delta x=t\cos\alpha,\Delta y=t\cos\beta$，$\sqrt{(\Delta x)^2+(\Delta y)^2}=t$．所以\par
+
+ 
+\[\begin{aligned}
+ &\lim_{t\to0^+}\frac{f(x_0+t\cos\alpha,y_0+t\cos\beta)-f(x_0,y_0)}{t}\\
+ &\qquad =f_x(x_0,y_0)\cos\alpha+f_y(x_0,y_0)\cos\beta.
+ \end{aligned}\]
+
+ 
+\par\noindent 这就证明了方向导数存在，且其值为\par
+
+ 
+\[\left.\frac{\partial f}{\partial l}\right|_{(x_0,y_0)}
+ =f_x(x_0,y_0)\cos\alpha+f_y(x_0,y_0)\cos\beta.\]
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\begin{example}
+\label{l_ex97_1}求函数 $z=x\mathrm e^{2y}$ 在点 $P(1,0)$ 处沿从点 $P(1,0)$ 到点 $Q(2,-1)$ 的方向的方向导数．
+\end{example}
+
+
+\begin{proof}[解]
+这里方向 $l$ 即向量 $\overrightarrow{PQ}=(1,-1)$ 的方向，与 $l$ 同向的单位向量为 $\bm{e}_l=\left(\dfrac1{\sqrt2},-\dfrac1{\sqrt2}\right)$．
+ 
+\par\indent 因为函数可微分，且\par
+
+ 
+\[\left.\frac{\partial z}{\partial x}\right|_{(1,0)}=\left.\mathrm e^{2y}\right|_{(1,0)}=1,\quad
+ \left.\frac{\partial z}{\partial y}\right|_{(1,0)}=\left.2x\mathrm e^{2y}\right|_{(1,0)}=2,\]
+
+ 
+\par\noindent 故所求方向导数为\par
+
+ 
+\[\left.\frac{\partial z}{\partial l}\right|_{(1,0)}
+ =1\cdot\frac1{\sqrt2}+2\cdot\left(-\frac1{\sqrt2}\right)=-\frac{\sqrt2}2.\]
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\par\begingroup\setlength{\emergencystretch}{3em}\indent 对于三元函数 $f(x,y,z)$ 来说，它在空间一点 $P_0(x_0,y_0,z_0)$ 沿方向 $\bm{e}_l=(\cos\alpha,\allowbreak\cos\beta,\cos\gamma)$ 的方向导数为\par\endgroup
+ 
+\begin{equation}
+\left.\frac{\partial f}{\partial l}\right|_{(x_0,y_0,z_0)}
+ =\lim_{t\to0^+}\frac{f(x_0+t\cos\alpha,y_0+t\cos\beta,z_0+t\cos\gamma)-f(x_0,y_0,z_0)}{t}.\tag{7-3}\label{l_e97_3}
+\end{equation}\par
+
+
+\par\indent 同样可以证明：如果函数 $f(x,y,z)$ 在点 $(x_0,y_0,z_0)$ 可微分，那么函数在该点沿着方向 $\bm{e}_l=(\cos\alpha,\allowbreak\cos\beta,\cos\gamma)$ 的方向导数为
+ 
+\begin{equation}
+\begin{aligned}
+ \left.\frac{\partial f}{\partial l}\right|_{(x_0,y_0,z_0)}
+ &=f_x(x_0,y_0,z_0)\cos\alpha+f_y(x_0,y_0,z_0)\cos\beta+{}\\

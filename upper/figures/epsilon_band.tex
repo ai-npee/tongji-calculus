@@ -1,0 +1,20 @@
+\begin{tikzpicture}[x=.95cm,y=1.0cm,>=Stealth,font=\footnotesize,inner sep=1pt]
+\fill[black!31](0,1.22)rectangle(3.62,1.88);
+\draw(0,1.22)--(3.62,1.22) (0,1.88)--(3.62,1.88);
+\draw[->](0,0)--(3.96,0)node[below left,yshift=-1.1pt]{$x$};
+\draw[->](0,0)--(0,2.92)node[left,yshift=-4pt]{$y$};
+\node[below left] at (0,0){$O$};
+\node[left] at (0,1.22){$A-\varepsilon$};
+\node[left] at (0,1.55){$A$};
+\node[left] at (0,1.88){$A+\varepsilon$};
+\draw[dashed](1.33,0)--(1.33,1.88) (1.73,0)--(1.73,1.55) (2.13,0)--(2.13,1.88);
+\draw[line width=.82pt](.72,.98)..controls (1.09,1.26) and (1.42,1.42)..(1.73,1.55)
+ ..controls (2.27,1.78) and (2.88,1.97)..(3.44,2.04);
+\draw[fill=white,line width=.65pt](1.73,1.55) circle[radius=1.55pt];
+\node at (2.91,2.21){$y=f(x)$};
+\node[below left] at (1.48,0){$x_0-\delta$};
+\node[below] at (1.73,0){$x_0$};
+\node[below right] at (1.98,0){$x_0+\delta$};
+\node[above=1.8pt] at (1.52,0){$\delta$};
+\node[above=1.8pt] at (1.94,0){$\delta$};
+\end{tikzpicture}%

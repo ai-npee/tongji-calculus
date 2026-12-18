@@ -1,0 +1,34 @@
+另一方面，因上述有向曲面 \(\Sigma\) 的法向量的方向余弦为
+\[\cos\alpha=\frac{-z_x}{\sqrt{1+z_x^2+z_y^2}},\quad
+ \cos\beta=\frac{-z_y}{\sqrt{1+z_x^2+z_y^2}},\quad
+ \cos\gamma=\frac{1}{\sqrt{1+z_x^2+z_y^2}},\]
+故由对面积的\hyperref[l_e114_2]{曲面积分计算公式}有
+\[\iint_\Sigma R(x,y,z)\cos\gamma\,\mathrm dS
+=\iint_{D_{xy}}R[x,y,z(x,y)]\,\mathrm dx\,\mathrm dy.\]
+由此可见，有
+\begin{equation}\iint_\Sigma R(x,y,z)\,\mathrm dx\,\mathrm dy=\iint_\Sigma R(x,y,z)\cos\gamma\,\mathrm dS.\tag{5-6}\label{l_c11s5_eq06}\end{equation}
+如果 \(\Sigma\) 取下侧，那么由式 \eqref{l_c11s5_eq03p} 有
+\[\iint_\Sigma R(x,y,z)\,\mathrm dx\,\mathrm dy=-\iint_{D_{xy}}R[x,y,z(x,y)]\,\mathrm dx\,\mathrm dy.\]
+但这时 \(\cos\gamma=\dfrac{-1}{\sqrt{1+z_x^2+z_y^2}}\)，因此 \eqref{l_c11s5_eq06} 式仍成立．
+
+类似地可推得
+\begin{align}
+\iint_\Sigma P(x,y,z)\,\mathrm dy\,\mathrm dz&=\iint_\Sigma P(x,y,z)\cos\alpha\,\mathrm dS,\tag{5-7}\label{l_c11s5_eq07}\\
+\iint_\Sigma Q(x,y,z)\,\mathrm dz\,\mathrm dx&=\iint_\Sigma Q(x,y,z)\cos\beta\,\mathrm dS.\tag{5-8}\label{l_c11s5_eq08}
+\end{align}
+合并 \eqref{l_c11s5_eq06}、\eqref{l_c11s5_eq07}、\eqref{l_c11s5_eq08} 三式，得两类曲面积分之间的如下联系：
+\begin{equation}\tag{5-9}\label{l_c11s5_eq09}
+\begin{aligned}
+&\iint_\Sigma P\,\mathrm dy\,\mathrm dz+Q\,\mathrm dz\,\mathrm dx+R\,\mathrm dx\,\mathrm dy\\
+&\quad=\iint_\Sigma(P\cos\alpha+Q\cos\beta+R\cos\gamma)\,\mathrm dS,
+\end{aligned}
+\end{equation}
+其中 \(\cos\alpha,\cos\beta\) 与 \(\cos\gamma\) 是有向曲面 \(\Sigma\) 在点 \((x,y,z)\) 处的法向量的方向余弦．
+
+两类曲面积分之间的联系也可写成如下的向量形式：
+\begin{equation}\iint_\Sigma\bm A\cdot\mathrm d\bm S
+=\iint_\Sigma \bm A\cdot\bm n\,\mathrm dS\tag{5-10}\label{l_c11s5_eq10}\end{equation}
+或
+\begin{equation}\iint_\Sigma\bm A\cdot\mathrm d\bm S
+=\iint_\Sigma A_n\,\mathrm dS,\tag{5-10\ensuremath{^\prime}}\label{l_c11s5_eq10p}\end{equation}
+其中 \(\bm A=(P,Q,R)\)，\(\bm n=(\cos\alpha,\cos\beta,\cos\gamma)\) 为有向曲面 \(\Sigma\) 在点 \((x,y,z)\) 处的单位法向量，\(\mathrm d\bm S=\bm n\,\mathrm dS=(\mathrm dy\,\mathrm dz,\mathrm dz\,\mathrm dx,\mathrm dx\,\mathrm dy)\) 称为\CJKunderwave{有向曲面元}，\(A_n\) 为向量 \(\bm A\) 在向量 \(\bm n\) 上的投影．

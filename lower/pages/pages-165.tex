@@ -1,0 +1,28 @@
+$xOy$ 面上的投影（\hyperref[l_f10_35]{图10-35}）．这样的三个数 $r,\varphi$ 和 $\theta$ 叫做点 $M$ 的\CJKunderwave{球面坐标}，这里 $r,\varphi$ 和 $\theta$ 的变化范围为
+\[0\leqslant r<+\infty,\qquad0\leqslant\varphi\leqslant\pi,\qquad0\leqslant\theta\leqslant2\pi.\]
+三组坐标面分别为
+
+$r=$常数，即以原点为心的球面；
+
+$\varphi=$常数，即以原点为顶点、$z$ 轴为轴的圆锥面；
+
+$\theta=$常数，即过 $z$ 轴的半平面．
+
+设点 $M$ 在 $xOy$ 面上的投影为 $P$，点 $P$ 在 $x$ 轴上的投影为 $A$，则 $OA=x,AP=y,PM=z$．又
+\[OP=r\sin\varphi,\qquad z=r\cos\varphi.\]
+因此，点 $M$ 的直角坐标与球面坐标的关系为
+\begin{equation}\label{l_e103_6}\begin{cases}
+x=OP\cos\theta=r\sin\varphi\cos\theta,\\
+y=OP\sin\theta=r\sin\varphi\sin\theta,\\
+z=r\cos\varphi.\end{cases}\tag{3-6}\end{equation}
+\begin{center}\begin{minipage}{.49\linewidth}\centering\captionsetup{type=figure}\adjustbox{max width=\linewidth}{\input{figures/ch10s03-fig-35.tex}}\caption{}\label{l_f10_35}\end{minipage}\end{center}
+为了把三重积分中的变量从直角坐标变换为球面坐标，用三组坐标面 $r=$常数，$\varphi=$常数，$\theta=$常数把积分区域 $\Omega$ 分成许多小闭区域．考虑由 $r,\varphi$ 和 $\theta$ 各取得微小增量 $\mathrm dr,\mathrm d\varphi$ 和 $\mathrm d\theta$ 所成的六面体的体积（\hyperref[l_f10_36]{图10-36}）．不计高阶无穷小，可把这个六面体看做长方体，其经线方向的长为 $r\mathrm d\varphi$，纬线方向的宽为 $r\sin\varphi\mathrm d\theta$，向径方向的高为 $\mathrm dr$，于是得
+\[\mathrm dv=r^2\sin\varphi\,\mathrm dr\mathrm d\varphi\mathrm d\theta,\]
+这就是\CJKunderwave{球面坐标系中的体积元素}．再注意到关系式 \eqref{l_e103_6}，就有
+\begin{equation}\label{l_e103_7}\iiint_\Omega f(x,y,z)\,\mathrm dx\mathrm dy\mathrm dz=\iiint_\Omega F(r,\varphi,\theta)r^2\sin\varphi\,\mathrm dr\mathrm d\varphi\mathrm d\theta,\tag{3-7}\end{equation}
+其中 $F(r,\varphi,\theta)=f(r\sin\varphi\cos\theta,r\sin\varphi\sin\theta,r\cos\varphi)$．\eqref{l_e103_7} 式就是把三重积分的变量从直角坐标变换为球面坐标的公式．
+
+\begin{center}\begin{minipage}{.49\linewidth}\centering\captionsetup{type=figure}\adjustbox{max width=\linewidth}{\input{figures/ch10s03-fig-36.tex}}\caption{}\label{l_f10_36}\end{minipage}\end{center}
+要计算变量变换为球面坐标后的三重积分，可把它化为对 $r$、对 $\varphi$ 及对 $\theta$ 的三次积分．
+
+{\setlength{\emergencystretch}{2em}若积分区域 $\Omega$ 的边界曲面是一个包围原点在内的闭曲面，其球面坐标方程为\allowbreak{} $r=r(\varphi,\theta)$，则\par}

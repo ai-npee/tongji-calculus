@@ -1,0 +1,21 @@
+度 \(\Delta x_i\) 的乘积 \(f(\xi_i)\Delta x_i\)（\(i=1,2,\ldots,n\)），并作出和
+\begin{equation}S=\sum_{i=1}^n f(\xi_i)\Delta x_i.\tag{1-1}\label{u_c5s1_eq01}\end{equation}
+记 \(\lambda=\max\{\Delta x_1,\Delta x_2,\ldots,\Delta x_n\}\)，如果当 \(\lambda\to0\) 时，这和的极限总存在，且与闭区间 \([a,b]\) 的分法及点 \(\xi_i\) 的取法无关，那么称这个极限 \(I\) 为函数 \(f(x)\) 在区间 \([a,b]\) 上的\CJKunderwave{定积分}（简称\CJKunderwave{积分}），记作 \(\displaystyle\int_a^b f(x)\,\mathrm dx\)，即
+\begin{equation}\int_a^b f(x)\,\mathrm dx=I=\lim_{\lambda\to0}\sum_{i=1}^n f(\xi_i)\Delta x_i,\tag{1-2}\label{u_c5s1_eq02}\end{equation}
+其中 \(f(x)\) 叫做\CJKunderwave{被积函数}，\(f(x)\,\mathrm dx\) 叫做\CJKunderwave{被积表达式}，\(x\) 叫做\CJKunderwave{积分变量}，\(a\) 叫做\CJKunderwave{积分下限}，\(b\) 叫做\CJKunderwave{积分上限}，\([a,b]\) 叫做\CJKunderwave{积分区间}．
+\end{definition*}
+利用“\(\varepsilon\)-\(\delta\)”的说法，上述定积分的定义可以表述如下：
+
+设有常数 \(I\)，如果对于任意给定的正数 \(\varepsilon\)，总存在一个正数 \(\delta\)，使得对于区间 \([a,b]\) 的任何分法，不论 \(\xi_i\) 在 \([x_{i-1},x_i]\) 中怎样选取，只要 \(\lambda=\max\{\Delta x_1,\ldots,\Delta x_n\}<\delta\)，总有
+\[\left|\sum_{i=1}^n f(\xi_i)\Delta x_i-I\right|<\varepsilon\]
+成立，那么称 \(I\) 是 \(f(x)\) 在区间 \([a,b]\) 上的定积分，记作 \(\displaystyle\int_a^b f(x)\,\mathrm dx\)．
+
+\textbf{注意}\quad 当和式 \(\displaystyle\sum_{i=1}^n f(\xi_i)\Delta x_i\) 的极限存在时，其极限 \(I\) 仅与被积函数 \(f(x)\) 及积分区间 \([a,b]\) 有关．如果既不改变被积函数 \(f\)，也不改变积分区间 \([a,b]\)，而只把积分变量 \(x\) 改写成其他字母，例如 \(t\) 或 \(u\)，那么，这时和的极限 \(I\) 不变，也就是定积分的值不变，即
+\[\int_a^b f(x)\,\mathrm dx=\int_a^b f(t)\,\mathrm dt=\int_a^b f(u)\,\mathrm du.\]
+这就是说，定积分的值只与被积函数及积分区间有关，而与积分变量的记法无关．
+
+和式 \(\displaystyle\sum_{i=1}^n f(\xi_i)\Delta x_i\) 通常称为 \(f(x)\) 的\CJKunderwave{积分和}．如果 \(f(x)\) 在 \([a,b]\) 上的定积分存在，那么就说 \(f(x)\) 在 \([a,b]\) 上\CJKunderwave{可积}．
+
+对于定积分，有这样一个重要问题：函数 \(f(x)\) 在 \([a,b]\) 上满足怎样的条件，\(f(x)\) 在 \([a,b]\) 上一定可积？这个问题我们不作深入讨论，而只给出以下两个充分条件：
+\begin{theorem}\label{u_c5s1_thm1} 设 \(f(x)\) 在区间 \([a,b]\) 上连续，则 \(f(x)\) 在 \([a,b]\) 上可积．\end{theorem}
+\begin{theorem}\label{u_c5s1_thm2} 设 \(f(x)\) 在区间 \([a,b]\) 上有界，且只有有限个间断点，则 \(f(x)\) 在 \([a,%

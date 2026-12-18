@@ -1,0 +1,16 @@
+\begin{tikzpicture}[x=.79cm,y=.78cm,>=Latex,font=\small]
+\draw[thick] (0,0)--(3.6,1.43) (0,0)--(3.6,-1.43);
+\draw[thick] (3.6,0) ellipse[x radius=.48,y radius=1.43];
+\draw (3.6,0)--(3.6,1.43) node[midway,right]{$r$};
+\fill[black!48] (1.85,.74)--(2.25,.89)--(2.25,-.89)--(1.85,-.74)--cycle;
+\filldraw[fill=black!52,thick] (1.85,0) ellipse[x radius=.25,y radius=.74];
+\filldraw[fill=black!29,thick] (2.25,0) ellipse[x radius=.31,y radius=.89];
+\draw[thick] (1.85,.74)--(2.25,.89) (1.85,-.74)--(2.25,-.89);
+\draw[->] (0,0)--(4.4,0) node[below]{$x$};
+\draw[->] (0,-1.57)--(0,1.78) node[left]{$y$};
+\node[below left,inner sep=1pt] at (0,0){$O$};
+\node[above,inner sep=1pt] at (3.6,1.43){$P(h,r)$};
+\node[below,inner sep=1pt] at (3.66,-.19){$h$};
+\node[below left,inner sep=.5pt] at (1.85,0){$x$};
+\node[below right,inner sep=.5pt,fill=white] at (2.25,0){$x+\mathrm{d}x$};
+\end{tikzpicture}

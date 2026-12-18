@@ -1,0 +1,30 @@
+% 原印243。
+\begin{example}\label{u_c5s2_ex07}
+设 $f(x)$ 在 $[0,+\infty)$ 内连续且 $f(x)>0$．证明函数
+\[F(x)=\frac{\displaystyle\int_0^x tf(t)\,\mathrm dt}{\displaystyle\int_0^x f(t)\,\mathrm dt}\]
+在 $(0,+\infty)$ 内为单调增加函数．
+\begin{proof}[证]\renewcommand{\qedsymbol}{}
+由公式 \eqref{u_c5s2_eq02}，得
+\[\frac{\mathrm d}{\mathrm dx}\int_0^x tf(t)\,\mathrm dt=xf(x),\qquad\frac{\mathrm d}{\mathrm dx}\int_0^xf(t)\,\mathrm dt=f(x).\]
+故
+\begin{align*}
+F'(x)&=\frac{xf(x)\displaystyle\int_0^xf(t)\,\mathrm dt-f(x)\displaystyle\int_0^xtf(t)\,\mathrm dt}{\left(\displaystyle\int_0^xf(t)\,\mathrm dt\right)^2}\\
+&=\frac{f(x)\displaystyle\int_0^x(x-t)f(t)\,\mathrm dt}{\left(\displaystyle\int_0^xf(t)\,\mathrm dt\right)^2}.
+\end{align*}
+按假设，当 $0<t<x$ 时 $f(t)>0$，$(x-t)f(t)>0$，按\hyperref[u_c5s2_ex06]{例6}所述积分中值定理可知
+\[\int_0^x f(t)\,\mathrm dt>0,\qquad \int_0^x (x-t)f(t)\,\mathrm dt>0,\]
+所以 $F'(x)>0$（$x>0$），从而 $F(x)$ 在 $(0,+\infty)$ 内为单调增加函数．
+\end{proof}\end{example}
+\begin{example}\label{u_c5s2_ex08}
+求 $\displaystyle\lim_{x\to0}\frac{\displaystyle\int_{\cos x}^1\mathrm e^{-t^2}\,\mathrm dt}{x^2}$．
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+易知这是一个 $\dfrac00$ 型的未定式，我们利用洛必达法则来计算．分子可写成
+\[-\int_1^{\cos x}\mathrm e^{-t^2}\,\mathrm dt,\]
+它是以 $\cos x$ 为上限的积分，作为 $x$ 的函数可看成是以 $u=\cos x$ 为中间变量的复合函数，故由公式 \eqref{u_c5s2_eq02} 有
+\begin{align*}
+\frac{\mathrm d}{\mathrm dx}\int_{\cos x}^1\mathrm e^{-t^2}\,\mathrm dt
+&=-\frac{\mathrm d}{\mathrm dx}\int_1^{\cos x}\mathrm e^{-t^2}\,\mathrm dt\\
+&=-\left.\frac{\mathrm d}{\mathrm du}\int_1^u\mathrm e^{-t^2}\,\mathrm dt\right|_{u=\cos x}\cdot(\cos x)'\\
+&=-\mathrm e^{-\cos^2x}\cdot(-\sin x)=\sin x\,\mathrm e^{-\cos^2x}.
+\end{align*}
+因此

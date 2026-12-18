@@ -1,0 +1,29 @@
+% 原印312，“二、”之前的星号按原印保留。
+\begingroup
+\ctexset{subsection/name={\textsuperscript{*},、}}
+\subsection{可化为齐次的方程}\label{u_c7s3_reducible}
+\endgroup
+方程
+\begin{equation}
+\frac{\mathrm dy}{\mathrm dx}=\frac{ax+by+c}{a_1x+b_1y+c_1}\tag{3-3}\label{u_c7s3_eq03}
+\end{equation}
+当 $c=c_1=0$ 时是齐次的，否则不是齐次的．在非齐次的情形，可用下列变换把它化为齐次方程：令
+\[x=X+h,\ y=Y+k,\]
+其中 $h$ 及 $k$ 是待定的常数．于是
+\[\mathrm dx=\mathrm dX,\ \mathrm dy=\mathrm dY,\]
+从而方程 \eqref{u_c7s3_eq03} 成为
+\[\frac{\mathrm dY}{\mathrm dX}=\frac{aX+bY+ah+bk+c}{a_1X+b_1Y+a_1h+b_1k+c_1}.\]
+如果方程组
+\[\begin{cases}ah+bk+c=0,\\ a_1h+b_1k+c_1=0\end{cases}\]
+的系数行列式 $\begin{vmatrix}a&b\\a_1&b_1\end{vmatrix}\ne0$，即 $\dfrac{a_1}{a}\ne\dfrac{b_1}{b}$，那么可以定出 $h$ 及 $k$ 使它们满足上述方程组．这样，方程 \eqref{u_c7s3_eq03} 便化为齐次方程
+\[\frac{\mathrm dY}{\mathrm dX}=\frac{aX+bY}{a_1X+b_1Y}.\]
+求出这齐次方程的通解后，在通解中以 $x-h$ 代 $X$，$y-k$ 代 $Y$，便得方程 \eqref{u_c7s3_eq03} 的通解．
+
+当 $\dfrac{a_1}{a}=\dfrac{b_1}{b}$ 时，$h$ 及 $k$ 无法求得，因此上述方法不能应用．但这时令 $\dfrac{a_1}{a}=\dfrac{b_1}{b}=\lambda$，从而方程 \eqref{u_c7s3_eq03} 可写成
+\[\frac{\mathrm dy}{\mathrm dx}=\frac{ax+by+c}{\lambda(ax+by)+c_1}.\]
+引入新变量 $v=ax+by$，则
+\[\frac{\mathrm dv}{\mathrm dx}=a+b\frac{\mathrm dy}{\mathrm dx}\quad\text{或}\quad
+\frac{\mathrm dy}{\mathrm dx}=\frac1b\left(\frac{\mathrm dv}{\mathrm dx}-a\right).\]
+于是方程 \eqref{u_c7s3_eq03} 成为
+\[\frac1b\left(\frac{\mathrm dv}{\mathrm dx}-a\right)=\frac{v+c}{\lambda v+c_1},\]
+这是可分离变量的方程．

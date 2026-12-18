@@ -1,0 +1,81 @@
+% Original printed folio 012; native LaTeX. No forced page break.
+% 原印012；原PDF物理027；须按印号拼流，不单独编译。
+% pages-012: proof is a child of the single example on pages-011.
+
+\begin{proof}[证]
+先分析如下：假若这样的 $g(x),h(x)$ 存在，使得
+
+\begin{equation}
+f(x)=g(x)+h(x),
+\tag{1-1}\label{u_c1s1_sum}
+\end{equation}
+
+且
+
+\[g(-x)=g(x),h(-x)=-h(x).\]
+
+于是有
+
+\begin{equation}
+f(-x)=g(-x)+h(-x)=g(x)-h(x).
+\tag{1-2}\label{u_c1s1_difference}
+\end{equation}
+
+利用\hyperref[u_c1s1_sum]{(1-1)}、\hyperref[u_c1s1_difference]{(1-2)}式，就可作出 $g(x),h(x)$．这就启发我们作如下证明：
+
+\par 作
+
+\[g(x)=\frac12[f(x)+f(-x)],h(x)=\frac12[f(x)-f(-x)].\]
+
+则
+
+\[\begin{gathered}
+g(x)+h(x)=f(x),\\
+g(-x)=\frac12[f(-x)+f(x)]=g(x),\\
+h(-x)=\frac12[f(-x)-f(x)]=-h(x).
+\end{gathered}\]
+
+证毕．\par
+
+\end{proof}
+
+
+\end{example}
+
+% pages-012: initial continuation in parity_proof.tex
+
+\subsubsection{初等函数}\label{u_c1s1_elementary}
+
+
+\par 在初等数学中已经讲过下面几类函数：\par
+
+
+\par 幂函数：$y=x^\mu$（$\mu\in\mathbf R$ 是常数），\par
+
+
+\par 指数函数：$y=a^x$（$a>0$ 且 $a\ne 1$），\par
+
+% Future cross-reference to u_c1s6 must wait for the real section.
+
+\par 对数函数：$y=\log_a x$（$a>0$ 且 $a\ne 1$，特别当 $a=\mathrm e$\footnote{$\mathrm e$ 是一个无理数，这个数的意义见本章第六节．} 时，记为 $y=\ln x$），\par
+
+
+\par 三角函数：如 $y=\sin x,y=\cos x,y=\tan x$ 等，\par
+
+
+\par 反三角函数：如 $y=\arcsin x,y=\arccos x,y=\arctan x$ 等．\par
+
+
+\par 以上这五类函数统称为\CJKunderwave{基本初等函数}．\par
+
+
+\par 由常数和基本初等函数经过有限次的四则运算和有限次的函数复合步骤所构成并可用一个式子表示的函数，称为\CJKunderwave{初等函数}．例如
+
+\[y=\sqrt{1-x^2},\qquad y=\sin^2 x,\qquad y=\sqrt{\cot\frac x2}\]
+
+等都是初等函数．在本课程中所讨论的函数绝大多数都是初等函数．\par
+
+
+\par 应用上常遇到以 $\mathrm e$ 为底的指数函数 $y=\mathrm e^x$ 和 $y=\mathrm e^{-x}$ 所产生的双曲函数以及它们的反函数——反双曲函数．它们的定义如下：\par
+
+% Next source unit: pages-013. The definitions belong to that page.

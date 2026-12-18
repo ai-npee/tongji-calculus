@@ -1,0 +1,20 @@
+速度场
+\[\bm v(x,y,z)=P(x,y,z)\bm i+Q(x,y,z)\bm j+R(x,y,z)\bm k,\]
+其中函数 $P,Q$ 与 $R$ 均具有一阶连续偏导数，$\Sigma$ 是闭区域 $\Omega$ 的边界曲面的外侧，$\bm n$ 是曲面 $\Sigma$ 在点 $(x,y,z)$ 处的单位法向量，则由\ifcsname r@l_c11s5_concept\endcsname\hyperref[l_c11s5_concept]{第五节第一目}\else 第五节第一目\fi 知道，单位时间内流体经过曲面 $\Sigma$ 流向指定侧的流体总质量就是
+\[\iint_\Sigma\bm v\cdot\bm n\,\mathrm dS=\iint_\Sigma v_n\,\mathrm dS=\iint_\Sigma P\,\mathrm dy\mathrm dz+Q\,\mathrm dz\mathrm dx+R\,\mathrm dx\mathrm dy.\]
+因此，高斯公式 \eqref{l_e116_1} 的右端可解释为速度场 $\bm v$ 通过闭曲面 $\Sigma$ 流向外侧的通量，即流体在单位时间内离开闭区域 $\Omega$ 的总质量．由于我们假定流体是不可压缩且流动是稳定的，因此在流体离开 $\Omega$ 的同时，$\Omega$ 内部必须有产生流体的“源头”产生出同样多的流体来进行补充．所以高斯公式 \eqref{l_e116_1} 的左端可解释为分布在 $\Omega$ 内的源头在单位时间内所产生的流体的总质量．
+
+为简便起见，把高斯公式 \eqref{l_e116_1} 改写成
+\[\iiint_\Omega\left(\frac{\partial P}{\partial x}+\frac{\partial Q}{\partial y}+\frac{\partial R}{\partial z}\right)\mathrm dv=\TongjiGaussClosedSurface_\Sigma v_n\,\mathrm dS.\]
+以闭区域 $\Omega$ 的体积 $V$ 除上式两端，得
+\[\frac1V\iiint_\Omega\left(\frac{\partial P}{\partial x}+\frac{\partial Q}{\partial y}+\frac{\partial R}{\partial z}\right)\mathrm dv=\frac1V\TongjiGaussClosedSurface_\Sigma v_n\,\mathrm dS.\]
+上式左端表示 $\Omega$ 内的源头在单位时间单位体积内所产生的流体质量的平均值．应用积分中值定理于上式左端，得
+\[\left.\left(\frac{\partial P}{\partial x}+\frac{\partial Q}{\partial y}+\frac{\partial R}{\partial z}\right)\right|_{(\xi,\eta,\zeta)}
+=\frac1V\TongjiGaussClosedSurface_\Sigma v_n\,\mathrm dS,\]
+这里 $(\xi,\eta,\zeta)$ 是 $\Omega$ 内的某个点．令 $\Omega$ 缩向一点 $M(x,y,z)$，取上式的极限，得
+\[\frac{\partial P}{\partial x}+\frac{\partial Q}{\partial y}+\frac{\partial R}{\partial z}=\lim_{\Omega\to M}\frac1V\TongjiGaussClosedSurface_\Sigma v_n\,\mathrm dS.\]
+上式左端称为速度场 $\bm v$ 在点 $M$ 的\CJKunderwave{通量密度}或\CJKunderwave{散度}，记作 $\operatorname{div}\bm v(M)$，即
+\[\operatorname{div}\bm v(M)=\frac{\partial P}{\partial x}+\frac{\partial Q}{\partial y}+\frac{\partial R}{\partial z}.\]
+$\operatorname{div}\bm v(M)$ 在这里可看做稳定流动的不可压缩流体在点 $M$ 的\CJKunderwave{源头强度}．在 $\operatorname{div}\bm v(M)>0$ 的点处，流体从该点向外发散，表示流体在该点处有正源；在 $\operatorname{div}\bm v(M)<0$ 的点处，流体向该点汇聚，表示流体在该点处有吸收流体的负源（又称为汇或洞）；在 $\operatorname{div}\bm v(M)=0$ 的点处，表示流体在该点处无源．
+
+对于一般的向量场

@@ -1,0 +1,31 @@
+反复运用递推公式，便有
+\begin{align*}
+\Gamma(2)&=1\cdot\Gamma(1)=1,\\
+\Gamma(3)&=2\cdot\Gamma(2)=2!,\\
+\Gamma(4)&=3\cdot\Gamma(3)=3!,\\[-.5ex]
+&\ \ldots\ldots
+\end{align*}
+一般地，对任何正整数 \(n\)，有
+\[\Gamma(n+1)=n!.\]
+所以，我们可以把 \(\Gamma\) 函数看成是阶乘的推广．
+\item\label{u_c5s5_gamma02} 当 \(s\to0^+\) 时，\(\Gamma(s)\to+\infty\)．
+\begin{proof} 因为
+\[\Gamma(s)=\frac{\Gamma(s+1)}s,\quad\Gamma(1)=1,\]
+所以当 \(s\to0^+\) 时，\(\Gamma(s)\to+\infty\)\footnote{\(\Gamma\) 函数在 \(s>0\) 时连续．}．
+\end{proof}
+\item\label{u_c5s5_gamma03} \(\displaystyle\Gamma(s)\Gamma(1-s)=\frac{\pi}{\sin\pi s}\quad(0<s<1)\)．
+
+这个公式称为\CJKunderwave{余元公式}，在此我们不作证明．
+
+当 \(s=\dfrac12\) 时，由余元公式可得
+\[\Gamma\left(\frac12\right)=\sqrt{\pi}.\]
+\item\label{u_c5s5_gamma04} 在 \(\Gamma(s)=\displaystyle\int_0^{+\infty}\mathrm e^{-x}x^{s-1}\,\mathrm dx\) 中，作代换 \(x=u^2\)，有
+\begin{equation}\Gamma(s)=2\int_0^{+\infty}\mathrm e^{-u^2}u^{2s-1}\,\mathrm du.\tag{5-2}\label{u_c5s5_eq02}\end{equation}
+再令 \(2s-1=t\) 或 \(s=\dfrac{1+t}2\)，即有
+\[\int_0^{+\infty}\mathrm e^{-u^2}u^t\,\mathrm du
+=\frac12\Gamma\left(\frac{1+t}2\right)\quad(t>-1).\]
+上式左端是实际应用中常见的积分，它的值可以通过上式用 \(\Gamma\) 函数计算出来．
+
+在 \eqref{u_c5s5_eq02} 中，令 \(s=\dfrac12\)，得
+\[2\int_0^{+\infty}\mathrm e^{-u^2}\,\mathrm du=\Gamma\left(\frac12\right)=\sqrt{\pi}.\]
+从而

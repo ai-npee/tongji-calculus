@@ -1,0 +1,46 @@
+\[\int_{-\infty}^{+\infty} f(x)\,\mathrm{d}x=[F(x)]_{-\infty}^{+\infty};\]
+当 $F(-\infty)$ 与 $F(+\infty)$ 有一个不存在时，反常积分 $\displaystyle\int_{-\infty}^{+\infty} f(x)\,\mathrm{d}x$ 发散．
+\begin{example}\label{u_c5s4_ex01}
+计算反常积分 $\displaystyle\int_{-\infty}^{+\infty}\frac{\mathrm{d} x}{1+x^2}$．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+\[\begin{aligned}
+\int_{-\infty}^{+\infty}\frac{\mathrm{d} x}{1+x^2}
+&=[\arctan x]_{-\infty}^{+\infty}=\lim_{x\to+\infty}\arctan x-\lim_{x\to-\infty}\arctan x\\
+&=\frac\pi2-\left(-\frac\pi2\right)=\pi.
+\end{aligned}\]
+\end{proof}
+\noindent\begin{minipage}[c]{.62\linewidth}
+\setlength{\parindent}{2em}
+这个反常积分值的几何意义是：当 $a\to-\infty$、$b\to+\infty$ 时，虽然\hyperref[u_c5s4_fig09]{图 5-9}中阴影部分向左、右无限延伸，但其面积却有极限值 $\pi$．简单地说，它是位于曲线 $y=\dfrac{1}{1+x^2}$ 的下方，$x$ 轴上方的图形面积．
+\end{minipage}\hfill
+\begin{minipage}[c]{.36\linewidth}\centering
+\input{figures/figure-5-09.tex}%
+\captionsetup{hypcap=false,labelsep=space,font={small,bf}}\captionof{figure}{}\label{u_c5s4_fig09}
+\end{minipage}\par
+\begin{example}\label{u_c5s4_ex02}
+计算反常积分 $\displaystyle\int_0^{+\infty}t\mathrm{e}^{-pt}\,\mathrm{d}t$，其中 $p$ 是常数，且 $p>0$．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+\[\begin{aligned}
+\int_0^{+\infty}t\mathrm{e}^{-pt}\,\mathrm{d}t
+&=\left[\int t\mathrm{e}^{-pt}\,\mathrm{d}t\right]_0^{+\infty}=\left[-\frac1p\int t\,\mathrm{d}(\mathrm{e}^{-pt})\right]_0^{+\infty}\\
+&=\left[-\frac{t}{p}\mathrm{e}^{-pt}+\frac1p\int\mathrm{e}^{-pt}\,\mathrm{d}t\right]_0^{+\infty}\\
+&=\left[-\frac{t}{p}\mathrm{e}^{-pt}\right]_0^{+\infty}-\left[\frac1{p^2}\mathrm{e}^{-pt}\right]_0^{+\infty}\\
+&=-\frac1p\lim_{t\to+\infty}t\mathrm{e}^{-pt}-0-\frac1{p^2}(0-1)=\frac1{p^2}.
+\end{aligned}\]
+\end{proof}
+注意，上式中的极限 $\displaystyle\lim_{t\to+\infty}t\mathrm{e}^{-pt}$ 是未定式，可用洛必达法则确定．
+\begin{example}\label{u_c5s4_ex03}
+证明反常积分 $\displaystyle\int_a^{+\infty}\frac{\mathrm{d} x}{x^p}$ $(a>0)$ 当 $p>1$ 时收敛，当 $p\leqslant1$ 时发散．
+\end{example}
+\begin{proof}\renewcommand{\qedsymbol}{}
+当 $p=1$ 时，
+\[\int_a^{+\infty}\frac{\mathrm{d} x}{x^p}=\int_a^{+\infty}\frac{\mathrm{d} x}{x}
+=[\ln x]_a^{+\infty}=+\infty,\]
+当 $p\ne1$ 时，
+\[\int_a^{+\infty}\frac{\mathrm{d} x}{x^p}=\left[\frac{x^{1-p}}{1-p}\right]_a^{+\infty}
+=\begin{cases}
++\infty,&p<1,\\[.4em]
+\dfrac{a^{1-p}}{p-1},&p>1.
+\end{cases}\]

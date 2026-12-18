@@ -1,0 +1,31 @@
+其中 $r$ 是时刻 $t$ 时的水面半径（\hyperref[u_c7s2_fig03]{图 7-3}），右端置负号是由于 $\mathrm{d} h<0$ 而 $\mathrm{d} V>0$ 的缘故．又因
+\[r=\sqrt{1^2-(1-h)^2}=\sqrt{2h-h^2},\]
+所以\eqref{u_c7s2_eq13}式变成
+\begin{equation}\mathrm{d} V=-\pi(2h-h^2)\,\mathrm{d}h.\tag{2-14}\label{u_c7s2_eq14}\end{equation}
+比较\eqref{u_c7s2_eq12}和\eqref{u_c7s2_eq14}两式，得
+\begin{equation}kS\sqrt{2gh}\,\mathrm{d}t=-\pi(2h-h^2)\,\mathrm{d}h,\tag{2-15}\label{u_c7s2_eq15}\end{equation}
+这就是未知函数 $h=h(t)$ 应满足的微分方程．
+
+此外，开始时容器内的水是满的，所以未知函数 $h=h(t)$ 还应满足下列初值条件：
+\begin{equation}h\big|_{t=0}=1.\tag{2-16}\label{u_c7s2_eq16}\end{equation}
+方程\eqref{u_c7s2_eq15}是可分离变量的．分离变量后得
+\[\mathrm{d} t=-\frac{\pi}{kS\sqrt{2g}}(2h^{\frac12}-h^{\frac32})\,\mathrm{d}h.\]
+两端积分，得
+\begin{equation}t=-\frac{\pi}{kS\sqrt{2g}}\left(\frac43h^{\frac32}-\frac25h^{\frac52}+C\right),\tag{2-17}\label{u_c7s2_eq17}\end{equation}
+\begin{center}
+\adjustbox{max width=\linewidth,max height=.25\textheight}{\input{figures/figure-7-03.tex}}
+\captionsetup{hypcap=false,labelsep=space,font={small,bf}}\captionof{figure}{}\label{u_c7s2_fig03}
+\end{center}
+其中 $C$ 是任意常数．
+
+把初值条件\eqref{u_c7s2_eq16}代入\eqref{u_c7s2_eq17}式，得
+\[C=-\frac43+\frac25=-\frac{14}{15}.\]
+把所得的 $C$ 值代入\eqref{u_c7s2_eq17}式并化简，就得
+\[t=\frac{14\pi}{15\,kS\sqrt{2g}}\left(1-\frac{10}{7}h^{\frac32}+\frac37h^{\frac52}\right).\]
+以 $k=0.62$，$S=10^{-4}\,\mathrm{m}^2$，$g=9.8\,\mathrm{m/s^2}$ 代入上式，计算后可得
+\[t=1.068\times10^4\left(1-\frac{10}{7}h^{\frac32}+\frac37h^{\frac52}\right)\,(\mathrm{s}).\]
+
+上式表达了水从小孔流出的过程中容器内水面高度 $h$ 与时间 $t$ 之间的函数关系．由此可知水流完所需的时间为
+\[t=1.068\times10^4\,\mathrm{s}=2\,\mathrm{h}\,58\,\mathrm{min}.\]
+\end{proof}
+这里还要指出，在\hyperref[u_c7s2_ex04]{例 4}中我们是通过对微小量 $\mathrm{d} V$ 的分析得到微分方程\eqref{u_c7s2_eq15}的．这种微小量分析的方法，也是建立微分方程的一种常用方法．

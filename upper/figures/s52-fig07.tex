@@ -1,0 +1,9 @@
+% 真实正弦曲线、坐标轴与阴影区均为矢量。
+\begin{figure}[H]\centering
+\begin{tikzpicture}[x=1.08cm,y=1.05cm,>=stealth,line cap=round,font=\small]
+\fill[black!47] (0,0) -- plot[domain=0:pi,samples=64] (\x,{sin(\x r)}) -- cycle;
+\draw[->] (0,0)--(4.04,0) node[below left] {$x$}; \draw[->] (0,0)--(0,1.76) node[left] {$y$};
+\draw[thick,domain=0:3.31,samples=70] plot (\x,{sin(\x r)});
+\node[below left,inner sep=1pt] at (0,0) {$O$};\node[below] at (pi,0) {$\pi$};\node at (2.58,1.08) {$y=\sin x$};
+\end{tikzpicture}\caption{}\label{u_c5s2_fig07}
+\end{figure}

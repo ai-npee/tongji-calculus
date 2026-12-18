@@ -1,0 +1,29 @@
+\Needspace{6\baselineskip}
+\section[\texorpdfstring{\textsuperscript{*}}{*}含参变量的积分]{\hyperref[toc]{\texorpdfstring{\textsuperscript{*}}{*}含参变量的积分}}\label{l_c10s5}
+\markright{\protect\hyperref[l_c10s5]{\textsuperscript{*}第五节\quad 含参变量的积分}}
+设 $f(x,y)$ 是矩形（闭区域）$R=[a,b]\times[c,d]$%
+{\renewcommand{\thefootnote}{\ding{172}}\footnote{\label{l_n105_1}$[a,b]\times[c,d]=\{(x,y)\mid x\in[a,b],y\in[c,d]\}$，称为 $[a,b]$ 和 $[c,d]$ 的直积．}}上的连续函数．在 $[a,b]$ 上任意取定 $x$ 的一个值，于是 $f(x,y)$ 是变量 $y$ 在 $[c,d]$ 上的一个一元连续函数，从而积分
+\[\int_c^d f(x,y)\,\mathrm dy\]
+存在，这个积分的值依赖于取定的 $x$ 值．当 $x$ 的值改变时，一般说来这个积分的值也跟着改变．这个积分确定一个定义在 $[a,b]$ 上的 $x$ 的函数，把它记作 $\varphi(x)$，即
+\begin{equation}\varphi(x)=\int_c^d f(x,y)\,\mathrm dy\quad(a\leqslant x\leqslant b).\tag{5-1}\label{l_e105_1}\end{equation}
+这里变量 $x$ 在积分过程中是一个常量，通常称它为\CJKunderwave{参变量}，因此\eqref{l_e105_1}式右端是一个含参变量 $x$ 的积分，这积分确定 $x$ 的一个函数 $\varphi(x)$，下面讨论关于 $\varphi(x)$ 的一些性质．
+\begin{theorem}\label{l_t105_1}
+如果函数 $f(x,y)$ 在矩形 $R=[a,b]\times[c,d]$ 上连续，那么由积分\eqref{l_e105_1}确定的函数 $\varphi(x)$ 在 $[a,b]$ 上也连续．
+\end{theorem}
+\begin{proof}[证]
+设 $x$ 和 $x+\Delta x$ 是 $[a,b]$ 上的两点，则
+\begin{equation}
+\varphi(x+\Delta x)-\varphi(x)=\int_c^d [f(x+\Delta x,y)-f(x,y)]\,\mathrm dy .
+\tag{5-2}\label{l_e105_2}
+\end{equation}
+由于 $f(x,y)$ 在闭区域 $R$ 上连续，从而一致连续．因此对于任意取定的 $\varepsilon>0$，存在 $\delta>0$，使得对于 $R$ 内的任意两点 $(x_1,y_1)$ 及 $(x_2,y_2)$，只要它们之间的距离小于 $\delta$，即
+\[\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}<\delta,\]
+就有
+\[|f(x_2,y_2)-f(x_1,y_1)|<\varepsilon .\]
+因为点 $(x+\Delta x,y)$ 与 $(x,y)$ 的距离等于 $|\Delta x|$，所以当 $|\Delta x|<\delta$ 时，就有
+\[|f(x+\Delta x,y)-f(x,y)|<\varepsilon,\]
+于是由\eqref{l_e105_2}式有
+\begin{align*}
+&|\varphi(x+\Delta x)-\varphi(x)|\\
+&\leqslant\int_c^d |f(x+\Delta x,y)-f(x,y)|\,\mathrm dy<\varepsilon(d-c).
+\end{align*}

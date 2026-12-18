@@ -1,0 +1,17 @@
+% Both curves derive from the same two cubic arcs, reflected in y=x.
+\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth,font=\footnotesize,inner sep=1pt]
+\draw[->](-.56,0)--(3.75,0) node[below left,xshift=-1pt,yshift=-1.7pt]{$x$};
+\draw[->](0,-.61)--(0,3.04) node[left,xshift=-1.7pt,yshift=-4pt]{$y$};
+\node[below right] at (0,0){$O$};
+\draw[line width=.74pt](-.6,-.6)--(2.65,2.65) node[above]{$y=x$};
+\foreach \transform in {{1,0,0,1,(0,0)},{0,1,1,0,(0,0)}}{
+ \begin{scope}[cm/.expand once=\transform]
+ \draw[line width=.85pt](-.4,1.06)..controls (-.07,1.07) and (.25,1.15)..(.57,1.30)
+ ..controls (1.20,1.60) and (1.60,2.13)..(1.84,2.81);
+ \end{scope}}
+\draw(.57,1.30)--(1.30,.57);
+\fill(.57,1.30) circle[radius=1.28pt] node[above=8.6pt,xshift=-.35pt]{$Q(b,a)$};
+\fill(1.30,.57) circle[radius=1.28pt] node[right=1pt,yshift=-1pt]{$P(a,b)$};
+\node[right=2pt] at (2.81,1.84){$y=f(x)$};
+\node[above] at (1.78,2.84){$y=f^{-1}(x)$};
+\end{tikzpicture}%

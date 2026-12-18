@@ -1,0 +1,33 @@
+% 原印339，特征方程(7-3)与三类根。
+\[y'=r\mathrm e^{rx},\quad y''=r^2\mathrm e^{rx}.\]
+把 $y,y'$ 和 $y''$ 代入方程 \eqref{u_c7s7_eq02}，得
+\[(r^2+pr+q)\mathrm e^{rx}=0.\]
+由于 $\mathrm e^{rx}\ne0$，所以
+\begin{equation}r^2+pr+q=0.\tag{7-3}\label{u_c7s7_eq03}\end{equation}
+由此可见，只要 $r$ 满足代数方程 \eqref{u_c7s7_eq03}，函数 $y=\mathrm e^{rx}$ 就是微分方程 \eqref{u_c7s7_eq02} 的解，我们把代数方程 \eqref{u_c7s7_eq03} 叫做微分方程 \eqref{u_c7s7_eq02} 的\CJKunderwave{特征方程}．
+
+特征方程 \eqref{u_c7s7_eq03} 是一个二次代数方程，其中 $r^2,r$ 的系数及常数项恰好依次是微分方程 \eqref{u_c7s7_eq02} 中 $y'',y'$ 及 $y$ 的系数．
+
+特征方程 \eqref{u_c7s7_eq03} 的两个根 $r_1,r_2$ 可以用公式
+\[r_{1,2}=\frac{-p\pm\sqrt{p^2-4q}}{2}\]
+求出．它们有三种不同的情形：
+\begin{enumerate}[label=(\roman*),leftmargin=2em,itemsep=.1em]
+\item 当 $p^2-4q>0$ 时，$r_1,r_2$ 是两个不相等的实根
+\[r_1=\frac{-p+\sqrt{p^2-4q}}2,\quad r_2=\frac{-p-\sqrt{p^2-4q}}2\,;\]
+\item 当 $p^2-4q=0$ 时，$r_1,r_2$ 是两个相等的实根
+\[r_1=r_2=-\frac p2\,;\]
+\item 当 $p^2-4q<0$ 时，$r_1,r_2$ 是一对共轭复根
+\[r_1=\alpha+\beta\mathrm i,\quad r_2=\alpha-\beta\mathrm i,\]
+其中
+\[\alpha=-\frac p2,\quad \beta=\frac{\sqrt{4q-p^2}}2.\]
+\end{enumerate}
+相应地，微分方程 \eqref{u_c7s7_eq02} 的通解也有三种不同的情形．分别讨论如下：
+\begin{enumerate}[label=(\roman*),leftmargin=2em,itemsep=.2em]
+\item\label{u_c7s7_case01} 特征方程有两个不相等的实根：$r_1\ne r_2$．
+
+由上面的讨论知道，$y_1=\mathrm e^{r_1x},y_2=\mathrm e^{r_2x}$ 是微分方程 \eqref{u_c7s7_eq02} 的两个解，并且 $\dfrac{y_2}{y_1}=\dfrac{\mathrm e^{r_2x}}{\mathrm e^{r_1x}}=\mathrm e^{(r_2-r_1)x}$ 不是常数，因此微分方程 \eqref{u_c7s7_eq02} 的通解为
+\[y=C_1\mathrm e^{r_1x}+C_2\mathrm e^{r_2x}.\]
+\item\label{u_c7s7_case02} 特征方程有两个相等的实根：$r_1=r_2$．
+
+这时，只得到微分方程 \eqref{u_c7s7_eq02} 的一个解
+\[y_1=\mathrm e^{r_1x}.\]

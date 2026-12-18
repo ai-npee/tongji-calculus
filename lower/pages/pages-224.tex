@@ -1,0 +1,32 @@
+\(yOz\) 面及 \(zOx\) 面上的投影 \((\Delta S)_{yz}\) 及 \((\Delta S)_{zx}\)．
+
+下面讨论一个例子，然后引进对坐标的曲面积分的概念．
+
+\textbf{流向曲面一侧的流量}\quad 设稳定流动\footnote[1]{所谓稳定流动，就是说流速与时间 \(t\) 无关．}的不可压缩流体（假定密度为 \(1\)）的速度场由
+\[\bm v(x,y,z)=P(x,y,z)\bm i+Q(x,y,z)\bm j+R(x,y,z)\bm k\]
+给出，\(\Sigma\) 是速度场中的一片有向曲面，函数 \(P(x,y,z),Q(x,y,z)\) 与 \(R(x,y,z)\) 都在 \(\Sigma\) 上连续，求在单位时间内流向 \(\Sigma\) 指定侧的流体的质量，即流量 \(\Phi\)．
+
+如果流体流过平面上面积为 \(A\) 的一个闭区域，且流体在这闭区域上各点处的流速为（常向量）\(\bm v\)，又设 \(\bm n\) 为该平面的单位法向量（\hyperref[l_c11s5_fig22a]{图 11-22（a）}），那么在单位时间内流过这闭区域的流体组成一个底面积为 \(A\)、斜高为 \(|\bm v|\) 的斜柱体（\hyperref[l_c11s5_fig22b]{图 11-22（b）}）．
+\makeatletter
+\def\TongjiLowerSurfaceStoreAnchor#1{\phantomsection\expandafter\xdef\csname TongjiLowerSurfaceHref#1\endcsname{\@currentHref}}
+\def\TongjiLowerSurfaceLabelAtAnchor#1#2{\begingroup\edef\@currentHref{\csname TongjiLowerSurfaceHref#1\endcsname}\label{#2}\endgroup}
+\makeatother
+\begin{center}
+\setcounter{figure}{21}
+\captionsetup{type=figure}
+\begin{subfigure}[t]{.46\linewidth}\centering
+\adjustbox{max width=.98\linewidth}{\input{figures/c11s5-fig22a.tex}}\caption{}\TongjiLowerSurfaceLabelAtAnchor{a}{l_c11s5_fig22a}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{.46\linewidth}\centering
+\adjustbox{max width=.98\linewidth}{\input{figures/c11s5-fig22b.tex}}\caption{}\TongjiLowerSurfaceLabelAtAnchor{b}{l_c11s5_fig22b}
+\end{subfigure}
+\caption{}\label{l_c11s5_fig22}
+\end{center}
+
+当 \(\widehat{(\bm v,\bm n)}=\theta<\dfrac\pi2\) 时，这斜柱体的体积为
+\[A|\bm v|\cos\theta=A\bm v\cdot\bm n.\]
+这也就是通过闭区域 \(A\) 流向 \(\bm n\) 所指一侧的流量 \(\Phi\)；
+
+当 \(\widehat{(\bm v,\bm n)}=\dfrac\pi2\) 时，显然流体通过闭区域 \(A\) 流向 \(\bm n\) 所指一侧的流量 \(\Phi\) 为零，而 \(A\bm v\cdot\bm n=0\)，故 \(\Phi=A\bm v\cdot\bm n=0\)；
+
+当 \(\widehat{(\bm v,\bm n)}>\dfrac\pi2\) 时，\(A\bm v\cdot\bm n<0\)，这时我们仍把 \(A\bm v\cdot\bm n\) 称为流体通过闭区域 \(A\) 流向 \(\bm n\) 所指一侧的流量，它表示流体通过闭区域 \(A\) 实际上流向 \(-\bm n\) 所指一侧，且流向 \(-\bm n\) 所指一侧的流量为 \(-A\bm v\cdot\bm n\)．因此，不论 \(\widehat{(\bm v,\bm n)}\) 为何值，流体通过闭区域 \(A\) 流向 \(\bm n\) 所指一侧的流量 \(\Phi\) 均为 \(A\bm v\cdot\bm n\)．

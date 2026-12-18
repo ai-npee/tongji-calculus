@@ -1,0 +1,31 @@
+% 上册原印353：例5无阻尼强迫振动，式(8–7)，共振情形跨354。
+\begin{equation}
+ \frac{\mathrm d^2x}{\mathrm dt^2}+k^2x=0,
+ \tag{8-7}\label{u_e78_7}
+\end{equation}
+它的特征方程 $r^2+k^2=0$ 的根为 $r=\pm k\mathrm i$．故方程\eqref{u_e78_7}的通解为
+\[X=C_1\cos kt+C_2\sin kt.\]
+令 $C_1=A\sin\varphi,C_2=A\cos\varphi$，则方程\eqref{u_e78_7}的通解又可写成
+\[X=A\sin(kt+\varphi),\]
+其中，$A,\varphi$ 为任意常数．
+
+方程\eqref{u_e78_6}右端的函数
+\[f(t)=h\sin pt\]
+与 $f(t)=\mathrm e^{\lambda t}[P_l(t)\cos\omega t+Q_n(t)\sin\omega t]$ 相比较，有 $\lambda=0,\omega=p,P_l(t)=0,Q_n(t)=h$．现在分别就 $p\ne k$ 和 $p=k$ 两种情形讨论如下：
+
+（i）如果 $p\ne k$，则 $\lambda\pm\omega\mathrm i=\pm p\mathrm i$ 不是特征方程的根，故设
+\[x^*=a_1\cos pt+b_1\sin pt.\]
+代入方程\eqref{u_e78_6}求得
+\[a_1=0,\quad b_1=\frac{h}{k^2-p^2},\]
+于是
+\[x^*=\frac{h}{k^2-p^2}\sin pt.\]
+从而当 $p\ne k$ 时，方程\eqref{u_e78_6}的通解为
+\[x=X+x^*=A\sin(kt+\varphi)+\frac{h}{k^2-p^2}\sin pt.\]
+上式表示，物体的运动由两部分组成，这两部分都是简谐振动．上式第一项表示\CJKunderwave{自由振动}，第二项所表示的振动叫做\CJKunderwave{强迫振动}．强迫振动是干扰力引起的，它的角频率即是干扰力的角频率 $p$；当干扰力的角频率 $p$ 与振动系统的固有频率 $k$ 相差很小时，它的振幅 $\left|\dfrac h{k^2-p^2}\right|$ 可以很大．
+
+（ii）如果 $p=k$ 那么 $\lambda\pm\omega\mathrm i=\pm p\mathrm i$ 是特征方程的根．故设
+\[x^*=t(a_1\cos kt+b_1\sin kt).\]
+代入方程\eqref{u_e78_6}求得
+\[a_1=-\frac h{2k},\quad b_1=0.\]
+于是
+\[x^*=-\frac h{2k}t\cos kt.\]

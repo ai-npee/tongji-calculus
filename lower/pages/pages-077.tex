@@ -1,0 +1,75 @@
+% 原书印页 77
+$|\Delta T|$ 都很小，因此我们可以用 $\mathrm dg$ 来近似地代替 $\Delta g$．这样就得到 $g$ 的误差为
+ 
+\[\begin{aligned}
+ |\Delta g|&\approx|\mathrm dg|=\left|\frac{\partial g}{\partial l}\Delta l+\frac{\partial g}{\partial T}\Delta T\right|\\
+ &\leqslant\left|\frac{\partial g}{\partial l}\right|\cdot\delta_l+\left|\frac{\partial g}{\partial T}\right|\cdot\delta_T
+   =4\pi^2\left(\frac{1}{T^2}\delta_l+\frac{2l}{T^3}\delta_T\right),
+ \end{aligned}\]
+
+ 
+\par\noindent 其中 $\delta_l$ 与 $\delta_T$ 分别为 $l$ 与 $T$ 的绝对误差．把 $l=100\,\mathrm{cm},T=2\,\mathrm{s},\delta_l=0.1\,\mathrm{cm},\delta_T=0.004\,\mathrm{s}$ 代入上式，得 $g$ 的绝对误差约为\par
+
+ 
+\[\delta_g=4\pi^2\left(\frac{0.1}{2^2}+\frac{2\times100}{2^3}\times0.004\right)=0.5\pi^2\approx4.93\;(\mathrm{cm}/\mathrm{s}^2).\]
+
+ 
+\par\noindent 从而 $g$ 的相对误差约为\par
+
+ 
+\[\frac{\delta_g}{g}=\frac{0.5\pi^2}{\dfrac{4\pi^2\times100}{2^2}}=0.5\%.\]
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\par\indent 从上面的例子可以看到，对于一般的二元函数 $z=f(x,y)$，如果自变量 $x,y$ 的绝对误差分别为 $\delta_x,\delta_y$，即
+ 
+\[|\Delta x|\leqslant\delta_x,\quad|\Delta y|\leqslant\delta_y,\]
+
+ 
+\par\noindent 那么 $z$ 的误差\par
+
+ 
+\[\begin{aligned}
+ |\Delta z|&\approx|\mathrm dz|=\left|\frac{\partial z}{\partial x}\Delta x+\frac{\partial z}{\partial y}\Delta y\right|\\
+ &\leqslant\left|\frac{\partial z}{\partial x}\right|\cdot|\Delta x|+\left|\frac{\partial z}{\partial y}\right|\cdot|\Delta y|
+ \leqslant\left|\frac{\partial z}{\partial x}\right|\delta_x+\left|\frac{\partial z}{\partial y}\right|\delta_y;
+ \end{aligned}\]
+
+ 
+\par\noindent 从而得到 $z$ 的绝对误差约为\par
+
+ 
+\begin{equation}
+\delta_z=\left|\frac{\partial z}{\partial x}\right|\delta_x+\left|\frac{\partial z}{\partial y}\right|\delta_y;\tag{3-10}\label{l_e93_10}
+\end{equation}
+
+ 
+\par\noindent $z$ 的相对误差约为\par
+
+ 
+\begin{equation}
+\frac{\delta_z}{|z|}=\left|\frac{\dfrac{\partial z}{\partial x}}{z}\right|\delta_x+\left|\frac{\dfrac{\partial z}{\partial y}}{z}\right|\delta_y.\tag{3-11}\label{l_e93_11}
+\end{equation}\par
+
+
+\Needspace{5\baselineskip}\subsection*{\hyperref[toc]{习题9-3}}\label{l_c9s3ex}\addcontentsline{toc}{subsection}{习题9-3}
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,leftmargin=*]
+
+
+\item\label{l_q93_1} 求下列函数的全微分：
+ 
+\begin{enumerate}[label={(\arabic*)},ref=\arabic*,leftmargin=*]
+%
+ 
+\item $z=xy+\dfrac{x}{y}$；
+
+ 
+\item $z=\mathrm e^{\frac yx}$；
+
+ 
+\item $z=\dfrac{y}{\sqrt{x^2+y^2}}$；
+
+ 
+\item $u=x^{yz}$．
+\end{enumerate}

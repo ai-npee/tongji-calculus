@@ -1,0 +1,16 @@
+\begin{tikzpicture}[>={Stealth[length=6.7pt,width=3.45pt,inset=.7pt]},line cap=round,line join=round,inner sep=1.15pt,line width=.85pt,x=.72cm,y=.72cm]
+\draw[->,line width=.58pt] (0,0) -- (0,3.70) node[left] {$z$};
+\draw[->,line width=.58pt] (0,0) -- (2.68,0) node[below left] {$y$};
+\draw[->,line width=.58pt] (0,0) -- (-1.94,-1.80) node[below right] {$x$};
+\shade[inner color=white,outer color=black!82,draw=black,line width=.85pt]
+  (-1.19,2.15) -- (-1.19,-2.09) arc (180:360:1.19 and .36) -- (1.19,2.15) -- cycle;
+\shade[inner color=white,outer color=black!78,draw=black,rotate around={9:(0,2.15)}] (0,2.15) ellipse [x radius=1.21,y radius=.34];
+\draw[line width=.63pt] (-1.19,0) arc (180:360:1.19 and .36);
+\draw[dashed,line width=.59pt] (-1.19,0) arc (180:0:1.19 and .36)
+(-1.19,-2.09) arc (180:0:1.19 and .36)
+(0,-2.34) -- (0,2.48) (-1.19,0) -- (1.19,0) (0,0) -- (-1.19,-1.10);
+\draw[line width=.66pt] (.24,1.82) -- (.24,-2.43) node[pos=.31,right] {$l$};
+\fill (.24,-.35) circle (.72pt) node[right] {$M$};
+\node[above left] at (0,0) {$O$};
+\node[right] at (1.20,1.20) {$x^2+y^2=R^2$};
+\end{tikzpicture}

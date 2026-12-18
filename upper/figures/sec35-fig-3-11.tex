@@ -1,0 +1,20 @@
+% 图3-11，原印153。原各标号及五条极值切线、一个水平非极值切线。
+\begin{tikzpicture}[x=8mm,y=7mm,>=Stealth,font=\scriptsize,line cap=round]
+\draw[thin,->] (-1.65,0)--(5.9,0) node[below left] {$x$};
+\draw[thin,->] (0,-.12)--(0,4.06) node[left] {$y$};
+\node[below left] at (0,0) {$O$};
+\draw[thin] (-1.24,0) node[below] {$a$}--(-1.24,1.14)
+ (4.88,0) node[below] {$b$}--(4.88,3.38);
+\foreach \px/\py/\lab in {-.65/.68/1,.89/2.35/2,1.7/1.70/3,2.65/1.13/4,3.68/3.10/5,4.29/2.62/6}{
+ \draw[thin,densely dashed] (\px,0) node[below] {$x_{\lab}$}--(\px,\py);
+ \draw[thin] ({\px-.36},\py)--({\px+.36},\py);
+}
+\draw[semithick] (-1.24,1.14).. controls(-1.05,.91)and(-.87,.68)..(-.65,.68)
+ ..controls(-.10,.68)and(.40,2.35)..(.89,2.35)
+ ..controls(1.16,2.35)and(1.34,1.70)..(1.70,1.70)
+ ..controls(2.08,1.70)and(2.33,1.13)..(2.65,1.13)
+ ..controls(3.10,1.13)and(3.24,3.10)..(3.68,3.10)
+ ..controls(3.91,3.10)and(4.03,2.62)..(4.29,2.62)
+ ..controls(4.50,2.62)and(4.69,2.99)..(4.88,3.38);
+\node at (2.56,2.42) {$y=f(x)$};
+\end{tikzpicture}

@@ -1,0 +1,63 @@
+% Original printed folio 110; native LaTeX. No forced page break.
+% 原印110上，仅第11题续文及第12题；第五节另批。
+时，其表面上升的速率为多少？
+\end{enumerate}
+
+
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,start=12]
+\ifcsname r@answer:u_c2s4_q12\endcsname\item[{\hyperref[answer:u_c2s4_q12]{12.}}]\refstepcounter{enumi}\leavevmode\phantomsection\label{u_c2s4_q12}\else\item\leavevmode\phantomsection\label{u_c2s4_q12}\fi{} 溶液自深 $18\ \mathrm{cm}$ 顶直径 $12\ \mathrm{cm}$ 的正圆锥形漏斗中漏入一直径为 $10\ \mathrm{cm}$ 的圆柱形筒中．开始时漏斗中盛满了溶液．已知当溶液在漏斗中深为 $12\ \mathrm{cm}$ 时，其表面下降的速率为 $1\ \mathrm{cm/min}$．问此时圆柱形筒中溶液表面上升的速率为多少？
+\end{enumerate}
+
+% classical-complete-shared-leaf: prior-prefix
+% 原印110下，接新节；定义跨到111。
+
+\section{函数的微分}\label{u_c2s5}
+
+
+\subsection{微分的定义}\label{u_c2s5_definition}
+
+
+\par 先分析一个具体问题．一块正方形金属薄片受温度变化的影响，其边长由 $x_0$ 变到 $x_0+\Delta x$（\hyperref[u_c2s5_fig10]{图 2-10}），问此薄片的面积改变了多少？\par
+
+
+\par 设此薄片的边长为 $x$，面积为 $A$，则 $A$ 与 $x$ 存在函数关系：$A=x^2$．薄片受温度变化的影响时面积的改变量可以看成是当自变量 $x$ 自 $x_0$ 取得增量 $\Delta x$ 时，函数 $A=x^2$ 相应的增量 $\Delta A$，即\par
+
+
+\[\Delta A=(x_0+\Delta x)^2-x_0^2=2x_0\Delta x+(\Delta x)^2.\]
+
+
+\par\noindent \begin{minipage}[c]{.53\linewidth}
+%
+
+
+\par 从上式可以看出，$\Delta A$ 分成两部分，第一部分 $2x_0\Delta x$ 是 $\Delta x$ 的线性函数，即图中带有斜线的两个矩形面积之和，而第二部分 $(\Delta x)^2$ 在图中是带有交叉斜线的小正方形的面积，当 $\Delta x\to0$ 时，第二部分 $(\Delta x)^2$ 是比 $\Delta x$ 高阶的无穷小，即 $(\Delta x)^2=o(\Delta x)$．由此可见，如果边长改变很小，即 $|\Delta x|$ 很小时，面积的改变量 $\Delta A$ 可以近似地用第一部分来代替．\par
+
+
+\end{minipage}\hfill\begin{minipage}[c]{.44\linewidth}
+
+\centering
+\setcounter{figure}{9}
+\input{figures/square-increment.tex}
+\captionof{figure}{}\label{u_c2s5_fig10}
+
+\end{minipage}\par
+
+
+\par 一般地，如果函数 $y=f(x)$ 满足一定条件，那么增量 $\Delta y$ 可表示为\par
+
+
+\[\Delta y=A\Delta x+o(\Delta x),\]
+
+
+\par\noindent 其中 $A$ 是不依赖于 $\Delta x$ 的常数，因此 $A\Delta x$ 是 $\Delta x$ 的线性函数，且 $\Delta y$ 与它的差\par
+
+
+\[\Delta y-A\Delta x=o(\Delta x)\]
+
+
+\par\noindent 是比 $\Delta x$ 高阶的无穷小．所以，当 $A\ne0$，且 $|\Delta x|$ 很小时，我们就可以用 $\Delta x$ 的线性函数 $A\Delta x$ 来近似代替 $\Delta y$．\par
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{定义}]\phantomsection\label{u_c2s5_definition_statement}
+\begingroup\bfseries 设函数 $y=f(x)$ 在某区间内有定义，$x_0$ 及 $x_0+\Delta x$ 在这区间内，如果函%

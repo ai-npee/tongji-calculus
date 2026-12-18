@@ -1,0 +1,31 @@
+% 原印328，例6续并结束，习题7-5第1题题干跨页。
+\[v\,\mathrm dv=-\frac{gR^2}{y^2}\,\mathrm dy.\]
+两端积分，得
+\[v^2=\frac{2gR^2}{y}+C_1.\]
+把初值条件代入上式，得
+\[C_1=-\frac{2gR^2}{l},\]
+于是
+\begin{equation}v^2=2gR^2\left(\frac1y-\frac1l\right),\ v=-R\sqrt{2g\left(\frac1y-\frac1l\right)}.\tag{5-15}\label{u_c7s5_eq15}\end{equation}
+这里取负号是由于物体运动的方向与 $y$ 轴的正向相反的缘故．
+
+在 \eqref{u_c7s5_eq15} 式中令 $y=R$，就得到物体到达地面时的速度为
+\[v=-\sqrt{\frac{2gR(l-R)}{l}}.\]
+下面来求物体落到地面所需的时间．由 \eqref{u_c7s5_eq15} 式有
+\[\frac{\mathrm dy}{\mathrm dt}=v=-R\sqrt{2g\left(\frac1y-\frac1l\right)},\]
+分离变量得
+\[\mathrm dt=-\frac1R\sqrt{\frac l{2g}}\sqrt{\frac{y}{l-y}}\,\mathrm dy.\]
+两端积分（对右端积分利用置换 $y=l\cos^2u$），得
+\begin{equation}
+t=\frac1R\sqrt{\frac l{2g}}\left(\sqrt{ly-y^2}+l\arccos\sqrt{\frac yl}\right)+C_2.\tag{5-16}\label{u_c7s5_eq16}
+\end{equation}
+由条件 $\left.y\right|_{t=0}=l$，得
+\[C_2=0.\]
+于是 \eqref{u_c7s5_eq16} 式成为
+\[t=\frac1R\sqrt{\frac l{2g}}\left(\sqrt{ly-y^2}+l\arccos\sqrt{\frac yl}\right).\]
+在上式中令 $y=R$，便得到物体到达地面所需的时间为
+\[t=\frac1R\sqrt{\frac l{2g}}\left(\sqrt{lR-R^2}+l\arccos\sqrt{\frac Rl}\right).\]
+\end{proof}\end{example}
+\phantomsection\addcontentsline{toc}{subsection}{习题 7-5}\label{u_c7s5_exercises}
+\begin{center}\bfseries\large 习\quad 题\quad 7-5\end{center}
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,leftmargin=2em,itemsep=.35em]
+\item\label{u_c7s5_q01} 求下列各微分方程的通解：

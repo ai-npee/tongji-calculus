@@ -1,0 +1,69 @@
+% Original printed folio 108; native LaTeX. No forced page break.
+% 原印108；习题2-4第1题至109。
+\\
+&=-\frac1{a(1-\cos t)^2}\quad(t\ne 2n\pi,n\in\mathbf Z).
+\end{aligned}\]
+
+\end{proof}
+
+\end{example}
+
+
+\subsection{相关变化率}\label{u_c2s4_related_rates}
+
+
+\par 设 $x=x(t)$ 及 $y=y(t)$ 都是可导函数，而变量 $x$ 与 $y$ 间存在某种关系，从而变化率 $\dfrac{\mathrm dx}{\mathrm dt}$ 与 $\dfrac{\mathrm dy}{\mathrm dt}$ 间也存在一定关系．这两个相互依赖的变化率称为\CJKunderwave{相关变化率}．相关变化率问题就是研究这两个变化率之间的关系，以便从其中一个变化率求出另一个变化率．\par
+
+\setcounter{example}{9}
+\begin{example}
+\label{u_c2s4_ex10}一气球从离开观察员 $500\ \mathrm m$ 处离地面铅直上升，当气球高度为 $500\ \mathrm m$ 时，其速率为 $140\ \mathrm{m/min}$（分）．求此时观察员视线的仰角增加的速率是多少？
+
+\begin{proof}[解]
+设气球上升 $t\ \mathrm s$（秒）后，其高度为 $h$，观察员视线的仰角为 $\alpha$，则
+
+\[\tan\alpha=\frac h{500},\]
+
+
+\par\noindent 其中 $\alpha$ 及 $h$ 都与 $t$ 存在可导的函数关系．上式两边对 $t$ 求导，得\par
+
+
+\[\sec^2\alpha\cdot\frac{\mathrm d\alpha}{\mathrm dt}=\frac1{500}\cdot\frac{\mathrm dh}{\mathrm dt}.\]
+
+
+\par 由已知条件，存在 $t_0$，使 $\left.h\right|_{t=t_0}=500\ \mathrm m$，$\left.\dfrac{\mathrm dh}{\mathrm dt}\right|_{t=t_0}=140\ \mathrm{m/min}$．又 $\left.\tan\alpha\right|_{t=t_0}=1$，$\left.\sec^2\alpha\right|_{t=t_0}=2$．代入上式得\par
+
+
+\[2\left.\frac{\mathrm d\alpha}{\mathrm dt}\right|_{t=t_0}=\frac1{500}\cdot140,\]
+
+
+\par\noindent 所以\par
+
+
+\[\left.\frac{\mathrm d\alpha}{\mathrm dt}\right|_{t=t_0}=\frac{70}{500}=0.14\ (\mathrm{rad}\text{（弧度）}/\mathrm{min}).\]
+
+
+\par\noindent 即此时观察员视线的仰角增加的速率是 $0.14\ \mathrm{rad/min}$．\par
+
+\end{proof}
+
+\end{example}
+
+
+\subsection*{习题 2-4}\phantomsection\label{u_c2s4_exercises}\addcontentsline{toc}{subsection}{习题 2-4}
+
+
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,start=1]
+\ifcsname r@answer:u_c2s4_q01\endcsname\item[{\hyperref[answer:u_c2s4_q01]{1.}}]\refstepcounter{enumi}\leavevmode\phantomsection\label{u_c2s4_q01}\else\item\leavevmode\phantomsection\label{u_c2s4_q01}\fi{} 求由下列方程所确定的隐函数的导数 $\dfrac{\mathrm dy}{\mathrm dx}$：
+
+
+\par\noindent \begin{minipage}[t]{.49\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=1,leftmargin=*,nosep,topsep=0pt]
+
+\item $y^2-2xy+9=0$；
+\end{enumerate}
+\end{minipage}\unskip\hfill\begin{minipage}[t]{.49\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=2,leftmargin=*,nosep,topsep=0pt]
+
+\item $x^3+y^3-3axy=0$；
+\end{enumerate}
+\end{minipage}\par

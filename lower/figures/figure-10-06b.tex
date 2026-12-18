@@ -1,0 +1,14 @@
+% 原印142，图10-6(b)：Y型区域在上下端点收束。
+\begin{tikzpicture}[x=.98cm,y=.98cm,>=Latex,font=\small]
+ \draw[->,thin] (0,0)--(3.66,0) node[below left]{$x$};
+ \draw[->,thin] (0,0)--(0,3.05) node[below left]{$y$};
+ \node[below left] at (0,0){$O$};
+ \draw[dashed] (0,.50)--(1.53,.50) (0,2.61)--(1.86,2.61);
+ \path[draw=black,thick,fill=black!38]
+ (1.53,.50) .. controls (.73,.94) and (.67,1.93) .. (1.86,2.61)
+ .. controls (2.54,2.12) and (2.13,1.09) .. (1.53,.50) -- cycle;
+ \node[left] at (0,.50){$c$}; \node[left] at (0,2.61){$d$};
+ \node[fill=white,inner sep=.1em] at (.24,1.64){$x=\psi_1(y)$};
+ \node[right] at (2.30,1.64){$x=\psi_2(y)$};
+ \node at (1.63,1.58){$D$};
+\end{tikzpicture}

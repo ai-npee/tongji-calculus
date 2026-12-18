@@ -1,0 +1,70 @@
+% 原印141。
+\[
+f(x)\approx f(0)+f'(0)x+\frac{f''(0)}{2!}x^2+\cdots+\frac{f^{(n)}(0)}{n!}x^n,
+\]
+误差估计式\eqref{u_c3s3_form07}相应地变成
+\begin{equation}
+|R_n(x)|\le\frac M{(n+1)!}|x|^{n+1}.
+\tag{3-10}\label{u_c3s3_form10}
+\end{equation}
+
+\begin{example}\label{u_c3s3_ex01}
+写出函数 $f(x)=\mathrm e^x$ 的带有拉格朗日余项的 $n$ 阶麦克劳林公式．
+\begin{proof}[解]
+\renewcommand{\qedsymbol}{}
+因为
+\[
+f'(x)=f''(x)=\cdots=f^{(n)}(x)=\mathrm e^x,
+\]
+所以
+\[
+f(0)=f'(0)=f''(0)=\cdots=f^{(n)}(0)=1.
+\]
+把这些值代入公式\eqref{u_c3s3_form09}，并注意到 $f^{(n+1)}(\theta x)=\mathrm e^{\theta x}$ 便得
+\[
+\mathrm e^x=1+x+\frac{x^2}{2!}+\cdots+\frac{x^n}{n!}
++\frac{\mathrm e^{\theta x}}{(n+1)!}x^{n+1}\quad(0<\theta<1).
+\]
+
+由这个公式可知，若把 $\mathrm e^x$ 用它的 $n$ 次泰勒多项式表达为
+\[
+\mathrm e^x\approx 1+x+\frac{x^2}{2!}+\cdots+\frac{x^n}{n!},
+\]
+这时所产生的误差为
+\[
+|R_n(x)|=\left|\frac{\mathrm e^{\theta x}}{(n+1)!}x^{n+1}\right|
+ <\frac{\mathrm e^{|x|}}{(n+1)!}|x|^{n+1}\quad(0<\theta<1).
+\]
+
+如果取 $x=1$，则得无理数 $\mathrm e$ 的近似式为
+\[
+\mathrm e\approx 1+1+\frac1{2!}+\cdots+\frac1{n!},
+\]
+其误差
+\[
+|R_n|<\frac{\mathrm e}{(n+1)!}<\frac3{(n+1)!}.
+\]
+当 $n=10$ 时，可算出 $\mathrm e\approx 2.718\,282$，其误差不超过 $10^{-6}$．
+\end{proof}
+\end{example}
+
+\begin{example}\label{u_c3s3_ex02}
+求 $f(x)=\sin x$ 的带有拉格朗日余项的 $n$ 阶麦克劳林公式．
+\begin{proof}[解]
+\renewcommand{\qedsymbol}{}
+因为
+\[
+\begin{gathered}
+f'(x)=\cos x,\quad f''(x)=-\sin x,\quad f'''(x)=-\cos x,\\
+f^{(4)}(x)=\sin x,\quad\cdots,\quad f^{(n)}(x)=\sin\left(x+\frac{n\pi}{2}\right),
+\end{gathered}
+\]
+所以
+\[
+f(0)=0,\quad f'(0)=1,\quad f''(0)=0,\quad f'''(0)=-1,\quad f^{(4)}(0)=0
+\]
+等．它们顺序循环地取四个数 $0,1,0,-1$，于是按公式\eqref{u_c3s3_form09}得（令 $n=2m$）
+\[
+\sin x=x-\frac{x^3}{3!}+\frac{x^5}{5!}-\cdots+(-1)^{m-1}\frac{x^{2m-1}}{(2m-1)!}+R_{2m},
+\]
+

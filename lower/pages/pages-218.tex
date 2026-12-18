@@ -1,0 +1,32 @@
+明质点在此场内移动时，场力所作的功与路径无关．
+\refstepcounter{enumi}\item[\textsuperscript{*}\arabic{enumi}.]\label{l_q113_10} 判别下列方程中哪些是全微分方程？对于全微分方程，求出它的通解．
+\begin{enumerate}[label=(\arabic*),leftmargin=*]
+\item $(3x^2+6xy^2)\,\mathrm dx+(6x^2y+4y^3)\,\mathrm dy=0$；
+\item $(a^2-2xy-y^2)\,\mathrm dx-(x+y)^2\,\mathrm dy=0$（$a$ 为常数）；
+\item $e^y\,\mathrm dx+(xe^y-2y)\,\mathrm dy=0$；
+\item $(x\cos y+\cos x)y'-y\sin x+\sin y=0$；
+\item $(x^2-y)\,\mathrm dx-x\,\mathrm dy=0$；
+\item $y(x-2y)\,\mathrm dx-x^2\,\mathrm dy=0$；
+\item $(1+e^{2\theta})\,\mathrm d\rho+2\rho e^{2\theta}\,\mathrm d\theta=0$；
+\item $(x^2+y^2)\,\mathrm dx+xy\,\mathrm dy=0$．
+\end{enumerate}
+\item\label{l_q113_11} 确定常数 $\lambda$，使在右半平面 $x>0$ 上的向量
+\[\bm A(x,y)=2xy(x^4+y^2)^\lambda\bm i-x^2(x^4+y^2)^\lambda\bm j\]
+为某二元函数 $u(x,y)$ 的梯度，并求 $u(x,y)$．
+\end{enumerate}
+% 下册原印218下，第四节开头；第三节习题11需保持在本页上半。
+\Needspace{6\baselineskip}
+\section[对面积的曲面积分]{\hyperref[toc]{对面积的曲面积分}}\label{l_c11s4}
+\markright{\protect\hyperref[l_c11s4]{第四节\quad 对面积的曲面积分}}
+\subsection{对面积的曲面积分的概念与性质}\label{l_s114_1}
+
+在本章\ifcsname r@l_c11s1a\endcsname\hyperref[l_c11s1a]{第一节第一目}\else 第一节第一目\fi 的质量问题中，如果把曲线改为曲面%
+{\renewcommand{\thefootnote}{\ding{172}}\footnote{\label{l_n114_218a}以后都假定曲面的边界曲线是分段光滑的闭曲线，且曲面有界．}}，并相应地把线密度 $\mu(x,y)$ 改为面密度 $\mu(x,y,z)$，小段曲线的弧长 $\Delta s_i$ 改为小块曲面的面积 $\Delta S_i$，而第 $i$ 小段曲线上的一点 $(\xi_i,\eta_i)$ 改为第 $i$ 小块曲面上的一点 $(\xi_i,\eta_i,\zeta_i)$，那么，在面密度 $\mu(x,y,z)$ 连续的前提下，所求的质量 $m$ 就是下列和的极限：
+\[m=\lim_{\lambda\to0}\sum_{i=1}^n\mu(\xi_i,\eta_i,\zeta_i)\Delta S_i,\]
+其中 $\lambda$ 表示 $n$ 小块曲面的直径%
+{\renewcommand{\thefootnote}{\ding{173}}\footnote{\label{l_n114_218b}曲面的直径是指曲面上任意两点间距离的最大者．}}的最大值．
+
+这样的极限还会在其他问题中遇到．抽去它们的具体意义，就得出对面积的曲面积分的概念．
+\begin{definition*}\phantomsection\label{l_d114_1}
+设曲面 $\Sigma$ 是光滑的%
+{\renewcommand{\thefootnote}{\ding{174}}\footnote{\label{l_n114_218c}所谓曲面是光滑的，就是说，曲面上各点处都具有切平面，且当点在曲面上连续移动时，切平面也连续转动．}}，函数 $f(x,y,z)$ 在 $\Sigma$ 上有界．把 $\Sigma$ 任意分成 $n$ 小块 $\Delta S_i$（$\Delta S_i$ 同时也代表第 $i$ 小块曲面的面积），设 $(\xi_i,\eta_i,\zeta_i)$ 是 $\Delta S_i$ 上任意取定的一点，\hfil\break 作乘积 $f(\xi_i,\eta_i,\zeta_i)\Delta S_i\allowbreak\;(i=1,2,3,\cdots,n)$，并作和 $\displaystyle\sum_{i=1}^nf(\xi_i,\eta_i,\zeta_i)\Delta S_i$，

@@ -1,0 +1,90 @@
+% Original printed folio 070; native LaTeX. No forced page break.
+% 原印70，物理85；首公式承69例2，末尾开启本章总习题。
+
+\[x_1=\frac1n,\qquad x_2=\frac1{n+1},\]
+
+
+\par\noindent 其中 $n$ 为正整数，这样的 $x_1$、$x_2$ 显然在 $(0,1]$ 上．因\par
+
+
+\[|x_1-x_2|=\left|\frac1n-\frac1{n+1}\right|=\frac1{n(n+1)},\]
+
+
+\par\noindent 故只要 $n$ 取得足够大，总能使 $|x_1-x_2|<\delta$．但这时有\par
+
+
+\[|f(x_1)-f(x_2)|=\left|\frac{1}{\dfrac1n}-\frac{1}{\dfrac1{n+1}}\right|=|n-(n+1)|=1>\varepsilon,\]
+
+
+\par\noindent 不符合一致连续的定义，所以 $f(x)=\dfrac1x$ 在 $(0,1]$ 上不是一致连续的．\par
+
+\end{example}
+
+
+\par 上例说明，在半开区间上连续的函数不一定在该区间上一致连续．但是，有下面的定理：\par
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{定理（一致连续性定理） 4}]\phantomsection\label{u_c1s10_uniform_thm}
+\begingroup\bfseries 如果函数 $f(x)$ 在闭区间 $[a,b]$ 上连续，那么它在该区间上一致连续．
+\endgroup
+\end{trivlist}
+
+
+\par 这里不予证明．\par
+
+
+\subsection*{习题 1-10}\phantomsection\label{u_c1s10_exercises}\addcontentsline{toc}{subsection}{习题 1-10}
+
+
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,start=1]
+\ifcsname r@answer:u_c1s10_q01\endcsname\item[{\hyperref[answer:u_c1s10_q01]{1.}}]\refstepcounter{enumi}\leavevmode\phantomsection\label{u_c1s10_q01}\else\item\leavevmode\phantomsection\label{u_c1s10_q01}\fi{} 假设函数 $f(x)$ 在闭区间 $[0,1]$ 上连续，并且对 $[0,1]$ 上任一点 $x$ 有 $0\leqslant f(x)\leqslant1$．试证明 $[0,1]$ 中必存在一点 $c$，使得 $f(c)=c$（$c$ 称为函数 $f(x)$ 的不动点）．
+\end{enumerate}
+
+
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,start=2]
+\ifcsname r@answer:u_c1s10_q02\endcsname\item[{\hyperref[answer:u_c1s10_q02]{2.}}]\refstepcounter{enumi}\leavevmode\phantomsection\label{u_c1s10_q02}\else\item\leavevmode\phantomsection\label{u_c1s10_q02}\fi{} 证明方程 $x^5-3x=1$ 至少有一个根介于 $1$ 和 $2$ 之间．
+\end{enumerate}
+
+
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,start=3]
+\ifcsname r@answer:u_c1s10_q03\endcsname\item[{\hyperref[answer:u_c1s10_q03]{3.}}]\refstepcounter{enumi}\leavevmode\phantomsection\label{u_c1s10_q03}\else\item\leavevmode\phantomsection\label{u_c1s10_q03}\fi{} 证明方程 $x=a\sin x+b$，其中 $a>0,b>0$，至少有一个正根，并且它不超过 $a+b$．
+\end{enumerate}
+
+
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,start=4]
+\ifcsname r@answer:u_c1s10_q04\endcsname\item[{\hyperref[answer:u_c1s10_q04]{4.}}]\refstepcounter{enumi}\leavevmode\phantomsection\label{u_c1s10_q04}\else\item\leavevmode\phantomsection\label{u_c1s10_q04}\fi{} 证明任一最高次幂的指数为奇数的代数方程
+
+\[a_0x^{2n+1}+a_1x^{2n}+\cdots+a_{2n}x+a_{2n+1}=0\]
+
+
+\par\noindent 至少有一实根，其中 $a_0,a_1,\ldots,a_{2n+1}$ 均为常数，$n\in\mathbf N$．\par
+
+\end{enumerate}
+
+
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,start=5]
+\ifcsname r@answer:u_c1s10_q05\endcsname\item[{\hyperref[answer:u_c1s10_q05]{5.}}]\refstepcounter{enumi}\leavevmode\phantomsection\label{u_c1s10_q05}\else\item\leavevmode\phantomsection\label{u_c1s10_q05}\fi{} 若 $f(x)$ 在 $[a,b]$ 上连续，$a<x_1<x_2<\cdots<x_n<b\ (n\geqslant3)$，则在 $(x_1,x_n)$ 内至少有一点 $\xi$，使 $f(\xi)=\dfrac{f(x_1)+f(x_2)+\cdots+f(x_n)}n$．
+\end{enumerate}
+
+
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,start=6]
+\ifcsname r@answer:u_c1s10_q06\endcsname\item[{\hyperref[answer:u_c1s10_q06]{6.}}]\refstepcounter{enumi}\leavevmode\phantomsection\label{u_c1s10_q06}\else\item\leavevmode\phantomsection\label{u_c1s10_q06}\fi{} \optionalmark{} 设函数 $f(x)$ 对于闭区间 $[a,b]$ 上的任意两点 $x,y$，恒有 $|f(x)-f(y)|\leqslant L|x-y|$，其中 $L$ 为正常数，且 $f(a)\cdot f(b)<0$．证明：至少有一点 $\xi\in(a,b)$，使得 $f(\xi)=0$．
+\end{enumerate}
+
+
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,start=7]
+\ifcsname r@answer:u_c1s10_q07\endcsname\item[{\hyperref[answer:u_c1s10_q07]{7.}}]\refstepcounter{enumi}\leavevmode\phantomsection\label{u_c1s10_q07}\else\item\leavevmode\phantomsection\label{u_c1s10_q07}\fi{} \optionalmark{} 证明：若 $f(x)$ 在 $(-\infty,+\infty)$ 内连续，且 $\displaystyle\lim_{x\to\infty}f(x)$ 存在，则 $f(x)$ 必在 $(-\infty,+\infty)$ 内有界．
+\end{enumerate}
+
+
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,start=8]
+\ifcsname r@answer:u_c1s10_q08\endcsname\item[{\hyperref[answer:u_c1s10_q08]{8.}}]\refstepcounter{enumi}\leavevmode\phantomsection\label{u_c1s10_q08}\else\item\leavevmode\phantomsection\label{u_c1s10_q08}\fi{} \optionalmark{} 在什么条件下，$(a,b)$ 内的连续函数 $f(x)$ 为一致连续？
+\end{enumerate}
+
+
+\subsection*{总习题一}\phantomsection\label{u_c1ex}\addcontentsline{toc}{subsection}{总习题一}
+
+
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,start=1]
+\ifcsname r@answer:u_c1ex_q01\endcsname\item[{\hyperref[answer:u_c1ex_q01]{1.}}]\refstepcounter{enumi}\leavevmode\phantomsection\label{u_c1ex_q01}\else\item\leavevmode\phantomsection\label{u_c1ex_q01}\fi{} 在“充分”“必要”和“充分必要”三者中选择一个正确的填入下列空格内：

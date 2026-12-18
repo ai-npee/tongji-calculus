@@ -1,0 +1,17 @@
+\begin{tikzpicture}[>={Stealth[length=6.7pt,width=3.45pt,inset=.7pt]},line cap=round,line join=round,inner sep=1.15pt,line width=.85pt,x=0.88cm,y=0.88cm]
+\draw[->,thin] (0,-1.48)--(0,2.18) node[right] {$z$};
+\draw[->,thin] (-2.19,1.33)--(2.30,-1.45) node[below left] {$x$};
+\draw[->,thin] (-2.23,-1.11)--(1.96,1.08) node[right] {$y$};
+\shade[draw=black,inner color=white,outer color=black!80,rotate=-11] (0,0) ellipse [x radius=1.98,y radius=1.33];
+\begin{scope}
+ \clip[rotate=-11] (0,0) ellipse [x radius=1.97,y radius=1.32];
+ \draw[dashed,thin] (-2.19,1.33)--(2.22,-1.36) (-2.23,-1.11)--(1.96,1.08) (0,-1.47)--(0,1.50);
+ \draw[line width=.79pt] (-1.87,.17).. controls (-1.75,-1.11) and (1.12,-1.57)..(1.77,-.57);
+ \draw[dashed,thin] (-1.87,.17).. controls (-1.78,1.40) and (1.44,1.20)..(1.77,-.57);
+ \draw[line width=.79pt] (-1.25,-.99).. controls (-1.02,.10) and (-.26,.79)..(.51,1.08)
+  .. controls (1.27,.99) and (1.80,-.14)..(1.47,-1.05);
+ \draw[line width=.74pt] (-.85,1.14).. controls (.42,1.15) and (1.39,.34)..(1.47,-1.05);
+ \draw[thin,dashed] (-1.25,-.99).. controls (-1.49,.16) and (-1.07,.91)..(-.85,1.14);
+\end{scope}
+\node[below left] at (0,0) {$O$};
+\end{tikzpicture}

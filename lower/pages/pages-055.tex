@@ -1,0 +1,73 @@
+% 原书印页 55
+% 原印55（源物62）。
+
+\par\indent 现在我们来引入 $\mathbf R^2$ 中邻域的概念．\par
+
+
+\par\indent 设 $P_0(x_0,y_0)$ 是 $xOy$ 平面上的一个点，$\delta$ 是某一正数．与点 $P_0(x_0,y_0)$ 距离小于 $\delta$ 的点 $P(x,y)$ 的全体，称为点 $P_0$ 的 $\delta$ \CJKunderwave{邻域}，记作 $U(P_0,\delta)$，即\par
+
+
+\[U(P_0,\delta)=\{P\mid |PP_0|<\delta\},\]
+
+
+\par\noindent 也就是\par
+
+
+\[U(P_0,\delta)=\{(x,y)\mid \sqrt{(x-x_0)^2+(y-y_0)^2}<\delta\}.\]
+
+
+\par\indent 点 $P_0$ 的去心 $\delta$ 邻域，记作 $\mathring U(P_0,\delta)$，即\par
+
+
+\[\mathring U(P_0,\delta)=\{P\mid 0<|PP_0|<\delta\}.\]
+
+
+\par\indent 在几何上，$U(P_0,\delta)$ 就是 $xOy$ 平面上以点 $P_0(x_0,y_0)$ 为中心、$\delta>0$ 为半径的圆内部的点 $P(x,y)$ 的全体．\par
+
+
+\par\indent 如果不需要强调邻域的半径 $\delta$，则用 $U(P_0)$ 表示点 $P_0$ 的某个邻域，点 $P_0$ 的去心邻域记作 $\mathring U(P_0)$．\par
+
+
+\par\indent 下面利用邻域来描述点和点集之间的关系．\par
+
+
+\par\indent 任意一点 $P\in\mathbf R^2$ 与任意一个点集 $E\subset\mathbf R^2$ 之间必有以下三种关系中的一种：\par
+
+
+\par\noindent\begin{minipage}[t]{.56\linewidth}\vspace{0pt}
+%
+  
+\begin{enumerate}[label={(\arabic*)},ref=\arabic*,leftmargin=*]
+%
+  
+\item \CJKunderwave{内点}：如果存在点 $P$ 的某个邻域 $U(P)$，使得 $U(P)\subset E$，那么称 $P$ 为 $E$ 的内点（如\hyperref[l_f9_1]{图\,9-1}中，$P_1$ 为 $E$ 的内点）；
+
+  
+\item \CJKunderwave{外点}：如果存在点 $P$ 的某个邻域 $U(P)$，使得 $U(P)\cap E=\varnothing$，那么称 $P$ 为 $E$ 的外点（如\hyperref[l_f9_1]{图\,9-1}中，$P_2$ 为 $E$ 的外点）；
+
+  
+\item \CJKunderwave{边界点}：如果点 $P$ 的任一邻域内既含有属于 $E$ 的点，又含有不属于 $E$ 的点，那么称 $P$ 为 $E$ 的边界点（如\hyperref[l_f9_1]{图\,9-1}中，$P_3$ 为 $E$ 的边界点）．
+\end{enumerate}
+
+  
+\par\indent $E$ 的边界点的全体，称为 $E$ 的\CJKunderwave{边界}，记作 $\partial E$．\par
+
+  
+\par\indent $E$ 的内点必属于 $E$；$E$ 的外点必定不属于 $E$；而 $E$ 的边界点可能属于 $E$，也可能不属于 $E$．\par
+\end{minipage}\hfill\begin{minipage}[t]{.40\linewidth}\vspace{0pt}
+\captionsetup{type=figure}\centering
+\adjustbox{max width=\linewidth}{\input{figures/ch09s01-fig-01.tex}}
+\caption{}\label{l_f9_1}
+\end{minipage}\par
+
+
+\par\indent 任意一点 $P$ 与一个点集 $E$ 之间除了上述三种关系之外，还有另一种关系，这就是下面定义的聚点．\par
+
+
+\par\indent \CJKunderwave{聚点}：如果对于任意给定的 $\delta>0$，点 $P$ 的去心邻域 $\mathring U(P,\delta)$ 内总有 $E$ 中的点，那么称 $P$ 是 $E$ 的\CJKunderwave{聚点}．\par
+
+
+\par\indent 由聚点的定义可知，点集 $E$ 的聚点 $P$ 本身，可以属于 $E$，也可以不属于 $E$．例如，设平面点集\par
+
+
+\[E=\{(x,y)\mid 1<x^2+y^2\leqslant2\}.\]

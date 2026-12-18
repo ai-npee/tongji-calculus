@@ -1,0 +1,96 @@
+% Original printed folio 098; native LaTeX. No forced page break.
+% 原印98，续接例5。
+
+\par\noindent 一般地，可得\par
+
+
+\[y^{(n)}=\sin\left(x+n\cdot\frac{\pi}2\right),\]
+
+
+\par\noindent 即\par
+
+
+\[(\sin x)^{(n)}=\sin\left(x+n\cdot\frac{\pi}2\right).\]
+
+
+\par 用类似方法，可得\par
+
+
+\[(\cos x)^{(n)}=\cos\left(x+n\cdot\frac{\pi}2\right).\]
+
+\end{proof}
+
+\end{example}
+
+\setcounter{example}{5}
+\begin{example}
+\label{u_c2s3_ex06}求函数 $\ln(1+x)$ 的 $n$ 阶导数．
+
+\begin{proof}[解]
+$y=\ln(1+x),\ y'=\dfrac1{1+x}$，
+
+\[y''=-\frac1{(1+x)^2},\quad y'''=\frac{1\cdot2}{(1+x)^3},\quad y^{(4)}=-\frac{1\cdot2\cdot3}{(1+x)^4},\]
+
+
+\par\noindent 一般地，可得\par
+
+
+\[y^{(n)}=(-1)^{n-1}\frac{(n-1)!}{(1+x)^n},\]
+
+
+\par\noindent 即\par
+
+
+\[\big[\ln(1+x)\big]^{(n)}=(-1)^{n-1}\frac{(n-1)!}{(1+x)^n}.\]
+
+
+\par 通常规定 $0!=1$，所以这个公式当 $n=1$ 时也成立．\par
+
+\end{proof}
+
+\end{example}
+
+\setcounter{example}{6}
+\begin{example}
+\label{u_c2s3_ex07}求幂函数的 $n$ 阶导数公式．
+
+\begin{proof}[解]
+设 $y=x^\mu$（$\mu$ 是任意常数），那么
+
+\[\begin{aligned}
+y'&=\mu x^{\mu-1},\\
+y''&=\mu(\mu-1)x^{\mu-2},\\
+y'''&=\mu(\mu-1)(\mu-2)x^{\mu-3},\\
+y^{(4)}&=\mu(\mu-1)(\mu-2)(\mu-3)x^{\mu-4},
+\end{aligned}\]
+
+
+\par\noindent 一般地，可得\par
+
+
+\[y^{(n)}=\mu(\mu-1)(\mu-2)\cdots(\mu-n+1)x^{\mu-n},\]
+
+
+\par\noindent 即\par
+
+
+\[(x^\mu)^{(n)}=\mu(\mu-1)(\mu-2)\cdots(\mu-n+1)x^{\mu-n}.\]
+
+
+\par 当 $\mu=n$ 时，得到\par
+
+
+\[(x^n)^{(n)}=n(n-1)(n-2)\cdot{}\cdots{}\cdot3\cdot2\cdot1=n!,\]
+
+
+\par\noindent 而\par
+
+
+\[(x^n)^{(n+k)}=0\quad(k=1,2,\cdots).\]
+
+\end{proof}
+
+\end{example}
+
+
+\par 如果函数 $u=u(x)$ 及 $v=v(x)$ 都在点 $x$ 处具有 $n$ 阶导数，那么显然 $u(x)+v(x)$ 及 $u(x)-v(x)$ 也在点 $x$ 处具有 $n$ 阶导数，且\par

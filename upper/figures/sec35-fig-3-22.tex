@@ -1,0 +1,10 @@
+% 图3-22，原印162；剩余扇形圆心角，切除小扇形弧用虚线。
+\begin{tikzpicture}[x=9mm,y=9mm,>=Stealth,font=\scriptsize,line cap=round]
+\draw[semithick] (302:1.7) arc[start angle=302,end angle=598,radius=15.3mm];
+\draw[thin,densely dashed] (238:1.7) arc[start angle=238,end angle=302,radius=15.3mm];
+\draw[semithick] (238:1.7)--(0,0)--(302:1.7);
+\draw[<->,thin] (302:.45) arc[start angle=302,end angle=598,radius=4.05mm];
+\node[above] at (0,.48) {$\varphi$};
+\node[below] at (0,0) {$O$};
+\node[right] at (311:.96) {$R$};
+\end{tikzpicture}

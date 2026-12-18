@@ -1,0 +1,40 @@
+\begin{example}\label{u_c4s2_ex22}
+求 $\displaystyle\int\frac{\mathrm{d}x}{\sqrt{x^2+a^2}}$（$a>0$）．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{} 和\hyperref[u_c4s2_ex21]{上例}类似，可以利用三角公式
+\[1+\tan^2t=\sec^2t\]
+来化去根式．
+
+设 $x=a\tan t$ $\left(-\dfrac\pi2<t<\dfrac\pi2\right)$，则
+\[\sqrt{x^2+a^2}=\sqrt{a^2\tan^2t+a^2}=a\sqrt{\tan^2t+1}=a\sec t,\quad \mathrm{d}x=a\sec^2t\mathrm{d}t,\]
+于是
+\[\int\frac{\mathrm{d}x}{\sqrt{x^2+a^2}}=\int\frac{a\sec^2t}{a\sec t}\mathrm{d}t=\int\sec t\mathrm{d}t.\]
+利用\hyperref[u_c4s2_ex19]{例 19}的结果得
+\[\int\frac{\mathrm{d}x}{\sqrt{x^2+a^2}}=\ln|\sec t+\tan t|+C.\]
+为了要把 $\sec t$ 及 $\tan t$ 换成 $x$ 的函数，可以根据 $\tan t=\dfrac xa$ 作辅助三角形（\hyperref[u_c4s2_fig03]{图 4-3}），便有
+
+\noindent\begin{minipage}[c]{.68\linewidth}
+\[\sec t=\frac{\sqrt{x^2+a^2}}a,\]
+且 $\sec t+\tan t>0$，因此，
+\begin{align*}
+\int\frac{\mathrm{d}x}{\sqrt{x^2+a^2}}&=\ln\left(\frac xa+\frac{\sqrt{x^2+a^2}}a\right)+C\\
+&=\ln\left(x+\sqrt{x^2+a^2}\right)+C_1,
+\end{align*}
+\end{minipage}\hfill\begin{minipage}[c]{.30\linewidth}\centering
+\setcounter{figure}{2}\resizebox{\linewidth}{!}{\input{figures/sec42-fig-4-3.tex}}\captionof{figure}{}\label{u_c4s2_fig03}
+\end{minipage}
+
+其中 $C_1=C-\ln a$．
+\end{proof}
+\begin{example}\label{u_c4s2_ex23}
+求 $\displaystyle\int\frac{\mathrm{d}x}{\sqrt{x^2-a^2}}$（$a>0$）．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{} 和以上两例类似，可以利用公式
+\[\sec^2t-1=\tan^2t\]
+来化去根式．注意到被积函数的定义域是 $x>a$ 和 $x<-a$ 两个区间，我们在两个区间内分别求不定积分．
+
+当 $x>a$ 时，设 $x=a\sec t$ $\left(0<t<\dfrac\pi2\right)$，则
+\begin{align*}
+\sqrt{x^2-a^2}&=\sqrt{a^2\sec^2t-a^2}=a\sqrt{\sec^2t-1}=a\tan t,\\
+\mathrm{d}x&=a\sec t\tan t\mathrm{d}t,
+\end{align*}

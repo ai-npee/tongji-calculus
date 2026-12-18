@@ -1,0 +1,32 @@
+\setcounter{tjLowerTwelveFourPart}{0}
+\TongjiTwelveFourPair{l_c12s4_q03a01}{\(\sqrt{x^3}\)；}{l_c12s4_q03a02}{\(\lg x\)．}
+\item\label{l_c12s4_q04} 将函数 \(f(x)=\cos x\) 展开成 \(\left(x+\dfrac\pi3\right)\) 的幂级数．
+\item\label{l_c12s4_q05} 将函数 \(f(x)=\dfrac1x\) 展开成 \((x-3)\) 的幂级数．
+\item\label{l_c12s4_q06} 将函数 \(f(x)=\dfrac1{x^2+3x+2}\) 展开成 \((x+4)\) 的幂级数．
+\end{enumerate}
+% 原印290下：习题12-4第6题之后，接续至例1的舍入误差段。
+\section[函数的幂级数展开式的应用]{\hyperref[toc]{函数的幂级数展开式的应用}}\label{l_c12s5}
+\markright{\protect\hyperref[l_c12s5]{第五节\quad 函数的幂级数展开式的应用}}
+\providecommand{\TongjiPowerSeriesApplicationEqRef}[2]{\ifcsname r@#1\endcsname\eqref{#1}\else(#2)\fi}
+\providecommand{\TongjiPowerSeriesApplicationRef}[2]{\ifcsname r@#1\endcsname\hyperref[#1]{#2}\else #2\fi}
+\subsection[近似计算]{\hyperref[toc]{近似计算}}\label{l_c12s5a}
+有了函数的幂级数展开式，就可用它来进行近似计算，即在展开式有效的区间上，函数值可以近似地利用这个级数按精确度要求计算出来。
+
+\begin{example}\label{l_ex125_1}计算 $\sqrt[5]{240}$ 的近似值，要求误差不超过 $0.000\,1$。\end{example}
+\noindent\textbf{解}\quad 
+因为
+\[\sqrt[5]{240}=\sqrt[5]{243-3}=3\left(1-\frac1{3^4}\right)^{1/5},\]
+所以在二项展开式 \TongjiPowerSeriesApplicationEqRef{l_c12s4_eq12}{4-12} 中取 $m=\dfrac15,x=-\dfrac1{3^4}$，即得
+\[\begin{aligned}
+\sqrt[5]{240}=3\biggl(&1-\frac15\cdot\frac1{3^4}-\frac{1\cdot4}{5^2\cdot2!}\cdot\frac1{3^8}-\frac{1\cdot4\cdot9}{5^3\cdot3!}\cdot\frac1{3^{12}}-\cdots\\
+&-\frac{1\cdot4\cdot9\cdots(5n-6)}{5^n\cdot n!}\cdot\frac1{3^{4n}}-\cdots\biggr).
+\end{aligned}\]
+这个级数收敛很快。取前两项的和作为 $\sqrt[5]{240}$ 的近似值，其误差（也叫做\CJKunderwave{截断误差}）为
+\[\begin{aligned}
+|r_2|&=3\left(\frac{1\cdot4}{5^2\cdot2!}\cdot\frac1{3^8}+\frac{1\cdot4\cdot9}{5^3\cdot3!}\cdot\frac1{3^{12}}+\frac{1\cdot4\cdot9\cdot14}{5^4\cdot4!}\cdot\frac1{3^{16}}+\cdots\right)\\
+&<3\cdot\frac{1\cdot4}{5^2\cdot2!}\cdot\frac1{3^8}\left[1+\frac1{81}+\left(\frac1{81}\right)^2+\cdots\right]\\
+&=\frac6{25}\cdot\frac1{3^8}\cdot\frac1{1-\dfrac1{81}}=\frac1{25\cdot27\cdot40}<\frac1{20\,000},
+\end{aligned}\]
+于是取近似式为
+\[\sqrt[5]{240}\approx3\left(1-\frac15\cdot\frac1{3^4}\right).\]
+为了使“四舍五入”引起的误差（叫做\CJKunderwave{舍入误差}）与截断误差之和不超过 $10^{-4}$，%

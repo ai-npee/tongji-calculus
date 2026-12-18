@@ -1,0 +1,84 @@
+% 原书印页 64
+% 原印64（源物71）。
+
+\begin{example}
+\label{l_ex91_8}求 $\lim\limits_{(x,y)\to(0,0)}\dfrac{\sqrt{xy+1}-1}{xy}$．
+\end{example}
+
+
+\begin{proof}[解]
+
+\[\begin{aligned}
+ \lim_{(x,y)\to(0,0)}\frac{\sqrt{xy+1}-1}{xy}
+ &=\lim_{(x,y)\to(0,0)}\frac{xy+1-1}{xy(\sqrt{xy+1}+1)}\\
+ &=\lim_{(x,y)\to(0,0)}\frac1{\sqrt{xy+1}+1}=\frac12.
+ \end{aligned}\]
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\par\indent 以上运算的最后一步用到了二元函数 $\dfrac1{\sqrt{xy+1}+1}$ 在点 $(0,0)$ 的连续性．\par
+
+
+\par\indent 与闭区间上一元连续函数的性质相类似，在有界闭区域上连续的多元函数具有如下性质：\par
+
+
+\begin{property}[有界性与最大值最小值定理]
+\label{l_property91_1}在有界闭区域 $D$ 上的多元连续函数，必定在 $D$ 上有界，且能取得它的最大值和最小值．
+\end{property}
+
+
+\par\indent \hyperref[l_property91_1]{性质\,1}就是说，若 $f(P)$ 在有界闭区域 $D$ 上连续，则必定存在常数 $M>0$，使得对一切 $P\in D$，有 $|f(P)|\leqslant M$；且存在 $P_1,P_2\in D$，使得\par
+
+
+\[f(P_1)=\max\{f(P)\mid P\in D\},\qquad
+ f(P_2)=\min\{f(P)\mid P\in D\}.\]
+
+
+\begin{property}[介值定理]
+\label{l_property91_2}在有界闭区域 $D$ 上的多元连续函数必取得介于最大值和最小值之间的任何值．
+\end{property}
+
+
+\begin{property}[一致连续性定理]
+\label{l_property91_3}\optionalmark 在有界闭区域 $D$ 上的多元连续函数必定在 $D$ 上\CJKunderwave{一致连续}．
+\end{property}
+
+
+\par\indent \hyperref[l_property91_3]{性质\,3}就是说，若 $f(P)$ 在有界闭区域 $D$ 上连续，则对于任意给定的正数 $\epsilon$，总存在正数 $\delta$，使得对于 $D$ 上的任意两点 $P_1,P_2$，只要当 $|P_1P_2|<\delta$ 时，都有\par
+
+
+\[|f(P_1)-f(P_2)|<\epsilon\]
+
+
+\par\noindent 成立．\par
+
+
+\Needspace{5\baselineskip}\subsection*{\hyperref[toc]{习题9-1}}\label{l_c9s1ex}\addcontentsline{toc}{subsection}{习题9-1}
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,leftmargin=*]
+
+
+\item\label{l_q91_1} 判定下列平面点集中哪些是开集、闭集、区域、有界集、无界集？并分别指出它们的聚点所成的点集（称为\CJKunderwave{导集}）和边界．
+ 
+\begin{enumerate}[label={(\arabic*)},ref=\arabic*,leftmargin=*]
+%
+ 
+\item $\{(x,y)\mid x\ne0,y\ne0\}$；
+
+ 
+\item $\{(x,y)\mid 1<x^2+y^2\leqslant4\}$；
+
+ 
+\item $\{(x,y)\mid y>x^2\}$；
+
+ 
+\item $\{(x,y)\mid x^2+(y-1)^2\geqslant1\}\cap\{(x,y)\mid x^2+(y-2)^2\leqslant4\}$．
+\end{enumerate}
+
+
+\item\label{l_q91_2} 已知函数 $f(x,y)=x^2+y^2-xy\tan\dfrac{x}{y}$，试求 $f(tx,ty)$．
+
+
+\item\label{l_q91_3} 试证函数 $F(x,y)=\ln x\cdot\ln y$ 满足关系式
+ 
+\[F(xy,uv)=F(x,u)+F(x,v)+F(y,u)+F(y,v).\]

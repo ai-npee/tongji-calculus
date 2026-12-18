@@ -1,0 +1,76 @@
+% 原书印页 62
+% 原印62（源物69）。
+ &=1\cdot2=2.
+ \end{aligned}\]
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\subsection[多元函数的连续性]{\hyperref[toc]{多元函数的连续性}}\label{l_c9s1d}
+
+
+\par\indent 明白了函数极限的概念，就不难说明多元函数的连续性．\par
+
+
+\begin{definition}
+\label{l_def91_3}设二元函数 $f(P)=f(x,y)$ 的定义域为 $D$，$P_0(x_0,y_0)$ 为 $D$ 的聚点，且 $P_0\in D$．如果
+ 
+\[\lim_{(x,y)\to(x_0,y_0)}f(x,y)=f(x_0,y_0),\]
+
+ 
+\par\noindent 那么称函数 $f(x,y)$ 在点 $P_0(x_0,y_0)$ 连续．\par
+\end{definition}
+
+
+\par\indent 设函数 $f(x,y)$ 在 $D$ 上有定义，$D$ 内的每一点都是函数定义域的聚点．如果函数 $f(x,y)$ 在 $D$ 的每一点都连续，那么就称函数 $f(x,y)$ 在 $D$ 上连续，或者称 $f(x,y)$ 是 $D$ 上的\CJKunderwave{连续函数}．\par
+
+
+\par\indent 以上关于二元函数的连续性概念，可相应地推广到 $n$ 元函数 $f(P)$ 上去．\par
+
+
+\par\indent 下面，我们把一元基本初等函数看成二元函数的特例（即另一个自变量不出现），来讨论它的连续性．先看一个例子．\par
+
+
+\begin{example}
+\label{l_ex91_6}设 $f(x,y)=\sin x$，证明 $f(x,y)$ 是 $\mathbf R^2$ 上的连续函数．
+\end{example}
+
+
+\begin{proof}[证]
+设 $P_0(x_0,y_0)\in\mathbf R^2$．$\forall\epsilon>0$，由于 $\sin x$ 在 $x_0$ 处连续，故 $\exists\delta>0$，当 $|x-x_0|<\delta$ 时，有
+ 
+\[|\sin x-\sin x_0|<\epsilon.\]
+
+ 
+\par\noindent 以上述 $\delta$ 作 $P_0$ 的 $\delta$ 邻域 $U(P_0,\delta)$，则当 $P(x,y)\in U(P_0,\delta)$ 时，显然\par
+
+ 
+\[|x-x_0|\leqslant\rho(P,P_0)<\delta,\]
+
+ 
+\par\noindent 从而\par
+
+ 
+\[|f(x,y)-f(x_0,y_0)|=|\sin x-\sin x_0|<\epsilon,\]
+
+ 
+\par\noindent 即 $f(x,y)=\sin x$ 在点 $P_0(x_0,y_0)$ 连续．由 $P_0$ 的任意性知，$\sin x$ 作为 $x,y$ 的二元函数在 $\mathbf R^2$ 上连续．\par
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\par\indent 类似的讨论可知，一元基本初等函数看成二元函数或二元以上的多元函数时，它们在各自的定义域内部都是连续的．\par
+
+
+\begin{definition}
+\label{l_def91_4}设函数 $f(x,y)$ 的定义域为 $D$，$P_0(x_0,y_0)$ 是 $D$ 的聚点．如果函数 $f(x,y)$ 在点 $P_0(x_0,y_0)$ 不连续，那么称 $P_0(x_0,y_0)$ 为函数 $f(x,y)$ 的间断点．
+\end{definition}
+
+
+\par\indent 例如，前面讨论过的函数\par
+
+
+\[f(x,y)=\begin{cases}\dfrac{xy}{x^2+y^2},&x^2+y^2\ne0,\\0,&x^2+y^2=0,\end{cases}\]
+
+
+\par\noindent 其定义域 $D=\mathbf R^2$，$O(0,0)$ 是 $D$ 的聚点．$f(x,y)$ 当 $(x,y)\to(0,0)$ 时的极限不存%

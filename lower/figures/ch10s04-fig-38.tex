@@ -1,0 +1,16 @@
+% 原书图10-38，可编辑几何图。
+\begin{tikzpicture}[x=.86cm,y=.86cm,>=Stealth,inner sep=.65pt,line cap=round,line join=round,every node/.style={font=\scriptsize}]
+\coordinate (O) at (0,0);\coordinate (P) at (.81,-.40);\coordinate (M) at (.81,1.47);
+\draw[->](O)--(-.98,-.93)node[below]{$x$};\draw[->](O)--(2.77,0)node[right]{$y$};\draw[->](O)--(0,2.79)node[above]{$z$};
+\path[draw,fill=black!10] (-.75,-.71)--(.78,-.91)--(1.76,1.80)--(.38,2.12)--cycle;
+\node[above right] at(.34,1.93){$T$};
+\path[draw,fill=black!23] (.17,.54) .. controls(.36,1.64)and(1.68,2.74)..(2.38,2.49)..controls(2.71,2.34)and(2.88,2.14)..(3.05,1.94)
+..controls(2.27,1.91)and(1.85,1.24)..(1.56,.67)..controls(1.06,.42)and(.56,.54)..(.17,.54)--cycle;
+\node at (2.58,2.04){$S$};
+\path[draw,fill=white] (.64,1.23)--(.98,1.23)--(1.13,1.58)--(.81,1.59)--cycle;
+\path[draw,fill=white] (.65,-.52)--(.98,-.49)--(1.13,-.25)--(.81,-.28)--cycle;
+\draw[dashed] (.64,1.23)--(.65,-.52) (.98,1.23)--(.98,-.49) (1.13,1.58)--(1.13,-.25) (.81,1.59)--(.81,-.28);
+\fill (P)circle(1.3pt)(M)circle(1.3pt);\node[below left] at(O){$O$};\node[left]at(M){$M$};\node[below left]at(P){$P$};
+\draw[->](M)--(1.28,2.13);\draw[->](M)--(.81,2.27);\draw (.81,1.89)arc[start angle=90,end angle=53,radius=.42];
+\node[above right] at(.89,1.88){$\gamma$};\node[right]at(1.11,1.39){$\mathrm dA$};\node[right]at(1.15,-.40){$\mathrm d\sigma$};
+\end{tikzpicture}

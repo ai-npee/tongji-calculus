@@ -1,0 +1,6 @@
+\begin{tikzpicture}[x=0.85cm,y=0.85cm,>=stealth,font=\scriptsize,line join=round,line cap=round]
+\filldraw[thick,fill=gray!23] plot[domain=-1:2,samples=50,variable=\t] ({\t*\t},\t)--cycle;\draw[->] (0,0)--(4.5,0) node[below]{$x$};\draw[->](0,-1.42)--(0,2.55) node[left]{$y$};\node[below left] at (0,0){$O$};
+\draw(1,-1)--(1,1) (.65,-.806)--(.65,.806) (3.16,1.16)--(3.16,1.778);\draw[dashed](3.16,1.16)--(3.16,0)node[below]{$x$} (4,2)--(4,0)node[below]{$4$};
+\node[above left] at(2.5,1.58){$y=\sqrt x$};\node[below left]at(.54,-.73){$y=-\sqrt x$};\node[below right]at(1.95,-.05){$y=x-2$};
+\node[right]at(4,2){$(4,2)$};\node[below]at(1,-1){$(1,-1)$};\node[below right]at(1,0){$1$};\node[below right]at(.58,0){$x$};\node at(1.4,.52){$D$};
+\end{tikzpicture}

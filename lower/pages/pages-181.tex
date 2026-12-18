@@ -1,0 +1,46 @@
+这就是说
+\[\lim_{\Delta x\to0}\int_c^d\eta(x,y,\Delta x)\,\mathrm dy=0.\]
+由\eqref{l_e105_5}及\eqref{l_e105_6}有
+\[
+\frac{\varphi(x+\Delta x)-\varphi(x)}{\Delta x}=\int_c^d f_x(x,y)\,\mathrm dy+\int_c^d\eta(x,y,\Delta x)\,\mathrm dy,
+\]
+令 $\Delta x\to0$ 取上式的极限，即得公式\eqref{l_e105_4}．
+\end{proof}
+在积分\eqref{l_e105_1}中积分限 $c$ 与 $d$ 都是常数．但在实际应用中还会遇到对于参变量 $x$ 的不同的值，积分限也不同的情形，即以下的积分
+\begin{equation}
+\Phi(x)=\int_{\alpha(x)}^{\beta(x)} f(x,y)\,\mathrm dy .
+\tag{5-7}\label{l_e105_7}\end{equation}
+下面我们考虑这种更为广泛地依赖于参变量的积分的某些性质．
+\begin{theorem}\label{l_t105_4}
+如果函数 $f(x,y)$ 在矩形 $R=[a,b]\times[c,d]$ 上连续，函数 $\alpha(x)$ 与 $\beta(x)$ 在区间 $[a,b]$ 上连续，且
+\[ c\leqslant\alpha(x)\leqslant d,\quad c\leqslant\beta(x)\leqslant d\quad(a\leqslant x\leqslant b), \]
+那么由积分\eqref{l_e105_7}确定的函数 $\Phi(x)$ 在 $[a,b]$ 上也连续．
+\end{theorem}
+\begin{proof}[证]
+设 $x$ 和 $x+\Delta x$ 是 $[a,b]$ 上的两点，则
+\[
+\Phi(x+\Delta x)-\Phi(x)=\int_{\alpha(x+\Delta x)}^{\beta(x+\Delta x)} f(x+\Delta x,y)\,\mathrm dy
+-\int_{\alpha(x)}^{\beta(x)} f(x,y)\,\mathrm dy.
+\]
+因为
+\begin{align*}
+&\int_{\alpha(x+\Delta x)}^{\beta(x+\Delta x)} f(x+\Delta x,y)\,\mathrm dy\\
+&=\int_{\alpha(x+\Delta x)}^{\alpha(x)} f(x+\Delta x,y)\,\mathrm dy
+ +\int_{\alpha(x)}^{\beta(x)}f(x+\Delta x,y)\,\mathrm dy
+ +\int_{\beta(x)}^{\beta(x+\Delta x)} f(x+\Delta x,y)\,\mathrm dy,
+\end{align*}
+所以
+\begin{equation}\begin{aligned}
+&\Phi(x+\Delta x)-\Phi(x)\\
+&=\int_{\alpha(x+\Delta x)}^{\alpha(x)}f(x+\Delta x,y)\,\mathrm dy
++\int_{\beta(x)}^{\beta(x+\Delta x)} f(x+\Delta x,y)\,\mathrm dy\\
+&\quad+\int_{\alpha(x)}^{\beta(x)}[f(x+\Delta x,y)-f(x,y)]\,\mathrm dy .
+\end{aligned}\tag{5-8}\label{l_e105_8}\end{equation}
+当 $\Delta x\to0$ 时，上式右端最后一个积分的积分限不变，根据证明\hyperref[l_t105_1]{定理\,1}时同样的理由，这个积分趋于零．又
+\begin{gather*}
+\left|\int_{\alpha(x+\Delta x)}^{\alpha(x)}f(x+\Delta x,y)\,\mathrm dy\right|
+\leqslant M|\alpha(x+\Delta x)-\alpha(x)|,\\
+\left|\int_{\beta(x)}^{\beta(x+\Delta x)}f(x+\Delta x,y)\,\mathrm dy\right|
+\leqslant M|\beta(x+\Delta x)-\beta(x)|,
+\end{gather*}
+其中 $M$ 是 $|f(x,y)|$ 在矩形 $R$ 上的最大值．根据 $\alpha(x)$ 与 $\beta(x)$ 在 $[a,b]$ 上连续的假定，由以上两式可见，当 $\Delta x\to0$ 时，\eqref{l_e105_8}式右端的前两个积分都趋于零．于%

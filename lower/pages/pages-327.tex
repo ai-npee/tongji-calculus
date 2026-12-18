@@ -1,0 +1,48 @@
+% 原印327上：例3末，练习12-8结束。总习题十二标题及以下不在本叶。
+\[c_0=\frac1T\int_{-T/2}^{T/2}u(t)\,\mathrm dt
+=\frac1T\int_{-\tau/2}^{\tau/2}h\,\mathrm dt=\frac{h\tau}T,\]
+将求得的 $c_n$ 代入级数 \eqref{l_e128_11}，得
+\[\begin{gathered}
+u(t)=\frac{h\tau}T+\frac h\pi\sum_{\substack{n=-\infty\\n\ne0}}^\infty\frac1n\sin\frac{n\pi\tau}T\,\mathrm e^{\frac{2n\pi t}T\mathrm i}\\
+\left(-\infty<t<+\infty;\ t\neq nT\pm\frac{\tau}2,n=0,\pm1,\pm2,\cdots\right).
+\end{gathered}\]
+
+\Needspace{5\baselineskip}
+\phantomsection\label{l_exercises128}
+\addcontentsline{toc}{subsection}{习题12-8}
+\begin{center}\sffamily\bfseries 习\quad 题\quad 12-8\end{center}
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,leftmargin=*]
+\item\label{l_q128_1} 将下列各周期函数展开成傅里叶级数（下面给出函数在一个周期内的表达式）：
+\begin{enumerate}[label=(\arabic*),leftmargin=*]
+\item $f(x)=1-x^2\quad\left(-\dfrac12\leqslant x<\dfrac12\right)$；
+\item $f(x)=\begin{cases}
+x,&-1\leqslant x<0,\\
+1,&0\leqslant x<\dfrac12,\\[3pt]
+-1,&\dfrac12\leqslant x<1
+\end{cases}$；
+\item $f(x)=\begin{cases}
+2x+1,&-3\leqslant x<0,\\
+1,&0\leqslant x<3
+\end{cases}$。
+\end{enumerate}
+\item\label{l_q128_2} 将下列函数分别展开成正弦级数和余弦级数：
+\begin{enumerate}[label=(\arabic*),leftmargin=*]
+\item $f(x)=\begin{cases}
+x,&0\leqslant x<\dfrac l2,\\[3pt]
+l-x,&\dfrac l2\leqslant x\leqslant l
+\end{cases}$；
+\item $f(x)=x^2\quad(0\leqslant x\leqslant2)$。
+\end{enumerate}
+\refstepcounter{enumi}\item[\textsuperscript{*}\arabic{enumi}.]\label{l_q128_3}
+设 $f(x)$ 是周期为2的周期函数，它在 $[-1,1)$ 上的表达式为 $f(x)=\mathrm e^{-x}$。试将 $f(x)$ 展开成复数形式的傅里叶级数。
+\refstepcounter{enumi}\item[\textsuperscript{*}\arabic{enumi}.]\label{l_q128_4}
+设 $u(t)$ 是周期为 $T$ 的周期函数。已知它的傅里叶级数的复数形式为（参阅\hyperref[l_ex128_3]{本节例题}）
+\[u(t)=\frac{h\tau}T+\frac h\pi\sum_{\substack{n=-\infty\\n\ne0}}^\infty\frac1n\sin\frac{n\pi\tau}T\,\mathrm e^{\frac{2n\pi t}T\mathrm i}\quad(-\infty<t<+\infty),\]
+试写出 $u(t)$ 的傅里叶级数的实数形式（即三角形式）。
+\end{enumerate}
+\section*{总习题十二}\phantomsection\label{l_c12_review}\addcontentsline{toc}{section}{总习题十二}
+\markright{总习题十二}
+\begin{enumerate}[label=\arabic*.,leftmargin=2em]
+\item\label{l_c12_review_q01} 填空：
+\begin{enumerate}[label=（\arabic*）,leftmargin=2em]
+\item\label{l_c12_review_q01a01} 对级数 \(\displaystyle\sum_{n=1}^{\infty}u_n\)，\(\displaystyle\lim_{n\to\infty}u_n=0\) 是它收敛的\mbox{\answerblank[3.4em]条件}，不是它收敛的\mbox{\answerblank[3.4em]条件}；

@@ -1,0 +1,20 @@
+\begin{tikzpicture}[>={Stealth[length=6.7pt,width=3.45pt,inset=.7pt]},line cap=round,line join=round,inner sep=1.15pt,line width=.85pt,x=.72cm,y=.72cm]
+\coordinate (B) at (0,0); \coordinate (S) at (1.63,0); \coordinate (C) at (.70,1.65);
+\shade[draw=black,top color=white,bottom color=black!22,shading angle=28]
+  (-1.52,-.70) -- (3.56,-.70) -- (2.88,.89) -- (-2.19,.89) -- cycle;
+\shade[draw=black,top color=black!82,bottom color=black!63,shading angle=45]
+  (.53,-.70) -- (2.55,1.25) -- (1.84,2.85) -- (-.14,.89) -- cycle;
+\node at (2.14,1.32) {$\Pi_2$}; \node at (3.10,-.37) {$\Pi_1$};
+\draw[->,line width=.98pt] (-.81,0) -- (-.81,3.05) node[right] {$\bm{n}_1$};
+\draw[->,line width=.98pt] (.73,.61) -- (-1.69,2.60) node[left] {$\bm{n}_2$};
+\draw[line width=.58pt] (-.81,0) -- (B) -- (1.91,0);
+\draw[line width=.58pt] (B) -- (1.37,1.32);
+\draw[line width=.47pt] (-.18,0) -- (-.10,-.16) -- (.08,-.16)
+ (.10,.10) -- (.04,.26) -- (-.06,.17)
+ (.63,.52) -- (.54,.69) -- (.67,.80);
+\draw[line width=.51pt] (.45,0) arc (0:43.9:.45);
+\node at (.70,.23) {$\theta$};
+\node at (-1.02,2.45) {$\theta$};
+\draw[->,line width=.44pt,>={Stealth[length=4.2pt,width=2.1pt]}] (-.20,2.38) -- (-.79,2.38);
+\draw[->,line width=.44pt,>={Stealth[length=4.2pt,width=2.1pt]}] (-1.53,1.78) -- (-1.27,2.23);
+\end{tikzpicture}

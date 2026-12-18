@@ -1,0 +1,19 @@
+化成为正项级数的收敛性判定问题．\par\endgroup
+
+一般说来，如果级数 $\sum_{n=1}^\infty|u_n|$ 发散，我们不能断定级数 $\sum_{n=1}^\infty u_n$ 也发散．但是，如果我们用比值审敛法或根值审敛法根据 $\lim_{n\to\infty}\left|\dfrac{u_{n+1}}{u_n}\right|=\rho>1$ 或 $\lim_{n\to\infty}\sqrt[n]{|u_n|}=\rho>1$ 判定级数 $\sum_{n=1}^\infty|u_n|$ 发散，那么我们可以断定级数 $\sum_{n=1}^\infty u_n$ 必定发散．这是因为从 $\rho>1$ 可推知 $|u_n|\nrightarrow0\ (n\to\infty)$，从而 $u_n\nrightarrow0\ (n\to\infty)$，因此级数 $\sum_{n=1}^\infty u_n$ 是发散的．
+\begin{example}\label{l_ex122_9}判定级数 $\sum_{n=1}^\infty\dfrac{\sin n\alpha}{n^2}$ 的收敛性．\end{example}
+\noindent\textbf{解}\quad 因为 $\left|\dfrac{\sin n\alpha}{n^2}\right|\leqslant\dfrac1{n^2}$，而级数 $\sum_{n=1}^\infty\dfrac1{n^2}$ 收敛，所以级数 $\sum_{n=1}^\infty\left|\dfrac{\sin n\alpha}{n^2}\right|$ 也收敛．由\hyperref[l_t122_8]{定理8}知，级数 $\sum_{n=1}^\infty\dfrac{\sin n\alpha}{n^2}$ 收敛．
+
+\begin{example}\label{l_ex122_10}判定级数 $\sum_{n=1}^\infty(-1)^n\dfrac1{2^n}\left(1+\dfrac1n\right)^{n^2}$ 的收敛性．\end{example}
+\noindent\textbf{解}\quad 这是交错级数．记 $u_n=\dfrac1{2^n}\left(1+\dfrac1n\right)^{n^2}$，有
+\[\sqrt[n]{u_n}=\frac12\left(1+\frac1n\right)^n\to\frac12e\quad(n\to\infty),\]
+而 $\dfrac12e>1$，可知 $u_n\nrightarrow0\ (n\to\infty)$，因此所给级数发散．
+\subsection[* 绝对收敛级数的性质]{\optionalmark 绝对收敛级数的性质}\label{l_c12s2d}
+绝对收敛级数有很多性质是条件收敛级数所没有的，下面给出关于绝对收敛级数的两个性质．
+\begin{theorem}\label{l_t122_9}绝对收敛级数经改变项的位置后构成的级数也收敛，且与原级数有相同的和（即绝对收敛级数具有可交换性）．\end{theorem}
+\begin{proof}\begin{enumerate}[label=(\arabic*),leftmargin=*]
+\item 先证定理对于收敛的正项级数是正确的．
+
+设级数
+\[u_1+u_2+\cdots+u_n+\cdots\]
+为收敛的正项级数，其部分和为 $s_n$，和为 $s$．并设级数

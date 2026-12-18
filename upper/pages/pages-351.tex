@@ -1,0 +1,39 @@
+% 上册原印351：共轭组合与式(8–5)，例3开头跨352。
+的特解，其中 $k$ 按 $\lambda+\omega\mathrm i$ 不是特征方程的根或是特征方程的单根依次取 $0$ 或 $1$．由于 $f(x)$ 的第二项 $\overline P(x)\mathrm e^{(\lambda-\omega\mathrm i)x}$ 与第一项 $P(x)\cdot\mathrm e^{(\lambda+\omega\mathrm i)x}$ 成共轭，所以与 $y_1^*$ 成共轭的函数 $y_2^*=x^k\overline R_m\mathrm e^{(\lambda-\omega\mathrm i)x}$ 必然是方程
+\[y''+py'+qy=\overline P(x)\mathrm e^{(\lambda-\omega\mathrm i)x}\]
+的特解，这里 $\overline R_m$ 表示与 $R_m$ 成共轭的 $m$ 次多项式．于是，根据\ifcsname r@u_c7s6_thm04\endcsname\hyperref[u_c7s6_thm04]{第六节定理4}\else 第六节定理4\fi{}，方程\eqref{u_e78_1}具有形如
+\[y^*=x^kR_m\mathrm e^{(\lambda+\omega\mathrm i)x}+x^k\overline R_m\mathrm e^{(\lambda-\omega\mathrm i)x}\]
+的特解．上式可写为
+\begin{align*}
+y^*&=x^k\mathrm e^{\lambda x}[R_m\mathrm e^{\omega x\mathrm i}+\overline R_m\mathrm e^{-\omega x\mathrm i}]\\
+&=x^k\mathrm e^{\lambda x}[R_m(\cos\omega x+\mathrm i\sin\omega x)+
+ \overline R_m(\cos\omega x-\mathrm i\sin\omega x)],
+\end{align*}
+由于括号内的两项是互成共轭的，相加后即无虚部，所以可以写成实函数的形式
+\[y^*=x^k\mathrm e^{\lambda x}[R_m^{(1)}(x)\cos\omega x+R_m^{(2)}(x)\sin\omega x].\]
+
+综上所述，我们有如下结论：
+
+如果 $f(x)=\mathrm e^{\lambda x}[P_l(x)\cos\omega x+Q_n(x)\sin\omega x]$，则二阶常系数非齐次线性微分方程\eqref{u_e78_1}的特解可设为
+\begin{equation}
+ y^*=x^k\mathrm e^{\lambda x}[R_m^{(1)}(x)\cos\omega x+R_m^{(2)}(x)\sin\omega x],
+ \tag{8-5}\label{u_e78_5}
+\end{equation}
+其中 $R_m^{(1)}(x),R_m^{(2)}(x)$ 是 $m$ 次多项式，$m=\max\{l,n\}$，而 $k$ 按 $\lambda+\omega\mathrm i$（或 $\lambda-\omega\mathrm i$）不是特征方程的根、或是特征方程的单根依次取 $0$ 或 $1$．
+
+上述结论可推广到 $n$ 阶常系数非齐次线性微分方程，但要注意\eqref{u_e78_5}式中的 $k$ 是特征方程中含根 $\lambda+\omega\mathrm i$（或 $\lambda-\omega\mathrm i$）的重复次数．
+\begin{example}\label{u_ex78_3}
+求微分方程 $y''+y=x\cos2x$ 的一个特解．
+\end{example}
+\begin{proof}[解]\renewcommand{\qed}{}
+所给方程是二阶常系数非齐次线性方程，且 $f(x)$ 属于\hfil\break $\mathrm e^{\lambda x}[P_l(x)\cos\omega x+Q_n(x)\sin\omega x]$ 型（其中 $\lambda=0,\omega=2,P_l(x)=x,Q_n(x)=0$）．
+
+与所给方程对应的齐次方程为
+\[y''+y=0,\]
+它的特征方程为
+\[r^2+1=0.\]
+由于这里 $\lambda+\omega\mathrm i=2\mathrm i$ 不是特征方程的根，所以应设特解为
+\[y^*=(ax+b)\cos2x+(cx+d)\sin2x.\]
+把它代入所给方程，得
+\[(-3ax-3b+4c)\cos2x-(3cx+3d+4a)\sin2x=x\cos2x.\]
+比较两端同类项的系数，得

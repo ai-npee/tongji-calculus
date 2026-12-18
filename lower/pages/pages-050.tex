@@ -1,0 +1,82 @@
+% 原书印页 50
+我们就可得到包含曲线 $C$ 在 $yOz$ 面或 $xOz$ 面上的投影的曲线方程：\par
+
+
+\[\begin{cases}R(y,z)=0,\\x=0,\end{cases}
+ \qquad\text{或}\qquad\begin{cases}T(x,z)=0,\\y=0.\end{cases}\]
+
+
+\begin{example}
+\label{l_ex86_4}已知两球面的方程为
+  
+\begin{equation}
+x^2+y^2+z^2=1\tag{6-6}\label{l_e86_6}
+\end{equation}
+
+  
+\par\noindent 和\par
+
+  
+\begin{equation}
+x^2+(y-1)^2+(z-1)^2=1,\tag{6-7}\label{l_e86_7}
+\end{equation}
+
+  
+\par\noindent 求它们的交线 $C$ 在 $xOy$ 面上的投影方程．\par
+\end{example}
+
+
+\begin{proof}[解]
+先求包含交线 $C$ 而母线平行于 $z$ 轴的柱面方程．因此要由方程\hyperref[l_e86_6]{(6-6)}、\hyperref[l_e86_7]{(6-7)}消去 $z$，为此可先从\hyperref[l_e86_6]{(6-6)}式减去\hyperref[l_e86_7]{(6-7)}式并化简，得到
+  
+\[y+z=1.\]
+
+  
+\par\noindent 再以 $z=1-y$ 代入方程\hyperref[l_e86_6]{(6-6)}或\hyperref[l_e86_7]{(6-7)}即得所求的柱面方程为\par
+
+  
+\[x^2+2y^2-2y=0.\]
+
+  
+\par\noindent 容易看出，这就是交线 $C$ 关于 $xOy$ 面的投影柱面方程，于是两球面的交线在 $xOy$ 面上的投影方程是\par
+
+  
+\[\begin{cases}x^2+2y^2-2y=0,\\z=0.\end{cases}\]
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\par\indent 在重积分和曲面积分的计算中，往往需要确定一个立体或曲面在坐标面上的投影，这时要利用投影柱面和投影曲线．\par
+
+
+\begin{example}
+\label{l_ex86_5}设一个立体由上半球面 $z=\sqrt{4-x^2-y^2}$ 和锥面 $z=\sqrt{3(x^2+y^2)}$ 所围成（\hyperref[l_f8_57]{图\,8-57}），求它在 $xOy$ 面上的投影．
+\end{example}
+
+
+\begin{proof}[解]
+半球面和锥面的交线为
+ 
+\par\noindent\begin{minipage}[t]{.56\linewidth}\vspace{0pt}
+%
+   
+\[C\colon\begin{cases}z=\sqrt{4-x^2-y^2},\\z=\sqrt{3(x^2+y^2)}.\end{cases}\]
+
+   
+\par\noindent 由上列方程组消去 $z$，得到 $x^2+y^2=1$．这是一个母线平行于 $z$ 轴的圆柱面，容易看出，这恰好是交线 $C$ 关于 $xOy$ 面的投影柱面，因此交线 $C$ 在 $xOy$ 面上的投影曲线为\par
+
+   
+\[\begin{cases}x^2+y^2=1,\\z=0.\end{cases}\]
+\end{minipage}\hfill\begin{minipage}[t]{.40\linewidth}\vspace{0pt}
+\captionsetup{type=figure}\centering
+\adjustbox{max width=\linewidth}{\input{figures/ch08s06-fig-57.tex}}
+\caption{}\label{l_f8_57}
+\end{minipage}\par
+
+ 
+\par\noindent 这是 $xOy$ 面上的一个圆，于是所求立体在 $xOy$ 面上的投影，就是该圆在 $xOy$ 面上所围的部分\par
+
+ 
+\[x^2+y^2\leqslant1.\]
+\renewcommand{\qedsymbol}{}
+\end{proof}

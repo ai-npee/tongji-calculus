@@ -1,0 +1,73 @@
+% 原书印页 83
+ 
+\sbox{\TongjiLowerNoteMark}{\footnotemark}
+\[\rho=\sqrt{x^2+y^2},\quad \theta=\arctan\frac{y}{x}\text{\usebox{\TongjiLowerNoteMark}}\]
+
+ \footnotetext{当点 $P(x,y)$ 在第一、四象限时，规定 $\theta$ 的取值范围为 $-\dfrac{\pi}{2}<\theta<\dfrac{\pi}{2}$，则
+   \[\theta=\arctan\frac yx;\]
+   当点 $P(x,y)$ 在第二、三象限时，规定 $\theta$ 的取值范围为 $\dfrac{\pi}{2}<\theta<\dfrac32\pi$，则
+   \[\theta=\arctan\frac yx+\pi,\]
+   此时以下推导仍成立．}
+ 
+\par\noindent 复合而成，应用复合函数求导法则，得\par
+
+ 
+\[\begin{aligned}
+ \frac{\partial u}{\partial x}&=\frac{\partial u}{\partial\rho}\frac{\partial\rho}{\partial x}
+  +\frac{\partial u}{\partial\theta}\frac{\partial\theta}{\partial x}
+  =\frac{\partial u}{\partial\rho}\frac{x}{\rho}-\frac{\partial u}{\partial\theta}\frac{y}{\rho^2}
+  =\frac{\partial u}{\partial\rho}\cos\theta-\frac{\partial u}{\partial\theta}\frac{\sin\theta}{\rho},\\
+ \frac{\partial u}{\partial y}&=\frac{\partial u}{\partial\rho}\frac{\partial\rho}{\partial y}
+  +\frac{\partial u}{\partial\theta}\frac{\partial\theta}{\partial y}
+  =\frac{\partial u}{\partial\rho}\frac{y}{\rho}+\frac{\partial u}{\partial\theta}\frac{x}{\rho^2}
+  =\frac{\partial u}{\partial\rho}\sin\theta+\frac{\partial u}{\partial\theta}\frac{\cos\theta}{\rho}.
+ \end{aligned}\]
+
+ 
+\par\noindent 两式平方后相加，得\par
+
+ 
+\[\left(\frac{\partial u}{\partial x}\right)^2+\left(\frac{\partial u}{\partial y}\right)^2
+   =\left(\frac{\partial u}{\partial\rho}\right)^2+\frac1{\rho^2}\left(\frac{\partial u}{\partial\theta}\right)^2.\]
+
+ 
+\par\indent 再求二阶偏导数，得\par
+
+ 
+\[\begin{aligned}
+ \frac{\partial^2u}{\partial x^2}&=\frac{\partial}{\partial\rho}\left(\frac{\partial u}{\partial x}\right)\cdot\frac{\partial\rho}{\partial x}
+ +\frac{\partial}{\partial\theta}\left(\frac{\partial u}{\partial x}\right)\cdot\frac{\partial\theta}{\partial x}\\
+ &=\left[\frac{\partial}{\partial\rho}\left(\frac{\partial u}{\partial\rho}\cos\theta-\frac{\partial u}{\partial\theta}\frac{\sin\theta}{\rho}\right)\right]\cdot\cos\theta
+ -\left[\frac{\partial}{\partial\theta}\left(\frac{\partial u}{\partial\rho}\cos\theta-\frac{\partial u}{\partial\theta}\frac{\sin\theta}{\rho}\right)\right]\cdot\frac{\sin\theta}{\rho}\\
+ &=\frac{\partial^2u}{\partial\rho^2}\cos^2\theta
+ -\frac{\partial^2u}{\partial\rho\partial\theta}\frac{\sin2\theta}{\rho}
+ +\frac{\partial^2u}{\partial\theta^2}\frac{\sin^2\theta}{\rho^2}
+ +\frac{\partial u}{\partial\theta}\frac{\sin2\theta}{\rho^2}
+ +\frac{\partial u}{\partial\rho}\frac{\sin^2\theta}{\rho}.
+ \end{aligned}\]
+
+ 
+\par\noindent 同理可得\par
+
+ 
+\[\frac{\partial^2u}{\partial y^2}=
+ \frac{\partial^2u}{\partial\rho^2}\sin^2\theta
+ +\frac{\partial^2u}{\partial\rho\partial\theta}\frac{\sin2\theta}{\rho}
+ +\frac{\partial^2u}{\partial\theta^2}\frac{\cos^2\theta}{\rho^2}
+ -\frac{\partial u}{\partial\theta}\frac{\sin2\theta}{\rho^2}
+ +\frac{\partial u}{\partial\rho}\frac{\cos^2\theta}{\rho}.\]
+
+ 
+\par\noindent 两式相加，得\par
+
+ 
+\[\frac{\partial^2u}{\partial x^2}+\frac{\partial^2u}{\partial y^2}
+ =\frac{\partial^2u}{\partial\rho^2}+\frac1\rho\frac{\partial u}{\partial\rho}+\frac1{\rho^2}\frac{\partial^2u}{\partial\theta^2}
+ =\frac1{\rho^2}\left[\rho\frac{\partial}{\partial\rho}\left(\rho\frac{\partial u}{\partial\rho}\right)+\frac{\partial^2u}{\partial\theta^2}\right].\]
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\par\indent \phantomsection\label{l_c9s4_invariance}\textbf{全微分形式不变性}\quad 设函数 $z=f(u,v)$ 具有连续偏导数，则有全微分
+ 
+\[\mathrm dz=\frac{\partial z}{\partial u}\mathrm du+\frac{\partial z}{\partial v}\mathrm dv.\]

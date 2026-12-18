@@ -1,0 +1,23 @@
+% 原印169图3-29：长短不同的弧段共享两条平行方向的边界切线。
+\resizebox{.88\linewidth}{!}{%
+\begin{tikzpicture}[x=1cm,y=1cm,font=\scriptsize,line cap=round]
+\coordinate (A) at (.93,2.46);
+\coordinate (B) at (3.76,2.84);
+\coordinate (N) at (1.98,1.41);
+\coordinate (P) at (2.98,1.62);
+\draw[-{Stealth[length=3pt]}] (.10,3.29)--(3.53,-.14);
+\draw[-{Stealth[length=3pt]}] (1.99,.07)--(4.46,3.94);
+\draw[very thick] (.63,3.12)..controls (.72,2.82) and (.80,2.59)..(A)
+ ..controls (1.44,1.95) and (3.24,1.97)..(B)
+ ..controls (3.93,3.13) and (3.98,3.26)..(4.04,3.42);
+\draw[very thick] (1.72,1.79)..controls (1.77,1.64) and (1.86,1.53)..(N)
+ ..controls (2.27,1.12) and (2.74,1.18)..(P)
+ ..controls (3.06,1.76) and (3.10,1.88)..(3.14,2.01);
+\fill (A)circle(1.4pt) (B)circle(1.4pt) (N)circle(1.4pt) (P)circle(1.4pt);
+\node[below left,inner sep=1pt] at (A){$M_1$};
+\node[below right,inner sep=1pt] at (B){$M_2$};
+\node[below left,inner sep=1pt] at (N){$N_1$};
+\node[below right,inner sep=1pt] at (P){$N_2$};
+\draw[thin] (2.85,.55) ..controls (3.03,.62) and (3.01,.79)..(2.84,.94);
+\node[right,inner sep=1pt] at (3.02,.76){$\varphi$};
+\end{tikzpicture}}

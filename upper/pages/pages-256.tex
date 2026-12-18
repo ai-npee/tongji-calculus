@@ -1,0 +1,19 @@
+\section{反常积分}\label{u_c5s4}
+在一些实际问题中，常会遇到积分区间为无穷区间，或者被积函数为无界函数的积分，它们已经不属于前面所说的定积分了．因此，我们对定积分作如下两种推广，从而形成\CJKunderwave{反常积分}的概念．
+\subsection{无穷限的反常积分}\label{u_c5s4_infinite}
+设函数 $f(x)$ 在区间 $[a,+\infty)$ 上连续，任取 $t>a$，作定积分 $\displaystyle\int_a^t f(x)\,\mathrm{d}x$，再求极限：
+\begin{equation}\lim_{t\to+\infty}\int_a^t f(x)\,\mathrm{d}x,\tag{4-1}\label{u_c5s4_eq01}\end{equation}
+这个对变上限定积分的算式\eqref{u_c5s4_eq01}称为\CJKunderwave{函数 $f(x)$ 在无穷区间 $[a,+\infty)$ 上的反常积分}，记为 $\displaystyle\int_a^{+\infty} f(x)\,\mathrm{d}x$，即
+\begin{equation}\int_a^{+\infty}f(x)\,\mathrm{d}x=\lim_{t\to+\infty}\int_a^t f(x)\,\mathrm{d}x,\tag{4-1$'$}\label{u_c5s4_eq01p}\end{equation}
+根据算式\eqref{u_c5s4_eq01}的结果是否存在，可引入反常积分 $\displaystyle\int_a^{+\infty} f(x)\,\mathrm{d}x$ 收敛与发散的定义如下：
+\begin{definition}\label{u_c5s4_def01}
+\phantomsection\label{u_c5s4_def01a}\textbf{（1）设函数 $f(x)$ 在区间 $[a,+\infty)$ 上连续，如果极限\eqref{u_c5s4_eq01}存在，那么称反常积分 $\displaystyle\int_a^{+\infty} f(x)\,\mathrm{d}x$ 收敛，并称此极限为该反常积分的值；如果极限\eqref{u_c5s4_eq01}不存在，那么称反常积分 $\displaystyle\int_a^{+\infty} f(x)\,\mathrm{d}x$ 发散．}
+
+类似地，设函数 $f(x)$ 在区间 $(-\infty,b]$ 上连续，任取 $t<b$，算式
+\begin{equation}\lim_{t\to-\infty}\int_t^b f(x)\,\mathrm{d}x\tag{4-2}\label{u_c5s4_eq02}\end{equation}
+称为\CJKunderwave{函数 $f(x)$ 在无穷区间 $(-\infty,b]$ 上的反常积分}，记为 $\displaystyle\int_{-\infty}^b f(x)\,\mathrm{d}x$，即
+\begin{equation}\int_{-\infty}^b f(x)\,\mathrm{d}x=\lim_{t\to-\infty}\int_t^b f(x)\,\mathrm{d}x.\tag{4-2$'$}\label{u_c5s4_eq02p}\end{equation}
+于是有
+
+\phantomsection\label{u_c5s4_def01b}\begingroup\bfseries
+（2）设函数 $f(x)$ 在区间 $(-\infty,b]$ 上连续，如果极限\eqref{u_c5s4_eq02}存在，那么称反常积分 $\displaystyle\int_{-\infty}^b f(x)\,\mathrm{d}x$ 收敛，并称此极限为该反常积分的值；如果极限\eqref{u_c5s4_eq02}不存在，

@@ -1,0 +1,55 @@
+% 原书印页 108
+
+\par\noindent 这表明函数 $f(x,\!y)$ 在一点 $(x_0,\!y_0)$ 的梯度 $\nabla f(x_0,\!y_0)$ 的方向就是等值线 $f(x,\!y)=c$ 在这点的法线方向 $\bm{n}$，而梯度的模 $|\nabla f(x_0,y_0)|$ 就是沿这个法线方向的方向导数 $\dfrac{\partial f}{\partial n}$，于是有\par
+
+
+\[\nabla f(x_0,y_0)=\frac{\partial f}{\partial n}\bm{n}.\]
+
+
+\par\indent 上面讨论的梯度概念可以类似地推广到三元函数的情形．设函数 $f(x,y,z)$ 在空间区域 $G$ 内具有一阶连续偏导数，则对于每一点 $P_0(x_0,y_0,z_0)\in G$，都可定出一个向量
+ 
+\[f_x(x_0,y_0,z_0)\bm{i}+f_y(x_0,y_0,z_0)\bm{j}+f_z(x_0,y_0,z_0)\bm{k},\]
+
+ 
+\par\begingroup\setlength{\emergencystretch}{3em}\noindent 这向量称为函数 $f(x,y,z)$ 在点 $P_0(x_0,y_0,z_0)$ 的\CJKunderwave{梯度}，将它记作\allowbreak\ $\operatorname{\mathbf{grad}} f(x_0,y_0,z_0)$ 或\allowbreak\ $\nabla f(x_0,y_0,z_0)$，即\par\par\endgroup
+
+ 
+\[\begin{aligned}
+ \operatorname{\mathbf{grad}} f(x_0,y_0,z_0)&=\nabla f(x_0,y_0,z_0)\\
+ &=f_x(x_0,y_0,z_0)\bm{i}+f_y(x_0,y_0,z_0)\bm{j}+f_z(x_0,y_0,z_0)\bm{k}.
+ \end{aligned}\]
+
+ 
+\par\noindent 其中 $\nabla=\dfrac{\partial}{\partial x}\bm{i}+\dfrac{\partial}{\partial y}\bm{j}+\dfrac{\partial}{\partial z}\bm{k}$ 称为（三维的）\CJKunderwave{向量微分算子}或\CJKunderwave{Nabla算子}，$\nabla f=\dfrac{\partial f}{\partial x}\bm{i}+\dfrac{\partial f}{\partial y}\bm{j}+\dfrac{\partial f}{\partial z}\bm{k}$．\par\par
+
+
+\par\indent 经过与二元函数的情形完全类似的讨论可知，三元函数 $f(x,y,z)$ 在一点的梯度 $\nabla f$ 是这样一个向量，它的方向是函数 $f(x,y,z)$ 在这点的方向导数取得最大值的方向，它的模就等于方向导数的最大值．\par
+
+
+\par\indent 如果引进曲面
+ 
+\[f(x,y,z)=c\]
+
+ 
+\par\begingroup\setlength{\emergencystretch}{3em}\noindent 为函数 $f(x,y,z)$ 的\CJKunderwave{等值面}的概念，那么可得函数 $f(x,y,z)$ 在一点\allowbreak $(x_0,y_0,z_0)$ 的梯度\allowbreak\ $\nabla f(x_0,y_0,z_0)$ 的方向就是等值面\allowbreak\ $f(x,y,z)=c$ 在这点的法线方向 $\bm{n}$，而梯度的模\allowbreak\ $|\nabla f(x_0,y_0,z_0)|$ 就是函数沿这个法线方向的方向导数 $\dfrac{\partial f}{\partial n}$．\par\par\par\endgroup
+
+
+\begin{example}
+\label{l_ex97_3}求 $\operatorname{\mathbf{grad}}\dfrac1{x^2+y^2}$．
+\end{example}
+
+
+\begin{proof}[解]
+这里 $f(x,y)=\dfrac1{x^2+y^2}$．因为
+ 
+\[\frac{\partial f}{\partial x}=-\frac{2x}{(x^2+y^2)^2},\qquad
+ \frac{\partial f}{\partial y}=-\frac{2y}{(x^2+y^2)^2},\]
+
+ 
+\par\noindent 所以\par
+
+ 
+\[\operatorname{\mathbf{grad}}\frac1{x^2+y^2}
+ =-\frac{2x}{(x^2+y^2)^2}\bm{i}-\frac{2y}{(x^2+y^2)^2}\bm{j}.\]
+\renewcommand{\qedsymbol}{}
+\end{proof}

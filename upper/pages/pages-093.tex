@@ -1,0 +1,69 @@
+% Original printed folio 093; native LaTeX. No forced page break.
+% 原印93；选读例16的证跨页。
+
+\par 下面再举两个综合运用这些法则和导数公式的例子．\par
+
+\setcounter{example}{14}
+\begin{example}
+\label{u_c2s2_q_ex15}设 $y=\sin nx\cdot\sin^n x$（$n$ 为常数），求 $y'$．
+
+\begin{proof}[解]
+首先应用积的求导法则得
+
+\[y'=(\sin nx)'\sin^n x+\sin nx\cdot(\sin^n x)'.\]
+
+
+\par\noindent 在计算 $(\sin nx)'$ 与 $(\sin^n x)'$ 时，都要应用复合函数求导法则，由此得\par
+
+
+\[\begin{aligned}y'&=n\cos nx\cdot\sin^n x+\sin nx\cdot n\sin^{n-1}x\cdot\cos x\\&=n\sin^{n-1}x(\cos nx\cdot\sin x+\sin nx\cdot\cos x)\\&=n\sin^{n-1}x\cdot\sin(n+1)x.\end{aligned}\]
+
+\end{proof}
+
+\end{example}
+
+\setcounter{example}{15}
+\begin{example}
+\label{u_c2s2_q_ex16} \optionalmark{} 证明下列双曲函数及反双曲函数的导数公式：
+
+\[\begin{gathered}
+(\operatorname{sh}x)'=\operatorname{ch}x,\quad(\operatorname{ch}x)'=\operatorname{sh}x,\quad(\operatorname{th}x)'=\frac1{\operatorname{ch}^2x},\\
+(\operatorname{arsh}x)'=\frac1{\sqrt{1+x^2}},\quad(\operatorname{arch}x)'=\frac1{\sqrt{x^2-1}},\quad(\operatorname{arth}x)'=\frac1{1-x^2}.
+\end{gathered}\]
+
+
+\begin{proof}[证]
+由\hyperref[u_c2s2_arithmetic_thm]{定理 1}\hyperref[u_c2s2_add]{(1)}、\hyperref[u_c2s2_product]{(2)}，有
+
+\[(\operatorname{sh}x)'=\left(\frac{\mathrm e^x-\mathrm e^{-x}}2\right)'=\frac{(\mathrm e^x)'-(\mathrm e^{-x})'}2,\]
+
+
+\par\noindent 再利用 $(\mathrm e^x)'=\mathrm e^x$ 及\hyperref[u_c2s2_chain_thm]{定理 3}，得 $(\mathrm e^{-x})'=-\mathrm e^{-x}$．于是\par
+
+
+\[(\operatorname{sh}x)'=\frac{(\mathrm e^x)'-(\mathrm e^{-x})'}2=\frac{\mathrm e^x+\mathrm e^{-x}}2=\operatorname{ch}x.\]
+
+
+\par 同理可得\par
+
+
+\[(\operatorname{ch}x)'=\left(\frac{\mathrm e^x+\mathrm e^{-x}}2\right)'=\frac{\mathrm e^x-\mathrm e^{-x}}2=\operatorname{sh}x.\]
+
+
+\par 由\hyperref[u_c2s2_arithmetic_thm]{定理 1}\hyperref[u_c2s2_quotient]{(3)}及上述结果，有\par
+
+
+\[\begin{aligned}(\operatorname{th}x)'&=\left(\frac{\operatorname{sh}x}{\operatorname{ch}x}\right)'=\frac{(\operatorname{sh}x)'\operatorname{ch}x-\operatorname{sh}x(\operatorname{ch}x)'}{\operatorname{ch}^2x}\\&=\frac{\operatorname{ch}^2x-\operatorname{sh}^2x}{\operatorname{ch}^2x}=\frac1{\operatorname{ch}^2x}.\end{aligned}\]
+
+
+\par 由 $\operatorname{arsh}x=\ln(x+\sqrt{1+x^2})$，应用复合函数求导法则及\hyperref[u_c2s2_arithmetic_thm]{定理 1}\hyperref[u_c2s2_add]{(1)}，有\par
+
+
+\[\begin{aligned}(\operatorname{arsh}x)'&=\frac1{x+\sqrt{1+x^2}}(x+\sqrt{1+x^2})'\\
+&=\frac1{x+\sqrt{1+x^2}}\left(1+\frac{x}{\sqrt{1+x^2}}\right)=\frac1{\sqrt{1+x^2}}.\end{aligned}\]
+
+
+\par 由 $\operatorname{arch}x=\ln(x+\sqrt{x^2-1})$，同理可得\par
+
+
+\[(\operatorname{arch}x)'=\frac1{\sqrt{x^2-1}},\quad x\in(1,+\infty).\]

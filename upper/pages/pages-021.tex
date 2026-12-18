@@ -1,0 +1,66 @@
+% Original printed folio 021; native LaTeX. No forced page break.
+% 原印021；原PDF物理036；须按印号拼流，不单独编译。
+% pages-021: one unnumbered definition continuing from pages-020.
+
+\[|x_n-a|<\varepsilon\]
+
+都成立，那么就称常数 $a$ 是\CJKunderwave{数列} $\{x_n\}$ 的\CJKunderwave{极限}，或者称数列 $\{x_n\}$ \CJKunderwave{收敛于} $a$，记为
+
+\[\lim_{n\to\infty}x_n=a,\]
+
+或
+
+\[x_n\to a\ (n\to\infty).\]
+
+
+\endgroup
+\end{trivlist}
+
+% pages-021: epsilon definition continues in limit_definition.tex.
+
+\par 如果不存在这样的常数 $a$，就说数列 $\{x_n\}$ 没有极限，或者说数列 $\{x_n\}$ 是\CJKunderwave{发散}的，习惯上也说 $\displaystyle\lim_{n\to\infty}x_n$ 不存在．\par
+
+
+\par 上面定义中正数 $\varepsilon$ 可以任意给定是很重要的，因为只有这样，不等式 $|x_n-a|<\varepsilon$ 才能表达出 $x_n$ 与 $a$ \textbf{无限接近}的意思．此外还应注意到：定义中的正整数 $N$ 是与任意给定的正数 $\varepsilon$ 有关的，它随着 $\varepsilon$ 的给定而选定．\par
+
+
+\par 我们给“数列 $\{x_n\}$ 的极限为 $a$”一个几何解释：\par
+
+
+\par 将常数 $a$ 及数列 $x_1,x_2,x_3,\ldots,x_n,\ldots$ 在数轴上用它们的对应点表示出来，再在数轴上作点 $a$ 的 $\varepsilon$ 邻域即开区间 $(a-\varepsilon,a+\varepsilon)$（\hyperref[u_c1s2_epsilon_axis]{图 1-22}）．\par
+
+
+\begin{figure}[H]
+\centering
+\setcounter{figure}{21}
+\input{figures/epsilon_axis.tex}
+\caption{}\label{u_c1s2_epsilon_axis}
+\end{figure}
+
+
+\par 因不等式
+
+\[|x_n-a|<\varepsilon\]
+
+与不等式
+
+\[a-\varepsilon<x_n<a+\varepsilon\]
+
+等价，所以当 $n>N$ 时，所有的点 $x_n$ 都落在开区间 $(a-\varepsilon,a+\varepsilon)$ 内，而只有有限个（至多只有 $N$ 个）在这区间以外．\par
+
+
+\par 为了表达方便，引入记号“$\forall$”表示“对于任意给定的”或“对于每一个”，记号“$\exists$”表示“存在”．于是，“对于任意给定的 $\varepsilon>0$”写成“$\forall\,\varepsilon>0$”，“存在正整数 $N$”写成“$\exists$ 正整数 $N$”，数列极限 $\displaystyle\lim_{n\to\infty}x_n=a$ 的定义可表达为
+
+\[\lim_{n\to\infty}x_n=a\Leftrightarrow\forall\,\varepsilon>0,\ \exists\text{正整数 }N,\text{ 当 }n>N\text{ 时，有 }|x_n-a|<\varepsilon.\]
+\par
+
+
+\par 数列极限的定义并未直接提供如何去求数列的极限，以后要讲极限的求法，而现在只先举几个说明极限概念的例子．\par
+
+\setcounter{example}{0}
+\begin{example}
+\label{u_c1s2_q_ex1}证明数列
+
+\[2,\frac12,\frac43,\ldots,\frac{n+(-1)^{n-1}}n,\ldots\]
+
+的极限是 $1$．

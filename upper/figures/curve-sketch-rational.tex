@@ -1,0 +1,22 @@
+% 原印167 图3-26，按原尺度画两支有理函数和两条渐近线，不跨不连续点连线。
+\begin{tikzpicture}[x=1.59mm,y=1.59mm,>=latex,line cap=round,font=\footnotesize]
+ \draw[->,thin](-19.5,0)--(20.1,0) node[below left] {$x$};
+ \draw[->,thin](0,-12.5)--(0,14.2) node[left] {$y$};
+ \node[below right,inner sep=1.2pt]at(0,0){$O$};
+ \draw[dashed,thin](-19.5,1)--(19.8,1);
+ \draw[dashed,thin](-3,-12.5)--(-3,12.6);
+ \node[above,inner sep=1pt]at(-16.9,1.0){$y=1$};
+ \node[left,inner sep=1pt]at(-3,11.6){$x=-3$};
+ \foreach \t in {-15,-9,3,6,9,12}{
+  \draw[thin](\t,0)--(\t,.55);
+  \node[below,inner sep=1pt]at(\t,0){$\t$};
+ }
+ \draw[semithick] plot[domain=-19:-7.45,samples=85] (\x,{1+36*\x/(\x+3)^2});
+ \draw[semithick] plot[domain=-1.24:19,samples=128] (\x,{1+36*\x/(\x+3)^2});
+ \fill(3,4) circle[radius=.46mm] node[above right,inner sep=.55pt]{$M_1$};
+ \fill(6,3.666667) circle[radius=.46mm] node[above right,inner sep=.55pt]{$M_2$};
+ \fill(0,1) circle[radius=.46mm] node[above left,inner sep=.7pt]{$M_3$};
+ \fill(-1,-8) circle[radius=.46mm] node[left,inner sep=.7pt]{$M_4$};
+ \fill(-9,-8) circle[radius=.46mm] node[right,inner sep=.65pt]{$M_5$};
+ \fill(-15,-2.75) circle[radius=.46mm] node[below,inner sep=.9pt]{$M_6$};
+\end{tikzpicture}

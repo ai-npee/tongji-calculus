@@ -1,0 +1,22 @@
+% 原印290，例1承上；例2跨291。
+电场．这个电场对周围的电荷有作用力．由物理学知道，如果有一个单位正电荷放在这个电场中距离原点 $O$ 为 $r$ 的地方，那么电场对它的作用力的大小为
+\[F=k\frac{q}{r^2}\quad(k\text{ 是常数}).\]
+见\hyperref[u_c6s3_fig27]{图6-27}，当这个单位正电荷在电场中从 $r=a$ 处沿 $r$ 轴移动到 $r=b$（$a<b$）处时，计算电场力 $F$ 对它所作的功．
+\input{figures/s63-fig27.tex}%
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+在上述移动过程中，电场对这单位正电荷的作用力是变的．取 $r$ 为积分变量，它的变化区间为 $[a,b]$．设 $[r,r+\mathrm dr]$ 为 $[a,b]$ 上的任一小区间．当单位正电荷从 $r$ 移动到 $r+\mathrm dr$ 时，电场力对它所作的功近似于 $\dfrac{kq}{r^2}\,\mathrm dr$，即功元素为
+\[\mathrm dW=\frac{kq}{r^2}\,\mathrm dr,\]
+于是所求的功为
+\[W=\int_a^b\frac{kq}{r^2}\,\mathrm dr=kq\left[-\frac1r\right]_a^b=kq\left(\frac1a-\frac1b\right).\]
+在计算静电场中某点的电位时，要考虑将单位正电荷从该点处（$r=a$）移到无穷远处时电场力所作的功 $W$．此时，电场力对单位正电荷所作的功就是反常积分
+\[W=\int_a^{+\infty}\frac{kq}{r^2}\,\mathrm dr=\left[-\frac{kq}{r}\right]_a^{+\infty}=\frac{kq}{a}.\]
+\end{proof}\end{example}
+\begin{example}\label{u_c6s3_ex02}
+在底面积为 $S$ 的圆柱形容器中盛有一定量的气体．在等温条件下，由于气体的膨胀，把容器中的一个活塞（面积为 $S$）从点 $a$ 处推移到点 $b$ 处（\hyperref[u_c6s3_fig28]{图6-28}）．计算在移动过程中，气体压力所作的功．
+\input{figures/s63-fig28.tex}%
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+取坐标系如\hyperref[u_c6s3_fig28]{图6-28}所示．活塞的位置可以用坐标 $x$ 来表示．由物理学知道，一定量的气体在等温条件下，压强 $p$ 与体积 $V$ 的乘积是常数 $k$，即
+\[pV=k\quad\text{或}\quad p=\frac{k}{V}.\]
+因为 $V=xS$，所以
+\[p=\frac{k}{xS}.\]
+于是，作用在活塞上的力

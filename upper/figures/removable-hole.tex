@@ -1,0 +1,11 @@
+% 图1-36（原印59）：y=x+1 在 x=1 的空心点。
+\begin{tikzpicture}[x=9mm,y=8mm,>=Latex,inner sep=1.2pt,font=\small]
+  \draw[->] (-1.67,0)--(2.82,0) node[below]{$x$};
+  \draw[->] (0,-1.09)--(0,3.87) node[left]{$y$};
+  \draw[dashed] (1,0)--(1,2);
+  \draw[thick] (-1.42,-.42)--(2.50,3.50);
+  \draw[fill=white] (1,2) circle[radius=.64mm];
+  \foreach \v in {1,2}{\draw (0,\v)--(.09,\v) node[pos=0,left]{$\v$};}
+  \node[below] at (1,0){$1$};
+  \node[below left] at (0,0){$O$};
+\end{tikzpicture}

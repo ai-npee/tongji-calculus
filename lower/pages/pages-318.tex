@@ -1,0 +1,26 @@
+% 原印318：奇/偶延拓、脚注①、例6及奇延拓图12–13。
+根据前面讨论的结果，这类展开问题可以按如下的方法解决：设函数 $f(x)$ 定义在区间 $[0,\pi]$ 上并且满足\hyperref[l_t127_dirichlet]{收敛定理}的条件，我们在开区间 $(-\pi,0)$ 内补充函数 $f(x)$ 的定义，得到定义在 $(-\pi,\pi]$ 上的函数 $F(x)$，使它在 $(-\pi,\pi)$ 上成为奇函数%
+{\renewcommand{\thefootnote}{\ding{172}}\footnote{\label{l_n127_318}补充 $f(x)$ 的定义使它在 $(-\pi,\pi)$ 上成为奇函数时，若 $f(0)\ne0$，则规定 $F(0)=0$．}}（偶函数）．按这种方式拓广函数定义域的过程称为\CJKunderwave{奇延拓}（\CJKunderwave{偶延拓}）．然后将奇延拓（偶延拓）后的函数展开成傅里叶级数，这个级数必定是正弦级数（余弦级数）．再限制 $x$ 在 $(0,\pi]$ 上，此时 $F(x)=f(x)$，这样便得到 $f(x)$ 的正弦级数（余弦级数）展开式．
+
+例如将函数
+\[\varphi(x)=x\quad (0\leqslant x\leqslant\pi)\]
+作奇延拓，再作周期延拓，便成\hyperref[l_ex127_4]{例4}中的函数，按\hyperref[l_ex127_4]{例4}的结果，有
+\[x=2\sum_{n=1}^\infty\frac{(-1)^{n+1}}{n}\sin nx\quad(0\leqslant x<\pi);\]
+将 $\varphi(x)$ 作偶延拓，再作周期延拓，便成\hyperref[l_ex127_5]{例5}中的函数，按\hyperref[l_ex127_5]{例5}的结果，有
+\[x=\frac\pi2-\frac4\pi\sum_{k=1}^\infty\frac1{(2k-1)^2}\cos(2k-1)x\quad(0\leqslant x\leqslant\pi).\]
+\begin{example}\label{l_ex127_6}
+将函数
+\[f(x)=\begin{cases}
+ \cos x,&0\leqslant x<\dfrac\pi2,\\[.6ex]
+ 0,&\dfrac\pi2\leqslant x\leqslant\pi
+\end{cases}\]
+分别展开成正弦级数和余弦级数．
+\end{example}
+\begin{proof}[解]\renewcommand{\qed}{}
+先展开成正弦级数．为此对函数 $f(x)$ 作奇延拓（\hyperref[l_f12_13]{\mbox{图\,12--13}}）．
+\begin{figure}[H]\centering
+\adjustbox{max width=.72\linewidth}{\input{figures/figure-12-13.tex}}
+\caption{}\label{l_f12_13}
+\end{figure}
+按公式\eqref{l_e127_8}有
+\[b_n=\frac2\pi\int_0^\pi f(x)\sin nx\,\mathrm dx=\frac2\pi\int_0^{\frac\pi2}\cos x\sin nx\,\mathrm dx\]

@@ -1,0 +1,92 @@
+% 原书印页 15
+
+\[\bm{a}\cdot \bm{a}=|\bm{a}|^2\cos 0=|\bm{a}|^2.\]
+
+  %
+
+\item 对于两个非零向量 $\bm{a},\bm{b}$，如果 $\bm{a}\cdot \bm{b}=0$，那么 $\bm{a}\perp\bm{b}$；反之，如果 $\bm{a}\perp\bm{b}$，那么 $\bm{a}\cdot \bm{b}=0$．
+  
+\par\indent 这是因为如果 $\bm{a}\cdot \bm{b}=0$，由于 $|\bm{a}|\ne0,|\bm{b}|\ne0$，所以 $\cos\theta=0$，从而 $\theta=\dfrac{\pi}{2}$，即 $\bm{a}\perp\bm{b}$；反之，如果 $\bm{a}\perp\bm{b}$，那么 $\theta=\dfrac{\pi}{2},\cos\theta=0$，于是 $\bm{a}\cdot \bm{b}=|\bm{a}|\,|\bm{b}|\cos\theta=0$．\par
+\end{enumerate}
+
+
+\par\indent 由于可以认为零向量与任何向量都垂直，因此，上述结论可叙述为：向量 $\bm{a}\perp\bm{b}$ 的充分必要条件是 $\bm{a}\cdot \bm{b}=0$．\par
+
+
+\par\indent 数量积符合下列运算规律：\par
+
+
+\begin{enumerate}[label={(\arabic*)},ref=\arabic*,leftmargin=*]
+
+  
+\item \CJKunderwave{交换律}\quad $\bm{a}\cdot \bm{b}=\bm{b}\cdot \bm{a}$．
+    
+\begin{proof}[证]
+根据定义有
+      
+\[\bm{a}\cdot \bm{b}=|\bm{a}|\,|\bm{b}|\cos (\widehat{\bm{a},\bm{b}}),\quad \bm{b}\cdot \bm{a}=|\bm{b}|\,|\bm{a}|\cos (\widehat{\bm{b},\bm{a}}),\]
+
+      
+\par\noindent 而\par
+
+      
+\[|\bm{a}|\,|\bm{b}|=|\bm{b}|\,|\bm{a}|,\text{ 且 }\cos (\widehat{\bm{a},\bm{b}})=\cos (\widehat{\bm{b},\bm{a}}),\]
+
+      
+\par\noindent 所以\par
+
+      
+\[\bm{a}\cdot \bm{b}=\bm{b}\cdot \bm{a}.\]
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+  
+\item \CJKunderwave{分配律}\quad $(\bm{a}+\bm{b})\cdot \bm{c}=\bm{a}\cdot \bm{c}+\bm{b}\cdot \bm{c}$．
+    
+\begin{proof}[证]
+当 $\bm{c}=\bm{0}$ 时，上式显然成立；当 $\bm{c}\ne\bm{0}$ 时，有
+      
+\[(\bm{a}+\bm{b})\cdot \bm{c}=|\bm{c}|\operatorname{Prj}_{\bm{c}}(\bm{a}+\bm{b}),\]
+
+      
+\par\noindent 由投影\hyperref[l_pr81_2]{性质\,2}，可知\par
+
+      
+\[\operatorname{Prj}_{\bm{c}}(\bm{a}+\bm{b})=\operatorname{Prj}_{\bm{c}}\bm{a}+\operatorname{Prj}_{\bm{c}}\bm{b},\]
+
+      
+\par\noindent 所以\par
+
+      
+\[\begin{aligned}
+        (\bm{a}+\bm{b})\cdot \bm{c}&=|\bm{c}|(\operatorname{Prj}_{\bm{c}}\bm{a}+\operatorname{Prj}_{\bm{c}}\bm{b})=|\bm{c}|\operatorname{Prj}_{\bm{c}}\bm{a}+|\bm{c}|\operatorname{Prj}_{\bm{c}}\bm{b}\\
+          &=\bm{a}\cdot \bm{c}+\bm{b}\cdot \bm{c}.
+      \end{aligned}\]
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+  
+\item 数量积还符合如下的结合律：
+    
+\[(\lambda \bm{a})\cdot \bm{b}=\lambda(\bm{a}\cdot \bm{b}),\ \lambda\text{ 为数} .\]
+
+    
+\begin{proof}[证]
+当 $\bm{b}=\bm{0}$ 时，上式显然成立；当 $\bm{b}\ne\bm{0}$ 时，按投影\hyperref[l_pr81_3]{性质\,3}，可得
+      
+\[(\lambda \bm{a})\cdot \bm{b}=|\bm{b}|\operatorname{Prj}_{\bm{b}}(\lambda \bm{a})=|\bm{b}|\lambda \operatorname{Prj}_{\bm{b}}\bm{a}=\lambda|\bm{b}|\operatorname{Prj}_{\bm{b}}\bm{a}=\lambda(\bm{a}\cdot \bm{b}).\]
+\renewcommand{\qedsymbol}{}
+\end{proof}
+\end{enumerate}
+
+
+\par\indent 由上述结合律，利用交换律，容易推得\par
+
+
+\[\bm{a}\cdot (\lambda \bm{b})=\lambda(\bm{a}\cdot \bm{b})\text{ 及 }(\lambda \bm{a})\cdot (\mu \bm{b})=\lambda\mu(\bm{a}\cdot \bm{b}).\]
+
+
+\par\noindent 这是因为\par
+
+
+\[\bm{a}\cdot (\lambda \bm{b})=(\lambda \bm{b})\cdot \bm{a}=\lambda(\bm{b}\cdot \bm{a})=\lambda(\bm{a}\cdot \bm{b});\]

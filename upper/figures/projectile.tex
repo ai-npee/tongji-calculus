@@ -1,0 +1,15 @@
+% 原印104图2-7，抛射轨迹、初速度的分量及局部切线方向。
+\begin{tikzpicture}[x=8.8mm,y=8.4mm,>=latex,line cap=round,line join=round,font=\scriptsize]
+\draw[->,thin] (-.09,0)--(6.25,0) node[below left] {$x$};
+\draw[->,thin] (0,-.08)--(0,2.62) node[left] {$y$};
+\draw[semithick] plot[domain=0:5.56,samples=51] (\x,{1.16*\x-.208633*\x*\x});
+\draw[thin,densely dashed] (0,1.2412)--(1.07,1.2412)--(1.07,0);
+\draw[->,semithick] (0,0)--(1.07,1.2412) node[pos=.75,left] {$v$};
+\draw[->,thin] (0,0)--(1.07,0) node[below] {$v_1$};
+\draw[->,thin] (0,0)--(0,1.2412) node[left] {$v_2$};
+\draw[thin] (.42,0) arc[start angle=0,end angle=48,radius=3.65mm];
+\node at (.60,.27) {$\alpha$};\node[below left] at (0,0) {$O$};
+\draw[->,semithick] (2.08,1.510)--(2.65,1.677);
+\draw[->,semithick] (2.78,1.61)--(3.47,1.61);
+\draw[->,semithick] (4.65,.883)--(5.22,.438);
+\end{tikzpicture}

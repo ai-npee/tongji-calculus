@@ -1,0 +1,13 @@
+\begin{tikzpicture}[x=.85cm,y=.97cm,>=Latex,font=\small]
+\draw[thick] (0,0) ellipse[x radius=1.49,y radius=.46];
+\draw[dashed] (-1.49,0)--(1.49,0);
+\draw[thick] (-1.49,0) .. controls (-1.17,.8) and (-.69,2.60) .. (0,2.72)
+ .. controls (.69,2.60) and (1.17,.8) .. (1.49,0);
+\filldraw[fill=black!27] (-1.19,-.29)--(-.55,.28)--(-.72,1.82)--cycle;
+\filldraw[fill=black!41] (-.48,-.44)--(.49,.37)--(0,2.72)--cycle;
+\filldraw[fill=black!33] (.51,-.43)--(1.20,.27)--(.89,1.81)--cycle;
+\draw[dashed] (-.55,.28)--(-.72,1.82) (.49,.37)--(0,2.72) (1.20,.27)--(.89,1.81);
+\draw[->] (1.49,0)--(2.15,0) node[below]{$x$};\draw (-1.75,0)--(-1.49,0);
+\draw[->] (-.74,-.73)--(1.68,1.47) node[right]{$y$};
+\node[below,inner sep=1pt] at (1.49,0){$R$};\node[below right,inner sep=1pt] at (0,0){$O$};
+\end{tikzpicture}

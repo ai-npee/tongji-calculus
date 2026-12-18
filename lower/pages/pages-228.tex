@@ -1,0 +1,34 @@
+\begin{equation}\iint_\Sigma R(x,y,z)\,\mathrm dx\,\mathrm dy
+=-\iint_{D_{xy}}R[x,y,z(x,y)]\,\mathrm dx\,\mathrm dy.\tag{5-3\ensuremath{^\prime}}\label{l_c11s5_eq03p}\end{equation}
+类似地，如果 \(\Sigma\) 由 \(x=x(y,z)\) 给出，那么有
+\begin{equation}\iint_\Sigma P(x,y,z)\,\mathrm dy\,\mathrm dz
+=\pm\iint_{D_{yz}} P[x(y,z),y,z]\,\mathrm dy\,\mathrm dz,\tag{5-4}\label{l_c11s5_eq04}\end{equation}
+等式右端的符号这样决定：积分曲面 \(\Sigma\) 是由方程 \(x=x(y,z)\) 所给出的曲面前侧，即 \(\cos\alpha>0\)，应取正号；反之，\(\Sigma\) 取后侧，即 \(\cos\alpha<0\)，应取负号．
+
+如果 \(\Sigma\) 由 \(y=y(z,x)\) 给出，那么有
+\begin{equation}\iint_\Sigma Q(x,y,z)\,\mathrm dz\,\mathrm dx
+=\pm\iint_{D_{zx}} Q[x,y(z,x),z]\,\mathrm dz\,\mathrm dx,\tag{5-5}\label{l_c11s5_eq05}\end{equation}
+等式右端的符号这样决定：积分曲面 \(\Sigma\) 是由方程 \(y=y(z,x)\) 所给出的曲面右侧，即 \(\cos\beta>0\)，应取正号；反之，\(\Sigma\) 取左侧，即 \(\cos\beta<0\)，应取负号．
+\begin{example}\label{l_c11s5_ex01} 计算曲面积分
+\[\iint_\Sigma x^2\,\mathrm dy\,\mathrm dz+y^2\,\mathrm dz\,\mathrm dx+z^2\,\mathrm dx\,\mathrm dy,\]
+其中 \(\Sigma\) 是长方体 \(\Omega\) 的整个表面的外侧，\(\Omega=\{(x,y,z)\mid0\leq x\leq a,\ 0\leq y\leq b,\ 0\leq z\leq c\}\)．
+\begin{proof}[解] 把有向曲面 \(\Sigma\) 分成以下六部分：
+\begin{align*}
+&\Sigma_1:\ z=c\quad (0\leq x\leq a,\ 0\leq y\leq b)\text{ 的上侧，}\\
+&\Sigma_2:\ z=0\quad (0\leq x\leq a,\ 0\leq y\leq b)\text{ 的下侧，}\\
+&\Sigma_3:\ x=a\quad (0\leq y\leq b,\ 0\leq z\leq c)\text{ 的前侧，}\\
+&\Sigma_4:\ x=0\quad (0\leq y\leq b,\ 0\leq z\leq c)\text{ 的后侧，}\\
+&\Sigma_5:\ y=b\quad (0\leq x\leq a,\ 0\leq z\leq c)\text{ 的右侧，}\\
+&\Sigma_6:\ y=0\quad (0\leq x\leq a,\ 0\leq z\leq c)\text{ 的左侧．}
+\end{align*}
+除 \(\Sigma_3,\Sigma_4\) 外，其余四片曲面在 \(yOz\) 面上的投影为零，因此
+\[\iint_\Sigma x^2\,\mathrm dy\,\mathrm dz=\iint_{\Sigma_3}x^2\,\mathrm dy\,\mathrm dz
+ +\iint_{\Sigma_4}x^2\,\mathrm dy\,\mathrm dz.\]
+应用公式 \eqref{l_c11s5_eq04} 就有
+\[\iint_\Sigma x^2\,\mathrm dy\,\mathrm dz
+=\iint_{D_{yz}}a^2\,\mathrm dy\,\mathrm dz-\iint_{D_{yz}}0^2\,\mathrm dy\,\mathrm dz=a^2bc.\]
+类似地可得
+\[\iint_\Sigma y^2\,\mathrm dz\,\mathrm dx=b^2ac,\quad
+ \iint_\Sigma z^2\,\mathrm dx\,\mathrm dy=c^2ab.\]
+于是所求曲面积分为 \((a+b+c)abc\)．
+\end{proof}\end{example}

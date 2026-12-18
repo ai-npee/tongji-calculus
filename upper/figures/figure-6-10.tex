@@ -1,0 +1,24 @@
+% 原印281，旋转椭球体及厚度 dx 的近似扁圆柱；原图题由逐页叶处理。
+\begin{tikzpicture}[x=.91cm,y=.91cm,>=stealth,line cap=round,line join=round,font=\small]
+\draw[->] (-2.30,0)--(2.82,0) node[below left] {$x$};
+\draw[->] (0,-1.93)--(0,1.98) node[left] {$y$};
+\draw[thick] (-1.76,0) .. controls (-1.76,.70) and (-.94,1.23) .. (0,1.23)
+ .. controls (.99,1.23) and (1.76,.69) .. (1.76,0)
+ .. controls (1.76,-.70) and (.94,-1.23) .. (0,-1.23)
+ .. controls (-.94,-1.23) and (-1.76,-.70) .. (-1.76,0);
+\draw (-1.76,0) .. controls (-1.76,-.40) and (-.86,-.62) .. (0,-.62)
+ .. controls (.87,-.62) and (1.76,-.40) .. (1.76,0);
+\draw[dashed] (-1.76,0) .. controls (-1.76,.41) and (-.87,.61) .. (0,.61)
+ .. controls (.87,.61) and (1.76,.41) .. (1.76,0);
+\draw (0,1.23) arc[start angle=90,end angle=270,x radius=.42,y radius=1.23];
+\draw[dashed] (0,1.23) arc[start angle=90,end angle=-90,x radius=.42,y radius=1.23];
+\filldraw[fill=black!70] (.92,1.05) arc[start angle=90,end angle=270,x radius=.34,y radius=1.05] --(1.20,-1.05) arc[start angle=-90,end angle=-270,x radius=.34,y radius=1.05]--cycle;
+\filldraw[fill=black!37,fill opacity=.85] (1.20,0) ellipse[x radius=.34,y radius=1.05];
+\draw[dashed] (.92,1.05) arc[start angle=90,end angle=-90,x radius=.34,y radius=1.05];
+\draw[thin] (.92,0)--(1.81,0);
+\node[below left,inner sep=1pt] at (0,0) {$O$};
+\node[left,inner sep=1.5pt] at (0,1.28) {$b$};
+\node[below right,inner sep=1.5pt] at (1.76,0) {$a$};
+\draw[thin] (1.30,-.15)--(1.91,-.63) node[right,inner sep=.5pt] {$x{+}\mathrm dx$};
+\node[below,inner sep=1.5pt] at (.92,0) {$x$};
+\end{tikzpicture}

@@ -1,0 +1,76 @@
+% Original printed folio 077; native LaTeX. No forced page break.
+% 原印77，物理92。
+\setcounter{example}{0}
+\begin{example}
+\label{u_c2s1_q_ex1}求函数 $f(x)=C$（$C$ 为常数）的导数．
+
+\begin{proof}[解]
+$\displaystyle f'(x)=\lim_{h\to0}\frac{f(x+h)-f(x)}h=\lim_{h\to0}\frac{C-C}h=0$，
+
+\par\noindent 即\par
+
+
+\[(C)'=0.\]
+
+
+\par\noindent 这就是说，常数的导数等于零．\par
+
+\end{proof}
+
+\end{example}
+
+\setcounter{example}{1}
+\begin{example}
+\label{u_c2s1_q_ex2}求函数 $f(x)=x^n$（$n\in\mathbf N_+$）的导数．
+
+\begin{proof}[解]
+当 $n=1$ 时，$\displaystyle f'(x)=\lim_{h\to0}\frac{f(x+h)-f(x)}h=\lim_{h\to0}\frac{(x+h)-x}h=1$；
+
+\par 当 $n>1$ 时，\par
+
+
+\[\begin{aligned}
+f'(x)&=\lim_{h\to0}\frac{f(x+h)-f(x)}h=\lim_{h\to0}\frac{(x+h)^n-x^n}h\\
+&=\lim_{h\to0}\left[nx^{n-1}+\frac{n(n-1)}2x^{n-2}h+\cdots+h^{n-1}\right]=nx^{n-1}.
+\end{aligned}\]
+
+
+\par\noindent 即\par
+
+
+\[(x^n)'=\begin{cases}1,&n=1,\\nx^{n-1},&n>1.\end{cases}\]
+
+\end{proof}
+
+\end{example}
+
+\setcounter{example}{2}
+\begin{example}
+\label{u_c2s1_q_ex3}求幂函数 $f(x)=x^\mu$（$\mu\in\mathbf R$）的导数．
+
+\begin{proof}[解]
+幂函数的定义域与常数 $\mu$ 有关，以下设 $x$ 在幂函数 $x^\mu$ 的定义域内且 $x\ne0$，则
+
+\[\frac{f(x+h)-f(x)}h=\frac{(x+h)^\mu-x^\mu}{h}
+=x^{\mu-1}\cdot\frac{\left(1+\dfrac hx\right)^\mu-1}{\dfrac hx}.\]
+
+
+\par\noindent 利用\hyperref[u_c1]{第一章}\hyperref[u_c1s9]{第九节}\hyperref[u_c1s9_q_ex7]{例 7}的结果，便得\par
+
+
+\[f'(x)=\lim_{h\to0}\frac{f(x+h)-f(x)}h=\mu x^{\mu-1},\]
+
+
+\par\noindent 即\par
+
+
+\[(x^\mu)'=\mu x^{\mu-1}.\]
+
+
+\par\noindent 这就是幂函数的导数公式\footnote{对 $x=0$ 时，若 $\mu>1$，则用导数定义直接计算得 $f'(0)=0$，而此时公式右端当 $x=0$ 时也为零，故公式对一切 $x$ 适用；若 $\mu=1$，则对一切 $x$ 有 $f'(x)=1$，而此时公式右端当 $x\ne0$ 时也为 $1$，当 $x=0$ 时，其值特别约定为 $1$，这样，公式对一切 $x$ 也适用．}．\par
+
+
+\par 利用这公式，可以很方便地求出幂函数的导数，例如：\par
+
+
+\par 当 $\mu=\dfrac12$ 时，$y=x^{\frac12}=\sqrt x$（$x>0$）的导数为\par

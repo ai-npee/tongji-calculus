@@ -1,0 +1,10 @@
+\begin{tikzpicture}[x=.98cm,y=.98cm,>=Latex,font=\small]
+\fill[black!33] (0,0)--plot[domain=24:36,variable=\v,samples=18] ({(1+cos(\v))*cos(\v)},{(1+cos(\v))*sin(\v)})--cycle;
+\draw (0,0)--plot[domain=24:36,variable=\v,samples=18] ({(1+cos(\v))*cos(\v)},{(1+cos(\v))*sin(\v)})--cycle;
+\draw[thick] plot[domain=0:360,samples=130,variable=\t] ({(1+cos(\t))*cos(\t)},{(1+cos(\t))*sin(\t)});
+\draw[->] (0,0)--(2.74,0) node[below]{$x$};
+\draw (.39,0) arc[start angle=0,end angle=31,radius=.39];
+\node[below left,inner sep=1pt] at (0,0){$O$};\node[below right,inner sep=1pt] at (2,0){$2a$};
+\node at (.61,.12){$\theta$};\node at (1.39,.80){$\mathrm{d}\theta$};
+\node at (1.33,1.53){$\rho=a(1+\cos\theta)$};
+\end{tikzpicture}

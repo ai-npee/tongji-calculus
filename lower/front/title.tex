@@ -1,0 +1,21 @@
+\clearpage
+\thispagestyle{empty}
+\pdfbookmark[0]{扉页}{lower-front-title}\label{lower-front-title}
+\begin{tikzpicture}[remember picture,overlay,shift={(current page.north west)},x=\paperwidth,y=-\paperheight]
+ \node[inner sep=0pt] at (.413,.071){\includegraphics[width=.071\paperwidth]{../shared/assets/planning-seal-mono.pdf}};
+ \node[anchor=west,inner sep=0pt,font=\sffamily\fontsize{10.7}{13}\selectfont] at (.483,.071)
+  {“十二五”普通高等教育本科国家级规划教材};
+ \node[anchor=east,inner sep=0pt] at (.880,.193)
+  {\TongjiLowerDisplayFace\fontsize{41}{49}\selectfont 高等数学};
+ \node[anchor=east,inner sep=0pt,font=\sffamily\fontsize{21}{28}\selectfont]
+  at (.880,.263){第七版\quad 下册};
+ \node[anchor=east,inner sep=0pt,font=\sffamily\fontsize{15.1}{21}\selectfont]
+  at (.880,.350){同济大学数学系\enspace 编};
+ \foreach \n in {0,...,26}{
+  \draw[black!25,line width=.22bp] (0,{.374+\n*.00835})--(1,{.374+\n*.00835});}
+ \node[anchor=east,inner sep=0pt,font=\rmfamily\small] at (.880,.607){GAODENG SHUXUE};
+ \node[anchor=east,inner sep=0pt] at (.880,.921)
+  {\includegraphics[width=.162\paperwidth]{../shared/assets/publisher.pdf}\;\raisebox{.40em}{\scriptsize ·北京}};
+\end{tikzpicture}
+\null
+\par\clearpage

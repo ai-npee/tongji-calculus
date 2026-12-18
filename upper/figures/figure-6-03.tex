@@ -1,0 +1,13 @@
+\begin{tikzpicture}[x=.33cm,y=.42cm,>=Latex,font=\small]
+\fill[black!33] (.78,1.25)--(5.25,1.25)--(5.65,1.65)--(1.36,1.65)--cycle;
+\draw (.78,1.25)--(5.25,1.25)--(5.65,1.65)--(1.36,1.65)--cycle;
+\draw[->] (-.62,0)--(12,0) node[below]{$x$};
+\draw[->] (0,-4.8)--(0,5.5) node[left]{$y$};
+\draw[thick] plot[domain=-4.5:4.55,samples=57] ({.5*\x*\x},\x);
+\draw[thick] (-.65,-4.65)--(9.1,5.1);
+\draw[dashed] (0,1.25) node[left,inner sep=2pt]{$y$}--(.78,1.25) (0,1.65)--(1.36,1.65);
+\node[left,inner sep=2pt] at (0,2.08) {$y+\mathrm{d}y$};
+\node[below right] at (8,4){$(8,4)$};\node[right,inner sep=2pt] at (2,-2.05){$(2,-2)$};
+\node[below left,inner sep=1pt] at (0,0){$O$};
+\node at (5.45,4.45){$y^2=2x$};\node at (10.2,5.35){$y=x-4$};
+\end{tikzpicture}

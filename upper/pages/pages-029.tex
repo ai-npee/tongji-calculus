@@ -1,0 +1,75 @@
+% Original printed folio 029; native LaTeX. No forced page break.
+% 原印029；原PDF物理044；须按印号拼流，不单独编译。
+% pages-029
+\setcounter{example}{1}
+\begin{example}
+\label{u_c1s3_x2}证明 $\displaystyle\lim_{x\to x_0}x=x_0$．
+
+\begin{proof}[证]
+这里 $|f(x)-A|=|x-x_0|$，因此 $\forall\,\varepsilon>0$，总可取 $\delta=\varepsilon$，当 $0<|x-x_0|<\delta=\varepsilon$ 时，能使不等式 $|f(x)-A|=|x-x_0|<\varepsilon$ 成立．所以 $\displaystyle\lim_{x\to x_0}x=x_0$．
+\end{proof}
+
+\end{example}
+
+\setcounter{example}{2}
+\begin{example}
+\label{u_c1s3_x3}证明 $\displaystyle\lim_{x\to1}(2x-1)=1$．
+
+\begin{proof}[证]
+由于
+
+\[|f(x)-A|=|(2x-1)-1|=2|x-1|,\]
+
+为了使 $|f(x)-A|<\varepsilon$，只要
+
+\[|x-1|<\frac{\varepsilon}{2}.\]
+
+所以，$\forall\,\varepsilon>0$，可取 $\delta=\dfrac{\varepsilon}{2}$，则当 $x$ 适合不等式
+
+\[0<|x-1|<\delta\]
+
+时，对应的函数值 $f(x)$ 就满足不等式
+
+\[|f(x)-1|=|(2x-1)-1|<\varepsilon.\]
+
+从而
+
+\[\lim_{x\to1}(2x-1)=1.\]
+
+\end{proof}
+
+\end{example}
+
+\setcounter{example}{3}
+\begin{example}
+\label{u_c1s3_x4}证明 $\displaystyle\lim_{x\to1}\frac{x^2-1}{x-1}=2$．
+
+\begin{proof}[证]
+这里，函数在点 $x=1$ 是没有定义的，但是函数当 $x\to1$ 时的极限存在或不存在与它并无关系．事实上，$\forall\,\varepsilon>0$，将不等式
+
+\[\left|\frac{x^2-1}{x-1}-2\right|<\varepsilon\]
+
+约去非零因子 $x-1$ 后，就化为
+
+\[|x+1-2|=|x-1|<\varepsilon,\]
+
+因此，只要取 $\delta=\varepsilon$，那么当 $0<|x-1|<\delta$ 时，就有
+
+\[\left|\frac{x^2-1}{x-1}-2\right|<\varepsilon.\]
+
+所以
+
+\[\lim_{x\to1}\frac{x^2-1}{x-1}=2.\]
+
+\end{proof}
+
+\end{example}
+
+\setcounter{example}{4}
+\begin{example}
+\label{u_c1s3_x5}证明：当 $x_0>0$ 时，$\displaystyle\lim_{x\to x_0}\sqrt x=\sqrt{x_0}$．
+
+\begin{proof}[证]
+$\forall\,\varepsilon>0$，因为
+
+\[|f(x)-A|=|\sqrt x-\sqrt{x_0}|=\left|\frac{x-x_0}{\sqrt x+\sqrt{x_0}}\right|\leqslant\frac1{\sqrt{x_0}}|x-x_0|,\]

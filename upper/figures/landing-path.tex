@@ -1,0 +1,16 @@
+% 原印124图2-16：几何示意，原样端部水平、带L/H尺。
+\begin{tikzpicture}[x=7.0mm,y=7.65mm,>=latex,line cap=round,line join=round,font=\scriptsize]
+\draw[->,thin] (-5.68,0)--(2.05,0) node[below left] {$x$};
+\draw[->,thin] (0,-.68)--(0,3.69) node[left] {$y$};
+\draw[semithick] (-5,3.18) .. controls (-2.5,3.18) and (-2.5,0) .. (0,0);
+\node[below right=-1pt] at (0,0) {$O$};
+\draw[thin] (-5,3.23)--(-5,-.78);
+\draw[<->,thin] (-5,-.53)--(0,-.53) node[midway,fill=white,inner sep=1.2pt] {$L$};
+\draw[<->,thin] (-5,0)--(-5,3.15) node[midway,fill=white,inner sep=1.2pt] {$H$};
+% Source airplane icon, manually outlined with simple straight and curved segments.
+\begin{scope}[shift={(-5.12,3.32)},scale=.52,rotate=14]
+\draw[thin,fill=white] (-.94,.11)--(-.78,.35)--(-.57,.33)--(-.33,.15)--(-.07,.14)--(-.48,-.16)--(-.23,-.20)--(.40,.04)--(.69,.03)
+  .. controls (.91,.07) and (.97,.16) .. (.83,.23)--(.36,.25)--(.93,.65)--(.73,.66)--(-.08,.30)--(-.45,.26)--(-.72,.31)--cycle;
+\draw[thin] (-.20,.14)--(-.05,.11) (.05,.17)--(.17,.15) (.26,.19)--(.38,.18);
+\end{scope}
+\end{tikzpicture}

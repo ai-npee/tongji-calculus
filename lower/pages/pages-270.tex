@@ -1,0 +1,28 @@
+\par
+设级数 $\sum_{n=1}^\infty u_n$ 和 $\sum_{n=1}^\infty v_n$ 都收敛，仿照有限项之和相乘的规则，作出这两个级数的项所有可能的乘积 $u_iv_k\ (i,k=1,2,3,\cdots)$，这些乘积是
+\[\begin{gathered}
+u_1v_1,u_1v_2,u_1v_3,\cdots,u_1v_i,\cdots,\\
+u_2v_1,u_2v_2,u_2v_3,\cdots,u_2v_i,\cdots,\\
+u_3v_1,u_3v_2,u_3v_3,\cdots,u_3v_i,\cdots,\\
+\dots\dots\dots\\
+u_kv_1,u_kv_2,u_kv_3,\cdots,u_kv_i,\cdots,\\
+\dots\dots\dots
+\end{gathered}\]
+这些乘积可以用很多的方式将它们排列成一个数列．例如可以按“对角线法”或按“正方形法”将它们排列成下面形状的数列（\hyperref[l_f12_2]{图12-2}）：
+\begin{center}\begin{minipage}{.84\linewidth}\centering\captionsetup{type=figure}\adjustbox{max width=\linewidth}{\input{figures/ch12s02-fig-2.tex}}\caption{}\label{l_f12_2}\end{minipage}\end{center}
+\[\begin{aligned}
+\text{（对角线法）}\quad &u_1v_1;\ u_1v_2,u_2v_1;\ \cdots;\ u_1v_n,u_2v_{n-1},\cdots,u_nv_1;\ \cdots.\\
+\text{（正方形法）}\quad &u_1v_1;\ u_1v_2,u_2v_2,u_2v_1;\ \cdots;\\[-.3ex]
+&u_1v_n,u_2v_n,\cdots,u_nv_n,u_nv_{n-1},\cdots,u_nv_1;\ \cdots.
+\end{aligned}\]
+把上面排列好的数列用加号相连，就组成无穷级数．我们称按“对角线法”排列所组成的级数
+\[u_1v_1+(u_1v_2+u_2v_1)+\cdots+(u_1v_n+u_2v_{n-1}+\cdots+u_nv_1)+\cdots\]
+为两级数 $\sum_{n=1}^\infty u_n$ 和 $\sum_{n=1}^\infty v_n$ 的\CJKunderwave{柯西乘积}．
+\begin{theorem}[绝对收敛级数的乘法]\label{l_t122_10}
+设级数 $\sum_{n=1}^\infty u_n$ 和 $\sum_{n=1}^\infty v_n$ 都绝对收敛，其和分别为 $s$ 和 $\sigma$，则它们的柯西乘积
+\begin{equation}\label{l_e122_5}u_1v_1+(u_1v_2+u_2v_1)+\cdots+(u_1v_n+u_2v_{n-1}+\cdots+u_nv_1)+\cdots\tag{2-5}\end{equation}
+也是绝对收敛的，且其和为 $s\sigma$．\end{theorem}
+\begin{proof}
+考虑把级数 \eqref{l_e122_5} 的括号去掉后所成的级数
+\begin{equation}\label{l_e122_6}u_1v_1+u_1v_2+u_2v_1+\cdots+u_1v_n+\cdots.\tag{2-6}\end{equation}
+如果级数 \eqref{l_e122_6} 绝对收敛且其和为 $w$，那么由收敛级数的基本性质4及比较审%

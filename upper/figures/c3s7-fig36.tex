@@ -1,0 +1,29 @@
+% 原印176图3-36：同参数的摆线与渐屈线，法线连接对应点。
+\resizebox{.62\linewidth}{!}{%
+\begin{tikzpicture}[x=.86cm,y=1.12cm,font=\scriptsize,line cap=round]
+\draw[-{Stealth[length=3pt]}] (-3.78,0)--(10.07,0);
+\draw[-{Stealth[length=3pt]}] (0,-3.77)--(0,4.19);
+\draw[-{Stealth[length=3pt]}] (-3.78,-2)--(10.07,-2) node[below]{$\xi$};
+\draw[-{Stealth[length=3pt]}] ({pi},-2)--({pi},4.18) node[left]{$\eta$};
+\node[above,inner sep=1pt] at (9.74,0){$\alpha$};
+\node[below,inner sep=1pt] at (9.74,0){$x$};
+\node[left,inner sep=1pt] at (0,3.91){$y$};
+\node[right,inner sep=1pt] at (0,3.91){$\beta$};
+\node[below left,inner sep=1pt] at (0,0){$O$};
+\node[below,inner sep=1pt] at ({pi},-2){$O_1\,(\pi a,-2a)$};
+\begin{scope}
+ \clip (-3.26,-3.67) rectangle (9.64,3.55);
+ \draw[dashed,domain=-180:0,samples=36,variable=\t] plot ({rad(\t)-sin(\t)},{1-cos(\t)});
+ \draw[dashed,domain=360:540,samples=36,variable=\t] plot ({rad(\t)-sin(\t)},{1-cos(\t)});
+ \draw[dashed,domain=-177:0,samples=47,variable=\t] plot ({rad(\t)+sin(\t)},{cos(\t)-1});
+ \draw[dashed,domain=360:537,samples=47,variable=\t] plot ({rad(\t)+sin(\t)},{cos(\t)-1});
+ \draw[very thick,domain=0:360,samples=76,variable=\t] plot ({rad(\t)-sin(\t)},{1-cos(\t)});
+ \draw[very thick,domain=0:360,samples=76,variable=\t] plot ({rad(\t)+sin(\t)},{cos(\t)-1});
+ \foreach \t in {49,66,82,97,115,180}{
+   \draw[thin] ({rad(\t)-sin(\t)},{1-cos(\t)}) -- ({rad(\t)+sin(\t)},{cos(\t)-1});
+   \fill ({rad(\t)-sin(\t)},{1-cos(\t)}) circle(1.25pt)
+     ({rad(\t)+sin(\t)},{cos(\t)-1}) circle(1.25pt);
+ }
+\end{scope}
+\node[above,inner sep=1pt] at (5.15,1.92){$G$};
+\end{tikzpicture}}

@@ -1,0 +1,30 @@
+% 图9-8：M 既在曲面 Σ 上也在切平面上；法向量 n 与切向量 T 从 M 发出。
+\begin{tikzpicture}[x=.0097cm,y=-.0097cm,>=latex,line cap=round,line join=round,
+   every node/.style={font=\scriptsize,inner sep=.8pt}]
+  \coordinate (O) at (120,313);
+  \coordinate (M) at (317,158);
+  \draw[->,line width=.44pt] (O)--(25,406) node[right]{$x$};
+  \draw[->,line width=.44pt] (O)--(462,313) node[below left]{$y$};
+  \draw[->,line width=.44pt] (O)--(120,21) node[left]{$z$};
+  \node[below right] at (O) {$O$};
+  \path[draw,line width=.77pt,fill=black!40] (195,202)
+     .. controls (215,159) and (264,103) .. (306,103)
+     .. controls (376,104) and (416,132) .. (472,187)
+     .. controls (427,183) and (384,211) .. (357,268)
+     .. controls (328,217) and (239,194) .. cycle;
+  \path[draw,line width=.77pt,fill=black!5] (176,140)--(269,43)--(434,114)--(343,211)--cycle;
+  \begin{scope}
+    \clip (176,140)--(269,43)--(434,114)--(343,211)--cycle;
+    \draw[dashed,line width=.52pt] (195,202) .. controls (215,159) and (264,103) .. (306,103)
+       .. controls (376,104) and (416,132) .. (472,187);
+  \end{scope}
+  \draw[line width=.63pt] (272,211) .. controls (284,184) and (304,164) .. (M)
+     .. controls (337,149) and (371,140) .. (418,145);
+  \draw[->,line width=.88pt] (M)--(390,130);
+  \draw[->,line width=.88pt] (M)--(278,68);
+  \node[below right] at (M) {$M$};
+  \node[above] at (356,141) {$\bm{T}$};
+  \node[right] at (286,77) {$\bm{n}$};
+  \node[below] at (268,211) {$\Gamma$};
+  \node[below left] at (368,220) {$\Sigma$};
+\end{tikzpicture}

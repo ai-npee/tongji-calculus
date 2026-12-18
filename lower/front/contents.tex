@@ -1,0 +1,26 @@
+\clearpage
+\pagenumbering{Roman}
+\hypersetup{bookmarksdepth=3}
+\begingroup
+\makeatletter
+\let\clearpage\relax
+\newcommand*\lower@major{\par\normalfont\fontsize{9.2}{12.6}\selectfont
+  \leftskip=0pt\rightskip=0pt\relax}
+\renewcommand*\l@chapter[2]{%
+  \lower@major\addvspace{2pt}\@dottedtocline{0}{0em}{4.9em}{\bfseries #1}{#2}}
+\renewcommand*\l@section[2]{%
+  \lower@major\@dottedtocline{1}{1em}{4.15em}{#1}{#2}}
+\renewcommand*\l@subsection[2]{\ifvmode
+  \normalfont\fontsize{8.5}{11.6}\selectfont
+  \noindent\leftskip=4.7em\rightskip=.3em\relax
+  \fi
+  \begingroup\renewcommand{\numberline}[1]{##1\enspace}#1\nobreak(#2)%
+  \endgroup\allowbreak\hskip 1em plus .12em minus .20em\relax}
+\makeatother
+\markboth{目录}{目录}
+\phantomsection\label{toc}\ifdefined\WorkbookChapter\label{TOC}\fi
+\pdfbookmark[0]{目录}{lower-front-contents}
+\tableofcontents
+\par
+\endgroup
+\clearpage

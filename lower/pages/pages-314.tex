@@ -1,0 +1,29 @@
+% 原印314：例2余系数与和函数图12–10；周期延拓，例3开端。
+\begin{align*}
+b_n&=\frac1\pi\int_{-\pi}^\pi f(x)\sin nx\,\mathrm dx=\frac1\pi\int_{-\pi}^0 x\sin nx\,\mathrm dx\\
+&=\frac1\pi\left[-\frac{x\cos nx}{n}+\frac{\sin nx}{n^2}\right]_{-\pi}^0\\
+&=-\frac{\cos n\pi}n=\frac{(-1)^{n+1}}n\quad(n=1,2,3,\cdots).
+\end{align*}
+将求得的系数代入\eqref{l_e127_7}式，得到 $f(x)$ 的傅里叶级数展开式为
+\begin{align*}
+ f(x)&=-\frac\pi4+\left(\frac2\pi\cos x+\sin x\right)-\frac12\sin2x
+ +\left(\frac2{3^2\pi}\cos3x+\frac13\sin3x\right)-{}\\[-.15ex]
+ &\quad\frac14\sin4x+\left(\frac2{5^2\pi}\cos5x+\frac15\sin5x\right)-\cdots\\
+ &=-\frac\pi4+\frac2\pi\sum_{k=1}^\infty\frac1{(2k-1)^2}\cos(2k-1)x+
+ \sum_{n=1}^\infty\frac{(-1)^{n-1}}n\sin nx\\
+ &\qquad(-\infty<x<+\infty;\ x\ne\pm\pi,\pm3\pi,\cdots).
+\end{align*}
+级数的和函数的图形如\hyperref[l_f12_10]{\mbox{图\,12--10}}所示：
+\end{proof}
+\begin{figure}[H]\centering
+\adjustbox{max width=.76\linewidth}{\input{figures/figure-12-10.tex}}
+\caption{}\label{l_f12_10}
+\end{figure}
+应该注意，如果函数 $f(x)$ 只在 $[-\pi,\pi]$ 上有定义，并且满足\hyperref[l_t127_dirichlet]{收敛定理}的条件，那么 $f(x)$ 也可以展开成傅里叶级数．事实上，我们可在 $[-\pi,\pi)$ 或 $(-\pi,\pi]$ 外补充函数 $f(x)$ 的定义，使它拓广成周期为 $2\pi$ 的周期函数 $F(x)$．按这种方式拓广函数的定义域的过程称为\CJKunderwave{周期延拓}．再将 $F(x)$ 展开成傅里叶级数．最后限制 $x$ 在 $(-\pi,\pi)$ 内，此时 $F(x)=f(x)$，这样便得到 $f(x)$ 的傅里叶级数展开式．根据\hyperref[l_t127_dirichlet]{收敛定理}，这级数在区间端点 $x=\pm\pi$ 处收敛于 $\dfrac{f(\pi^-)+f(-\pi^+)}2$．
+\begin{example}\label{l_ex127_3}
+将函数
+\[u(t)=E\left|\sin\frac t2\right|,\quad-\pi\leqslant t\leqslant\pi\]
+展开成傅里叶级数，其中 $E$ 是正的常数．
+\end{example}
+\begin{proof}[解]\renewcommand{\qed}{}
+所给函数在区间 $[-\pi,\pi]$ 上满足\hyperref[l_t127_dirichlet]{收敛定理}的条件，并且拓广为周期函%

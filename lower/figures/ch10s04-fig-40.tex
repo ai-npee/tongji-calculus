@@ -1,0 +1,11 @@
+% 原书图10-40，可编辑几何图。
+\begin{tikzpicture}[x=.86cm,y=.86cm,>=Stealth,inner sep=.65pt,line cap=round,line join=round,every node/.style={font=\scriptsize}]
+\coordinate (O) at (0,0);\coordinate (W) at (0,3.22);
+\shade[draw,left color=black!7,right color=black!75] (O)circle(1.09);
+\draw[->] (O)--(1.65,0)node[right]{$y$};\draw[->](O)--(-1.26,-.91)node[below]{$x$};
+\draw[->](O)--(0,3.62)node[above]{$z$};\path[draw,fill=black!35] (-.94,.55) .. controls(-.72,.94)and(.72,.94)..(.94,.55)
+..controls(.70,.26)and(-.70,.26)..cycle;
+\draw (W)--(-.94,.55) (W)--(.94,.55);
+\draw[dashed](-.94,.55)..controls(-.68,1.43)and(.68,1.43)..(.94,.55);
+\draw (0,.20)arc[start angle=90,end angle=58,radius=.20];\fill(W)circle(1.3pt);\node[below right] at(O){$O$};
+\end{tikzpicture}

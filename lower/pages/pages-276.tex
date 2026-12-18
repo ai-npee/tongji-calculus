@@ -1,0 +1,32 @@
+% 原印276：公式(3–4)，定理2证明，例1及端点讨论至277。
+\begin{equation}
+ |a_0|+|a_1x|+|a_2x^2|+\cdots+|a_nx^n|+\cdots,
+ \tag{3-4}\label{l_e123_4}
+\end{equation}
+这级数相邻两项之比为
+\[\frac{|a_{n+1}x^{n+1}|}{|a_nx^n|}=\left|\frac{a_{n+1}}{a_n}\right||x|.\]
+
+（1）如果 $\displaystyle\lim_{n\to\infty}\left|\dfrac{a_{n+1}}{a_n}\right|=\rho\;(\rho\ne0)$ 存在，根据\ifcsname r@l_t122_4\endcsname\hyperref[l_t122_4]{比值审敛法}\else 比值审敛法\fi，那么当 $\rho|x|<1$ 即 $|x|<\dfrac1\rho$ 时，级数\eqref{l_e123_4}收敛，从而级数\eqref{l_e123_3}绝对收敛；当 $\rho|x|>1$ 即 $|x|>\dfrac1\rho$ 时，级数\eqref{l_e123_4}发散并且从某一个 $n$ 开始
+\[|a_{n+1}x^{n+1}|>|a_nx^n|,\]
+因此一般项 $|a_nx^n|$ 不能趋于零，所以 $a_nx^n$ 也不能趋于零，从而级数\eqref{l_e123_3}发散．于是收敛半径 $R=\dfrac1\rho$．
+
+（2）如果 $\rho=0$，那么对任何 $x\ne0$，有 $\dfrac{|a_{n+1}x^{n+1}|}{|a_nx^n|}\to0\;(n\to\infty)$，所以级数\eqref{l_e123_4}收敛，从而级数\eqref{l_e123_3}绝对收敛．于是 $R=+\infty$．
+
+（3）如果 $\rho=+\infty$，那么对于除 $x=0$ 外的其他一切 $x$ 值，级数\eqref{l_e123_3}必发散，否则由\hyperref[l_t123_1]{定理1}知道将有点 $x\ne0$ 使级数\eqref{l_e123_4}收敛．于是 $R=0$．
+\end{proof}
+\begin{example}\label{l_ex123_1}
+求幂级数
+\[x-\frac{x^2}{2}+\frac{x^3}{3}-\cdots+(-1)^{n-1}\frac{x^n}{n}+\cdots\]
+的收敛半径与收敛域．
+\end{example}
+\begin{proof}[解]\renewcommand{\qed}{}
+因为
+\[\rho=\lim_{n\to\infty}\left|\frac{a_{n+1}}{a_n}\right|
+=\lim_{n\to\infty}\frac{\dfrac1{n+1}}{\dfrac1n}=1,\]
+所以收敛半径
+\[R=\frac1\rho=1.\]
+对于端点 $x=-1$，级数成为
+\[-1-\frac12-\frac13-\cdots-\frac1n-\cdots,\]
+此级数发散；
+
+对于端点 $x=1$，级数成为交错级数

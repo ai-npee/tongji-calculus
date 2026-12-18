@@ -1,0 +1,28 @@
+\begin{figure}[H]\centering
+\begin{minipage}[b]{.46\linewidth}\centering\phantomsection\label{l_f10_25a}\adjustbox{max width=\linewidth}{\input{figures/figure-10-25a.tex}}\par (a)\end{minipage}\hfill
+\begin{minipage}[b]{.46\linewidth}\centering\phantomsection\label{l_f10_25b}\adjustbox{max width=\linewidth}{\input{figures/figure-10-25b.tex}}\par (b)\end{minipage}
+\caption{}\label{l_f10_25}\end{figure}
+雅可比式为
+\[
+J=\frac{\partial(x,y)}{\partial(u,v)}
+=\begin{vmatrix}-\tfrac12&\tfrac12\\[3pt]\tfrac12&\tfrac12\end{vmatrix}=-\tfrac12 .
+\]
+利用公式\eqref{l_e102_8}，得
+\begin{align*}
+\iint\limits_D\mathrm e^{\frac{y-x}{y+x}}\,\mathrm dx\,\mathrm dy
+&=\iint\limits_{D'}\mathrm e^{u/v}\left|-\frac12\right|\,\mathrm du\,\mathrm dv
+=\frac12\int_0^2\mathrm dv\int_{-v}^v\mathrm e^{u/v}\,\mathrm du\\
+&=\frac12\int_0^2(\mathrm e-\mathrm e^{-1})v\,\mathrm dv
+=\mathrm e-\mathrm e^{-1}.
+\end{align*}
+\end{proof}
+\begin{example}\label{l_ex102_8}
+求由直线 $x+y=c,x+y=d,y=ax,y=bx$（$0<c<d,0<a<b$）所围成的闭区域 $D$（\hyperref[l_f10_26a]{图\,10--26(a)}）的面积．
+\end{example}
+\begin{figure}[H]\centering
+\begin{minipage}[b]{.46\linewidth}\centering\phantomsection\label{l_f10_26a}\adjustbox{max width=\linewidth}{\input{figures/figure-10-26a.tex}}\par (a)\end{minipage}\hfill
+\begin{minipage}[b]{.46\linewidth}\centering\phantomsection\label{l_f10_26b}\adjustbox{max width=\linewidth}{\input{figures/figure-10-26b.tex}}\par (b)\end{minipage}
+\caption{}\label{l_f10_26}\end{figure}
+\begin{proof}[解]
+所求面积为
+\[\iint\limits_D\mathrm dx\,\mathrm dy.\]

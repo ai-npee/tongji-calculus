@@ -1,0 +1,35 @@
+% 原印311：傅里叶系数式(7–6)，傅里叶级数定义和狄利克雷充分条件。
+零，所以
+\[\int_{-\pi}^\pi f(x)\cos nx\,\mathrm dx=a_n\int_{-\pi}^\pi\cos^2 nx\,\mathrm dx=a_n\pi,\]
+于是得
+\[a_n=\frac1\pi\int_{-\pi}^\pi f(x)\cos nx\,\mathrm dx\quad(n=1,2,3,\cdots).\]
+类似地，用 $\sin nx$ 乘\eqref{l_e127_5}式的两端，再从 $-\pi$ 到 $\pi$ 积分，可得
+\[b_n=\frac1\pi\int_{-\pi}^\pi f(x)\sin nx\,\mathrm dx\quad(n=1,2,3,\cdots).\]
+由于当 $n=0$ 时，$a_n$ 的表达式正好给出 $a_0$，因此，已得结果可以合并写成
+\begin{equation}
+ \left.\begin{aligned}
+ a_n&=\frac1\pi\int_{-\pi}^\pi f(x)\cos nx\,\mathrm dx&& (n=0,1,2,3,\cdots),\\
+ b_n&=\frac1\pi\int_{-\pi}^\pi f(x)\sin nx\,\mathrm dx&& (n=1,2,3,\cdots).
+ \end{aligned}\right\}
+ \tag{7-6}\label{l_e127_6}
+\end{equation}
+如果公式\eqref{l_e127_6}中的积分都存在，这时它们定出的系数 $a_0,a_1,b_1,\cdots$ 叫做函数 $f(x)$ 的\CJKunderwave{傅里叶（Fourier）系数}，将这些系数代入\eqref{l_e127_5}式右端，所得的三角级数
+\[\frac{a_0}{2}+\sum_{n=1}^\infty(a_n\cos nx+b_n\sin nx)\]
+叫做函数 $f(x)$ 的\CJKunderwave{傅里叶级数}．
+
+一个定义在 $(-\infty,+\infty)$ 上周期为 $2\pi$ 的函数 $f(x)$，如果它在一个周期上可积，那么一定可以作出 $f(x)$ 的傅里叶级数．然而，函数 $f(x)$ 的傅里叶级数是否一定收敛？如果它收敛，它是否一定收敛于函数 $f(x)$？一般说来，这两个问题的答案都不是肯定的．那么，$f(x)$ 在怎样的条件下，它的傅里叶级数不仅收敛，而且收敛于 $f(x)$？也就是说，$f(x)$ 满足什么条件可以展开成傅里叶级数？这是我们面临的一个基本问题．
+
+下面我们叙述一个收敛定理（不加证明），它给出关于上述问题的一个重要结论．
+\begin{theorem*}[收敛定理，狄利克雷（Dirichlet）充分条件]\phantomsection\label{l_t127_dirichlet}
+设 $f(x)$ 是周期为 $2\pi$ 的周期函数，如果它满足：
+
+（1）在一个周期内连续或只有有限个第一类间断点，
+
+（2）在一个周期内至多只有有限个极值点，
+
+那么 $f(x)$ 的傅里叶级数收敛，并且
+
+当 $x$ 是 $f(x)$ 的连续点时，级数收敛于 $f(x)$；
+
+当 $x$ 是 $f(x)$ 的间断点时，级数收敛于 $\dfrac12[f(x^-)+f(x^+)]$．
+\end{theorem*}

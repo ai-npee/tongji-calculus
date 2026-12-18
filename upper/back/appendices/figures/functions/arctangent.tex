@@ -1,0 +1,8 @@
+\begin{scope}[x=.491cm,y=1.02cm]
+ \AtlasAxes{-4.62}{5.00}{-1.33}{1.46}
+ \FnTickX{1}{1}
+ \draw[atlas detail,dashed] (-4.43,1)--(4.52,1) (-4.43,-1)--(4.52,-1);
+ \node[below left] at (0,1) {$\frac\pi2$};
+ \node[above left] at (0,-1) {$-\frac\pi2$};
+ \draw[atlas curve] plot[domain=-4.42:4.51,samples=210] (\t,{atan(\t)/90});
+\end{scope}

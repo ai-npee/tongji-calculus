@@ -1,0 +1,9 @@
+\begin{tikzpicture}[x=1.22cm,y=1.22cm,>=Stealth,inner sep=.8pt,every node/.style={font=\scriptsize},line join=round,line cap=round]
+\draw[->](0,0)--(3.60,0)node[right]{$x$};\draw[->](0,0)--(0,2.5)node[above]{$y$};\node[below left]at(0,0){$O$};
+\coordinate(A)at(.6,.96);\coordinate(E)at(1.65,.56);\coordinate(B)at(2.93,1.17);\coordinate(C)at(2.93,1.8);\coordinate(F)at(1.77,2.15);\coordinate(G)at(.6,1.66);
+\path[fill=black!27,draw](A)..controls(.91,.74)and(1.18,.57)..(E)..controls(2.12,.49)and(2.72,.65)..(B)--(C)..controls(2.69,2.06)and(2.18,2.15)..(F)..controls(1.20,2.16)and(.80,1.91)..(G)--cycle;
+\draw[->](2.93,1.18)--(2.93,1.63);\draw[->](.6,1.64)--(.6,1.21);
+\draw[dashed](0,2.15)node[left]{$d$}--(F) (0,.56)node[left]{$c$}--(E) (.6,0)node[below]{$a$}--(A) (2.93,0)node[below]{$b$}--(B);
+\node[left]at(A){$A$};\node[left]at(G){$G$};\node[above]at(F){$F$};\node[right]at(C){$C$};\node[right]at(B){$B$};\node[below]at(E){$E$};\node at(1.8,1.32){$D$};
+\node at(1.78,.85){$L_1:y=\varphi_1(x)$};\node at(1.78,1.88){$L_2:y=\varphi_2(x)$};
+\end{tikzpicture}

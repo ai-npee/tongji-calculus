@@ -1,0 +1,30 @@
+% 原印239。
+\[\varPhi(x)=\int_a^x f(t)\,\mathrm dt\]
+在 $[a,b]$ 上可导，并且它的导数
+\begin{equation}\varPhi'(x)=\frac{\mathrm d}{\mathrm dx}\int_a^x f(t)\,\mathrm dt=f(x)\quad(a\leqslant x\leqslant b).\tag{2-2}\label{u_c5s2_eq02}\end{equation}
+\end{theorem}
+\begin{proof}[证]\renewcommand{\qedsymbol}{}
+若 $x\in(a,b)$，设 $x$ 获得增量 $\Delta x$，其绝对值足够地小，使得 $x+\Delta x\in(a,b)$，则 $\varPhi(x)$（\hyperref[u_c5s2_fig06]{图5-6}，图中 $\Delta x>0$）在 $x+\Delta x$ 处的函数值为
+\[\varPhi(x+\Delta x)=\int_a^{x+\Delta x}f(t)\,\mathrm dt.\]
+\input{figures/s52-fig06.tex}%
+由此得函数的增量
+\begin{align*}
+\Delta\varPhi&=\varPhi(x+\Delta x)-\varPhi(x)\\
+&=\int_a^{x+\Delta x}f(t)\,\mathrm dt-\int_a^xf(t)\,\mathrm dt\\
+&=\int_a^x f(t)\,\mathrm dt+\int_x^{x+\Delta x}f(t)\,\mathrm dt-\int_a^xf(t)\,\mathrm dt\\
+&=\int_x^{x+\Delta x}f(t)\,\mathrm dt.
+\end{align*}
+再应用积分中值定理，即有等式
+\[\Delta\varPhi=f(\xi)\,\Delta x,\]
+这里，$\xi$ 在 $x$ 与 $x+\Delta x$ 之间．把上式两端各除以 $\Delta x$，得函数增量与自变量增量的比值
+\[\frac{\Delta\varPhi}{\Delta x}=f(\xi).\]
+由于假设 $f(x)$ 在 $[a,b]$ 上连续，而 $\Delta x\to0$ 时，$\xi\to x$，因此 $\lim_{\xi\to x}f(\xi)=f(x)$．于是，令 $\Delta x\to0$ 对上式两端取极限时，左端的极限也应该存在且等于 $f(x)$．这就是说，函数 $\varPhi(x)$ 的导数存在，并且
+\[\varPhi'(x)=f(x).\]
+若 $x=a$，取 $\Delta x>0$，则同理可证 $\varPhi'_+(a)=f(a)$；若 $x=b$，取 $\Delta x<0$，则同理可证 $\varPhi'_-(b)=f(b)$．
+
+定理1证毕．
+\end{proof}
+这个定理指出了一个重要结论：连续函数 $f(x)$ 取变上限 $x$ 的定积分然后求导，其结果还原为 $f(x)$ 本身．联想到原函数的定义，就可以从\hyperref[u_c5s2_thm01]{定理1}推知 $\varPhi(x)$ 是连续函数 $f(x)$ 的一个原函数．因此，我们引出如下的原函数的存在定理．
+\begin{theorem}\label{u_c5s2_thm02}
+如果函数 $f(x)$ 在区间 $[a,b]$ 上连续，那么函数
+\begin{equation}\varPhi(x)=\int_a^x f(t)\,\mathrm dt\tag{2-3}\label{u_c5s2_eq03}\end{equation}

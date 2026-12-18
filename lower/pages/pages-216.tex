@@ -1,0 +1,31 @@
+算保守场中的曲线积分提供了一种简便的方法．
+\begin{theorem}[曲线积分的基本定理]\label{l_t113_4}
+设 $\bm F(x,y)=P(x,y)\bm i+Q(x,y)\bm j$ 是平面区域 $G$ 内的一个向量场，若 $P(x,y)$ 与 $Q(x,y)$ 都在 $G$ 内连续，且存在一个数量函数 $f(x,y)$，使得 $\bm F=\nabla f$，则曲线积分 $\int_L \bm F\cdot\mathrm d\bm r$ 在 $G$ 内与路径无关，且
+\begin{equation}\label{l_e113_9}\int_L \bm F\cdot\mathrm d\bm r=f(B)-f(A),\tag{3-9}\end{equation}
+其中 $L$ 是位于 $G$ 内起点为 $A$、终点为 $B$ 的任一分段光滑曲线．\end{theorem}
+\begin{proof}
+设 $L$ 的向量方程为
+\[\bm r=\varphi(t)\bm i+\psi(t)\bm j,\quad t\in[\alpha,\beta],\]
+起点 $A$ 对应参数 $t=\alpha$，终点 $B$ 对应参数 $t=\beta$．
+
+由假设，$f_x=P,f_y=Q$，$P,Q$ 连续，从而 $f$ 可微，且
+\[\frac{\mathrm df}{\mathrm dt}=f_x\frac{\mathrm dx}{\mathrm dt}+f_y\frac{\mathrm dy}{\mathrm dt}
+=\nabla f\cdot\left(\frac{\mathrm dx}{\mathrm dt}\bm i+\frac{\mathrm dy}{\mathrm dt}\bm j\right)=\bm F\cdot\frac{\mathrm d\bm r}{\mathrm dt},\]
+于是
+\[\int_L\bm F\cdot\mathrm d\bm r=\int_\alpha^\beta\bm F\cdot\frac{\mathrm d\bm r}{\mathrm dt}\,\mathrm dt=\int_\alpha^\beta\frac{\mathrm df}{\mathrm dt}\,\mathrm dt=\left.f[\varphi(t),\psi(t)]\right|_\alpha^\beta=f(B)-f(A),\]
+\renewcommand{\qedsymbol}{}证毕．\end{proof}
+
+\hyperref[l_t113_4]{定理4}表明，对于势场 $\bm F$，曲线积分 $\int_L\bm F\cdot\mathrm d\bm r$ 的值仅依赖于它的势函数 $f$ 在路径 $L$ 的两端点的值，而不依赖于两点间的路径，即积分 $\int_L\bm F\cdot\mathrm d\bm r$ 在 $G$ 内与路径无关．也就是说：势场是保守场．
+
+公式 \eqref{l_e113_9} 是与微积分基本公式
+\[\int_a^b f(x)\,\mathrm dx=F(b)-F(a)\]
+（其中 $F'(x)=f(x)$）完全类似的向量微积分的相应公式，称为\CJKunderwave{曲线积分的基本公式}．
+\Needspace{5\baselineskip}
+\subsection*{\hyperref[toc]{习题11-3}}\phantomsection\label{l_c11s3ex}
+\addcontentsline{toc}{subsection}{习题11-3}
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,leftmargin=*]
+\item\label{l_q113_1} 计算下列曲线积分，并验证格林公式的正确性：
+\begin{enumerate}[label=(\arabic*),leftmargin=*]
+\item $\oint_L (2xy-x^2)\,\mathrm dx+(x+y^2)\,\mathrm dy$，其中 $L$ 是由抛物线 $y=x^2$ 和 $y^2=x$ 所围成的区域的正向边界曲线；
+\item $\oint_L(x^2-xy^3)\,\mathrm dx+(y^2-2xy)\,\mathrm dy$，其中 $L$ 是四个顶点分别为 $(0,0),(2,0),(2,2)$ 和 $(0,2)$ 的正方形区域的正向边界．
+\end{enumerate}

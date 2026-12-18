@@ -1,0 +1,15 @@
+% 图6-1：按原印275重建轮廓、竖条、横轴与标注；无扫描嵌入。
+\begin{figure}[H]\centering
+\begin{tikzpicture}[x=1.00cm,y=.95cm,>=stealth,line cap=round,line join=round,font=\small]
+\fill[black!43] (1.43,0) rectangle (1.99,2.04);
+\draw[->] (0,0)--(4.83,0) node[below left] {$x$};
+\draw[->] (0,0)--(0,3.95) node[left] {$y$};
+\draw (.61,0)--(.61,1.39) (3.08,2.38)--(3.08,0);
+\draw[line width=.78pt] (.61,1.39) .. controls (1.04,1.95) and (2.07,2.47) .. (3.08,2.38);
+\draw (1.43,0) rectangle (1.99,2.04);\draw (1.99,2.04)--(1.99,2.19);
+\node[below left,inner sep=1pt] at (0,0) {$O$};\node[below] at (.61,0) {$a$};
+\node[below] at (1.38,0) {$x$};\node[below right,inner sep=.5pt] at (1.63,-.05) {$x+\mathrm dx$};\node[below] at (3.15,0) {$b$};
+\node at (1.10,.89) {$f(x)$};\node[inner sep=.2pt] at (1.70,1.40) {$\mathrm dA$};\node at (2.12,2.65) {$y=f(x)$};
+\end{tikzpicture}
+\caption{}\label{u_c6s1_fig01}
+\end{figure}

@@ -1,0 +1,14 @@
+\begin{tikzpicture}[>={Stealth[length=6.7pt,width=3.45pt,inset=.7pt]},line cap=round,line join=round,inner sep=1.15pt,line width=.85pt,x=.942cm,y=.942cm]
+\coordinate (O) at (0,0); \coordinate (A) at (.71,-.74); \coordinate (B) at (1.90,0);
+\coordinate (D) at (2.61,-.74); \coordinate (C) at (.59,1.14);
+\draw[->] (O) node[left] {$O$} -- (A) node[below] {$A$};
+\draw[->] (O) -- (C) node[above right] {$C$};
+\draw[->,dashed] (O) -- (B) node[right] {$B$};
+\draw[dashed,line width=.63pt] (D) -- (B) -- (2.49,1.14);
+\draw (A) -- (D) node[below] {$D$} -- (3.20,.40) -- (2.49,1.14) -- (C) -- (1.30,.40) -- (A)
+       (1.30,.40) -- (3.20,.40);
+\draw[line width=.59pt,dashed] (C) -- (0,1.33) node[left] {$C_1$};
+\draw[->] (O) -- (0,2.05) node[right] {$\bm{a}\times \bm{b}=\bm{f}$};
+\draw[line width=.51pt] (0,.42) arc (90:62.6:.42);
+\node at (.16,.64) {$\alpha$};
+\end{tikzpicture}

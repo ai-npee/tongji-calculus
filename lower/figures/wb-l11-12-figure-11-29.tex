@@ -1,0 +1,18 @@
+\begin{tikzpicture}[x=.96cm,y=.96cm,>=Stealth,font=\scriptsize,line cap=round,line join=round]
+\coordinate (O) at (0,0); \coordinate (X) at (-1.22,-1.22);
+\coordinate (Y) at (2.35,0); \coordinate (Z) at (0,2.38);
+\draw[->] (X)--(-1.88,-1.83) node[below] {$x$};
+\draw[->] (Y)--(3.35,0) node[below] {$y$};
+\draw[->] (Z)--(0,3.70) node[above] {$z$};
+\shade[left color=gray!13,right color=gray!76] (X)--(Y)--(Z)--cycle;
+\draw[dashed,thin] (X)--(O)--(Y) (O)--(Z);
+\foreach \a/\b in {X/Y,Y/Z,Z/X}{
+ \draw[line width=.72pt,postaction={decorate},decoration={markings,mark=at position .51 with {\arrow{>}}}] (\a)--(\b);
+}
+\draw[->,line width=.65pt] (.54,.61)--(1.73,1.75) node[right] {$\bm n$};
+\node[above left,inner sep=1pt] at (O) {$O$};
+\node[below right,inner sep=1pt] at (.03,-.04) {$D_{xy}$};
+\node[left,inner sep=1pt] at (Z) {$1$};
+\node[below,inner sep=1pt] at (Y) {$1$};
+\node[below right,inner sep=1pt] at (X) {$1$};
+\end{tikzpicture}

@@ -1,0 +1,32 @@
+\begin{tikzpicture}[x=.96cm,y=.92cm,>=stealth,every node/.style={font=\footnotesize}]
+\path[fill=black!32]
+ (0.63,2.00) .. controls (1.45,2.87) and (2.15,2.20) .. (2.63,2.10)
+ .. controls (3.13,1.96) and (3.93,2.98) .. (4.71,2.56)
+ -- (4.71,1.52) .. controls (3.93,1.94) and (3.13,.92) .. (2.63,1.06)
+ .. controls (2.15,1.16) and (1.45,1.83) .. (0.63,.96) -- cycle;
+\draw[->] (0,0)--(5.60,0) node[below] {$x$};
+\draw[->] (0,0)--(0,3.06) node[left] {$y$};
+\node[below left,inner sep=1pt] at (0,0) {$O$};
+\draw[dashed] (.63,0)--(.63,.96) (4.71,0)--(4.71,1.52);
+\draw[semithick] 
+ (0.63,2.00) .. controls (1.45,2.87) and (2.15,2.20) .. (2.63,2.10)
+ .. controls (3.13,1.96) and (3.93,2.98) .. (4.71,2.56);
+\draw[semithick] 
+ (0.63,.96) .. controls (1.45,1.83) and (2.15,1.16) .. (2.63,1.06)
+ .. controls (3.13,.92) and (3.93,1.94) .. (4.71,1.52);
+\draw[semithick]
+ (0.63,1.48) .. controls (1.45,2.35) and (2.15,1.68) .. (2.63,1.58)
+ .. controls (3.13,1.44) and (3.93,2.46) .. (4.71,2.04);
+\draw[semithick]
+ (0.63,1.66) .. controls (1.20,2.21) and (1.52,2.34) .. (2.03,1.83)
+ .. controls (2.68,1.19) and (3.05,1.25) .. (3.58,1.74)
+ .. controls (4.14,2.16) and (4.36,1.60) .. (4.71,2.26);
+\node[above] at (2.52,2.45) {$y=s(x)+\varepsilon$};
+\node[below] at (2.52,1.06) {$y=s(x)-\varepsilon$};
+\node[right,inner sep=2pt] at (4.71,2.26) {$y=s_n(x)$};
+\node[right,inner sep=2pt] at (4.71,1.96) {$y=s(x)$};
+\node[below] at (2.63,0) {$I$};
+\draw (.36,.96)--(.63,.96) (.36,1.48)--(.63,1.48) (.36,2)--(.63,2);
+\draw[<->,thin] (.43,.96)--(.43,1.48) node[midway,left,inner sep=1pt] {$\varepsilon$};
+\draw[<->,thin] (.43,1.48)--(.43,2) node[midway,left,inner sep=1pt] {$\varepsilon$};
+\end{tikzpicture}

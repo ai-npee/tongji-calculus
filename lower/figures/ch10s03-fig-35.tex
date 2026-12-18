@@ -1,0 +1,8 @@
+% 原书图10-35，可编辑几何图，不载入扫描位图。
+\begin{tikzpicture}[x=.88cm,y=.88cm,>=Stealth,line cap=round,line join=round,inner sep=.6pt,every node/.style={font=\scriptsize}]
+\coordinate(O)at(0,0);\coordinate(P)at(1.18,-.68);\coordinate(A)at(-.57,-.68);\coordinate(M)at(1.18,2.14);
+\draw[->](O)--(-1.16,-1.42)node[below]{$x$};\draw[->](O)--(2.55,0)node[right]{$y$};\draw[->](O)--(0,2.59)node[above]{$z$};\draw(O)--(M)--(P)--(O) (A)--(P);
+\node[above left]at(O){$O$};\node[left]at(A){$A$};\node[right]at(P){$P$};\node[above right]at(M){$M$};
+\draw[->](0,.93)arc[start angle=90,end angle=62,radius=.93];\node at(.23,1.15){$\varphi$};
+\draw[->](-.3,-.35)..controls(0,-.55)and(.32,-.44)..(.59,-.34);\node at(.13,-.40){$\theta$};\node[left]at(.7,1.47){$r$};\node[right]at(1.18,.85){$z$};\node[below]at(.38,-.67){$y$};\node[left]at(-.3,-.34){$x$};
+\end{tikzpicture}

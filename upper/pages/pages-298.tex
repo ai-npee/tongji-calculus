@@ -1,0 +1,36 @@
+% 原印298，例2的两初始条件合用原编号(1-6)。
+动规律的函数 $s=s(t)$ 应满足关系式
+\begin{equation}\frac{\mathrm d^2s}{\mathrm dt^2}=-0.4.\tag{1-5}\label{u_c7s1_eq05}\end{equation}
+此外，未知函数 $s=s(t)$ 还应满足下列条件：
+\begin{equation}t=0\text{ 时},\, s=0,\,v=\frac{\mathrm ds}{\mathrm dt}=20.\tag{1-6}\label{u_c7s1_eq06}\end{equation}
+把 \eqref{u_c7s1_eq05} 式两端积分一次，得
+\begin{equation}v=\frac{\mathrm ds}{\mathrm dt}=-0.4t+C_1,\tag{1-7}\label{u_c7s1_eq07}\end{equation}
+再积分一次，得
+\begin{equation}s=-0.2t^2+C_1t+C_2.\tag{1-8}\label{u_c7s1_eq08}\end{equation}
+这里 $C_1,C_2$ 都是任意常数．
+
+把条件“$t=0$ 时，$v=20$”代入 \eqref{u_c7s1_eq07} 式，得
+\[20=C_1,\]
+把条件“$t=0$ 时，$s=0$”代入 \eqref{u_c7s1_eq08} 式，得
+\[0=C_2.\]
+把 $C_1,C_2$ 的值代入 \eqref{u_c7s1_eq07} 及 \eqref{u_c7s1_eq08} 式，得
+\begin{align}
+v&=-0.4t+20,\tag{1-9}\label{u_c7s1_eq09}\\
+s&=-0.2t^2+20t.\tag{1-10}\label{u_c7s1_eq10}
+\end{align}
+在 \eqref{u_c7s1_eq09} 式中令 $v=0$，得到列车从开始制动到完全停住所需的时间
+\[t=\frac{20}{0.4}=50\ (\mathrm s),\]
+再把 $t=50$ 代入 \eqref{u_c7s1_eq10} 式，得到列车在制动阶段行驶的路程
+\[s=-0.2\times50^2+20\times50=500\ (\mathrm m).\]
+\end{proof}\end{example}
+
+上述两个例子中的关系式 \eqref{u_c7s1_eq01} 和 \eqref{u_c7s1_eq05} 都含有未知函数的导数，它们都是微分方程．一般地，凡表示未知函数、未知函数的导数与自变量之间的关系的方程，叫做\CJKunderwave{微分方程}，有时也简称\CJKunderwave{方程}．
+
+微分方程中所出现的未知函数的最高阶导数的阶数，叫做\CJKunderwave{微分方程的阶}．例如，方程 \eqref{u_c7s1_eq01} 是一阶微分方程，方程 \eqref{u_c7s1_eq05} 是二阶微分方程．又如，方程
+\[x^3y'''+x^2y''-4xy'=3x^2\]
+是三阶微分方程，方程
+\[y^{(4)}-4y'''+10y''-12y'+5y=\sin2x\]
+是四阶微分方程．
+
+一般地，$n$ 阶微分方程的形式是
+\begin{equation}F(x,y,y',\ldots,y^{(n)})=0.\tag{1-11}\label{u_c7s1_eq11}\end{equation}

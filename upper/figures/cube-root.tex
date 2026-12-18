@@ -1,0 +1,8 @@
+% 图2-4（原印82）：参数 (x,y)=(t^3,t)，原点竖直切线。
+\begin{tikzpicture}[x=6.7mm,y=7.8mm,>=Latex,inner sep=1.15pt,font=\small]
+  \draw[->] (-3.12,0)--(3.38,0) node[below]{$x$};
+  \draw[->] (0,-1.92)--(0,2.05) node[left]{$y$};
+  \draw[thick,samples=96,domain=-1.40:1.40,variable=\t] plot ({\t^3},\t);
+  \node[below right] at (0,0){$O$};
+  \node[above] at (1.94,1.37){$y=\sqrt[3]x$};
+\end{tikzpicture}

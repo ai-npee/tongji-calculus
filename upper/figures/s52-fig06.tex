@@ -1,0 +1,14 @@
+% 真矢量；四条实纵线、虚线、阴影积分域和原曲线。
+\begin{figure}[H]\centering
+\begin{tikzpicture}[x=.95cm,y=.85cm,>=stealth,line cap=round,line join=round,font=\small]
+\fill[black!47] (.43,0)--(.43,1.52) .. controls (.88,2.02) and (1.42,2.14) .. (2.02,1.85) --(2.02,0)--cycle;
+\draw[->] (0,0)--(4.75,0) node[below left] {$x$};
+\draw[->] (0,0)--(0,3.25) node[left] {$y$};
+\draw[line width=.8pt] (.43,1.52) .. controls (.88,2.02) and (1.42,2.14) .. (2.02,1.85) .. controls (2.23,1.76) and (2.44,1.55) .. (2.67,1.78) .. controls (2.97,2.15) and (3.40,2.55) .. (3.75,2.7);
+\draw (.43,1.52)--(.43,0) (2.02,1.85)--(2.02,0) (2.83,1.96)--(2.83,0) (3.75,2.7)--(3.75,0);
+\draw[dashed] (2.33,0)--(2.33,1.70);
+\node[below left,inner sep=1pt] at (0,0) {$O$};\node[below] at (.46,0) {$a$};\node[below] at (2.02,0) {$x$};
+\node[below] at (2.33,-.07) {$\xi$};\node[below] at (2.99,0) {$x{+}\Delta x$};\node[below] at (3.83,0) {$b$};
+\node at (1.26,.77) {$\varPhi(x)$};\node[fill=white,inner sep=.3pt] at (2.42,.77) {$f(\xi)$};\node at (2.68,2.54) {$y=f(x)$};
+\end{tikzpicture}\caption{}\label{u_c5s2_fig06}
+\end{figure}

@@ -1,0 +1,101 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{tongji-upper-answers-layout}[2026/12/18 Native printed answer leaves]
+% Original answer block has a deeper inner gutter than the body and larger
+% inter-row leading; the older proof reused 9pt body settings for Chs 4--7.
+\newcommand{\TongjiUpperAnswerContinue}{\hspace*{1.4em}}
+\newcommand{\TongjiUpperAnswerSubpair}[2]{\makebox[.32\linewidth][l]{#1}#2}
+\newlength{\TongjiUpperAnswerPairsWidth}
+\newcommand{\TongjiUpperAnswerPairsSetup}{\setlength{\TongjiUpperAnswerPairsWidth}{\dimexpr\linewidth-\leftskip-\rightskip-1.5em\relax}\setlength{\baselineskip}{\TongjiUpperAnswerPairLeading}}
+\newlength{\TongjiUpperAnswerPairLeading}
+\newcommand{\TongjiUpperAnswerLeaf}[1]{%
+  \normalfont\TongjiUpperAnswerPairLeading=13.7pt
+  \leftskip=11bp\rightskip=5bp
+  \parskip=0pt\smallskipamount=3pt plus1pt minus1pt
+  \lineskip=1pt\lineskiplimit=0pt
+  \fontsize{10pt}{13pt}\selectfont
+  \ifnum#1>403
+    \leftskip=14bp\rightskip=5bp
+    \parskip=.65pt\lineskip=1.6pt\lineskiplimit=.3pt
+    \smallskipamount=3.3pt plus1pt minus1pt
+    \fontsize{10.3pt}{15.2pt}\selectfont
+  \fi
+  \ifnum#1=386
+    \fontsize{10pt}{12.15pt}\selectfont
+  \fi
+  \ifnum#1=393
+    \leftskip=8bp\rightskip=4bp\smallskipamount=5.15pt plus1pt minus1pt\fontsize{10pt}{12pt}\selectfont
+  \fi
+  \ifnum#1=395
+    \leftskip=8bp\rightskip=4bp
+    \fontsize{10pt}{13.75pt}\selectfont
+    \smallskipamount=3.25pt plus1pt minus1pt\relax
+  \fi
+  \ifnum#1=396
+    \leftskip=8bp\rightskip=4bp
+    \fontsize{9.5pt}{11.4pt}\selectfont
+    \smallskipamount=1.6pt plus1pt minus1pt\relax
+  \fi
+  \ifnum#1=397
+    \leftskip=8bp\rightskip=4bp\fontsize{10pt}{12pt}\selectfont
+  \fi
+  \ifnum#1=398
+    \leftskip=6bp\rightskip=3bp\smallskipamount=3.4pt plus1pt minus1pt\fontsize{10pt}{13.05pt}\selectfont
+  \fi
+  \ifnum#1=402
+    \leftskip=5bp\rightskip=3bp
+  \fi
+  \ifnum#1=404
+    \parskip=0pt\fontsize{10pt}{12pt}\selectfont
+  \fi
+  \ifnum#1=405
+    \parskip=.8pt\fontsize{10.3pt}{15.2pt}\selectfont
+  \fi
+  \ifnum#1=385
+    \leftskip=26bp\rightskip=7bp\fontsize{10.25pt}{13.9pt}\selectfont
+  \fi
+  \ifnum#1=387
+    \leftskip=13bp\rightskip=4bp\fontsize{10pt}{13.05pt}\selectfont
+  \fi
+  \ifnum#1=388
+    \leftskip=14bp\rightskip=3bp\fontsize{10pt}{14.3pt}\selectfont
+  \fi
+  \ifnum#1=400
+    \leftskip=13bp\rightskip=5bp\fontsize{10pt}{14.15pt}\selectfont
+  \fi
+  \ifnum#1=407
+    \fontsize{10.3pt}{16.8pt}\selectfont
+  \fi
+  \ifnum#1=408
+    \parskip=3.55pt\fontsize{10.3pt}{21.05pt}\selectfont
+  \fi
+  \ifnum#1=410
+    \parskip=2.45pt\fontsize{10.3pt}{17.9pt}\selectfont
+  \fi
+  \ifnum#1=411
+    \leftskip=39bp\rightskip=4bp\parskip=2.25pt\fontsize{10.3pt}{17.8pt}\selectfont
+  \fi
+  \ifnum#1=412
+    \leftskip=29bp\rightskip=4bp\parskip=3.6pt\fontsize{10.3pt}{18.4pt}\selectfont
+  \fi
+  \ifnum#1=413
+    \parskip=.5pt\fontsize{10.3pt}{15.1pt}\selectfont
+  \fi
+  \ifnum#1=416
+    \parskip=.25pt\fontsize{10.3pt}{13.75pt}\selectfont
+  \fi
+  \ifnum#1=421
+    \leftskip=13bp\rightskip=3bp\parskip=.2pt\TongjiUpperAnswerPairLeading=11.8pt\fontsize{10.25pt}{13.65pt}\selectfont
+  \fi
+  \ifnum#1=422
+    \leftskip=13bp\rightskip=4bp\parskip=.15pt\TongjiUpperAnswerPairLeading=12.1pt\fontsize{10.25pt}{14.0pt}\selectfont
+  \fi
+  \ifnum#1=423
+    \leftskip=16bp\rightskip=4bp\parskip=.14pt\TongjiUpperAnswerPairLeading=12.55pt\fontsize{10.25pt}{13.45pt}\selectfont
+  \fi
+  \ifnum#1=425
+    \leftskip=15bp\rightskip=4bp\parskip=.18pt\fontsize{10.25pt}{13.1pt}\selectfont\abovedisplayskip=4.3pt\belowdisplayskip=4.3pt
+  \fi
+  \ifnum#1=426
+    \leftskip=15bp\rightskip=4bp\parskip=.14pt\TongjiUpperAnswerPairLeading=12.0pt\fontsize{10.25pt}{13.3pt}\selectfont
+  \fi
+}

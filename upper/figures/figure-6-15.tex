@@ -1,0 +1,27 @@
+% 原印283，正劈锥体。平行截面三角形及极端条纹均由路径构成。
+\begin{tikzpicture}[x=.89cm,y=.94cm,>=stealth,line cap=round,line join=round,font=\small]
+\coordinate (A) at (-1.98,0);\coordinate (B) at (1.98,0);
+\begin{scope}
+\clip (-1.98,1.64)--(1.98,1.64)--(1.98,0)
+ .. controls (1.97,-.43) and (.93,-.75) .. (0,-.75)
+ .. controls (-.94,-.75) and (-1.98,-.43) .. (-1.98,0)--cycle;
+\foreach \i in {0,...,10}{
+\draw[thin] ({-2.04+.064*\i},1.65)--({-2.14+.043*\i},-.72);
+\draw[thin] ({1.84+.040*\i},1.65)--({1.35+.068*\i},-.72);}
+\end{scope}
+\draw[thick] (-1.98,1.64)--(1.98,1.64)--(B)
+ .. controls (1.98,-.43) and (.92,-.75) .. (0,-.75)
+ .. controls (-.94,-.75) and (-1.98,-.43) .. (A)--cycle;
+\draw[->] (-2.51,0)--(3.02,0) node[below left,inner sep=1pt] {$x$};
+\draw[->] (-1.54,-1.26)--(1.77,1.56) node[above,inner sep=1pt] {$y$};
+\foreach \a/\b/\c/\d in {-1.28/-1.73/-0.70/-0.23,-.24/-0.90/.55/-.67,.86/.29/1.39/-.66}{
+\filldraw[fill=black!51,fill opacity=.83] (\a,1.64)--(\b,\d)--(\c,.50)--cycle;
+\draw[thick] (\a,1.64)--(\b,\d);
+\draw[thin,dashed] (\c,.50)--(\b,\d);}
+\draw[dashed] (A) .. controls (-1.96,.50) and (-.88,.73) .. (0,.73)
+ .. controls (.89,.73) and (1.97,.50) .. (B);
+\draw[<->] (2.40,0)--(2.40,1.64) node[midway,fill=white,inner sep=.8pt] {$h$};
+\draw[thin] (2.05,1.64)--(2.64,1.64);
+\node[below right,inner sep=1.5pt] at (0,0) {$O$};
+\node[below,inner sep=2pt] at (B) {$R$};
+\end{tikzpicture}

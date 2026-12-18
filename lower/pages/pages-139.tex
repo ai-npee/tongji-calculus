@@ -1,0 +1,50 @@
+% 原书印页 139
+\noindent 又有
+\[
+ \left|\iint\limits_D f(x,y)\,\mathrm d\sigma\right|
+ \leqslant\iint\limits_D|f(x,y)|\,\mathrm d\sigma.
+\]
+\end{property}
+
+\begin{property}\label{l_p101_5}
+设 $M$ 和 $m$ 分别是 $f(x,y)$ 在闭区域 $D$ 上的最大值和最小值，$\sigma$ 是 $D$ 的面积，则有
+\[
+ m\sigma\leqslant\iint\limits_D f(x,y)\,\mathrm d\sigma\leqslant M\sigma.
+\]
+\end{property}
+上述不等式是对于二重积分估值的不等式．因为 $m\leqslant f(x,y)\leqslant M$，所以由\hyperref[l_p101_4]{性质4}有
+\[
+ \iint\limits_D m\,\mathrm d\sigma
+ \leqslant\iint\limits_D f(x,y)\,\mathrm d\sigma
+ \leqslant\iint\limits_D M\,\mathrm d\sigma,
+\]
+\noindent 再应用\hyperref[l_p101_1]{性质1}和\hyperref[l_p101_3]{性质3}，便得此估值不等式．
+
+\begin{property}[二重积分的中值定理]\label{l_p101_6}
+设函数 $f(x,y)$ 在闭区域 $D$ 上连续，$\sigma$ 是 $D$ 的面积，则在 $D$ 上至少存在一点 $(\xi,\eta)$，使得
+\[
+ \iint\limits_Df(x,y)\,\mathrm d\sigma=f(\xi,\eta)\sigma.
+\]
+\end{property}
+\begin{proof}[证]
+显然 $\sigma\ne0$．把\hyperref[l_p101_5]{性质5}中不等式各除以 $\sigma$，有
+\[
+ m\leqslant\frac1\sigma\iint\limits_D f(x,y)\,\mathrm d\sigma\leqslant M.
+\]
+\noindent 这就是说，确定的数值 $\dfrac1\sigma\iint\limits_D f(x,y)\,\mathrm d\sigma$ 是介于函数 $f(x,y)$ 的最大值 $M$ 与最小值 $m$ 之间的．根据在闭区域上连续函数的介值定理，在 $D$ 上至少存在一点 $(\xi,\eta)$，使得函数在该点的值与这个确定的数值相等，即
+\[
+ \frac1\sigma\iint\limits_D f(x,y)\,\mathrm d\sigma=f(\xi,\eta).
+\]
+\noindent 上式两端各乘 $\sigma$，就得所需要证明的公式．\renewcommand{\qedsymbol}{}
+\end{proof}
+
+\Needspace{5\baselineskip}
+\subsection*{\hyperref[toc]{习题10-1}}\label{l_c10s1ex}
+\addcontentsline{toc}{subsection}{习题10-1}
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,leftmargin=*]
+\item\label{l_q101_1} 设有一平面薄板（不计其厚度）占有 $xOy$ 面上的闭区域 $D$，薄板上分布有面密度为 $\mu=\mu(x,y)$ 的电荷，且 $\mu(x,y)$ 在 $D$ 上连续．试用二重积分表达该薄板上的全部电荷 $Q$．
+\item\label{l_q101_2} 设 $I_1=\iint\limits_{D_1}(x^2+y^2)^3\,\mathrm d\sigma$，其中 $D_1=\{(x,y)\mid-1\leqslant x\leqslant1,\,-2\leqslant y\leqslant2\}$；又
+\[
+ I_2=\iint\limits_{D_2}(x^2+y^2)^3\,\mathrm d\sigma,\quad
+ \text{其中 }D_2=\{(x,y)\mid 0\leqslant x\leqslant1,\,0\leqslant y\leqslant2\}.
+\]

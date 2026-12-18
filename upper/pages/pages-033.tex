@@ -1,0 +1,189 @@
+% Original printed folio 033; native LaTeX. No forced page break.
+% 原印033；原PDF物理048；须按印号拼流，不单独编译。
+% pages-033: same corollary, no repeated heading.
+么 $A\geqslant0$（或 $A\leqslant0$）．%
+
+\endgroup
+\end{trivlist}
+
+% pages-033: opening continuation in sign_corollary.tex.
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{定理（函数极限与数列极限的关系） 4}]\phantomsection\label{u_c1s3_sequence_relation}
+\begingroup\bfseries 如果极限 $\displaystyle\lim_{x\to x_0}f(x)$ 存在，$\{x_n\}$ 为函数 $f(x)$ 的定义域内任一收敛于 $x_0$ 的数列，且满足：$x_n\ne x_0\ (n\in\mathbf N_+)$，那么相应的函数值数列 $\{f(x_n)\}$ 必收敛，且 $\displaystyle\lim_{n\to\infty}f(x_n)=\lim_{x\to x_0}f(x)$．
+\endgroup
+\end{trivlist}
+
+
+\begin{proof}[证]
+设 $\displaystyle\lim_{x\to x_0}f(x)=A$，则 $\forall\,\varepsilon>0$，$\exists\,\delta>0$，当 $0<|x-x_0|<\delta$ 时，有 $|f(x)-A|<\varepsilon$．
+
+\par 又因 $\displaystyle\lim_{n\to\infty}x_n=x_0$，故对 $\delta>0$，$\exists\,N$，当 $n>N$ 时，有 $|x_n-x_0|<\delta$．\par
+
+
+\par 由假设，$x_n\ne x_0\ (n\in\mathbf N_+)$，故当 $n>N$ 时，$0<|x_n-x_0|<\delta$，从而 $|f(x_n)-A|<\varepsilon$．即 $\displaystyle\lim_{n\to\infty}f(x_n)=A$．\par
+
+\end{proof}
+
+
+\subsection*{习题 1-3}\phantomsection\label{u_c1s3_exercises}\addcontentsline{toc}{subsection}{习题 1-3}
+
+
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,start=1]
+\ifcsname r@answer:u_c1s3_q01\endcsname\item[{\hyperref[answer:u_c1s3_q01]{1.}}]\refstepcounter{enumi}\leavevmode\phantomsection\label{u_c1s3_q01}\else\item\leavevmode\phantomsection\label{u_c1s3_q01}\fi{} 对\hyperref[u_c1s3_exfig1]{图 1-26}所示的函数 $f(x)$，求下列极限，如极限不存在，说明理由．
+
+
+\par\noindent \begin{minipage}[t]{.49\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=1,leftmargin=*,nosep,topsep=0pt]
+
+\item $\displaystyle\lim_{x\to-2}f(x)$；
+\end{enumerate}
+\end{minipage}\unskip\hfill\begin{minipage}[t]{.49\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=2,leftmargin=*,nosep,topsep=0pt]
+
+\item $\displaystyle\lim_{x\to-1}f(x)$；
+\end{enumerate}
+\end{minipage}\par
+
+\par\noindent \begin{minipage}[t]{.49\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=3,leftmargin=*,nosep,topsep=0pt]
+
+\item $\displaystyle\lim_{x\to0}f(x)$．
+\end{enumerate}
+\end{minipage}\par
+
+
+\end{enumerate}
+
+
+\par\noindent \begin{minipage}[t]{0.4700\linewidth}
+
+\centering
+\setcounter{figure}{25}
+\input{figures/exfig1.tex}
+\captionof{figure}{}\label{u_c1s3_exfig1}
+
+\end{minipage}\hfill\begin{minipage}[t]{0.4700\linewidth}
+
+\centering
+\setcounter{figure}{26}
+\input{figures/exfig2.tex}
+\captionof{figure}{}\label{u_c1s3_exfig2}
+
+\end{minipage}\hfill\par
+
+
+
+
+
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,start=2]
+\ifcsname r@answer:u_c1s3_q02\endcsname\item[{\hyperref[answer:u_c1s3_q02]{2.}}]\refstepcounter{enumi}\leavevmode\phantomsection\label{u_c1s3_q02}\else\item\leavevmode\phantomsection\label{u_c1s3_q02}\fi{} 对\hyperref[u_c1s3_exfig2]{图 1-27}所示的函数 $f(x)$，下列陈述中哪些是对的，哪些是错的？
+
+
+\par\noindent \begin{minipage}[t]{.49\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=1,leftmargin=*,nosep,topsep=0pt]
+
+\item $\displaystyle\lim_{x\to0}f(x)$ 不存在；
+\end{enumerate}
+\end{minipage}\unskip\hfill\begin{minipage}[t]{.49\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=2,leftmargin=*,nosep,topsep=0pt]
+
+\item $\displaystyle\lim_{x\to0}f(x)=0$；
+\end{enumerate}
+\end{minipage}\par
+
+\par\noindent \begin{minipage}[t]{.49\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=3,leftmargin=*,nosep,topsep=0pt]
+
+\item $\displaystyle\lim_{x\to0}f(x)=1$；
+\end{enumerate}
+\end{minipage}\unskip\hfill\begin{minipage}[t]{.49\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=4,leftmargin=*,nosep,topsep=0pt]
+
+\item $\displaystyle\lim_{x\to1}f(x)=0$；
+\end{enumerate}
+\end{minipage}\par
+
+\par\noindent \begin{minipage}[t]{.49\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=5,leftmargin=*,nosep,topsep=0pt]
+
+\item $\displaystyle\lim_{x\to1}f(x)$ 不存在；
+\end{enumerate}
+\end{minipage}\unskip\hfill\begin{minipage}[t]{.49\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=6,leftmargin=*,nosep,topsep=0pt]
+
+\item 对每个 $x_0\in(-1,1)$，$\displaystyle\lim_{x\to x_0}f(x)$ 存在．
+\end{enumerate}
+\end{minipage}\par
+
+
+\end{enumerate}
+
+
+\begin{enumerate}[label=\arabic*.,ref=\arabic*,start=3]
+\ifcsname r@answer:u_c1s3_q03\endcsname\item[{\hyperref[answer:u_c1s3_q03]{3.}}]\refstepcounter{enumi}\leavevmode\phantomsection\label{u_c1s3_q03}\else\item\leavevmode\phantomsection\label{u_c1s3_q03}\fi{} 对\hyperref[u_c1s3_exfig3]{图 1-28}所示的函数，下列陈述中哪些是对的，哪些是错的？
+
+\par\noindent \begin{minipage}[c]{.53\linewidth}
+%
+
+
+
+\par\noindent \begin{minipage}[t]{.49\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=1,leftmargin=*,nosep,topsep=0pt]
+
+\item $\displaystyle\lim_{x\to-1^+}f(x)=1$；
+\end{enumerate}
+\end{minipage}\unskip\hfill\begin{minipage}[t]{.49\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=2,leftmargin=*,nosep,topsep=0pt]
+
+\item $\displaystyle\lim_{x\to-1^-}f(x)$ 不存在；
+\end{enumerate}
+\end{minipage}\par
+
+\par\noindent \begin{minipage}[t]{.49\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=3,leftmargin=*,nosep,topsep=0pt]
+
+\item $\displaystyle\lim_{x\to0}f(x)=0$；
+\end{enumerate}
+\end{minipage}\unskip\hfill\begin{minipage}[t]{.49\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=4,leftmargin=*,nosep,topsep=0pt]
+
+\item $\displaystyle\lim_{x\to0}f(x)=1$；
+\end{enumerate}
+\end{minipage}\par
+
+\par\noindent \begin{minipage}[t]{.49\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=5,leftmargin=*,nosep,topsep=0pt]
+
+\item $\displaystyle\lim_{x\to1^-}f(x)=1$；
+\end{enumerate}
+\end{minipage}\unskip\hfill\begin{minipage}[t]{.49\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=6,leftmargin=*,nosep,topsep=0pt]
+
+\item $\displaystyle\lim_{x\to1^+}f(x)=0$；
+\end{enumerate}
+\end{minipage}\par
+
+\par\noindent \begin{minipage}[t]{.49\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=7,leftmargin=*,nosep,topsep=0pt]
+
+\item $\displaystyle\lim_{x\to2^-}f(x)=0$；
+\end{enumerate}
+\end{minipage}\unskip\hfill\begin{minipage}[t]{.49\linewidth}
+\begin{enumerate}[label=(\arabic*),ref=\arabic*,start=8,leftmargin=*,nosep,topsep=0pt]
+
+\item $\displaystyle\lim_{x\to2}f(x)=0$．
+\end{enumerate}
+\end{minipage}\par
+
+
+\end{minipage}\hfill\begin{minipage}[c]{.44\linewidth}
+
+\centering
+\setcounter{figure}{27}
+\input{figures/exfig3.tex}
+\captionof{figure}{}\label{u_c1s3_exfig3}
+
+\end{minipage}\par
+
+\end{enumerate}

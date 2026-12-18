@@ -1,0 +1,81 @@
+% Original printed folio 118; native LaTeX. No forced page break.
+% 原印118；例9解的末段续至119。
+$=\dfrac{\pi}6$，那么 $f\left(\dfrac{\pi}6\right)=\sin\dfrac{\pi}6=\dfrac12$ 与 $f'\left(\dfrac{\pi}6\right)=\cos\dfrac{\pi}6=\dfrac{\sqrt3}2$ 都容易计算，并且 $\Delta x=\dfrac{\pi}{360}$ 比较小．应用\hyperref[u_c2s5_form05]{(5-5)}式便得\par
+
+
+\[\begin{aligned}
+\sin30^\circ30'&=\sin\left(\frac\pi6+\frac{\pi}{360}\right)\approx\sin\frac\pi6+\cos\frac\pi6\cdot\frac{\pi}{360}\\
+&=\frac12+\frac{\sqrt3}2\cdot\frac{\pi}{360}\approx0.500\,0+0.007\,6=0.507\,6.
+\end{aligned}\]
+
+\end{proof}
+
+\end{example}
+
+
+\par 下面我们来推导一些常用的近似公式．为此，在\hyperref[u_c2s5_form06]{(5-6)}式中取 $x_0=0$，于是得\par
+
+
+\begin{equation}
+f(x)\approx f(0)+f'(0)x.
+\tag{5-7}\label{u_c2s5_form07}
+\end{equation}
+
+
+\par 应用\hyperref[u_c2s5_form07]{(5-7)}式可以推得以下几个在工程上常用的近似公式（下面都假定 $|x|$ 是较小的数值）：\par
+
+
+\begin{enumerate}[label=(\roman*)]
+
+
+\item\label{u_c2s5_approx_binomial} $(1+x)^\alpha\approx1+\alpha x\quad(\alpha\in\mathbf R)$；
+
+\item\label{u_c2s5_approx_sine} $\sin x\approx x$（$x$ 用弧度作单位来表达）；
+
+\item $\tan x\approx x$（$x$ 用弧度作单位来表达）；
+
+\item $\mathrm e^x\approx1+x$；
+
+\item $\ln(1+x)\approx x$．
+
+\end{enumerate}
+
+
+\begin{proof}[证]
+\hyperref[u_c2s5_approx_binomial]{（i）} 在\hyperref[u_c1]{第一章}\hyperref[u_c1s9]{第九节}\hyperref[u_c1s9_q_ex7]{例 7}中我们已经知道 $(1+x)^\alpha-1\sim\alpha x\quad(x\to0)$，从而得出这个近似公式．在这里，我们利用微分证明．取 $f(x)=(1+x)^\alpha$，那么 $f(0)=1,f'(0)=\left.\alpha(1+x)^{\alpha-1}\right|_{x=0}=\alpha$，代入\hyperref[u_c2s5_form07]{(5-7)}式便得
+
+\[(1+x)^\alpha\approx1+\alpha x.\]
+
+\end{proof}
+
+
+\begin{proof}[证]
+\hyperref[u_c2s5_approx_sine]{（ii）} 取 $f(x)=\sin x$，那么 $f(0)=0,f'(0)=\left.\cos x\right|_{x=0}=1$，代入\hyperref[u_c2s5_form07]{(5-7)}式便得
+
+\[\sin x\approx x.\]
+
+\end{proof}
+
+
+\par 其他几个近似公式可用类似方法证明，这里从略了．\par
+
+\setcounter{example}{8}
+\begin{example}
+\label{u_c2s5_ex09}计算 $\sqrt{1.05}$ 的近似值．
+
+\begin{proof}[解]
+$\sqrt{1.05}=\sqrt{1+0.05}$，
+
+\par\noindent 这里 $x=0.05$，其值较小，利用近似公式\hyperref[u_c2s5_approx_binomial]{（i）}（$\alpha=\dfrac12$ 的情形），便得\par
+
+
+\[\sqrt{1.05}\approx1+\frac12(0.05)=1.025.\]
+
+
+\par 如果直接开方，可得\par
+
+
+\[\sqrt{1.05}=1.024\,70.\]
+
+
+\par\noindent 将两个结果比较一下，可以看出，用 $1.025$ 作为 $\sqrt{1.05}$ 的近似值，其误差不超过

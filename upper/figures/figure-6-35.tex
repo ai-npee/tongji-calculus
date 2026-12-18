@@ -1,0 +1,22 @@
+% 原印295 图6-35；C是待求曲线，只据外形画示意曲线。
+\begin{tikzpicture}[x=1.12cm,y=.77cm,>=stealth,line cap=round,line join=round,font=\small]
+\coordinate (O) at (0,0);\coordinate (P) at (1.77,2.40);\coordinate (Q) at (1.19,2.40);
+\fill[black!43] (O) .. controls (.61,.31) and (1.03,1.36) .. (Q)--(P)
+ .. controls (1.41,1.39) and (.71,.43) .. (O)--cycle;
+\fill[black!70] (O) .. controls (.71,.43) and (1.41,1.39) .. (P)--(1.77,1.20)
+ .. controls (1.27,.69) and (.70,.20) .. (O)--cycle;
+\draw[->] (-.27,0)--(3.80,0) node[below left] {$x$};
+\draw[->] (0,-.55)--(0,4.53) node[left] {$y$};
+\draw[thick] (O) .. controls (.61,.31) and (1.03,1.36) .. (Q)
+ .. controls (1.36,3.14) and (1.53,3.86) ..(1.64,4.30);
+\draw[thick] (O) .. controls (.71,.43) and (1.41,1.39) .. (P)
+ .. controls (2.04,3.19) and (2.16,3.61) .. (2.25,3.89);
+\draw[thick] (O) .. controls (.70,.20) and (1.27,.69) .. (1.77,1.20)
+ .. controls (2.12,1.58) and (2.43,2.37) .. (2.68,3.31);
+\draw (Q)--(P)--(1.77,1.20);
+\draw[dashed] (0,2.40)--(Q) (1.77,0)--(1.77,1.20);
+\draw (0,2.60)--(.17,2.60)--(.17,2.40) (1.77,.19)--(1.95,.19)--(1.95,0);
+\node[below left,inner sep=1.4pt] at (O) {$O$};\node[above left,inner sep=1.2pt] at (1.61,4.22) {$C$};
+\node[above right,inner sep=1.2pt] at (2.23,3.93) {$y=2x^2$};\node[above right,inner sep=1.2pt] at (2.69,3.24) {$y=x^2$};
+\node[right,inner sep=1.5pt] at (P) {$P$};\node at (1.15,1.77) {$A$};\node[text=white] at (1.48,1.23) {$B$};
+\end{tikzpicture}

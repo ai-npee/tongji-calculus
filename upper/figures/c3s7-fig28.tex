@@ -1,0 +1,19 @@
+% 原印169图3-28：相邻两弧段，切线转角大小不同。
+\resizebox{.88\linewidth}{!}{%
+\begin{tikzpicture}[x=1cm,y=1cm,font=\scriptsize,line cap=round]
+\coordinate (A) at (.28,.29);
+\coordinate (B) at (2.02,1.57);
+\coordinate (C) at (3.22,1.56);
+\draw[very thick] (A)..controls (.76,.80) and (1.46,1.28)..(B)..controls (2.56,1.85) and (2.95,1.84)..(C);
+\draw[-{Stealth[length=3pt]}] (.17,.17)--(3.10,3.24);
+\draw[-{Stealth[length=3pt]}] (.49,.77)--(4.02,2.61);
+\draw[-{Stealth[length=3pt]}] (2.84,1.95)--(4.58,.19);
+\fill (A)circle(1.4pt) (B)circle(1.4pt) (C)circle(1.4pt);
+\node[below right,inner sep=1pt] at (A){$M_1$};
+\node[below right,inner sep=1pt] at (B){$M_2$};
+\node[below,inner sep=1pt] at (C){$M_3$};
+\draw[thin] (1.56,1.47) ..controls (1.59,1.57) and (1.56,1.66)..(1.47,1.69);
+\node[above,inner sep=1pt] at (1.70,1.69){$\varphi_1$};
+\draw[thin] (3.11,2.13) ..controls (3.20,2.00) and (3.23,1.85)..(3.12,1.68);
+\node[right,inner sep=1pt] at (3.24,1.98){$\varphi_2$};
+\end{tikzpicture}}

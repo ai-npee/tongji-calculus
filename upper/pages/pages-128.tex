@@ -1,0 +1,63 @@
+% Original printed folio 128; native LaTeX. No forced page break.
+% 原印128，承拉格朗日定理的证明。
+
+\[\varphi(x)=f(x)-f(a)-\frac{f(b)-f(a)}{b-a}(x-a).\]
+
+
+\par\noindent 容易验证函数 $\varphi(x)$ 适合\hyperref[u_c3s1_rolle]{罗尔定理}的条件：$\varphi(a)=\varphi(b)=0$，$\varphi(x)$ 在闭区间 $[a,b]$ 上连续，在开区间 $(a,b)$ 内可导，且\par
+
+
+\[\varphi'(x)=f'(x)-\frac{f(b)-f(a)}{b-a}.\]
+
+
+\par\noindent 根据\hyperref[u_c3s1_rolle]{罗尔定理}，可知在 $(a,b)$ 内至少有一点 $\xi$，使 $\varphi'(\xi)=0$，即\par
+
+
+\[f'(\xi)-\frac{f(b)-f(a)}{b-a}=0.\]
+
+
+\par\noindent 由此得\par
+
+
+\[\frac{f(b)-f(a)}{b-a}=f'(\xi),\]
+
+
+\par\noindent 即\par
+
+
+\[f(b)-f(a)=f'(\xi)(b-a).\]
+
+
+\par\noindent 定理证毕．\par
+
+\end{proof}
+
+
+\par 显然，公式\hyperref[u_c3s1_form01]{(1-1)}对于 $b<a$ 也成立．\hyperref[u_c3s1_form01]{(1-1)}式叫做\CJKunderwave{拉格朗日中值公式}．\par
+
+
+\par 设 $x$ 为区间 $[a,b]$ 内一点，$x+\Delta x$ 为这区间内的另一点（$\Delta x>0$ 或 $\Delta x<0$），则公式\hyperref[u_c3s1_form01]{(1-1)}在区间 $[x,x+\Delta x]$（当 $\Delta x>0$ 时）或在区间 $[x+\Delta x,x]$（当 $\Delta x<0$ 时）上就成为\par
+
+
+\begin{equation}
+f(x+\Delta x)-f(x)=f'(x+\theta\Delta x)\cdot\Delta x\quad(0<\theta<1).
+\tag{1-2}\label{u_c3s1_form02}
+\end{equation}
+
+
+\par\noindent 这里数值 $\theta$ 在 $0$ 与 $1$ 之间，所以 $x+\theta\Delta x$ 是在 $x$ 与 $x+\Delta x$ 之间．\par
+
+
+\par 如果记 $f(x)$ 为 $y$，那么\hyperref[u_c3s1_form02]{(1-2)}式又可写成\par
+
+
+\begin{equation}
+\Delta y=f'(x+\theta\Delta x)\cdot\Delta x\quad(0<\theta<1).
+\tag{1-3}\label{u_c3s1_form03}
+\end{equation}
+
+
+\par\noindent 我们知道，函数的微分 $\mathrm dy=f'(x)\cdot\Delta x$ 是函数的增量 $\Delta y$ 的近似表达式．一般说来，以 $\mathrm dy$ 近似代替 $\Delta y$ 时所产生的误差只有当 $\Delta x\to0$ 时才趋于零；而\hyperref[u_c3s1_form03]{(1-3)}式却给出了自变量取得有限增量 $\Delta x$（$|\Delta x|$ 不一定很小）时，函数增量 $\Delta y$ 的准确表达式．因此，这个定理也叫做\CJKunderwave{有限增量定理}，\hyperref[u_c3s1_form03]{(1-3)}式称为\CJKunderwave{有限增量公式}．拉格朗日中值定理在微分学中占有重要地位，有时也称这定理为\CJKunderwave{微分中值定理}．在某些问题中当自变量 $x$ 取得有限增量 $\Delta x$ 而需要函数增量的准确表达式时，拉格朗日中值定理就显出它的价值．\par
+
+
+\par 作为\hyperref[u_c3s1_lagrange]{拉格朗日中值定理}的一个应用，我们来导出以后讲积分学时很有用的一个定理．我们知道，如果函数 $f(x)$ 在某一区间上是一个常数，那么 $f(x)$ 在该区间上的导数恒为零．它的逆命题也是成立的，这就是：\par

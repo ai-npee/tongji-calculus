@@ -1,0 +1,24 @@
+此，取 \(g(x)=\dfrac A{x^p}\)（\(A>0\)），立即可得下面的反常积分的比较审敛法．
+\begin{theorem}[比较审敛法 1]\label{u_c5s5_thm03} 设函数 \(f(x)\) 在区间 \([a,+\infty)\)（\(a>0\)）上连续，且 \(f(x)\geq0\)．如果存在常数 \(M>0\) 及 \(p>1\)，使得 \(f(x)\leq\dfrac M{x^p}\)（\(a\leq x<+\infty\)），那么反常积分 \(\displaystyle\int_a^{+\infty}f(x)\,\mathrm dx\) 收敛；如果存在常数 \(N>0\)，使得 \(f(x)\geq\dfrac N{x}\)（\(a\leq x<+\infty\)），那么反常积分 \(\displaystyle\int_a^{+\infty}f(x)\,\mathrm dx\) 发散．
+\end{theorem}
+\begin{example}\label{u_c5s5_ex01} 判定反常积分 \(\displaystyle\int_1^{+\infty}\frac{\mathrm dx}{\sqrt[3]{x^4+1}}\) 的收敛性．
+\begin{proof}[解] 由于
+\[0<\frac1{\sqrt[3]{x^4+1}}<\frac1{\sqrt[3]{x^4}}=\frac1{x^{4/3}},\]
+根据\hyperref[u_c5s5_thm03]{比较审敛法 1}，这个反常积分收敛．
+\end{proof}\end{example}
+以\hyperref[u_c5s5_thm03]{比较审敛法 1} 为基础，可以得到在应用上较为方便的极限审敛法．
+\begin{theorem}[极限审敛法 1]\label{u_c5s5_thm04} 设函数 \(f(x)\) 在区间 \([a,+\infty)\) 上连续，且 \(f(x)\geq0\)．如果存在常数 \(p>1\)，使得 \(\displaystyle\lim_{x\to+\infty}x^p f(x)=c<+\infty\)，那么，反常积分 \(\displaystyle\int_a^{+\infty}f(x)\,\mathrm dx\) 收敛；如果 \(\displaystyle\lim_{x\to+\infty}xf(x)=d>0\)（或 \(\displaystyle\lim_{x\to+\infty}xf(x)=+\infty\)），那么反常积分 \(\displaystyle\int_a^{+\infty}f(x)\,\mathrm dx\) 发散．
+\end{theorem}
+\begin{proof} 由假设 \(\displaystyle\lim_{x\to+\infty}x^p f(x)=c\)（\(p>1\)）．根据极限的定义，存在充分大的 \(x_1\)（\(x_1\geq a,\ x_1>0\)），当 \(x>x_1\) 时，必有
+\[|x^p f(x)-c|<1,\]
+由此得
+\[0\leq x^p f(x)<1+c.\]
+令 \(1+c=M>0\)，于是在区间 \(x_1<x<+\infty\) 内不等式 \(0\leq f(x)<\dfrac M{x^p}\) 成立．由\hyperref[u_c5s5_thm03]{比较审敛法 1} 知 \(\displaystyle\int_{x_1}^{+\infty}f(x)\,\mathrm dx\) 收敛，而
+\begin{align*}
+\int_a^{+\infty}f(x)\,\mathrm dx
+&=\lim_{t\to+\infty}\int_a^t f(x)\,\mathrm dx
+ =\lim_{t\to+\infty}\left[\int_a^{x_1}f(x)\,\mathrm dx+\int_{x_1}^t f(x)\,\mathrm dx\right]\\
+&=\int_a^{x_1}f(x)\,\mathrm dx+\lim_{t\to+\infty}\int_{x_1}^t f(x)\,\mathrm dx
+ =\int_a^{x_1} f(x)\,\mathrm dx+\int_{x_1}^{+\infty}f(x)\,\mathrm dx,
+\end{align*}
+故反常积分

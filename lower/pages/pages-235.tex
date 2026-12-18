@@ -1,0 +1,27 @@
+\[\iint_{D_{xy}}\mathrm dx\mathrm dy\int_{\sqrt{x^2+y^2}}^h (x+y)\,\mathrm dz=0,\]
+即得
+\[\TongjiGaussClosedSurface_{\Sigma+\Sigma_1}(x^2\cos\alpha+y^2\cos\beta+z^2\cos\gamma)\,\mathrm dS
+=\iint_{D_{xy}}(h^2-x^2-y^2)\,\mathrm dx\mathrm dy=\frac12\pi h^4.\]
+而
+\[\iint_{\Sigma_1}(x^2\cos\alpha+y^2\cos\beta+z^2\cos\gamma)\,\mathrm dS
+=\iint_{\Sigma_1}z^2\,\mathrm dS=\iint_{D_{xy}}h^2\,\mathrm dx\mathrm dy=\pi h^4.\]
+因此
+\[\iint_\Sigma(x^2\cos\alpha+y^2\cos\beta+z^2\cos\gamma)\,\mathrm dS
+=\frac12\pi h^4-\pi h^4=-\frac12\pi h^4.\]
+\begin{example}\label{l_ex116_3}设函数 $u(x,y,z)$ 和 $v(x,y,z)$ 在闭区域 $\Omega$ 上具有一阶及二阶连续偏导数，证明
+\[\iiint_\Omega u\Delta v\,\mathrm dx\mathrm dy\mathrm dz=\TongjiGaussClosedSurface_\Sigma u\frac{\partial v}{\partial n}\,\mathrm dS-\iiint_\Omega\left(\frac{\partial u}{\partial x}\frac{\partial v}{\partial x}+\frac{\partial u}{\partial y}\frac{\partial v}{\partial y}+\frac{\partial u}{\partial z}\frac{\partial v}{\partial z}\right)\mathrm dx\mathrm dy\mathrm dz,\]
+其中 $\Sigma$ 是闭区域 $\Omega$ 的整个边界曲面，$\dfrac{\partial v}{\partial n}$ 为函数 $v(x,y,z)$ 沿 $\Sigma$ 的外法线方向的方向导数，符号 $\Delta=\dfrac{\partial^2}{\partial x^2}+\dfrac{\partial^2}{\partial y^2}+\dfrac{\partial^2}{\partial z^2}$ 称为\CJKunderwave{拉普拉斯}（Laplace）\CJKunderwave{算子}．这个公式叫做\CJKunderwave{格林第一公式}．\end{example}
+\begin{proof}
+因为方向导数
+\[\frac{\partial v}{\partial n}=\frac{\partial v}{\partial x}\cos\alpha+\frac{\partial v}{\partial y}\cos\beta+\frac{\partial v}{\partial z}\cos\gamma,\]
+其中 $\cos\alpha,\cos\beta$ 与 $\cos\gamma$ 是 $\Sigma$ 在点 $(x,y,z)$ 处的外法线向量的方向余弦．于是曲面积分
+\[\begin{aligned}\TongjiGaussClosedSurface_\Sigma u\frac{\partial v}{\partial n}\,\mathrm dS
+&=\TongjiGaussClosedSurface_\Sigma u\left(\frac{\partial v}{\partial x}\cos\alpha+\frac{\partial v}{\partial y}\cos\beta+\frac{\partial v}{\partial z}\cos\gamma\right)\mathrm dS\\
+&=\TongjiGaussClosedSurface_\Sigma\left[\left(u\frac{\partial v}{\partial x}\right)\cos\alpha+\left(u\frac{\partial v}{\partial y}\right)\cos\beta+\left(u\frac{\partial v}{\partial z}\right)\cos\gamma\right]\mathrm dS.
+\end{aligned}\]
+利用高斯公式，即得
+\[\begin{aligned}
+&\TongjiGaussClosedSurface_\Sigma u\frac{\partial v}{\partial n}\,\mathrm dS\\
+&=\iiint_\Omega\left[\frac{\partial}{\partial x}\left(u\frac{\partial v}{\partial x}\right)+\frac{\partial}{\partial y}\left(u\frac{\partial v}{\partial y}\right)+\frac{\partial}{\partial z}\left(u\frac{\partial v}{\partial z}\right)\right]\mathrm dx\mathrm dy\mathrm dz\\
+&=\iiint_\Omega u\Delta v\,\mathrm dx\mathrm dy\mathrm dz+\iiint_\Omega\left(\frac{\partial u}{\partial x}\frac{\partial v}{\partial x}+\frac{\partial u}{\partial y}\frac{\partial v}{\partial y}+\frac{\partial u}{\partial z}\frac{\partial v}{\partial z}\right)\mathrm dx\mathrm dy\mathrm dz,
+\end{aligned}\]

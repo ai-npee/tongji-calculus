@@ -1,0 +1,8 @@
+\begin{tikzpicture}[x=.73cm,y=.92cm,>=Stealth,font=\footnotesize,inner sep=1.2pt]
+\draw[->](-.38,0)--(4.21,0) node[below left,xshift=-1pt,yshift=-1pt]{$x$};
+\draw[->](0,-1.47)--(0,2.09) node[left,yshift=-4pt]{$y$};
+\node[below left] at (0,0){$O$};
+\node[below] at (.79,0){$1$};
+\draw[line width=.83pt]plot[domain=0:2.21,samples=101,variable=\t] ({.79*.5*(exp(\t)+exp(-\t))},{.61*\t});
+\node at (2.54,1.52){$y=\operatorname{arch}x$};
+\end{tikzpicture}%

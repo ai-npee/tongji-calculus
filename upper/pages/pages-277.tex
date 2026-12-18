@@ -1,0 +1,27 @@
+\[\begin{cases}y^2=x,\\y=x^2,\end{cases}\]
+得到两个解
+\[x=0,\ y=0\quad\text{及}\quad x=1,\ y=1.\]
+即这两抛物线的交点为 $(0,0)$ 及 $(1,1)$，从而知道这图形在直线 $x=0$ 与 $x=1$ 之间．
+
+取横坐标 $x$ 为积分变量，它的变化区间为 $[0,1]$．相应于 $[0,1]$ 上的任一小区间 $[x,x+\mathrm{d} x]$ 的窄条的面积近似于高为 $\sqrt{x}-x^2$、底为 $\mathrm{d} x$ 的窄矩形的面积，从而得到面积元素
+\[\mathrm{d} A=(\sqrt{x}-x^2)\,\mathrm{d}x.\]
+以 $(\sqrt{x}-x^2)\,\mathrm{d}x$ 为被积表达式，在闭区间 $[0,1]$ 上作定积分，便得所求面积为
+\[A=\int_0^1(\sqrt{x}-x^2)\,\mathrm{d}x=\left[\frac23x^{3/2}-\frac{x^3}{3}\right]_0^1=\frac13.\]
+\end{proof}
+\begin{example}\label{u_c6s2_ex02}
+计算抛物线 $y^2=2x$ 与直线 $y=x-4$ 所围成的图形的面积．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+这个图形如\hyperref[u_c6s2_fig03]{图 6-3}所示．为了定出这图形所在的范围，先求出所给抛物线和直线的交点．解方程组
+\[\begin{cases}y^2=2x,\\y=x-4,\end{cases}\]
+得交点 $(2,-2)$ 和 $(8,4)$，从而知道这图形在直线 $y=-2$ 及 $y=4$ 之间．
+\begin{center}
+\adjustbox{max width=\linewidth,max height=.24\textheight}{\input{figures/figure-6-03.tex}}
+\captionsetup{hypcap=false,labelsep=space,font={small,bf}}\captionof{figure}{}\label{u_c6s2_fig03}
+\end{center}
+现在，选取纵坐标 $y$ 为积分变量，它的变化区间为 $[-2,4]$（读者可以思考一下，取横坐标 $x$ 为积分变量，有什么不方便的地方）．相应于 $[-2,4]$ 上任一小区间 $[y,y+\mathrm{d} y]$ 的窄条面积近似于高为 $\mathrm{d} y$、底为 $(y+4)-\dfrac12 y^2$ 的窄矩形的面积，从而得到面积元素
+\[\mathrm{d} A=\left(y+4-\frac12y^2\right)\,\mathrm{d}y.\]
+以 $\left(y+4-\dfrac12y^2\right)\,\mathrm{d}y$ 为被积表达式，在闭区间 $[-2,4]$ 上作定积分，便得所求的面积为
+\[A=\int_{-2}^4\left(y+4-\frac12y^2\right)\,\mathrm{d}y=\left[\frac{y^2}{2}+4y-\frac{y^3}{6}\right]_{-2}^4=18.\]
+\end{proof}
+由\hyperref[u_c6s2_ex02]{例 2}可以看到，积分变量选得适当，可使计算方便．

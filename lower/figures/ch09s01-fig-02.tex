@@ -1,0 +1,10 @@
+% 图9-2：x+y>0，题图中的灰色三角区域是截取示意。
+\begin{tikzpicture}[x=1.03cm,y=1.03cm,line cap=round,
+  every node/.style={inner sep=1pt,font=\small}]
+  \fill[black!37] (-1.15,1.15)--(1.31,1.15)--(1.31,-1.31)--cycle;
+  \draw[->] (-1.55,0)--(1.80,0) node[below left] {$x$};
+  \draw[->] (0,-1.45)--(0,1.67) node[left] {$y$};
+  \draw[dashed,semithick] (-1.18,1.18)--(1.38,-1.38);
+  \node[below left] at (0,0) {$O$};
+  \node[left] at (-.58,.35) {$x{+}y{=}0$};
+\end{tikzpicture}

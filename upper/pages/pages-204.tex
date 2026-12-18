@@ -1,0 +1,36 @@
+采用双曲代换 $x=a\operatorname{sh}t,x=\pm a\operatorname{ch}t$ 来化去根式．
+
+例如，在\hyperref[u_c4s2_ex22]{例 22}中，可设 $x=a\operatorname{sh}t$，则
+\[\sqrt{x^2+a^2}=\sqrt{a^2\operatorname{sh}^2t+a^2}=a\operatorname{ch}t,\quad \mathrm{d}x=a\operatorname{ch}t\mathrm{d}t,\]
+于是
+\begin{align*}
+\int\frac{\mathrm{d}x}{\sqrt{x^2+a^2}}&=\int\frac{a\operatorname{ch}t}{a\operatorname{ch}t}\mathrm{d}t=\int\mathrm{d}t=t+C\\
+&=\operatorname{arsh}\frac xa+C=\ln\left[\frac xa+\sqrt{\left(\frac xa\right)^2+1}\right]+C\\
+&=\ln(x+\sqrt{x^2+a^2})+C_1,
+\end{align*}
+其中 $C_1=C-\ln a$．
+
+在\hyperref[u_c4s2_ex23]{例 23}中，当 $x>a$ 时，可设 $x=a\operatorname{ch}t$（$t>0$），则
+\begin{align*}
+\sqrt{x^2-a^2}&=\sqrt{a^2\operatorname{ch}^2t-a^2}=a\operatorname{sh}t,\\
+\mathrm{d}x&=a\operatorname{sh}t\mathrm{d}t,
+\end{align*}
+于是当 $x>a$ 时，
+\begin{align*}
+\int\frac{\mathrm{d}x}{\sqrt{x^2-a^2}}&=\int\frac{a\operatorname{sh}t}{a\operatorname{sh}t}\mathrm{d}t=\int\mathrm{d}t=t+C=\operatorname{arch}\frac xa+C\\
+&=\ln\left[\frac xa+\sqrt{\left(\frac xa\right)^2-1}\right]+C=\ln(x+\sqrt{x^2-a^2})+C_1,
+\end{align*}
+其中 $C_1=C-\ln a$．
+
+当 $x<-a$ 时，令 $x=-a\operatorname{ch}t$（$t>0$），类似可得
+\[\int\frac{\mathrm{d}x}{\sqrt{x^2-a^2}}=\ln(-x-\sqrt{x^2-a^2})+C_1.\]
+\ifcsname r@u_c4s1_table\endcsname\hyperref[u_c4s1_table]{上节所列基本积分表}\else 上节所列基本积分表\fi 中没有双曲函数的积分公式，现添加两个常用的双曲函数积分公式：
+\begin{enumerate}[label=\protect\TongjiPrimitiveCircle{\arabic*},ref=\arabic*,start=14,leftmargin=2.8em,itemsep=.7em]
+\item\label{u_c4s2_tab14} $\displaystyle \int\operatorname{sh} x\mathrm{d}x=\operatorname{ch}x+C,$
+\item\label{u_c4s2_tab15} $\displaystyle \int\operatorname{ch}x\mathrm{d}x=\operatorname{sh}x+C.$
+\end{enumerate}
+下面我们通过例子来介绍一种也很有用的代换——倒代换，利用它常可消去被积函数的分母中的变量因子 $x$．
+\begin{example}\label{u_c4s2_ex24}
+求 $\displaystyle\int\frac{\sqrt{a^2-x^2}}{x^4}\mathrm{d}x$（$a\ne0$）．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{} 设 $x=\dfrac1t$，则 $\mathrm{d}x=-\dfrac{\mathrm{d}t}{t^2}$，于是

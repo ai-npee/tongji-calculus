@@ -1,0 +1,82 @@
+% Original printed folio 103; native LaTeX. No forced page break.
+% 原印103，续例3。
+
+\[y-\frac32\sqrt3=-\frac{\sqrt3}{4}(x-2),\]
+
+
+\par\noindent 即\par
+
+
+\[\sqrt3x+4y-8\sqrt3=0.\]
+
+\end{proof}
+
+\end{example}
+
+\setcounter{example}{3}
+\begin{example}
+\label{u_c2s4_ex04}求由方程 $x-y+\dfrac12\sin y=0$ 所确定的隐函数的二阶导数 $\dfrac{\mathrm d^2y}{\mathrm dx^2}$．
+
+\begin{proof}[解]
+应用隐函数的求导方法，得
+
+\[1-\frac{\mathrm dy}{\mathrm dx}+\frac12\cos y\cdot\frac{\mathrm dy}{\mathrm dx}=0,\]
+
+
+\par\noindent 于是\par
+
+
+\[\frac{\mathrm dy}{\mathrm dx}=\frac2{2-\cos y}.\]
+
+
+\par 上式两边再对 $x$ 求导，得\par
+
+
+\[\frac{\mathrm d^2y}{\mathrm dx^2}=\frac{-2\sin y\,\dfrac{\mathrm dy}{\mathrm dx}}{(2-\cos y)^2}=\frac{-4\sin y}{(2-\cos y)^3}.\]
+
+
+\par\noindent 上式右端分式中的 $y=y(x)$ 是由方程 $x-y+\dfrac12\sin y=0$ 所确定的隐函数．\par
+
+\end{proof}
+
+\end{example}
+
+
+\par 在某些场合，利用所谓\CJKunderwave{对数求导法}求导数比用通常的方法简便些．这种方法是先在 $y=f(x)$ 的两边取对数，然后再求出 $y$ 的导数．我们通过下面的例子来说明这种方法．\par
+
+\setcounter{example}{4}
+\begin{example}
+\label{u_c2s4_ex05}求 $y=x^{\sin x}$（$x>0$）的导数．
+
+\begin{proof}[解]
+这函数是幂指函数．为了求这函数的导数，可以先在等式两边取对数，得
+
+\[\ln y=\sin x\cdot\ln x.\]
+
+
+\par\noindent 上式两边对 $x$ 求导，注意到 $y=y(x)$，得\par
+
+
+\[\frac1y y'=\cos x\cdot\ln x+\sin x\cdot\frac1x,\]
+
+
+\par\noindent 于是\par
+
+
+\[y'=y\left(\cos x\cdot\ln x+\frac{\sin x}{x}\right)=x^{\sin x}\left(\cos x\cdot\ln x+\frac{\sin x}{x}\right).\]
+
+\end{proof}
+
+\end{example}
+
+
+\par 对于一般形式的幂指函数\par
+
+
+\begin{equation}
+y=u^v\ (u>0),
+\tag{4-1}\label{u_c2s4_form01}
+\end{equation}
+
+
+\par\noindent 如果 $u=u(x),v=v(x)$ 都可导，则可像\hyperref[u_c2s4_ex05]{例 5}那样利用对数求导法求出幂指函数\hyperref[u_c2s4_form01]{(4-1)}的导数，也可把幂指函数\hyperref[u_c2s4_form01]{(4-1)}表示为\par

@@ -1,0 +1,73 @@
+% 原书印页 90
+ 
+\[\frac{\partial u}{\partial y}=-\frac1J\frac{\partial(F,G)}{\partial(y,v)},\qquad
+ \frac{\partial v}{\partial y}=-\frac1J\frac{\partial(F,G)}{\partial(u,y)}.\]\par
+
+
+\begin{example}
+\label{l_ex95_3}设 $xu-yv=0,yu+xv=1$，求 $\dfrac{\partial u}{\partial x},\dfrac{\partial u}{\partial y},\dfrac{\partial v}{\partial x}$ 和 $\dfrac{\partial v}{\partial y}$．
+\end{example}
+
+
+\begin{proof}[解]
+此题可直接利用公式\hyperref[l_e95_6]{(5-6)}，但也可依照推导公式\hyperref[l_e95_6]{(5-6)}的方法来求解．下面我们用后一种方法来做．
+ 
+\par\indent 将所给方程的两边对 $x$ 求导并移项，得\par
+
+ 
+\[\begin{cases}
+ x\dfrac{\partial u}{\partial x}-y\dfrac{\partial v}{\partial x}=-u,\\[.6em]
+ y\dfrac{\partial u}{\partial x}+x\dfrac{\partial v}{\partial x}=-v.
+ \end{cases}\]
+
+ 
+\par\indent 在 $J=\begin{vmatrix}x&-y\\y&x\end{vmatrix}=x^2+y^2\ne0$ 的条件下，\par
+
+ 
+\[\begin{aligned}
+ \frac{\partial u}{\partial x}&=\frac{\begin{vmatrix}-u&-y\\-v&x\end{vmatrix}}{\begin{vmatrix}x&-y\\y&x\end{vmatrix}}
+  =-\frac{xu+yv}{x^2+y^2},\\[.24em]
+ \frac{\partial v}{\partial x}&=\frac{\begin{vmatrix}x&-u\\y&-v\end{vmatrix}}{\begin{vmatrix}x&-y\\y&x\end{vmatrix}}
+  =\frac{yu-xv}{x^2+y^2}.
+ \end{aligned}\]
+
+ 
+\par\indent 将所给方程的两边对 $y$ 求导．用同样方法在 $J=x^2+y^2\ne0$ 的条件下可得\par
+
+ 
+\[\frac{\partial u}{\partial y}=\frac{xv-yu}{x^2+y^2},\qquad
+ \frac{\partial v}{\partial y}=-\frac{xu+yv}{x^2+y^2}.\]
+\renewcommand{\qedsymbol}{}
+\end{proof}
+
+
+\begin{example}
+\label{l_ex95_4}设函数 $x=x(u,v),y=y(u,v)$ 在点 $(u,v)$ 的某一邻域内连续且有连续偏导数，又
+ 
+\[\frac{\partial(x,y)}{\partial(u,v)}\ne0.\]
+
+ 
+\begin{enumerate}[label={(\arabic*)},ref=\arabic*,leftmargin=*]
+%
+ 
+\item 证明方程组
+  
+\begin{equation}
+\begin{cases}x=x(u,v),\\y=y(u,v)\end{cases}\tag{5-7}\label{l_e95_7}
+\end{equation}
+
+  
+\par\begingroup\setlength{\emergencystretch}{3em}\noindent 在点 $(x,y,u,v)$ 的某一邻域内唯一确定一组连续且具有连续偏导数的反函数 $u=u(x,y),\allowbreak v=v(x,y)$．\par\par\endgroup
+
+ 
+\item 求反函数 $u=u(x,y),v=v(x,y)$ 对 $x,y$ 的偏导数．
+\end{enumerate}
+\end{example}
+
+
+\begin{proof}[解]
+
+\begin{enumerate}[label={(\arabic*)},ref=\arabic*,leftmargin=*]
+%
+ 
+\item 将方程组\hyperref[l_e95_7]{(5-7)}改写成下面的形式

@@ -1,0 +1,37 @@
+例如，方程 $y''+y=x^2$ 是二阶非齐次线性微分方程．已知 $Y=C_1\cos x+C_2\sin x$ 是对应的齐次方程 $y''+y=0$ 的通解；又容易验证 $y^{*}=x^2-2$ 是所给方程的一个特解．因此
+\[y=C_1\cos x+C_2\sin x+x^2-2\]
+是所给方程的通解．
+
+非齐次线性微分方程\eqref{u_c7s6_eq05}的特解有时可用下述定理来帮助求出．
+\begin{theorem}\label{u_c7s6_thm04}\bfseries
+设非齐次线性方程\eqref{u_c7s6_eq05}的右端 $f(x)$ 是两个函数之和，即
+\begin{equation}y''+P(x)y'+Q(x)y=f_1(x)+f_2(x),\tag{6-9}\label{u_c7s6_eq09}\end{equation}
+而 $y_1^{*}(x)$ 与 $y_2^{*}(x)$ 分别是方程
+\[y''+P(x)y'+Q(x)y=f_1(x)\]
+与
+\[y''+P(x)y'+Q(x)y=f_2(x)\]
+的特解，则 $y_1^{*}(x)+y_2^{*}(x)$ 就是原方程的特解．
+\end{theorem}
+\begin{proof}\renewcommand{\qedsymbol}{}
+将 $y=y_1^{*}+y_2^{*}$ 代入方程\eqref{u_c7s6_eq09}的左端，得
+\[\begin{aligned}
+ &(y_1^{*}+y_2^{*})''+P(x)(y_1^{*}+y_2^{*})'+Q(x)(y_1^{*}+y_2^{*})\\
+ &=\big[{y_1^{*}}''+P(x){y_1^{*}}'+Q(x)y_1^{*}\big]+\big[{y_2^{*}}''+P(x){y_2^{*}}'+Q(x)y_2^{*}\big]\\
+ &=f_1(x)+f_2(x).
+\end{aligned}\]
+因此 $y_1^{*}+y_2^{*}$ 是方程\eqref{u_c7s6_eq09}的一个特解．
+\end{proof}
+这一\hyperref[u_c7s6_thm04]{定理}通常称为线性微分方程的解的\CJKunderwave{叠加原理}．
+
+\hyperref[u_c7s6_thm03]{定理 3}和\hyperref[u_c7s6_thm04]{定理 4}也可推广到 $n$ 阶非齐次线性方程，这里不再赘述．
+\begingroup
+\ctexset{subsection={name={\texorpdfstring{\optionalmark}{},、}}}
+\subsection{常数变易法}\label{u_c7s6_variation}
+\endgroup
+在\ifcsname r@u_c7s4\endcsname\hyperref[u_c7s4]{第四节}\else 第四节\fi{}中，为解一阶非齐次线性方程，我们用了常数变易法．这方法的特点是：如果 $Cy_1(x)$ 是齐次线性方程的通解，那么，可以利用变换 $y=uy_1(x)$（这变换是把齐次方程的通解中的任意常数 $C$ 换成未知函数 $u(x)$ 而得到的）去解非齐次线性方程．这一方法也适用于解高阶线性方程．下面就二阶线性方程来作讨论．
+
+如果已知齐次方程\eqref{u_c7s6_eq06}的通解为
+\[Y(x)=C_1y_1(x)+C_2y_2(x),\]
+那么，可以用如下的常数变易法去求非齐次方程\eqref{u_c7s6_eq05}的通解．令
+\begin{equation}y=y_1(x)v_1+y_2(x)v_2,\tag{6-10}\label{u_c7s6_eq10}\end{equation}
+要确定未知函数 $v_1(x)$ 及 $v_2(x)$ 使\eqref{u_c7s6_eq10}式所表示的函数满足非齐次方程

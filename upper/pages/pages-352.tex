@@ -1,0 +1,52 @@
+% 上册原印352：例3解末，例4，例5强迫振动方程(8–6)。
+\[\begin{cases}
+-3a=1,\\
+-3b+4c=0,\\
+-3c=0,\\
+-3d-4a=0,
+\end{cases}\]
+由此解得
+\[a=-\frac13,\ b=0,\ c=0,\ d=\frac49.\]
+于是求得一个特解为
+\[y^*=-\frac13x\cos2x+\frac49\sin2x.\]
+\end{proof}
+\begin{example}\label{u_ex78_4}
+求微分方程 $y''-y=\mathrm e^x\cos2x$ 的一个特解．
+\end{example}
+\begin{proof}[解]\renewcommand{\qed}{}
+这是二阶常系数非齐次线性微分方程，且 $f(x)$ 属\hfil\break $\mathrm e^{\lambda x}[P_l(x)\cos\omega x+Q_n(x)\sin\omega x]$ 型（这里 $\lambda=1,\omega=2,P_l(x)=1,Q_n(x)=0$）．
+
+特征方程为 $r^2-1=0$，由于 $\lambda+\omega\mathrm i=1+2\mathrm i$ 不是特征方程的根，所以应设特解为
+\[y^*=\mathrm e^x(a\cos2x+b\sin2x).\]
+求导得
+\begin{align*}
+y^{*\prime}&=\mathrm e^x[(a+2b)\cos2x+(-2a+b)\sin2x],\\
+y^{*\prime\prime}&=\mathrm e^x[(-3a+4b)\cos2x+(-4a-3b)\sin2x].
+\end{align*}
+代入所给方程，得
+\[4\mathrm e^x[(-a+b)\cos2x-(a+b)\sin2x]=\mathrm e^x\cos2x,\]
+比较两端同类项的系数，有
+\[\begin{cases}
+-a+b=\dfrac14,\\[.5ex]
+a+b=0,
+\end{cases}
+\quad\text{得}\quad
+\begin{cases}
+a=-\dfrac18,\\[.5ex]
+b=\dfrac18.
+\end{cases}\]
+因此所给方程的一个特解为
+\[y^*=\frac18\mathrm e^x(\sin2x-\cos2x).\]
+\end{proof}
+\begin{example}\label{u_ex78_5}
+在\ifcsname r@u_c7s6_ex01\endcsname\hyperref[u_c7s6_ex01]{第六节例1}\else 第六节例1\fi{}中，设物体受弹性恢复力 $f$ 和铅直干扰力 $F$ 的作用．试求物体的运动规律．
+\end{example}
+\begin{proof}[解]\renewcommand{\qed}{}
+这里需要求出无阻尼强迫振动方程
+\begin{equation}
+ \frac{\mathrm d^2x}{\mathrm dt^2}+k^2x=h\sin pt
+ \tag{8-6}\label{u_e78_6}
+\end{equation}
+的通解．
+
+对应的齐次微分方程（即无阻尼自由振动方程）为

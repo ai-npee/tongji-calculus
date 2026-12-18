@@ -1,0 +1,24 @@
+% 原印240。末句的术语跨印页，脚注保留原出处。
+就是 $f(x)$ 在 $[a,b]$ 上的一个原函数．
+\end{theorem}
+这个定理的重要意义是：一方面肯定了连续函数的原函数是存在的，另一方面初步地揭示了积分学中的定积分与原函数之间的联系．因此，我们就有可能通过原函数来计算定积分．
+\subsection{牛顿–莱布尼茨公式}\label{u_c5s2_newton}
+现在我们根据\hyperref[u_c5s2_thm02]{定理2}来证明一个重要定理——微积分基本定理，它给出了用原函数计算定积分的公式．
+\begin{theorem}[微积分基本定理]\label{u_c5s2_thm03}
+如果函数 $F(x)$ 是连续函数 $f(x)$ 在区间 $[a,b]$ 上的一个原函数，那么
+\begin{equation}\int_a^b f(x)\,\mathrm dx=F(b)-F(a).\tag{2-4}\label{u_c5s2_eq04}\end{equation}
+\end{theorem}
+\begin{proof}[证]\renewcommand{\qedsymbol}{}
+已知函数 $F(x)$ 是连续函数 $f(x)$ 的一个原函数，又根据\hyperref[u_c5s2_thm02]{定理2}知道，积分上限的函数
+\[\varPhi(x)=\int_a^x f(t)\,\mathrm dt\]
+也是 $f(x)$ 的一个原函数．于是这两个原函数之差 $F(x)-\varPhi(x)$ 在 $[a,b]$ 上必定是某一个常数 $C$（\ifcsname r@u_c4s1\endcsname\hyperref[u_c4s1]{第四章第一节}\else 第四章第一节\fi），即
+\begin{equation}F(x)-\varPhi(x)=C\quad(a\leqslant x\leqslant b).\tag{2-5}\label{u_c5s2_eq05}\end{equation}
+在上式中令 $x=a$，得 $F(a)-\varPhi(a)=C$．又由 $\varPhi(x)$ 的定义式 \eqref{u_c5s2_eq03} 及上节定积分的\ifcsname r@u_c5s1_convention01\endcsname\hyperref[u_c5s1_convention01]{补充规定（1）}\else 补充规定（1）\fi 可知 $\varPhi(a)=0$，因此，$C=F(a)$．以 $F(a)$ 代入 \eqref{u_c5s2_eq05} 式中的 $C$，以 $\int_a^x f(t)\,\mathrm dt$ 代入 \eqref{u_c5s2_eq05} 式中的 $\varPhi(x)$，可得
+\[\int_a^x f(t)\,\mathrm dt=F(x)-F(a).\]
+在上式中令 $x=b$，就得到所要证明的公式 \eqref{u_c5s2_eq04}．
+\end{proof}
+由上节定积分的\ifcsname r@u_c5s1_convention02\endcsname\hyperref[u_c5s1_convention02]{补充规定（2）}\else 补充规定（2）\fi 可知，\eqref{u_c5s2_eq04} 式对 $a>b$ 的情形同样成立．
+
+为了方便起见，以后把 $F(b)-F(a)$ 记成 $[F(x)]_a^b$，于是 \eqref{u_c5s2_eq04} 式又可写成
+\[\int_a^b f(x)\,\mathrm dx=[F(x)]_a^b.\]
+公式 \eqref{u_c5s2_eq04} 叫做\CJKunderwave{牛顿（Newton）–莱布尼茨（Leibniz）公式}\footnote{牛顿（Isaac Newton，1642—1727）　英国数学家、物理学家，微积分的奠基者．牛顿的微积分学说最早的公开表述是在1687年出版的巨著《自然哲学之数学原理》中．\par 莱布尼茨（Gottfried Wilhelm Leibniz，1646—1716）　德国数学家，微积分的另一个奠基者．微积分基本定理的陈述最早出现在莱布尼茨1677年的一篇手稿中．}，也叫做\CJKunderwave{微积分基}%

@@ -1,0 +1,45 @@
+% 原印141，图10-4(a)(b)、10-5，续至原印142首的体积式。
+\subsection[利用直角坐标计算二重积分]{\hyperref[toc]{利用直角坐标计算二重积分}}\label{l_c10s2a}
+
+下面用几何观点来讨论二重积分 $\displaystyle\iint\limits_D f(x,y)\,\mathrm d\sigma$ 的计算问题．在讨论中\hfil\break 我们假定 $f(x,y)\geqslant0$．
+
+设积分区域 $D$ 可以用不等式
+\[
+ \varphi_1(x)\leqslant y\leqslant\varphi_2(x),\quad a\leqslant x\leqslant b
+\]
+来表示（\hyperref[l_f10_4]{图\,10--4}），其中函数 $\varphi_1(x),\varphi_2(x)$ 在区间 $[a,b]$ 上连续．
+
+\begin{figure}[H]
+\centering
+\captionsetup[subfigure]{hypcap=true}
+\begin{subfigure}[b]{.39\linewidth}
+ \centering\adjustbox{max width=\linewidth}{\input{figures/figure-10-04a.tex}}
+ \caption{}\label{l_f10_4a}
+\end{subfigure}\hspace{.055\linewidth}
+\begin{subfigure}[b]{.39\linewidth}
+ \centering\adjustbox{max width=\linewidth}{\input{figures/figure-10-04b.tex}}
+ \caption{}\label{l_f10_4b}
+\end{subfigure}
+\caption{}\label{l_f10_4}
+\end{figure}
+
+按照二重积分的几何意义，二重积分 $\displaystyle\iint\limits_D f(x,y)\,\mathrm d\sigma$ 的值等于以 $D$ 为底，以曲面 $z=f(x,y)$ 为顶的曲顶柱体（\hyperref[l_f10_5]{图\,10--5}）的体积．下面我们应用第六章中计算“平行截面面积为已知的立体的体积”的方法来计算这个曲顶柱体的体积．
+
+\noindent\begin{minipage}[t]{.55\linewidth}
+先计算截面面积．为此，在区间 $[a,b]$ 上任意取定一点 $x_0$，作平行于 $yOz$ 面的平面 $x=x_0$．这平面截曲顶柱体所得的截面是一个以区间 $[\varphi_1(x_0),\varphi_2(x_0)]$ 为底、曲线 $z=f(x_0,y)$ 为曲边的曲边梯形（\hyperref[l_f10_5]{图\,10--5} 中阴影部分），所以这截面的面积为
+\[
+ A(x_0)=\int_{\varphi_1(x_0)}^{\varphi_2(x_0)}
+             f(x_0,y)\,\mathrm dy.
+\]
+\end{minipage}\hfill
+\begin{minipage}[t]{.42\linewidth}
+\vspace{0pt}\centering
+\adjustbox{max width=\linewidth}{\input{figures/figure-10-05.tex}}
+\captionof{figure}{}\label{l_f10_5}
+\end{minipage}\par
+
+一般地，过区间 $[a,b]$ 上任一点 $x$ 且平行于 $yOz$ 面的平面截曲顶柱体所得截面的面积为
+\[
+ A(x)=\int_{\varphi_1(x)}^{\varphi_2(x)}f(x,y)\,\mathrm dy.
+\]
+于是，应用计算平行截面面积为已知的立体体积的方法，得曲顶柱体体积为

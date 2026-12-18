@@ -1,0 +1,38 @@
+% 原印309：三角级数变换，公式(7–2)–(7–4)，三角函数系的正交性。
+形，得
+\[A_n\sin(n\omega t+\varphi_n)=A_n\sin\varphi_n\cos n\omega t+A_n\cos\varphi_n\sin n\omega t,\]
+并且令 $\dfrac{a_0}{2}=A_0$，$a_n=A_n\sin\varphi_n$，$b_n=A_n\cos\varphi_n$，$\omega=\dfrac{\pi}{l}$（即 $T=2l$），则\eqref{l_e127_1}式右端的级数就可以改写为
+\begin{equation}
+ \frac{a_0}{2}+\sum_{n=1}^\infty\left(a_n\cos\frac{n\pi t}{l}+b_n\sin\frac{n\pi t}{l}\right).
+ \tag{7-2}\label{l_e127_2}
+\end{equation}
+形如\eqref{l_e127_2}式的级数叫做\CJKunderwave{三角级数}，其中 $a_0,a_n,b_n\;(n=1,2,3,\cdots)$ 都是常数．
+
+令 $\dfrac{\pi t}{l}=x$，\eqref{l_e127_2}式成为
+\begin{equation}
+ \frac{a_0}{2}+\sum_{n=1}^\infty(a_n\cos nx+b_n\sin nx),
+ \tag{7-3}\label{l_e127_3}
+\end{equation}
+这就把以 $2l$ 为周期的三角级数转换成以 $2\pi$ 为周期的三角级数．
+
+下面我们讨论以 $2\pi$ 为周期的三角级数\eqref{l_e127_3}．
+
+如同讨论幂级数时一样，我们必须讨论三角级数\eqref{l_e127_3}的收敛问题，以及给定周期为 $2\pi$ 的周期函数如何把它展开成三角级数\eqref{l_e127_3}．为此，我们首先介绍三角函数系的正交性．
+
+所谓\CJKunderwave{三角函数系}
+\begin{equation}
+ 1,\cos x,\sin x,\cos 2x,\sin 2x,\cdots,\cos nx,\sin nx,\cdots
+ \tag{7-4}\label{l_e127_4}
+\end{equation}
+在区间 $[-\pi,\pi]$ 上\CJKunderwave{正交}，就是指在三角函数系\eqref{l_e127_4}中任何不同的两个函数的乘积\hfil\break 在区间 $[-\pi,\pi]$ 上的积分等于零，即
+\begin{gather*}
+ \int_{-\pi}^\pi \cos nx\,\mathrm dx=0\quad(n=1,2,3,\cdots),\\
+ \int_{-\pi}^\pi \sin nx\,\mathrm dx=0\quad(n=1,2,3,\cdots),\\
+ \int_{-\pi}^\pi \sin kx\cos nx\,\mathrm dx=0\quad(k,n=1,2,3,\cdots),\\
+ \int_{-\pi}^\pi \cos kx\cos nx\,\mathrm dx=0\quad(k,n=1,2,3,\cdots,k\ne n),\\
+ \int_{-\pi}^\pi \sin kx\sin nx\,\mathrm dx=0\quad(k,n=1,2,3,\cdots,k\ne n).
+\end{gather*}
+以上等式，都可以通过计算定积分来验证，现将第四式验证如下：
+
+利用三角函数中积化和差的公式
+\[\cos kx\cos nx=\frac12[\cos(k+n)x+\cos(k-n)x],\]

@@ -1,0 +1,14 @@
+\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth,font=\footnotesize,inner sep=1pt]
+\draw[->](-3.98,0)--(4.07,0) node[below left,yshift=-1pt]{$x$};
+\foreach \pos in {-3.53,-2.79,-2.19,-1.71,-1.12,-.78,-.62,-.47,-.31,-.16,0,.21,.42,.65,.87,1.08,1.44,2.16,2.74}\fill(\pos,0)circle[radius=1.45pt];
+\node[below=1.8pt] at (-3.53,0){$x_2$};
+\node[below=1.8pt] at (-2.79,0){$x_1$};
+\node[below=1.8pt] at (-1.71,0){$x_{N+1}$};
+\node[below=1.8pt] at (-.60,0){$x_{N+3}$};
+\node[below=1.8pt] at (0,0){$a$};
+\node[below=1.8pt] at (1.44,0){$x_{N+2}$};
+\node[below=1.8pt] at (2.74,0){$x_3$};
+\draw[decorate,decoration={brace,amplitude=3.2pt}](-2.19,.061)--(2.16,.061) node[midway,above=3.2pt]{$2\varepsilon$};
+\node[above=5.4pt] at (-2.19,0){$a-\varepsilon$};
+\node[above=5.4pt] at (2.16,0){$a+\varepsilon$};
+\end{tikzpicture}%

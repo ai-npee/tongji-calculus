@@ -1,0 +1,26 @@
+% 图10-3：倾斜薄片的曲线网划分、局部面积 \Delta\sigma_i 和取样点。
+\begin{tikzpicture}[x=.81cm,y=.81cm,>=Stealth,line cap=round,line join=round,inner sep=.8pt,
+ every node/.style={font=\scriptsize}]
+ \draw[->,line width=.50pt] (0,0)--(3.80,0) node[below left]{$x$};
+ \draw[->,line width=.50pt] (0,0)--(0,3.08) node[left]{$y$};
+ \node[below left] at (0,0) {$O$};
+ \begin{scope}[shift={(2.08,1.66)},rotate=37]
+   \clip (0,0) ellipse[x radius=1.63,y radius=.87];
+   \fill[black!15] (-.45,-.46) .. controls(-.63,-.21) and (-.72,-.09)..(-.73,.21)
+     --(-.27,.19).. controls(-.26,-.10) and (-.15,-.24)..(.03,-.41)--cycle;
+   \foreach \v in {-.67,-.43,-.17,.12,.43,.70}{
+     \draw[line width=.42pt] (-1.8,{\v-.14}) .. controls (-.86,{\v+.25})
+      and (.57,{\v-.23}) .. (1.83,{\v+.14});}
+   \foreach \u in {-1.31,-.90,-.47,-.05,.38,.80,1.21}{
+     \draw[line width=.43pt] ({\u+.33},-1.06) .. controls ({\u-.03},-.38)
+      and ({\u-.29},.42) .. ({\u-.25},1.07);}
+   \coordinate (S) at (-.56,-.15);
+ \end{scope}
+ \begin{scope}[shift={(2.08,1.66)},rotate=37]
+   \draw[line width=.70pt] (0,0) ellipse[x radius=1.63,y radius=.87];
+ \end{scope}
+ \fill (S) circle[radius=1.22pt];
+ \draw[line width=.42pt] (S)--(.82,2.08);
+ \node[anchor=south east] at (.98,2.08) {$(\xi_i,\eta_i)$};
+ \node[fill=white,inner sep=.45pt] at (2.05,1.55) {$\Delta\sigma_i$};
+\end{tikzpicture}

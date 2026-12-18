@@ -1,0 +1,24 @@
+% 原印325，悬链线例4续，式(5-8)–(5-10)。
+\[\tan\theta=\frac1a s\quad\left(a=\frac{H}{\rho g}\right).\]
+由于 $\tan\theta=y'$，$s=\int_0^x\sqrt{1+y'^2}\,\mathrm dx$，代入上式即得
+\[y'=\frac1a\int_0^x\sqrt{1+y'^2}\,\mathrm dx.\]
+将上式两端对 $x$ 求导，便得 $y=\varphi(x)$ 满足的微分方程
+\begin{equation}y''=\frac1a\sqrt{1+y'^2}.\tag{5-8}\label{u_c7s5_eq08}\end{equation}
+取原点 $O$ 到点 $A$ 的距离为定值 $a$，即 $|OA|=a$，那么初值条件为
+\[\left.y\right|_{x=0}=a,\ \left.y'\right|_{x=0}=0.\]
+下面来解方程 \eqref{u_c7s5_eq08}．
+
+方程 \eqref{u_c7s5_eq08} 属于 $y''=f(x,y')$ 的类型．设 $y'=p$，则 $y''=\dfrac{\mathrm dp}{\mathrm dx}$，代入方程 \eqref{u_c7s5_eq08}，并分离变量，得
+\[\frac{\mathrm dp}{\sqrt{1+p^2}}=\frac{\mathrm dx}{a}.\]
+两端积分，得
+\begin{equation}\ln(p+\sqrt{1+p^2})=\frac xa+C_1.\tag{5-9}\label{u_c7s5_eq09}\end{equation}
+把条件 $\left.y'\right|_{x=0}=\left.p\right|_{x=0}=0$ 代入 \eqref{u_c7s5_eq09} 式，得
+\[C_1=0,\]
+于是 \eqref{u_c7s5_eq09} 式成为
+\[\ln(p+\sqrt{1+p^2})=\frac xa,\]
+解得
+\[p=\frac12\left(\mathrm e^{x/a}-\mathrm e^{-x/a}\right),\]
+即
+\[y'=\frac12\left(\mathrm e^{x/a}-\mathrm e^{-x/a}\right).\]
+积分上式两端，便得
+\begin{equation}y=\frac a2\left(\mathrm e^{x/a}+\mathrm e^{-x/a}\right)+C_2.\tag{5-10}\label{u_c7s5_eq10}\end{equation}

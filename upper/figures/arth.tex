@@ -1,0 +1,10 @@
+\begin{tikzpicture}[x=1.02cm,y=.93cm,>=Stealth,font=\footnotesize,inner sep=1.2pt]
+\draw[->](-1.88,0)--(2.57,0) node[below left,xshift=-1pt,yshift=-1pt]{$x$};
+\draw[->](0,-1.96)--(0,2.43) node[left,yshift=-4pt]{$y$};
+\node[below right] at (0,0){$O$};
+\draw[dashed](-1,-1.83)--(-1,1.88) (1,-1.83)--(1,1.88);
+\node[below left=0pt] at (-1,0){$-1$};
+\node[below right=0pt] at (1,0){$1$};
+\draw[line width=.83pt]plot[domain=-.93:.93,samples=113](\x,{.53*ln((1+\x)/(1-\x))});
+\node[right] at (1.06,1.39){$y=\operatorname{arth}x$};
+\end{tikzpicture}%

@@ -1,0 +1,19 @@
+\begin{tikzpicture}[>={Stealth[length=6.7pt,width=3.45pt,inset=.7pt]},line cap=round,line join=round,inner sep=1.15pt,line width=.85pt,x=.79cm,y=.79cm]
+\coordinate (T) at (0,2.25); \coordinate (B) at (0,-2.25);
+\draw[->,line width=.55pt] (0,0) -- (0,3.55) node[left] {$z$};
+\draw[->,line width=.55pt] (-2.2,0) -- (2.75,0) node[below left] {$x$};
+\draw[->,line width=.55pt] (0,0) -- (2.3,2.08) node[below right] {$y$};
+\shade[inner color=white,outer color=black!88,draw=black]
+ (-1.54,2.25) .. controls (-1.14,1.47) and (-.76,.72) .. (-.76,0)
+ .. controls (-.76,-.72) and (-1.14,-1.47) .. (-1.54,-2.25)
+ arc (180:360:1.54 and .54)
+ .. controls (1.14,-1.47) and (.76,-.72) .. (.76,0)
+ .. controls (.76,.72) and (1.14,1.47) .. (1.54,2.25) -- cycle;
+\shade[draw=black,top color=black!78,bottom color=white,shading angle=74] (T) ellipse [x radius=1.54,y radius=.54];
+\draw[line width=.59pt] (-1.54,2.25) -- (1.54,2.25)
+ (-.76,0) arc (180:360:.76 and .28);
+\draw[dashed,line width=.57pt] (-.76,0) arc (180:0:.76 and .28)
+ (-1.54,-2.25) arc (180:0:1.54 and .54)
+ (0,2.25) -- (0,-2.83) (-1.54,-2.25) -- (1.54,-2.25) (-1.51,-1.37) -- (1.17,1.058);
+\node[right] at (0,0) {$O$};
+\end{tikzpicture}

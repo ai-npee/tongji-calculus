@@ -1,0 +1,33 @@
+\begin{proof}[解]\renewcommand{\qedsymbol}{} 设 $u=1-x^2$，则 $\mathrm{d}u=-2x\mathrm{d}x$，即 $-\dfrac12\mathrm{d}u=x\mathrm{d}x$，因此，
+\begin{align*}
+\int x\sqrt{1-x^2}\mathrm{d}x&=\int u^{\frac12}\cdot\left(-\frac12\right)\mathrm{d}u=-\frac12\frac{u^{\frac32}}{\frac32}+C\\
+&=-\frac13u^{\frac32}+C=-\frac13(1-x^2)^{\frac32}+C.
+\end{align*}
+\end{proof}
+在对变量代换比较熟练以后，就不一定写出中间变量 $u$．
+\begin{example}\label{u_c4s2_ex06}
+求 $\displaystyle\int\frac1{a^2+x^2}\mathrm{d}x$（$a\ne0$）．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+\begin{align*}
+\int\frac1{a^2+x^2}\mathrm{d}x&=\int\frac1{a^2}\cdot\frac1{1+(\frac xa)^2}\mathrm{d}x\\
+&=\frac1a\int\frac1{1+(\frac xa)^2}\mathrm{d}\frac xa=\frac1a\arctan\frac xa+C.
+\end{align*}
+在\hyperref[u_c4s2_ex06]{上例}中，我们实际上已经用了变量代换 $u=\dfrac xa$，并在求出积分 $\dfrac1a\int\dfrac1{1+u^2}\mathrm{d}u$ 之后，代回了原积分变量 $x$，只是没有把这些步骤写出来而已．
+\end{proof}
+\begin{example}\label{u_c4s2_ex07}
+求 $\displaystyle\int\frac{\mathrm{d}x}{\sqrt{a^2-x^2}}$（$a>0$）．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+\[\int\frac{\mathrm{d}x}{\sqrt{a^2-x^2}}=\int\frac1a\frac{\mathrm{d}x}{\sqrt{1-(\frac xa)^2}}=\int\frac{\mathrm{d}\frac xa}{\sqrt{1-(\frac xa)^2}}=\arcsin\frac xa+C.\]
+\end{proof}
+\begin{example}\label{u_c4s2_ex08}
+求 $\displaystyle\int\frac{1}{x^2-a^2}\mathrm{d}x$（$a\ne0$）．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{} 由于
+\[\frac1{x^2-a^2}=\frac1{2a}\left(\frac1{x-a}-\frac1{x+a}\right),\]
+所以
+\[\begin{aligned}
+\int\frac1{x^2-a^2}\mathrm{d}x&=\frac1{2a}\int\left(\frac1{x-a}-\frac1{x+a}\right)\mathrm{d}x\\
+&=\frac1{2a}\left(\int\frac1{x-a}\mathrm{d}x-\int\frac1{x+a}\mathrm{d}x\right)\\
+&=\frac1{2a}\left[\int\frac1{x-a}\mathrm{d}(x-a)-\int\frac1{x+a}\mathrm{d}(x+a)\right]\\

@@ -1,0 +1,78 @@
+% Original printed folio 088; native LaTeX. No forced page break.
+% 原印88，物理103；例6、7、8为讲解性示例，原书未另起“解”。
+\setcounter{example}{5}
+\begin{example}
+\label{u_c2s2_q_ex6}设 $x=\sin y,y\in\left[-\dfrac\pi2,\dfrac\pi2\right]$ 为直接函数，则 $y=\arcsin x$ 是它的反函数．函数 $x=\sin y$ 在开区间 $I_y=\left(-\dfrac\pi2,\dfrac\pi2\right)$ 内单调、可导，且
+
+\[(\sin y)'=\cos y>0.\]
+
+
+\par\noindent 因此，由公式\hyperref[u_c2s2_inverse_eq]{(2-1)}，在对应区间 $I_x=(-1,1)$ 内有\par
+
+
+\[(\arcsin x)'=\frac1{(\sin y)'}=\frac1{\cos y}.\]
+
+
+\par\noindent 但 $\cos y=\sqrt{1-\sin^2y}=\sqrt{1-x^2}$（因为当 $-\dfrac\pi2<y<\dfrac\pi2$ 时，$\cos y>0$，所以根号前只取正号），从而得反正弦函数的导数公式\par
+
+
+\begin{equation}
+(\arcsin x)'=\frac1{\sqrt{1-x^2}}.
+\tag{2-2}\label{u_c2s2_arcsin}
+\end{equation}
+
+
+\par 用类似的方法可得反余弦函数的导数公式\par
+
+
+\begin{equation}
+(\arccos x)'=-\frac1{\sqrt{1-x^2}}.
+\tag{2-3}\label{u_c2s2_arccos}
+\end{equation}
+
+\end{example}
+
+\setcounter{example}{6}
+\begin{example}
+\label{u_c2s2_q_ex7}设 $x=\tan y$ 是直接函数，$y\in I_y=\left(-\dfrac\pi2,\dfrac\pi2\right)$，则 $y=\arctan x$ 是它的反函数．函数 $x=\tan y$ 在 $I_y=\left(-\dfrac\pi2,\dfrac\pi2\right)$ 内单调、可导，且
+
+\[(\tan y)'=\sec^2y\ne0.\]
+
+
+\par\noindent 因此，由公式\hyperref[u_c2s2_inverse_eq]{(2-1)}，在对应区间 $I_x=(-\infty,+\infty)$ 内有\par
+
+
+\[(\arctan x)'=\frac1{(\tan y)'}=\frac1{\sec^2y}.\]
+
+
+\par\noindent 但 $\sec^2y=1+\tan^2y=1+x^2$，从而得反正切函数的导数公式\par
+
+
+\begin{equation}
+(\arctan x)'=\frac1{1+x^2}.
+\tag{2-4}\label{u_c2s2_arctan}
+\end{equation}
+
+
+\par 用类似的方法可得反余切函数的导数公式\par
+
+
+\begin{equation}
+(\operatorname{arccot}x)'=-\frac1{1+x^2}.
+\tag{2-5}\label{u_c2s2_arccot}
+\end{equation}
+
+
+\par 如果利用三角学中的公式\par
+
+
+\[\arccos x=\frac\pi2-\arcsin x\quad\text{和}\quad\operatorname{arccot}x=\frac\pi2-\arctan x,\]
+
+
+\par\noindent 那么从公式\hyperref[u_c2s2_arcsin]{(2-2)}和\hyperref[u_c2s2_arctan]{(2-4)}，也立刻可得公式\hyperref[u_c2s2_arccos]{(2-3)}和\hyperref[u_c2s2_arccot]{(2-5)}．\par
+
+\end{example}
+
+\setcounter{example}{7}
+\begin{example}
+\label{u_c2s2_q_ex8}设 $x=a^y$（$a>0,a\ne1$）为直接函数，则 $y=\log_a x$ 是它的反函数．函数 $x=a^y$ 在区间 $I_y=(-\infty,+\infty)$ 内单调、可导，且

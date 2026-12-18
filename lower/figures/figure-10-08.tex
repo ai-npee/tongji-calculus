@@ -1,0 +1,23 @@
+% 原印143，图10-8：投影端点分别是斜椭圆的上下左右极值。
+\begin{tikzpicture}[x=.99cm,y=.97cm,>=Latex,font=\small]
+ \draw[->] (0,0)--(3.65,0) node[below left]{$x$};
+ \draw[->] (0,0)--(0,2.98) node[below left]{$y$};
+ \node[below left] at (0,0){$O$};
+ \coordinate (Oeight) at (0,0);
+ \coordinate (CENTER) at (1.98,1.53);
+ \pgfmathsetmacro{\xext}{sqrt((1.22*cos(32))^2+(0.67*sin(32))^2)}
+ \pgfmathsetmacro{\yext}{sqrt((1.22*sin(32))^2+(0.67*cos(32))^2)}
+ \pgfmathsetmacro{\sxy}{(1.22^2-.67^2)*sin(32)*cos(32)}
+ \coordinate (L) at ({1.98-\xext},{1.53-\sxy/\xext});
+ \coordinate (R) at ({1.98+\xext},{1.53+\sxy/\xext});
+ \coordinate (BOT) at ({1.98-\sxy/\yext},{1.53-\yext});
+ \coordinate (TOP) at ({1.98+\sxy/\yext},{1.53+\yext});
+ \draw[dashed] (L)--(L|-Oeight) node[below]{$a$}
+             (R)--(R|-Oeight) node[below]{$b$}
+             (BOT)--(Oeight|-BOT) node[left]{$c$}
+             (TOP)--(Oeight|-TOP) node[left]{$d$};
+ \begin{scope}[shift={(CENTER)},rotate=32]
+  \draw[thick,fill=black!35] (0,0) ellipse [x radius=1.22,y radius=.67];
+ \end{scope}
+ \node at (CENTER){$D$};
+\end{tikzpicture}

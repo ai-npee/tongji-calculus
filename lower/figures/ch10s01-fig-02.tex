@@ -1,0 +1,38 @@
+% 图10-2：真实细平顶柱体 \Delta\sigma_i 及其取样点；灰阴影是矢量。
+\begin{tikzpicture}[x=.026cm,y=-.026cm,>=Stealth,line cap=round,line join=round,inner sep=.8pt,
+ every node/.style={font=\scriptsize}]
+ \coordinate (L) at (38,91);
+ \coordinate (R) at (108,59);
+ \coordinate (BL) at (38,149);
+ \coordinate (BR) at (108,147);
+ \draw[line width=.70pt] (L) -- (BL) .. controls (39,170) and (104,172) .. (BR) -- (R);
+ \draw[line width=.70pt]
+   (L) .. controls (29,78) and (53,47) .. (80,38)
+       .. controls (101,30) and (111,44) .. (R)
+       .. controls (101,89) and (54,112) .. (L);
+ \draw[dashed,line width=.48pt] (BL) .. controls (41,137) and (96,132) .. (BR)
+   (39,97) .. controls (48,71) and (84,52) .. (107,49);
+ \draw[dashed,line width=.48pt] (49,119)--(108,119) (49,119)--(34,144) (49,119)--(49,64);
+ \draw[->,line width=.53pt] (49,64)--(49,19) node[above left]{$z$};
+ \draw[->,line width=.53pt] (108,119)--(137,119) node[below]{$y$};
+ \draw[->,line width=.53pt] (34,144)--(19,171) node[below right]{$x$};
+ \node[below right] at (49,119) {$O$};
+ \node at (56,151) {$D$};
+ \node[anchor=west] at (104,36) {$z=f(x,y)$};
+ \shade[left color=black!25,right color=black!86]
+   (82,72) .. controls (85,64) and (94,65) .. (96,71)
+   --(96,156).. controls (94,161) and (86,162) .. (82,158)--cycle;
+ \draw[line width=.58pt] (82,72) -- (82,158)
+   .. controls (86,162) and (94,161) .. (96,156) -- (96,71);
+ \draw[fill=black!26,line width=.53pt]
+   (82,72).. controls (83,66) and (91,64).. (95,68)
+   .. controls (100,74) and (87,78).. (82,72)--cycle;
+ \foreach \x in {85,89,92,95}{
+   \draw[white!68,line width=.29pt] (\x,76)--(\x,157);}
+ \foreach \y in {83,95,107,119,131,143,153}{
+   \draw[black!68,line width=.27pt] (82,\y)--(96,{\y-4});}
+ \fill (90,156) circle[radius=1.06pt];
+ \node[anchor=east] at (80,155) {$\Delta\sigma_i$};
+ \draw[line width=.46pt] (90,156)--(110,171);
+ \node[anchor=west] at (108,173) {$(\xi_i,\eta_i)$};
+\end{tikzpicture}

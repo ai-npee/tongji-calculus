@@ -1,0 +1,16 @@
+% 图9-6：向量 r 从 O 指向曲线 Γ 上的 M。
+\begin{tikzpicture}[x=.96cm,y=.96cm,>=latex,line cap=round,line join=round,
+   every node/.style={font=\scriptsize,inner sep=.8pt}]
+  \coordinate (O) at (0,0);
+  \coordinate (M) at (.71,1.80);
+  \draw[->,line width=.44pt] (O)--(-1.48,-.59) node[below]{$x$};
+  \draw[->,line width=.44pt] (O)--(2.51,0) node[below left]{$y$};
+  \draw[->,line width=.44pt] (O)--(0,2.53) node[left]{$z$};
+  \draw[line width=.86pt] (-.65,1.24) .. controls (-.26,1.65) and (.34,1.77) .. (M)
+     .. controls (1.14,1.87) and (1.63,1.81) .. (1.93,1.45);
+  \draw[->,line width=.65pt] (O)--(M);
+  \node[below] at (O) {$O$};
+  \node[left] at (-.51,1.47) {$\Gamma$};
+  \node[above] at (M) {$M$};
+  \node[right] at (.46,1.07) {$\bm{r}$};
+\end{tikzpicture}

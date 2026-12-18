@@ -1,0 +1,49 @@
+\begin{example}\label{u_c5s3_ex10}
+计算 $\displaystyle\int_0^{1/2}\arcsin x\,\mathrm{d}x$．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+\[\begin{aligned}
+\int_0^{1/2}\arcsin x\,\mathrm{d}x&=[x\arcsin x]_0^{1/2}-\int_0^{1/2}\frac{x}{\sqrt{1-x^2}}\,\mathrm{d}x\\
+&=\frac12\cdot\frac\pi6+\left[\sqrt{1-x^2}\right]_0^{1/2}
+=\frac\pi{12}+\frac{\sqrt3}{2}-1.
+\end{aligned}\]
+\end{proof}
+\begin{example}\label{u_c5s3_ex11}
+计算 $\displaystyle\int_0^1\mathrm{e}^{\sqrt{x}}\,\mathrm{d}x$．
+\end{example}
+\begin{proof}[解]\renewcommand{\qedsymbol}{}
+先用换元法．令 $\sqrt{x}=t$，则 $x=t^2$，$\mathrm{d} x=2t\,\mathrm{d}t$，且
+\[\text{当 }x=0\text{ 时，}t=0;\ \text{当 }x=1\text{ 时，}t=1.\]
+于是
+\[\begin{aligned}
+\int_0^1\mathrm{e}^{\sqrt{x}}\,\mathrm{d}x
+&=2\int_0^1t\mathrm{e}^t\,\mathrm{d}t=2\int_0^1 t\,\mathrm{d}(\mathrm{e}^t)
+=2\bigg([t\mathrm{e}^t]_0^1-\int_0^1\mathrm{e}^t\,\mathrm{d}t\bigg)\\
+&=2\big(\mathrm{e}-[\mathrm{e}^t]_0^1\big)=2[\mathrm{e}-(\mathrm{e}-1)]=2.
+\end{aligned}\]
+\end{proof}
+\begin{example}\label{u_c5s3_ex12}
+证明定积分公式（见\hyperref[u_appendix_iv]{附录 \textrm{IV} 积分表}\hyperref[u_app_iv_eq147]{公式 147}）：
+\[\begin{aligned}
+I_n&=\int_0^{\pi/2}\sin^n x\,\mathrm{d}x\left(=\int_0^{\pi/2}\cos^n x\,\mathrm{d}x\right)\\
+&=\begin{cases}
+\dfrac{n-1}{n}\cdot\dfrac{n-3}{n-2}\cdot\,\cdots\,\cdot\dfrac34\cdot\dfrac12\cdot\dfrac\pi2,&n\text{ 为正偶数},\\[.6em]
+\dfrac{n-1}{n}\cdot\dfrac{n-3}{n-2}\cdot\,\cdots\,\cdot\dfrac45\cdot\dfrac23,&n\text{ 为大于 }1\text{ 的正奇数}.
+\end{cases}
+\end{aligned}\]
+\end{example}
+\begin{proof}\renewcommand{\qedsymbol}{}
+\[\begin{aligned}
+I_n&=-\int_0^{\pi/2}\sin^{n-1}x\,\mathrm{d}(\cos x)\\
+&=[-\cos x\sin^{n-1}x]_0^{\pi/2}+(n-1)\int_0^{\pi/2}\sin^{n-2}x\cos^2x\,\mathrm{d}x.
+\end{aligned}\]
+右端第一项等于零；将第二项里的 $\cos^2 x$ 写成 $1-\sin^2 x$，并把积分分成两个，得
+\[\begin{aligned}
+I_n&=(n-1)\int_0^{\pi/2}\sin^{n-2}x\,\mathrm{d}x-(n-1)\int_0^{\pi/2}\sin^n x\,\mathrm{d}x\\
+&=(n-1)I_{n-2}-(n-1)I_n,
+\end{aligned}\]
+由此得
+\[I_n=\frac{n-1}{n}I_{n-2}.\]
+这个等式叫做积分 $I_n$ 关于下标的\CJKunderwave{递推公式}．
+
+如果把 $n$ 换成 $n-2$，那么得

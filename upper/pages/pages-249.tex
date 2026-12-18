@@ -1,0 +1,38 @@
+&=\frac12\left[\frac{t^3}{3}+3t\right]_1^3
+=\frac12\left[\left(\frac{27}{3}+9\right)-\left(\frac13+3\right)\right]=\frac{22}{3}.
+\end{aligned}\]
+\end{proof}
+\begin{example}\label{u_c5s3_ex05}
+证明：
+
+（1）若 $f(x)$ 在 $[-a,a]$ 上连续且为偶函数，则
+\[\int_{-a}^a f(x)\,\mathrm{d}x=2\int_0^a f(x)\,\mathrm{d}x;\]
+（2）若 $f(x)$ 在 $[-a,a]$ 上连续且为奇函数，则
+\[\int_{-a}^a f(x)\,\mathrm{d}x=0.\]
+\end{example}
+\begin{proof}\renewcommand{\qedsymbol}{}
+因为
+\[\int_{-a}^a f(x)\,\mathrm{d}x=\int_{-a}^0 f(x)\,\mathrm{d}x+\int_0^a f(x)\,\mathrm{d}x,\]
+对积分 $\displaystyle\int_{-a}^0 f(x)\,\mathrm{d}x$ 作代换 $x=-t$，则得
+\[\int_{-a}^0 f(x)\,\mathrm{d}x=-\int_a^0 f(-t)\,\mathrm{d}t=\int_0^a f(-t)\,\mathrm{d}t=\int_0^a f(-x)\,\mathrm{d}x,\]
+于是
+\[\begin{aligned}
+\int_{-a}^a f(x)\,\mathrm{d}x&=\int_0^a f(-x)\,\mathrm{d}x+\int_0^a f(x)\,\mathrm{d}x\\
+&=\int_0^a[f(x)+f(-x)]\,\mathrm{d}x.
+\end{aligned}\]
+（1）若 $f(x)$ 为偶函数，则
+\[f(x)+f(-x)=2f(x),\]
+从而
+\[\int_{-a}^a f(x)\,\mathrm{d}x=2\int_0^a f(x)\,\mathrm{d}x.\]
+（2）若 $f(x)$ 为奇函数，则
+\[f(x)+f(-x)=0,\]
+从而
+\[\int_{-a}^a f(x)\,\mathrm{d}x=0.\]
+\end{proof}
+利用\hyperref[u_c5s3_ex05]{例 5}的结论，常可简化计算偶函数、奇函数在对称于原点的区间上的定积分．
+\begin{example}\label{u_c5s3_ex06}
+设 $f(x)$ 在 $[0,1]$ 上连续，证明：
+
+\phantomsection\label{u_c5s3_ex06a}（1）$\displaystyle\int_0^{\pi/2} f(\sin x)\,\mathrm{d}x=\int_0^{\pi/2} f(\cos x)\,\mathrm{d}x$；
+
+\phantomsection\label{u_c5s3_ex06b}（2）$\displaystyle\int_0^\pi x f(\sin x)\,\mathrm{d}x=\frac\pi2\int_0^\pi f(\sin x)\,\mathrm{d}x$，由此计算

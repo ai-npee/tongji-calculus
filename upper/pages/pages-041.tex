@@ -1,0 +1,118 @@
+% Original printed folio 041; native LaTeX. No forced page break.
+% 原印041；原PDF物理056；须按印号拼流，不单独编译。
+% pages-041: the final sentence belongs to the proof on pages-040.
+
+\par\noindent 证毕．\par
+
+\par
+
+\end{proof}
+
+% pages-041: first sentence in rules_qed.tex.
+
+\par \hyperref[u_c1s5_rules]{定理 3}中的\hyperref[u_c1s5_rule_sum]{(1)}、\hyperref[u_c1s5_rule_product]{(2)}可推广到有限个函数的情形．例如，如果 $\lim f(x)$，$\lim g(x)$，$\lim h(x)$ 都存在，则有
+
+\[\begin{gathered}
+\lim[f(x)+g(x)-h(x)]=\lim f(x)+\lim g(x)-\lim h(x),\\
+\lim[f(x)\cdot g(x)\cdot h(x)]=\lim f(x)\cdot\lim g(x)\cdot\lim h(x).
+\end{gathered}\]
+\par
+
+
+\par 关于\hyperref[u_c1s5_rules]{定理 3}中的\hyperref[u_c1s5_rule_product]{(2)}，有如下推论：\par
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{推论 1}]\phantomsection\label{u_c1s5_const_rule}
+\begingroup\bfseries 如果 $\lim f(x)$ 存在，而 $c$ 为常数，那么
+
+\[\lim[cf(x)]=c\lim f(x).\]
+
+\endgroup
+\end{trivlist}
+
+
+\par\noindent 就是说，求极限时，常数因子可以提到极限记号外面．这是因为 $\lim c=c$．\par
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{推论 2}]\phantomsection\label{u_c1s5_power_rule}
+\begingroup\bfseries 如果 $\lim f(x)$ 存在，而 $n$ 是正整数，那么
+
+\[\lim[f(x)]^n=[\lim f(x)]^n.\]
+
+\endgroup
+\end{trivlist}
+
+
+\par 这是因为
+
+\[\begin{aligned}
+\lim[f(x)]^n&=\lim[f(x)\cdot f(x)\cdot\ldots\cdot f(x)]\\
+&=\lim f(x)\cdot\lim f(x)\cdot\ldots\cdot\lim f(x)=[\lim f(x)]^n.
+\end{aligned}\]
+\par
+
+
+\par 关于数列，也有类似的极限四则运算法则，这就是下面的定理．\par
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{定理 4}]\phantomsection\label{u_c1s5_seq_rules}
+\begingroup\bfseries 设有数列 $\{x_n\}$ 和 $\{y_n\}$．如果
+
+\[\lim_{n\to\infty}x_n=A,\quad\lim_{n\to\infty}y_n=B,\]
+
+那么
+
+\begin{enumerate}[label=(\arabic*)]
+
+
+\item $\displaystyle\lim_{n\to\infty}(x_n\pm y_n)=A\pm B$；
+
+\item $\displaystyle\lim_{n\to\infty}(x_n\cdot y_n)=A\cdot B$；
+
+\item 当 $y_n\ne0\ (n=1,2,\ldots)$ 且 $B\ne0$ 时，$\displaystyle\lim_{n\to\infty}\frac{x_n}{y_n}=\frac AB$．
+
+\end{enumerate}
+
+\endgroup
+\end{trivlist}
+
+
+\par 证明从略．\par
+
+
+\begin{trivlist}
+\item[\hskip\labelsep\textbf{定理 5}]\phantomsection\label{u_c1s5_order}
+\begingroup\bfseries 如果 $\varphi(x)\geqslant\psi(x)$，而 $\lim\varphi(x)=A,\lim\psi(x)=B$，那么 $A\geqslant B$．
+\endgroup
+\end{trivlist}
+
+
+\begin{proof}[证]
+令 $f(x)=\varphi(x)-\psi(x)$，则 $f(x)\geqslant0$．由本节\hyperref[u_c1s5_rules]{定理 3}有
+
+\[\begin{aligned}
+\lim f(x)&=\lim[\varphi(x)-\psi(x)]\\&=\lim\varphi(x)-\lim\psi(x)=A-B.
+\end{aligned}\]
+
+由\hyperref[u_c1s3]{第三节}\hyperref[u_c1s3_sign]{定理 3}\hyperref[u_c1s3_sign_cor]{推论}，有 $\lim f(x)\geqslant0$，即 $A-B\geqslant0$，故 $A\geqslant B$．
+\end{proof}
+
+\setcounter{example}{0}
+\begin{example}
+\label{u_c1s5_e01}求 $\displaystyle\lim_{x\to1}(2x-1)$．
+
+\begin{proof}[解]
+$\displaystyle\lim_{x\to1}(2x-1)=\lim_{x\to1}2x-\lim_{x\to1}1=2\lim_{x\to1}x-1=2\cdot1-1=1$．
+\end{proof}
+
+\end{example}
+
+\setcounter{example}{1}
+\begin{example}
+\label{u_c1s5_e02}求 $\displaystyle\lim_{x\to2}\frac{x^3-1}{x^2-5x+3}$．
+
+\begin{proof}[解]
+这里分母的极限不为零，故

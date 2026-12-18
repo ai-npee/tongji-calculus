@@ -1,0 +1,55 @@
+% 原印140。第二定理的证从139继续。
+再对两个函数 $R'_n(x)$ 与 $(n+1)(x-x_0)^n$ 在以 $x_0$ 及 $\xi_1$ 为端点的区间上应用\hyperref[u_c3s1_cauchy]{柯西中值定理}，得
+\[
+\begin{aligned}
+\frac{R'_n(\xi_1)}{(n+1)(\xi_1-x_0)^n}
+ &=\frac{R'_n(\xi_1)-R'_n(x_0)}{(n+1)(\xi_1-x_0)^n-0}\\
+ &=\frac{R''_n(\xi_2)}{(n+1)n(\xi_2-x_0)^{n-1}}
+ \quad\text{（$\xi_2$ 在 $x_0$ 与 $\xi_1$ 之间）}.
+\end{aligned}
+\]
+照此方法继续做下去，经过 $(n+1)$ 次后，得
+\[
+\frac{R_n(x)}{(x-x_0)^{n+1}}=\frac{R_n^{(n+1)}(\xi)}{(n+1)!}
+\quad\text{（$\xi$ 在 $x_0$ 与 $\xi_n$ 之间，因而也在 $x_0$ 与 $x$ 之间）}.
+\]
+注意到 $R_n^{(n+1)}(x)=f^{(n+1)}(x)$（因 $p_n^{(n+1)}(x)=0$），则由上式得
+\[
+R_n(x)=\frac{f^{(n+1)}(\xi)}{(n+1)!}(x-x_0)^{n+1}
+\quad\text{（$\xi$ 在 $x_0$ 与 $x$ 之间）},
+\]
+定理证毕．
+\end{proof}
+
+公式\eqref{u_c3s3_form05}称为 $f(x)$ 在 $x_0$ 处（或按 $(x-x_0)$ 的幂展开）的带有拉格朗日余项的 $n$ 阶\CJKunderwave{泰勒公式}，而 $R_n(x)$ 的表达式\eqref{u_c3s3_form06}称为\CJKunderwave{拉格朗日余项}．
+
+当 $n=0$ 时，泰勒公式\eqref{u_c3s3_form05}变成拉格朗日中值公式
+\[
+f(x)=f(x_0)+f'(\xi)(x-x_0)\quad\text{（$\xi$ 在 $x_0$ 与 $x$ 之间）}.
+\]
+因此，\hyperref[u_c3s3_taylor_lagrange]{泰勒中值定理~\ref*{u_c3s3_taylor_lagrange}}是\hyperref[u_c3s1_lagrange]{拉格朗日中值定理}的推广．
+
+由\hyperref[u_c3s3_taylor_lagrange]{泰勒中值定理~\ref*{u_c3s3_taylor_lagrange}}可知，以多项式 $p_n(x)$ 近似表达函数 $f(x)$ 时，其误差为 $|R_n(x)|$．如果对于某个固定的 $n$，当 $x\in U(x_0)$ 时，$|f^{(n+1)}(x)|\le M$，那么有估计式
+\begin{equation}
+|R_n(x)|=\left|\frac{f^{(n+1)}(\xi)}{(n+1)!}(x-x_0)^{n+1}\right|
+ \le\frac M{(n+1)!}|x-x_0|^{n+1}
+\tag{3-7}\label{u_c3s3_form07}
+\end{equation}
+
+在泰勒公式\eqref{u_c3s3_form03}中，如果取 $x_0=0$，那么有带有佩亚诺余项的\CJKunderwave{麦克劳林}\newline\CJKunderwave{（Maclaurin）公式}
+\begin{equation}
+f(x)=f(0)+f'(0)x+\cdots+\frac{f^{(n)}(0)}{n!}x^n+o(x^n).
+\tag{3-8}\label{u_c3s3_form08}
+\end{equation}
+
+在泰勒公式\eqref{u_c3s3_form05}中，如果取 $x_0=0$，那么 $\xi$ 在 $0$ 与 $x$ 之间．因此可以令 $\xi=\theta x$（$0<\theta<1$），从而泰勒公式\eqref{u_c3s3_form05}变成较简单的形式，即所谓带有拉格朗日余项的麦克劳林公式
+\begin{equation}
+\begin{aligned}
+f(x)={}&f(0)+f'(0)x+\frac{f''(0)}{2!}x^2+\cdots+\frac{f^{(n)}(0)}{n!}x^n+\\
+ &\frac{f^{(n+1)}(\theta x)}{(n+1)!}x^{n+1}\quad(0<\theta<1).
+\end{aligned}
+\tag{3-9}\label{u_c3s3_form09}
+\end{equation}
+
+由\eqref{u_c3s3_form08}或\eqref{u_c3s3_form09}可得近似公式
+

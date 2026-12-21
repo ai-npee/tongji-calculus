@@ -1,5 +1,5 @@
 \NeedsTeXFormat{LaTeX2e}
-\ProvidesPackage{book-project-info}[2026/12/21 Book-end open-source and discussion leaf]
+\ProvidesPackage{book-project-info}[2026/12/21 Unnumbered front open-source and discussion leaf]
 % Load after the book's geometry, fonts, TikZ and hyperref; do not change the body.
 \InputIfFileExists{book-project-info-target.tex}{}{%
   \PackageError{book-project-info}{Missing book-project-info-target.tex}{}}
@@ -18,9 +18,14 @@
 \newsavebox{\BookInfoRepoBlock}
 \newcommand\BookInfoBareURL[1]{\edef\BookInfoShowBare{\noexpand\nolinkurl{#1}}\BookInfoShowBare}
 \newcommand\BookInfoURLLink[1]{\edef\BookInfoShowLink{\noexpand\href{#1}{\noexpand\nolinkurl{#1}}}\BookInfoShowLink}
-\newcommand\BookProjectInfo{%
+\newcount\BookInfoResumePage
+\newcommand\BookProjectInfo[1][0bp]{%
  \clearpage
- % \newgeometry affects only this last leaf; the original paper dimensions remain in force.
+ % Save the current layout before the information leaf, not just the initial geometry.
+ % The column height and page-builder reset must survive until the next real shipout.
+ \BookInfoResumePage=\value{page}\relax
+ \savegeometry{book-project-info-resume}%
+ % \newgeometry applies only to the information leaf, not the paper dimensions.
  \newgeometry{left=23mm,right=23mm,top=68mm,bottom=24mm}%
  \begingroup
  \normalfont\BookInfoLatin\BookInfoBodyFamily
@@ -41,7 +46,7 @@
  \end{minipage}
  \end{lrbox}
  \href{\BookInfoRepoURL}{\XeTeXLinkBox{\usebox{\BookInfoRepoBlock}}}\par
- \vspace{10.0mm}
+ \vspace{\dimexpr10mm+#1\relax}
  \href{\BookInfoJoinURL}{\XeTeXLinkBox{\input{book-info-qq-vector.tex}}}\par
  \vspace{2.6mm}
  {\color{BookInfoText}\fontsize{12bp}{16bp}\selectfont QQ群号：\BookInfoQQGroup\par}
@@ -49,5 +54,6 @@
  {\color{BookInfoLink}\fontsize{10.5bp}{14bp}\selectfont\BookInfoURLLink{\BookInfoJoinURL}\par}
  \clearpage
  \endgroup
- \restoregeometry
+ \loadgeometry{book-project-info-resume}%
+ \setcounter{page}{\BookInfoResumePage}%
 }

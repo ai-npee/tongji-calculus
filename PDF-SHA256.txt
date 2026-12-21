@@ -1,4 +1,4 @@
-23db2fc9e9a5f41e9a8feeacabef99d35fa5358a32ece366ccfe4d5525ca9369  同济高等数学第七版上册.pdf
-be34387420e4d7553d725367dd2ebd126953d284b284740125cfc3ef10cf94f7  同济高等数学第七版下册.pdf
-54615defe80f236f2d4eb0ca0d2e8f7e1b6a7d8437e090d0e33455240bd41fdc  [做题本] 同济高等数学第七版上册.pdf
-a2f4bd9447e8ec238d1baec15253f79656d7b17d6b0567369db3dbf68ad674c9  [做题本] 同济高等数学第七版下册.pdf
+67b20c05971a91109147c8a1d97b86b45a9ab7f368a637c876ac3482198b9f83  同济大学《高等数学》（第7版）上册.pdf
+eca34d7d2fafdfe409667b3e1c03370e621298a31037897f733c7854a8392329  同济大学《高等数学》（第7版）下册.pdf
+8d2eb88df1e1f99facb4fcc9ed4a796270c58f585a2afe162e6418e84c722ffc  [做题本] 同济大学《高等数学》（第7版）上册.pdf
+8eaea6d7d2e9e204501d5b8f71c8ff7556003252049e1cf0e46dafce00aee918  [做题本] 同济大学《高等数学》（第7版）下册.pdf

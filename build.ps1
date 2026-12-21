@@ -12,8 +12,8 @@ $Mode = $Mode.ToLowerInvariant()
 $Root = (Resolve-Path -LiteralPath $PSScriptRoot).ProviderPath
 $Volumes = if ($Book -eq 'all') { @('upper','lower') } else { @($Book) }
 $Names = @{
-    book = @{upper='同济高等数学第七版上册.pdf';lower='同济高等数学第七版下册.pdf'}
-    workbook = @{upper='[做题本]同济高等数学第七版上册.pdf';lower='[做题本]同济高等数学第七版下册.pdf'}
+    book = @{upper='同济大学《高等数学》（第7版）上册.pdf';lower='同济大学《高等数学》（第7版）下册.pdf'}
+    workbook = @{upper='[做题本] 同济大学《高等数学》（第7版）上册.pdf';lower='[做题本] 同济大学《高等数学》（第7版）下册.pdf'}
 }
 $Entry = if ($Mode -eq 'book') { 'main.tex' } else { 'workbook.tex' }
 function Full-Path([string] $Base, [string] $Child) {

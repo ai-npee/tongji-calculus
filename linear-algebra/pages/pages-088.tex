@@ -1,0 +1,49 @@
+% Source page: pages-088
+如果向量组 \(A\) 中有某个向量能由其余 \(m-1\) 个向量线性表示，不妨设 \(\TJFMat a_m\) 能由 \(\TJFMat a_1,\allowbreak\dots,\allowbreak\TJFMat a_{m-1}\) 线性表示，即有 \(\lambda_1,\dots,\lambda_{m-1}\) 使
+\(\TJFMat a_m=\lambda_1\TJFMat a_1+\cdots+\lambda_{m-1}\TJFMat a_{m-1}\)，于是
+\[
+ \lambda_1\TJFMat a_1+\cdots+\lambda_{m-1}\TJFMat a_{m-1}+(-1)\TJFMat a_m=\TJFMat0,
+\]
+\noindent 因为 \(\lambda_1,\dots,\lambda_{m-1},-1\) 这 \(m\) 个数不全为 \(0\)（至少 \(-1\ne0\)），所以向量组 \(A\) 线性相关。
+
+向量组的线性相关与线性无关的概念也可移用于线性方程组。当方程组中有某个方程是其余方程的线性组合时，这个方程就是多余的，这时称方程组（各个方程）是线性相关的；当方程组中没有多余方程，就称该方程组（各个方程）线性无关（或线性独立）。显然，方程组 \(\TJFMat A\TJFMat x=\TJFMat b\) 线性相关的充分必要条件是矩阵 \(\TJFMat B=(\TJFMat A,\TJFMat b)\) 的行向量组线性相关。
+
+向量组 \(A:\TJFMat a_1,\TJFMat a_2,\dots,\TJFMat a_m\) 构成矩阵 \(\TJFMat A=(\TJFMat a_1,\TJFMat a_2,\dots,\TJFMat a_m)\)，向量组 \(A\) 线性相关，就是齐次线性方程组
+\[
+ x_1\TJFMat a_1+x_2\TJFMat a_2+\cdots+x_m\TJFMat a_m=\TJFMat0,
+\]
+\noindent 即 \(\TJFMat A\TJFMat x=\TJFMat0\) 有非零解。由上章\LARef{laCh03Thm04}{定理 4}，立即可得
+
+\begin{LATheorem}{th04s02t04}
+向量组 \(A:\TJFMat a_1,\TJFMat a_2,\dots,\TJFMat a_m\) 线性相关的充分必要条件是它所构成的矩阵 \(\TJFMat A=(\TJFMat a_1,\TJFMat a_2,\dots,\TJFMat a_m)\) 的秩小于向量个数 \(m\)；向量组 \(A\) 线性无关的充分必要条件是 \(R(\TJFMat A)=m\)。
+\end{LATheorem}
+
+\begin{LAExample}{ex04e04}
+试讨论 \(n\) 维单位坐标向量组的线性相关性。
+\begin{LASolution}[sol04e04]
+\(n\) 维单位坐标向量组构成的矩阵
+\[
+ \TJFMat E=(\TJFMat e_1,\TJFMat e_2,\dots,\TJFMat e_n)
+\]
+\noindent 是 \(n\) 阶单位矩阵。由 \(\lvert\TJFMat E\rvert=1\ne0\)，知 \(R(\TJFMat E)=n\)，即 \(R(\TJFMat E)\) 等于向量组中向量个数，故由\LARef{th04s02t04}{定理 4}知此向量组是线性无关的。
+\end{LASolution}
+\end{LAExample}
+
+\begin{LAExample}{ex04e05}
+已知
+\[
+ \TJFMat a_1=\begin{pmatrix}1\\1\\1\end{pmatrix},\quad
+ \TJFMat a_2=\begin{pmatrix}0\\2\\5\end{pmatrix},\quad
+ \TJFMat a_3=\begin{pmatrix}2\\4\\7\end{pmatrix},
+\]
+\noindent 试讨论向量组 \(\TJFMat a_1,\TJFMat a_2,\TJFMat a_3\) 及向量组 \(\TJFMat a_1,\TJFMat a_2\) 的线性相关性。
+\begin{LASolution}[sol04e05]
+对矩阵 \((\TJFMat a_1,\TJFMat a_2,\TJFMat a_3)\) 施行初等行变换变成行阶梯形矩阵，即可同时看出矩阵 \((\TJFMat a_1,\allowbreak\TJFMat a_2,\allowbreak\TJFMat a_3)\) 及 \((\TJFMat a_1,\TJFMat a_2)\) 的秩，利用\LARef{th04s02t04}{定理 4}即可得出结论。
+\[
+ (\TJFMat a_1,\TJFMat a_2,\TJFMat a_3)=\begin{pmatrix}1&0&2\\1&2&4\\1&5&7\end{pmatrix}
+ \LARowOp[r_3-r_1]{r_2-r_1}
+ \begin{pmatrix}1&0&2\\0&2&2\\0&5&5\end{pmatrix}
+ \LARowOp{r_3-\frac52r_2}
+ \begin{pmatrix}1&0&2\\0&2&2\\0&0&0\end{pmatrix},
+\]
+% The example-5 conclusion continues on pages-089.

@@ -1,0 +1,41 @@
+%! source: pages-120
+\LASection{方阵的特征值与特征向量}{sec05s02}
+
+工程技术中的一些问题，如振动问题和稳定性问题，常可归结为求一个方阵的特征值和特征向量的问题。数学中诸如方阵的对角化及解微分方程组等问题，也都要用到特征值的理论。
+
+\begin{LADefinition}{def05d06}
+设 \(\LAV A\) 是 \(n\) 阶矩阵，如果数 \(\lambda\) 和 \(n\) 维非零列向量 \(\LAV x\) 使关系式
+\begin{equation}\label{eq05e01}
+  \LAV A\LAV x=\lambda\LAV x
+\end{equation}
+\noindent 成立，那么，这样的数 \(\lambda\) 称为矩阵 \(\LAV A\) 的\LATerm{特征值}，非零向量 \(\LAV x\) 称为 \(\LAV A\) 的对应于特征值 \(\lambda\) 的\LATerm{特征向量}。
+\end{LADefinition}
+
+\LARef{eq05e01}{（1）}式也可写成
+\[
+ (\LAV A-\lambda\LAV E)\LAV x=\LAV 0,
+\]
+\noindent 这是 \(n\) 个未知数 \(n\) 个方程的齐次线性方程组，它有非零解的充分必要条件是系数行列式
+\[
+ \lvert\LAV A-\lambda\LAV E\rvert=0,
+\]
+\noindent 即
+\[
+ \begin{vmatrix}
+  a_{11}-\lambda &a_{12}&\cdots&a_{1n}\\
+  a_{21}&a_{22}-\lambda&\cdots&a_{2n}\\
+  \vdots&\vdots&&\vdots\\
+  a_{n1}&a_{n2}&\cdots&a_{nn}-\lambda
+ \end{vmatrix}=0.
+\]
+
+上式是以 \(\lambda\) 为未知数的一元 \(n\) 次方程，称为矩阵 \(\LAV A\) 的\LATerm{特征方程}，其左端 \(\lvert\LAV A-\lambda\LAV E\rvert\) 是 \(\lambda\) 的 \(n\) 次多项式，记作 \(f(\lambda)\)，称为矩阵 \(\LAV A\) 的\LATerm{特征多项式}。显然，\(\LAV A\) 的特征值就是特征方程的解。特征方程在复数范围内恒有解，其个数为方程的次数（重根按重数计算），因此，\(n\) 阶矩阵 \(\LAV A\) 在复数范围内有 \(n\) 个特征值。
+
+设 \(n\) 阶矩阵 \(\LAV A=(a_{ij})\) 的特征值为 \(\lambda_1,\lambda_2,\cdots,\lambda_n\)，不难证明\footnote{\(f(\lambda)=(\lambda_1-\lambda)(\lambda_2-\lambda)\cdots(\lambda_n-\lambda)\)，其中 \(\lambda^0\) 和 \(\lambda^{n-1}\) 的系数依次为 \(\lambda_1\lambda_2\cdots\lambda_n\) 和 \((-1)^{n-1}(\lambda_1+\lambda_2+\cdots+\lambda_n)\)，故只需证明多项式 \(\lvert\LAV A-\lambda\LAV E\rvert\) 中 \(\lambda^0\) 和 \(\lambda^{n-1}\) 的系数依次为 \(\lvert\LAV A\rvert\) 和 \((-1)^{n-1}(a_{11}+a_{22}+\cdots+a_{nn})\)。}
+\begin{LAObservations}
+\item\label{obs05s02trace} \(\lambda_1+\lambda_2+\cdots+\lambda_n=a_{11}+a_{22}+\cdots+a_{nn}\)；
+\item\label{obs05s02prod} \(\lambda_1\lambda_2\cdots\lambda_n=\lvert\LAV A\rvert\)。
+\end{LAObservations}
+\noindent 由\LARef{obs05s02prod}{（ii）}可知 \(\LAV A\) 是可逆矩阵的充分必要条件是它的 \(n\) 个特征值全不为零。
+
+设 \(\lambda=\lambda_i\) 为矩阵 \(\LAV A\) 的一个特征值，则由方程

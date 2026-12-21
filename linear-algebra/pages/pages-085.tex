@@ -1,0 +1,49 @@
+% Source page: pages-085
+\begin{LAExample}{ex04e01}
+设
+\[
+ \TJFMat a_1=\begin{pmatrix}1\\1\\2\\2\end{pmatrix},\quad
+ \TJFMat a_2=\begin{pmatrix}1\\2\\1\\3\end{pmatrix},\quad
+ \TJFMat a_3=\begin{pmatrix}1\\-1\\4\\0\end{pmatrix},\quad
+ \TJFMat b=\begin{pmatrix}1\\0\\3\\1\end{pmatrix},
+\]
+\noindent 证明向量 \(\TJFMat b\) 能由向量组 \(\TJFMat a_1,\TJFMat a_2,\TJFMat a_3\) 线性表示，并求出表示式。
+\begin{LASolution}[sol04e01]
+根据\LARef{th04s01t01}{定理 1}，要证矩阵 \(\TJFMat A=(\TJFMat a_1,\TJFMat a_2,\TJFMat a_3)\) 与 \(\TJFMat B=(\TJFMat A,\TJFMat b)\) 的秩相等。为此，把 \(\TJFMat B\) 化成行最简形矩阵：
+\[
+ \TJFMat B=
+ \begin{pmatrix}1&1&1&1\\1&2&-1&0\\2&1&4&3\\2&3&0&1\end{pmatrix}
+ \LARowOp[r_4-2r_1]{\substack{r_2-r_1\\r_3-2r_1}}
+ \begin{pmatrix}1&1&1&1\\0&1&-2&-1\\0&-1&2&1\\0&1&-2&-1\end{pmatrix}
+ \overset r\sim
+ \begin{pmatrix}1&0&3&2\\0&1&-2&-1\\0&0&0&0\\0&0&0&0\end{pmatrix},
+\]
+\noindent 可见，\(R(\TJFMat A)=R(\TJFMat B)\)，因此，向量 \(\TJFMat b\) 能由向量组 \(\TJFMat a_1,\TJFMat a_2,\TJFMat a_3\) 线性表示。
+
+由上述行最简形矩阵，可得方程
+\((\TJFMat a_1,\TJFMat a_2,\TJFMat a_3)\begin{pmatrix}x_1\\x_2\\x_3\end{pmatrix}=\TJFMat b\) 的通解为
+\[
+ \begin{pmatrix}x_1\\x_2\\x_3\end{pmatrix}
+ =c\begin{pmatrix}-3\\2\\1\end{pmatrix}+\begin{pmatrix}2\\-1\\0\end{pmatrix}
+ =\begin{pmatrix}-3c+2\\2c-1\\c\end{pmatrix},
+\]
+\noindent 其中 \(c\) 可任意取值，从而得表示式
+\[
+ \TJFMat b=(\TJFMat a_1,\TJFMat a_2,\TJFMat a_3)\begin{pmatrix}x_1\\x_2\\x_3\end{pmatrix}
+ =(-3c+2)\TJFMat a_1+(2c-1)\TJFMat a_2+c\TJFMat a_3.
+\]
+\end{LASolution}
+\end{LAExample}
+
+\begin{LAExample}{ex04e02}
+设
+\[
+ \TJFMat a_1=\begin{pmatrix}1\\-1\\1\\-1\end{pmatrix},\quad
+ \TJFMat a_2=\begin{pmatrix}3\\1\\1\\3\end{pmatrix},\quad
+ \TJFMat b_1=\begin{pmatrix}2\\0\\1\\1\end{pmatrix},\quad
+ \TJFMat b_2=\begin{pmatrix}1\\1\\0\\2\end{pmatrix},\quad
+ \TJFMat b_3=\begin{pmatrix}3\\-1\\2\\0\end{pmatrix},
+\]
+\noindent 证明向量组 \(\TJFMat a_1,\TJFMat a_2\) 与向量组 \(\TJFMat b_1,\TJFMat b_2,\TJFMat b_3\) 等价。
+\begin{LAProof}[proof04e02]
+记 \(\TJFMat A=(\TJFMat a_1,\TJFMat a_2)\)，\(\TJFMat B=(\TJFMat b_1,\TJFMat b_2,\TJFMat b_3)\)。根据\LARef{cor04s01t02}{定理 2 的推论}，只要证 \(R(\TJFMat A)=R(\TJFMat B)=R(\TJFMat A,\TJFMat B)\)。为此把矩阵 \((\TJFMat A,\TJFMat B)\) 化成行阶梯形矩阵：

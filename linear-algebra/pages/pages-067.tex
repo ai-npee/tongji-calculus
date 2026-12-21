@@ -1,0 +1,41 @@
+% Source page: pages-067
+\begin{LALemma}{laCh03RankLemma}
+设 \(\TJFMat A\overset r\sim\TJFMat B\)，则 \(\TJFMat A\) 与 \(\TJFMat B\) 中非零子式的最高阶数相等。
+\begin{LAProof}[laCh03ProofRankLemma]
+先证 \(\TJFMat B\) 是 \(\TJFMat A\) 经过一次初等行变换而得的情形。
+
+设 \(D\) 是 \(\TJFMat A\) 中的 \(r\) 阶非零子式。当 \(\TJFMat A\LARowOp{r_i\leftrightarrow r_j}\TJFMat B\) 或 \(\TJFMat A\LARowOp{r_i\times k}\TJFMat B\) 时，在 \(\TJFMat B\) 中总能找到与 \(D\) 相对应的 \(r\) 阶子式 \(D_1\)，由于 \(D_1=D\) 或 \(D_1=-D\) 或 \(D_1=kD\)，因此 \(D_1\ne0\)。
+
+当 \(\TJFMat A\LARowOp{r_i+kr_j}\TJFMat B\) 时，因为对于作变换 \(r_i\leftrightarrow r_j\) 时结论成立，所以只需考虑 \(\TJFMat A\LARowOp{r_1+kr_2}\TJFMat B\) 这一特殊情形。分两种情形讨论：\TJFCirc{1} \(D\) 不包含 \(\TJFMat A\) 的第 \(1\) 行，这时 \(D\) 也是 \(\TJFMat B\) 的 \(r\) 阶非零子式；\TJFCirc{2} \(D\) 包含 \(\TJFMat A\) 的第 \(1\) 行，这时把 \(\TJFMat B\) 中与 \(D\) 对应的 \(r\) 阶子式 \(D_1\) 记作
+\[
+ D_1=\begin{vmatrix}r_1+kr_2\\r_p\\\vdots\\r_q\end{vmatrix}
+ =\begin{vmatrix}r_1\\r_p\\\vdots\\r_q\end{vmatrix}
+ +k\begin{vmatrix}r_2\\r_p\\\vdots\\r_q\end{vmatrix}=D+kD_2,
+\]
+\noindent 若 \(p=2\)，则 \(D_1=D\ne0\)；若 \(p\ne2\)，则 \(D_2\) 也是 \(\TJFMat B\) 的 \(r\) 阶子式，由 \(D_1-kD_2=D\ne0\)，知 \(D_1\) 与 \(D_2\) 不同时为 \(0\)。总之，\(\TJFMat B\) 中存在 \(r\) 阶非零子式 \(D_1\) 或 \(D_2\)。
+
+记 \(\TJFMat A\) 和 \(\TJFMat B\) 中非零子式的最高阶数分别为 \(s\) 和 \(t\)，那么上述表明 \(s\leq t\)。因 \(\TJFMat A\) 经一次初等行变换成为 \(\TJFMat B\)，\(\TJFMat B\) 也就可经一次初等行变换成为 \(\TJFMat A\)，故又有 \(t\leq s\)，于是 \(s=t\)。
+
+经一次初等行变换结论成立，即可知经有限次初等行变换结论也成立。\LAProofEnd
+\end{LAProof}
+\end{LALemma}
+
+现在可以回答本节一开始提出的问题了。
+
+设 \(\TJFMat C\) 是任一与 \(\TJFMat B\) 行等价的行阶梯形矩阵，由\LARef{laCh03RankLemma}{引理}，\(\TJFMat C\) 中非零子式的最高阶数应与 \(\TJFMat B_4\) 中非零子式的最高阶数相同，即 \(\TJFMat C\) 有且仅有 \(3\) 个非零行。
+
+值得注意的是上面的讨论中，关心的并不是非零子式（作为行列式）本身，而是它的阶数，尤其是非零子式的最高阶数。由此给出矩阵的秩的定义：
+
+\begin{LADefinition}{laCh03Def05}
+设在矩阵 \(\TJFMat A\) 中有一个不等于 \(0\) 的 \(r\) 阶子式 \(D\)，且所有 \(r+1\) 阶子式（如果存在的话）全等于 \(0\)，那么 \(D\) 称为矩阵 \(\TJFMat A\) 的\LATerm{最高阶非零子式}，数 \(r\) 称为\LATerm{矩阵 \(\TJFMat A\) 的秩}，记作 \(R(\TJFMat A)\)。并规定零矩阵的秩等于 \(0\)。
+\end{LADefinition}
+
+由行列式的性质可知，在 \(\TJFMat A\) 中当所有 \(r+1\) 阶子式全等于 \(0\) 时，所有高于 \(r+1\) 阶的子式也全等于 \(0\)，因此把 \(r\) 阶非零子式称为最高阶非零子式，而 \(\TJFMat A\) 的秩 \(R(\TJFMat A)\) 就是 \(\TJFMat A\) 的非零子式的最高阶数。
+
+由于 \(R(\TJFMat A)\) 是 \(\TJFMat A\) 的非零子式的最高阶数，因此，若矩阵 \(\TJFMat A\) 中有某个 \(s\) 阶子式不为 \(0\)，则 \(R(\TJFMat A)\geq s\)；若 \(\TJFMat A\) 中所有 \(t\) 阶子式全为 \(0\)，则 \(R(\TJFMat A)<t\)。
+
+显然，若 \(\TJFMat A\) 为 \(m\times n\) 矩阵，则 \(0\leq R(\TJFMat A)\leq\min\{m,n\}\)。
+
+由于行列式与其转置行列式相等，因此 \(\TJFMat A^{\mathrm T}\) 的子式与 \(\TJFMat A\) 的子式对应相等，从而 \(R(\TJFMat A^{\mathrm T})=R(\TJFMat A)\)。
+
+对于 \(n\) 阶矩阵 \(\TJFMat A\)，由于 \(\TJFMat A\) 的 \(n\) 阶子式只有一个 \(\lvert\TJFMat A\rvert\)，故当 \(\lvert\TJFMat A\rvert\ne0\) 时 \(R(\TJFMat A)=n\)，当 \(\lvert\TJFMat A\rvert=0\) 时 \(R(\TJFMat A)<n\)。可见可逆矩阵的秩等于矩阵的阶数，不可逆矩阵的秩

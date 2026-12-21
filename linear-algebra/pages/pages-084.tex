@@ -1,0 +1,39 @@
+% Source page: pages-084
+\[
+ \begin{pmatrix}\TJFMat\gamma_1^{\mathrm T}\\\TJFMat\gamma_2^{\mathrm T}\\\vdots\\\TJFMat\gamma_m^{\mathrm T}\end{pmatrix}
+ =
+ \begin{pmatrix}a_{11}&a_{12}&\cdots&a_{1l}\\a_{21}&a_{22}&\cdots&a_{2l}\\
+   \vdots&\vdots&&\vdots\\a_{m1}&a_{m2}&\cdots&a_{ml}\end{pmatrix}
+ \begin{pmatrix}\TJFMat\beta_1^{\mathrm T}\\\TJFMat\beta_2^{\mathrm T}\\\vdots\\\TJFMat\beta_l^{\mathrm T}\end{pmatrix}.
+\]
+设矩阵 \(\TJFMat A\) 与 \(\TJFMat B\) 行等价，即矩阵 \(\TJFMat A\) 经初等行变换变成矩阵 \(\TJFMat B\)，则 \(\TJFMat B\) 的每个行向量都是 \(\TJFMat A\) 的行向量组的线性组合，即 \(\TJFMat B\) 的行向量组能由 \(\TJFMat A\) 的行向量组线性表示。由于初等变换可逆，知矩阵 \(\TJFMat B\) 亦可经初等行变换变为 \(\TJFMat A\)，从而 \(\TJFMat A\) 的行向量组也能由 \(\TJFMat B\) 的行向量组线性表示。于是 \(\TJFMat A\) 的行向量组与 \(\TJFMat B\) 的行向量组等价。
+
+类似可知，若矩阵 \(\TJFMat A\) 与 \(\TJFMat B\) 列等价，则 \(\TJFMat A\) 的列向量组与 \(\TJFMat B\) 的列向量组等价。
+
+向量组的线性组合、线性表示及等价等概念，也可移用于线性方程组：对方程组 \(A\) 的各个方程作线性运算所得到的一个方程就称为方程组 \(A\) 的一个线性组合；若方程组 \(B\) 的每个方程都是方程组 \(A\) 的线性组合，就称方程组 \(B\) 能由方程组 \(A\) 线性表示，这时方程组 \(A\) 的解一定是方程组 \(B\) 的解；若方程组 \(A\) 与方程组 \(B\) 能相互线性表示，就称这两个方程组可互推，可互推的线性方程组一定同解。
+
+按\LARef{def04s01d03}{定义 3}，向量组 \(B:\TJFMat b_1,\TJFMat b_2,\dots,\TJFMat b_l\) 能由向量组 \(A:\TJFMat a_1,\TJFMat a_2,\dots,\TJFMat a_m\) 线性表示，其含义是存在矩阵 \(\TJFMat K_{m\times l}\)，使 \((\TJFMat b_1,\dots,\TJFMat b_l)=(\TJFMat a_1,\dots,\TJFMat a_m)\TJFMat K\)，也就是矩阵方程
+\[
+ (\TJFMat a_1,\TJFMat a_2,\dots,\TJFMat a_m)\TJFMat X=(\TJFMat b_1,\TJFMat b_2,\dots,\TJFMat b_l)
+\]
+\noindent 有解。由上章\LARef{laCh03Thm06}{定理 6}，立即可得
+
+\begin{LATheorem}{th04s01t02}
+向量组 \(B:\TJFMat b_1,\TJFMat b_2,\dots,\TJFMat b_l\) 能由向量组 \(A:\TJFMat a_1,\TJFMat a_2,\dots,\TJFMat a_m\) 线性表示的充分必要条件是矩阵 \(\TJFMat A=(\TJFMat a_1,\TJFMat a_2,\dots,\TJFMat a_m)\) 的秩等于矩阵 \((\TJFMat A,\TJFMat B)=(\TJFMat a_1,\dots,\TJFMat a_m,\TJFMat b_1,\dots,\TJFMat b_l)\) 的秩，即 \(R(\TJFMat A)=R(\TJFMat A,\TJFMat B)\)。
+\end{LATheorem}
+
+\begin{LACorollary}{cor04s01t02}
+向量组 \(A:\TJFMat a_1,\TJFMat a_2,\dots,\TJFMat a_m\) 与向量组 \(B:\TJFMat b_1,\TJFMat b_2,\dots,\TJFMat b_l\) 等价的充分必要条件是
+\[
+ R(\TJFMat A)=R(\TJFMat B)=R(\TJFMat A,\TJFMat B),
+\]
+\noindent 其中 \(\TJFMat A\) 和 \(\TJFMat B\) 是向量组 \(A\) 和 \(B\) 所构成的矩阵。
+\begin{LAProof}[proof04s01cor02]
+因向量组 \(A\) 与向量组 \(B\) 能相互线性表示，依据\LARef{th04s01t02}{定理 2}，知它们等价的充分必要条件是
+\[
+ R(\TJFMat A)=R(\TJFMat A,\TJFMat B)\quad\text{且}\quad R(\TJFMat B)=R(\TJFMat B,\TJFMat A),
+\]
+\noindent 而 \(R(\TJFMat A,\TJFMat B)=R(\TJFMat B,\TJFMat A)\)，合起来即得充分必要条件为
+\begin{equation*}R(\TJFMat A)=R(\TJFMat B)=R(\TJFMat A,\TJFMat B).\TJFProofOnLine\end{equation*}
+\end{LAProof}
+\end{LACorollary}

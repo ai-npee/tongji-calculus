@@ -1,0 +1,60 @@
+%! source: pages-135
+\[
+ \LACol{x_1\\x_2\\x_3}=
+ \LAMat{-\dfrac{1}{\sqrt3}&-\dfrac{1}{\sqrt2}&\dfrac{1}{\sqrt6}\\[2.5pt]\noalign{\vskip 2.4bp}
+        -\dfrac{1}{\sqrt3}&\dfrac{1}{\sqrt2}&\dfrac{1}{\sqrt6}\\[2.5pt]\noalign{\vskip 2.4bp}
+         \dfrac{1}{\sqrt3}&0&\dfrac{2}{\sqrt6}}\LACol{y_1\\y_2\\y_3},
+\]
+\noindent 把二次型 \(f\) 化成标准形
+\[
+   f=-2y_1^2+y_2^2+y_3^2.
+\]
+
+如果要把二次型 \(f\) 化成规范形，只需令
+\[
+  \LASystem{y_1&=\dfrac{1}{\sqrt2}z_1,\\
+            y_2&=\hphantom{\dfrac{1}{\sqrt2}}z_2,\\
+            y_3&=\hphantom{\dfrac{1}{\sqrt2}}z_3,}
+\]
+\noindent 即得 \(f\) 的规范形
+\[
+   f=-z_1^2+z_2^2+z_3^2.
+\]
+\end{LASolution}
+\end{LAExample}
+
+\LASection{用配方法化二次型成标准形}{sec05s06}
+
+用正交变换化二次型成标准形，具有保持几何形状不变的优点。如果不限于用正交变换，那么还可以有多种方法（对应有多个可逆的线性变换）把二次型化成标准形。这里只介绍拉格朗日配方法，下面举例来说明这种方法。
+
+\begin{LAExample}{ex05s06e15}
+化二次型
+\[
+  f=x_1^2+2x_2^2+5x_3^2+2x_1x_2+2x_1x_3+6x_2x_3
+\]
+\noindent 成标准形，并求所用的变换矩阵。
+\begin{LASolution}[sol05s06e15]
+由于 \(f\) 中含变量 \(x_1\) 的平方项，故把含 \(x_1\) 的项归并起来，配方可得
+\[
+ \begin{aligned}
+  f&=x_1^2+2x_1x_2+2x_1x_3+2x_2^2+5x_3^2+6x_2x_3\\
+   &=(x_1+x_2+x_3)^2-x_2^2-x_3^2-2x_2x_3+2x_2^2+5x_3^2+6x_2x_3\\
+   &=(x_1+x_2+x_3)^2+x_2^2+4x_2x_3+4x_3^2,
+ \end{aligned}
+\]
+\noindent 上式右端除第一项外已不再含 \(x_1\)。继续配方，可得
+\[
+  f=(x_1+x_2+x_3)^2+(x_2+2x_3)^2.
+\]
+
+令 \(\LASystem{y_1&=x_1+x_2+x_3,\\y_2&=\phantom{x_1+{}}x_2+2x_3,\\
+  y_3&=\phantom{x_1+x_2+{}}x_3,}\)
+即 \(\LASystem{x_1&=y_1-y_2+y_3,\\x_2&=\phantom{y_1-{}}y_2-2y_3,\\
+  x_3&=\phantom{y_1-y_2+{}}y_3,}\)
+就把 \(f\) 化成标准形（规范形）\(f=y_1^2+y_2^2\)，所用变换矩阵为
+\[
+  \LAV C=\LAMat{1&-1&1\\0&1&-2\\0&0&1}
+    \quad(\lvert\LAV C\rvert=1\ne0).
+\]
+\end{LASolution}
+\end{LAExample}

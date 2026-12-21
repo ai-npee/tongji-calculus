@@ -1,0 +1,53 @@
+% Source page: pages-061
+\noindent 所有与 \(\TJFMat A\) 等价的矩阵组成一个集合，标准形 \(\TJFMat F\) 是这个集合中形状最简单的矩阵。
+
+矩阵的初等变换是矩阵的一种最基本的运算，为探讨它的应用，需要研究它的性质，下面介绍它的一个最基本的性质。
+
+\begin{LATheorem}{laCh03Thm01}
+设 \(\TJFMat A\) 与 \(\TJFMat B\) 为 \(m\times n\) 矩阵，那么
+\begin{LAObservations}
+\item \(\TJFMat A\overset{r}{\sim}\TJFMat B\) 的充分必要条件是存在 \(m\) 阶可逆矩阵 \(\TJFMat P\)，使 \(\TJFMat P\TJFMat A=\TJFMat B\)；
+\item \(\TJFMat A\overset{c}{\sim}\TJFMat B\) 的充分必要条件是存在 \(n\) 阶可逆矩阵 \(\TJFMat Q\)，使 \(\TJFMat A\TJFMat Q=\TJFMat B\)；
+\item \(\TJFMat A\sim\TJFMat B\) 的充分必要条件是存在 \(m\) 阶可逆矩阵 \(\TJFMat P\) 及 \(n\) 阶可逆矩阵 \(\TJFMat Q\)，使 \(\TJFMat P\TJFMat A\TJFMat Q=\TJFMat B\)。
+\end{LAObservations}
+\end{LATheorem}
+为证明\LARef{laCh03Thm01}{定理 \ref*{laCh03Thm01}}，我们引进初等矩阵的知识。
+
+\begin{LADefinition}{laCh03Def03}
+由单位矩阵 \(\TJFMat E\) 经过一次初等变换得到的矩阵称为\LATerm{初等矩阵}。
+\end{LADefinition}
+
+三种初等变换对应有三种初等矩阵。
+\begin{LAObservations}
+\item 把单位矩阵中第 \(i,j\) 两行对换（或第 \(i,j\) 两列对换），得初等矩阵
+\[
+ \TJFMat E(i,j)=
+ \TJGTaggedMatrix{
+ 1\&\&\&\&\&\&\&\&\&\&\\
+ \&\ddots\&\&\&\&\&\&\&\&\&\\
+ \&\&1\&\&\&\&\&\&\&\&\\
+ \&\&\&0\&\&\cdots\&\&1\&\&\&\\
+ \&\&\&\&1\&\&\&\&\&\&\\
+ \&\&\&\vdots\&\&\ddots\&\&\vdots\&\&\&\\
+ \&\&\&\&\&\&1\&\&\&\&\\
+ \&\&\&1\&\&\cdots\&\&0\&\&\&\\
+ \&\&\&\&\&\&\&\&1\&\&\\
+ \&\&\&\&\&\&\&\&\&\ddots\&\\
+ \&\&\&\&\&\&\&\&\&\&1\\
+ }{\TJGSideRow{4}{i}\TJGSideRow{8}{j}\TJGLowPunctuation{,}}
+\]
+\noindent 用 \(m\) 阶初等矩阵 \(\TJFMat E_m(i,j)\) 左乘矩阵 \(\TJFMat A=(a_{ij})_{m\times n}\)，得
+\[
+ \TJFMat E_m(i,j)\TJFMat A=
+ \TJGTaggedMatrix{
+   a_{11}\&a_{12}\&\cdots a_{1n}\\
+   \vdots\&\vdots\&\vdots\\
+   a_{j1}\&a_{j2}\&\cdots a_{jn}\\
+   \vdots\&\vdots\&\vdots\\
+   a_{i1}\&a_{i2}\&\cdots a_{in}\\
+   \vdots\&\vdots\&\vdots\\
+   a_{m1}\&a_{m2}\&\cdots a_{mn}\\
+ }{\TJGSideRow{3}{i}\TJGSideRow{5}{j}}.
+\]
+\noindent 其结果相当于对矩阵 \(\TJFMat A\) 施行第一种初等行变换：把 \(\TJFMat A\) 的第 \(i\) 行与第 \(j\) 行对换（\(r_i\)
+% The original parentheses and first elementary-transform item continue on pages-062.

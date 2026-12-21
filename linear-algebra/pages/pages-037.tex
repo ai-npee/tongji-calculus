@@ -1,0 +1,61 @@
+%! source: pages-037
+\begin{LAAlternativeSolutions}
+\begin{LAAlternativeSolution}{laCh02Sol08A}
+因为
+\[
+  \LAV A\LAV B=\LAMat{2&0&-1\\1&3&2}\LAMat{1&7&-1\\4&2&3\\2&0&1}
+               =\LAMat{0&14&-3\\17&13&10},
+\]
+\noindent 所以
+\[
+  (\LAV A\LAV B)^{\mathrm T}=\LAMat{0&17\\14&13\\-3&10}.
+\]
+\end{LAAlternativeSolution}
+\begin{LAAlternativeSolution}{laCh02Sol08B}
+\[
+  (\LAV A\LAV B)^{\mathrm T}=\LAV B^{\mathrm T}\LAV A^{\mathrm T}
+     =\LAMat{1&4&2\\7&2&0\\-1&3&1}\LAMat{2&1\\0&3\\-1&2}
+     =\LAMat{0&17\\14&13\\-3&10}.
+\]
+\end{LAAlternativeSolution}
+\end{LAAlternativeSolutions}
+\end{LAExample}
+
+设 \(\LAV A\) 为 \(n\) 阶方阵，如果满足 \(\LAV A^{\mathrm T}=\LAV A\)，即
+\[
+  a_{ij}=a_{ji}\quad(i,j=1,2,\cdots,n),
+\]
+\noindent 那么 \(\LAV A\) 称为\LATerm{对称矩阵}，简称\LATerm{对称阵}。对称矩阵的特点是：它的元素以对角线为对称轴对应相等。
+
+\begin{LAExample}{laCh02Ex09}
+设列矩阵 \(\LAV X=(x_1,x_2,\cdots,x_n)^{\mathrm T}\) 满足 \(\LAV X^{\mathrm T}\LAV X=1\)，\(\LAV E\) 为 \(n\) 阶单位矩阵，\(\LAV H=\LAV E-2\LAV X\LAV X^{\mathrm T}\)，证明 \(\LAV H\) 是对称矩阵，且 \(\LAV H\LAV H^{\mathrm T}=\LAV E\)。
+
+证明前先提醒读者注意：\(\LAV X^{\mathrm T}\LAV X=x_1^2+x_2^2+\cdots+x_n^2\) 是一阶方阵，也就是一个数，而 \(\LAV X\LAV X^{\mathrm T}\) 是 \(n\) 阶方阵。
+\begin{LAProof}[laCh02Sol09]
+因为
+\[
+ \LAV H^{\mathrm T}=(\LAV E-2\LAV X\LAV X^{\mathrm T})^{\mathrm T}
+  =\LAV E^{\mathrm T}-2(\LAV X\LAV X^{\mathrm T})^{\mathrm T}
+  =\LAV E-2\LAV X\LAV X^{\mathrm T}=\LAV H,
+\]
+\noindent 所以 \(\LAV H\) 是对称矩阵。
+\[
+ \begin{aligned}
+  \LAV H\LAV H^{\mathrm T}&=\LAV H^2=(\LAV E-2\LAV X\LAV X^{\mathrm T})^2
+    =\LAV E-4\LAV X\LAV X^{\mathrm T}+4(\LAV X\LAV X^{\mathrm T})(\LAV X\LAV X^{\mathrm T})\\
+   &=\LAV E-4\LAV X\LAV X^{\mathrm T}+4\LAV X(\LAV X^{\mathrm T}\LAV X)\LAV X^{\mathrm T}
+    =\LAV E-4\LAV X\LAV X^{\mathrm T}+4\LAV X\LAV X^{\mathrm T}=\LAV E.
+ \end{aligned}
+\]
+\end{LAProof}
+\end{LAExample}
+
+\LASubsection{方阵的行列式}{laSub020205}
+
+\begin{LADefinition}{laCh02Def06}
+由 \(n\) 阶方阵 \(\LAV A\) 的元素所构成的行列式（各元素的位置不变），称为\LATerm{方阵 \(\LAV A\) 的行列式}，记作 \(\det\LAV A\) 或 \(\lvert\LAV A\rvert\)。
+\end{LADefinition}
+
+应该注意，方阵与行列式是两个不同的概念，\(n\) 阶方阵是 \(n^2\) 个数按一定方式排成的数表，而 \(n\) 阶行列式则是这些数（也就是数表 \(\LAV A\)）按一定的运算法则所确定的一个数。
+
+由 \(\LAV A\) 确定 \(\lvert\LAV A\rvert\) 的这个运算满足下述运算规律（设 \(\LAV A,\LAV B\) 为 \(n\) 阶方阵，\(\lambda\) 为数）：

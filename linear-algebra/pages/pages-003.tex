@@ -1,0 +1,54 @@
+% Source page: pages-003
+\LASubsection{三阶行列式}{laSubSec010102}
+
+\begin{LADefinition}{laCh01Def01}
+设有 \(9\) 个数排成 \(3\) 行 \(3\) 列的数表
+\begin{equation}\label{laEqCh01TableThree}
+  \begin{matrix}
+    a_{11}&a_{12}&a_{13}\\
+    a_{21}&a_{22}&a_{23}\\
+    a_{31}&a_{32}&a_{33}\mathpunct{,}
+  \end{matrix}
+\end{equation}
+记
+\begingroup\medmuskip=2.0mu\thickmuskip=3.5mu
+\begin{align}
+ &\begin{vmatrix}
+    a_{11}&a_{12}&a_{13}\\
+    a_{21}&a_{22}&a_{23}\\
+    a_{31}&a_{32}&a_{33}
+  \end{vmatrix}\notag\\
+ &\enspace=a_{11}a_{22}a_{33}+a_{12}a_{23}a_{31}+a_{13}a_{21}a_{32}
+   -a_{11}a_{23}a_{32}-a_{12}a_{21}a_{33}-a_{13}a_{22}a_{31},
+   \label{laCh01EqDetThree}
+\end{align}
+\endgroup
+\eqref{laCh01EqDetThree}式称为数表\eqref{laEqCh01TableThree}所确定的三阶行列式．
+\end{LADefinition}
+
+上述定义表明三阶行列式含 \(6\) 项，每项均为不同行不同列的三个元素的乘积再冠以正负号，其规律遵循\LARef{laFigCh01DiagonalThree}{图~\ref*{laFigCh01DiagonalThree}}所示的对角线法则：图中有三条实线看做是平行于主对角线的连线，三条虚线看做是平行于副对角线的连线，实线上三元素的乘积冠正号，虚线上三元素的乘积冠负号．
+\LAPlaceFigure{laFigCh01DiagonalThree}{\input{pages/figures/figure-003-002}}{}
+
+\begin{LAExample}{laCh01Ex02}
+计算三阶行列式
+\[
+  D=\begin{vmatrix}
+    1&2&-4\\
+    -2&2&1\\
+    -3&4&-2
+  \end{vmatrix}.
+\]
+\begin{LASolution}
+按对角线法则，有
+\[
+  \begin{aligned}
+    D&=1\times2\times(-2)+2\times1\times(-3)+(-4)\times(-2)\times4-\\
+     &\quad 1\times1\times4-2\times(-2)\times(-2)-(-4)\times2\times(-3)\\
+     &=-4-6+32-4-8-24=-14.
+  \end{aligned}
+\]
+\end{LASolution}
+\end{LAExample}
+
+\begin{LAExample}{laCh01Ex03}
+求解方程

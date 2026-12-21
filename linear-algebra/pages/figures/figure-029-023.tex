@@ -1,0 +1,18 @@
+% Counterclockwise rotation, original Figure 2.3.
+\begin{tikzpicture}[x=12.7mm,y=12.7mm,>=Latex,font=\small]
+\coordinate (O) at (0,0);
+\coordinate (P) at (24:1.74);
+\coordinate (Q) at (67:1.74);
+\draw[->,line width=.45pt] (-.28,0)--(2.29,0) node[below left=-.3mm and -.1mm] {$x$};
+\draw[->,line width=.45pt] (0,-.27)--(0,1.92) node[left=1pt] {$y$};
+\draw[->,line width=.75pt] (O)--(P);
+\draw[->,line width=.75pt] (O)--(Q);
+\draw[densely dashed,line width=.47pt] (P) arc (24:67:1.74);
+\draw[->,line width=.42pt] (.72,0) arc (0:24:.72);
+\draw[->,line width=.42pt] (24:.62) arc (24:67:.62);
+\node at (10:.94) {$\theta$};
+\node at (48:.78) {$\varphi$};
+\node[below left,inner sep=1pt] at (O) {$O$};
+\node[right,inner sep=1pt] at (P) {$P$};
+\node[above,inner sep=1pt] at (Q) {$P_1$};
+\end{tikzpicture}

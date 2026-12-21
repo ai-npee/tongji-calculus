@@ -1,0 +1,48 @@
+% Source page: pages-052
+\begin{equation*}
+ \left\{\begin{aligned}
+  a_{11}x_1+a_{12}x_2+\cdots+a_{1n}x_n&=b_1,\\
+  a_{21}x_1+a_{22}x_2+\cdots+a_{2n}x_n&=b_2,\\
+  \dotsb\dotsb\dotsb\qquad\qquad&\\
+  a_{m1}x_1+a_{m2}x_2+\cdots+a_{mn}x_n&=b_m,
+ \end{aligned}\right.
+ \TJFTagSystem
+\end{equation*}
+\noindent 它的矩阵乘积形式为
+\begin{equation*}
+ \TJFMat A_{m\times n}\TJFMat x_{n\times1}=\TJFMat b_{m\times1}.
+ \TJFTagSystemProduct
+\end{equation*}
+\noindent 上式中，把 \(\TJFMat A\) 按列分块，把 \(\TJFMat x\) 按行分块，由分块矩阵的乘法有
+\[
+ (\TJFMat a_1,\TJFMat a_2,\dots,\TJFMat a_n)
+ \begin{pmatrix}x_1\\x_2\\\vdots\\x_n\end{pmatrix}=\TJFMat b,
+\]
+\noindent 即
+\begin{equation}\label{laCh02Eq10}
+ x_1\TJFMat a_1+x_2\TJFMat a_2+\cdots+x_n\TJFMat a_n=\TJFMat b.
+\end{equation}
+\noindent 其实把方程组 \TJFSystemRef\ 表成
+\[
+ \begin{pmatrix}a_{11}\\a_{21}\\\vdots\\a_{m1}\end{pmatrix}x_1+
+ \begin{pmatrix}a_{12}\\a_{22}\\\vdots\\a_{m2}\end{pmatrix}x_2+\cdots+
+ \begin{pmatrix}a_{1n}\\a_{2n}\\\vdots\\a_{mn}\end{pmatrix}x_n
+ =\begin{pmatrix}b_1\\b_2\\\vdots\\b_m\end{pmatrix}
+\]
+\noindent 也即是\eqref{laCh02Eq10}式。
+
+\TJFSystemRef、\TJFSystemProductRef 和\eqref{laCh02Eq10}是线性方程组\TJFSystemRef 的各种变形。今后，它们与\TJFSystemRef 将混同使用而不加区分，并都称为线性方程组或线性方程。解与解向量亦不加区别。
+
+\LAExerciseHeading{exercise_ch02}
+\begin{LAExercise}{ex_ch02_q01}
+计算下列乘积：
+\TJFPartsStart
+\TJFPair
+ { \(\begin{pmatrix}4&3&1\\1&-2&3\\5&7&0\end{pmatrix}
+        \begin{pmatrix}7\\2\\1\end{pmatrix}\)；}
+ { \((1,2,3)\begin{pmatrix}3\\2\\1\end{pmatrix}\)；}
+\TJFPair
+ { \(\begin{pmatrix}2\\1\\3\end{pmatrix}(-1,2)\)；}
+ { \(\begin{pmatrix}2&1&4&0\\1&-1&3&4\end{pmatrix}
+       \begin{pmatrix}1&3&1\\0&-1&2\\1&-3&1\\4&0&-2\end{pmatrix}\)；}
+% Same exercise owner continues on pages-053.

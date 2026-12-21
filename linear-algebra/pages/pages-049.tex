@@ -1,0 +1,44 @@
+%! source: pages-049
+\[
+ \begin{aligned}
+  \LAV A_1\LAV B_{11}+\LAV B_{21}
+    &=\LAMat{-1&2\\1&1}\LAMat{1&0\\-1&2}+\LAMat{1&0\\-1&-1}\\
+    &=\LAMat{-3&4\\0&2}+\LAMat{1&0\\-1&-1}=\LAMat{-2&4\\-1&1},\\
+  \LAV A_1+\LAV B_{22}
+    &=\LAMat{-1&2\\1&1}+\LAMat{4&1\\2&0}=\LAMat{3&3\\3&1},
+ \end{aligned}
+\]
+\noindent 于是
+\[
+  \LAV A\LAV B=\TLAChapterTwoBlockGrid{cccc}{5}{5}{3}{3}{1&0&1&0\\-1&2&0&1\\-2&4&3&3\\-1&1&3&1}.
+\]
+\end{LASolution}
+\end{LAExample}
+
+\item 设 \(\LAV A=\LAMat{\LAV A_{11}&\cdots&\LAV A_{1r}\\\vdots&&\vdots\\
+        \LAV A_{s1}&\cdots&\LAV A_{sr}}\)，则
+ \(\LAV A^{\mathrm T}=\LAMat{\LAV A_{11}^{\mathrm T}&\cdots&\LAV A_{s1}^{\mathrm T}\\
+      \vdots&&\vdots\\\LAV A_{1r}^{\mathrm T}&\cdots&\LAV A_{sr}^{\mathrm T}}\)。
+
+\item 设 \(\LAV A\) 为 \(n\) 阶方阵，若 \(\LAV A\) 的分块矩阵只有在对角线上有非零子块，其余子块都为零矩阵，且在对角线上的子块都是方阵，即
+\[
+   \LAV A=\LAMat{\LAV A_1&&&\LAV O\\
+        &\LAV A_2&&\\&&\ddots&\\\LAV O&&&\LAV A_s},
+\]
+\noindent 其中 \(\LAV A_i\)（\(i=1,2,\cdots,s\)）都是方阵，那么称 \(\LAV A\) 为\LATerm{分块对角矩阵}。
+\end{LAObservations}
+
+分块对角矩阵的行列式具有下述性质
+\[
+  \lvert\LAV A\rvert=\lvert\LAV A_1\rvert\lvert\LAV A_2\rvert\cdots\lvert\LAV A_s\rvert.
+\]
+\noindent 由此性质可知，若 \(\lvert\LAV A_i\rvert\ne0\)（\(i=1,2,\cdots,s\)），则 \(\lvert\LAV A\rvert\ne0\)，并有
+\[
+  \LAV A^{-1}=\LAMat{\LAV A_1^{-1}&&&\LAV O\\
+     &\LAV A_2^{-1}&&\\&&\ddots&\\\LAV O&&&\LAV A_s^{-1}}.
+\]
+
+\begin{LAExample}{laCh02Ex18}
+设 \(\LAV A=\LAMat{5&0&0\\0&3&1\\0&2&1}\)，求 \(\LAV A^{-1}\)。
+\begin{LASolution}[laCh02Sol18]
+因

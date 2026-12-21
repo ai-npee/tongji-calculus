@@ -1,0 +1,62 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{tongji-la-leaves}[2026/12/21 matrix and inline-list helpers for the Tongji algebra leaves]
+\RequirePackage{amsmath,amssymb,bm,enumitem}
+\providecommand{\LAV}[1]{\bm{#1}}
+\providecommand{\LACol}[1]{\begingroup\renewcommand{\arraystretch}{1.16}\begin{pmatrix}#1\end{pmatrix}\endgroup}
+\providecommand{\LAMat}[1]{\begingroup\renewcommand{\arraystretch}{1.10}\begin{pmatrix}#1\end{pmatrix}\endgroup}
+\providecommand{\LASystem}[1]{\left\{\begin{aligned}#1\end{aligned}\right.}
+\makeatletter
+\@ifundefined{LAParts}{%
+  \newenvironment{LAParts}[1][arabic]{%
+   \def\la@partmode{#1}\def\la@roman{roman}%
+   \ifx\la@partmode\la@roman
+      \begin{enumerate}[label=(\roman*),ref=(\roman*),leftmargin=0pt,itemindent=2em,labelsep=.45em,topsep=0pt,parsep=0pt,itemsep=0pt]
+   \else
+      \begin{enumerate}[label=(\arabic*),ref=(\arabic*),leftmargin=0pt,itemindent=2em,labelsep=.45em,topsep=0pt,parsep=0pt,itemsep=0pt]
+   \fi
+  }{\end{enumerate}}%
+}{}
+\makeatother
+
+\providecommand{\LACompactMath}[1]{%
+ \mathord{\hbox{\mathsurround=0pt\thinmuskip=1.5mu \medmuskip=2.7mu plus 1mu minus 1mu
+  \thickmuskip=3.2mu plus 1mu\relax $\displaystyle #1$}}}
+\makeatletter
+\@ifundefined{LAInlineParts}{%
+  \newcounter{lainlinepart}
+  \newenvironment{LAInlineParts}{\setcounter{lainlinepart}{0}}{}
+  \newcommand{\LAInlinePart}[1]{\refstepcounter{lainlinepart}%
+    \mbox{(\arabic{lainlinepart})}\kern .40em\relax #1}%
+}{}
+\makeatother
+
+\RequirePackage{pifont,caption,tikz}
+\usetikzlibrary{arrows.meta}
+\providecommand{\LACircDigit}[1]{\ding{\numexpr171+#1\relax}}
+\providecommand{\LAVoidIndent}{\indent}
+\makeatletter
+\@ifundefined{LAObservations}{%
+  \newenvironment{LAObservations}{\begin{LAParts}[roman]}{\end{LAParts}}%
+}{}
+\@ifundefined{LAHint}{%
+  \newenvironment{LAHint}{\par\indent\textbf{提示：}\ignorespaces}{\par}%
+}{}
+\DeclareCaptionFormat{laBackLinked}{\LARef{\la@figcall}{#1}#2#3}
+\providecommand{\LASideFigure}[4]{%
+ \par\noindent
+ \begin{minipage}[t]{.645\linewidth}
+  \setlength{\parindent}{2em}\vspace{0pt}#4
+ \end{minipage}\hfill
+ \begin{minipage}[t]{.340\linewidth}
+  \centering\vspace{0pt}#3\par
+  \def\la@figcall{#2}%
+  \captionsetup{type=figure,format=laBackLinked,labelsep=none,font=small,skip=3pt}%
+  \caption{}\label{#1}
+ \end{minipage}\par
+}
+\makeatother
+
+\ProvideDocumentCommand{\LACompactAlignment}{O{.84}m}{\begingroup\arraycolsep=#1\arraycolsep\relax#2\endgroup}
+\makeatletter
+\@ifundefined{LAContinuedDerivation}{\newenvironment{LAContinuedDerivation}{}{}}{}
+\makeatother

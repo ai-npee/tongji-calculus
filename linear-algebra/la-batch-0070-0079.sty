@@ -1,0 +1,18 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{la-batch-0070-0079}[2026/12/22 Tongji rank and solution interfaces]
+\RequirePackage{la-batch-0060-0069}
+
+% The book explicitly numbers two solution methods within example 13.
+\newcounter{TJHmethod}
+\newcommand\TJHMethodsStart{\setcounter{TJHmethod}{0}}
+\NewDocumentEnvironment{TJHMethod}{m}{%
+ \par\refstepcounter{TJHmethod}\label{#1}%
+ \noindent\hspace*{\parindent}\textbf{解法\enspace\arabic{TJHmethod}}\enspace\ignorespaces
+}{\par}
+% The original exercise systems are paired as two near-equal columns.
+\newcommand\TJHSystemPair[2]{\par\noindent\hspace*{1.1em}%
+ \begin{tabular*}{\dimexpr\linewidth-1.1em\relax}
+ {@{}p{.47\linewidth}@{\extracolsep{\fill}}p{.47\linewidth}@{}}
+ \TJFInlinePart #1 & \TJFInlinePart #2
+ \end{tabular*}\par}
+\endinput

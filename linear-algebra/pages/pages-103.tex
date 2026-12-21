@@ -1,0 +1,50 @@
+%! source: pages-103
+\noindent \LARef{eq04s04e05}{（5）}的解。
+\begin{LAProof}[prf04s04p04]
+\(\LAV A(\LAV\xi+\LAV\eta)=\LAV A\LAV\xi+\LAV A\LAV\eta=\LAV 0+\LAV b=\LAV b\)，
+\par\noindent 即 \(\LAV x=\LAV\xi+\LAV\eta\) 满足方程\LARef{eq04s04e05}{（5）}。\LAProofEnd
+\end{LAProof}
+\end{LAProperty}
+
+于是，如果求得方程\LARef{eq04s04e05}{（5）}的一个解 \(\LAV\eta^*\)（称为\LATerm{特解}），那么方程\LARef{eq04s04e05}{（5）}的通解为
+\[
+  \LAV x=k_1\LAV\xi_1+\cdots+k_{n-r}\LAV\xi_{n-r}+\LAV\eta^*
+  \quad(k_1,\cdots,k_{n-r}\text{ 为任意实数}),
+\]
+\noindent 其中 \(\LAV\xi_1,\cdots,\LAV\xi_{n-r}\) 是方程\LARef{eq04s04e06}{（6）}的基础解系。
+
+事实上，由\LARef{prop04s04p04}{性质4}知上式右端向量总是方程\LARef{eq04s04e05}{（5）}的解；反过来，设 \(\LAV x^0\) 为方程\LARef{eq04s04e05}{（5）}的任一解。由\LARef{prop04s04p03}{性质3}知 \(\LAV x^0-\LAV\eta^*\) 是方程\LARef{eq04s04e06}{（6）}的解，从而可由其基础解系线性表示为
+\[
+  \LAV x^0-\LAV\eta^*=k_1^0\LAV\xi_1+k_2^0\LAV\xi_2+\cdots+k_{n-r}^0\LAV\xi_{n-r},
+\]
+\noindent 即
+\[
+  \LAV x^0=\LAV\eta^*+k_1^0\LAV\xi_1+k_2^0\LAV\xi_2+\cdots+k_{n-r}^0\LAV\xi_{n-r}.
+\]
+\noindent 至此我们已得到了非齐次线性方程的解的结构：
+
+非齐次方程的通解 \(=\) 对应的齐次方程的通解 \(+\) 非齐次方程的一个特解。
+
+\begin{LAExample}{ex04s04e16}
+求解方程组
+\[
+  \LASystem{x_1-x_2-x_3+x_4&=0,\\
+    x_1-x_2+x_3-3x_4&=1,\\
+    x_1-x_2-2x_3+3x_4&=-\dfrac12.}
+\]
+\begin{LASolution}[sol04s04e16]
+对增广矩阵 \(\LAV B\) 施行初等行变换：
+\[
+ \begin{aligned}
+  \LAV B&=\LAMat{1&-1&-1&1&0\\1&-1&1&-3&1\\1&-1&-2&3&-\dfrac{1}{2}}
+  \LARowOp[r_3-r_1]{r_2-r_1}
+  \LAMat{1&-1&-1&1&0\\0&0&2&-4&1\\0&0&-1&2&-\dfrac{1}{2}}\\
+  &\LARowOp[\substack{r_2\div 2\\r_3+r_2}]{r_1-r_3}
+  \LAMat{1&-1&0&-1&\dfrac{1}{2}\\\noalign{\vskip 3.0bp}0&0&1&-2&\dfrac{1}{2}\\0&0&0&0&0},
+ \end{aligned}
+\]
+\noindent 可见 \(R(\LAV A)=R(\LAV B)=2\)，故方程组有解，并有
+\[
+  \LASystem{x_1&=x_2+x_4+\dfrac12,\\
+  x_3&=2x_4+\dfrac12.}
+\]

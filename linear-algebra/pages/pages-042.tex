@@ -1,0 +1,67 @@
+%! source: pages-042
+\[
+  \LAV A\LAV X\LAV B=\LAV C.
+\]
+\begin{LASolution}[laCh02Sol13]
+若 \(\LAV A^{-1},\LAV B^{-1}\) 存在，则用 \(\LAV A^{-1}\) 左乘上式，\(\LAV B^{-1}\) 右乘上式，有
+\[
+  \LAV A^{-1}\LAV A\LAV X\LAV B\LAV B^{-1}=\LAV A^{-1}\LAV C\LAV B^{-1},
+\]
+\noindent 即
+\[
+  \LAV X=\LAV A^{-1}\LAV C\LAV B^{-1}.
+\]
+
+由\LARef{laCh02Ex12}{例12}知 \(\lvert\LAV A\rvert\ne0\)，而 \(\lvert\LAV B\rvert=1\)，故知 \(\LAV A,\LAV B\) 都可逆，且
+\[
+  \LAV A^{-1}=\LAMat{1&3&-2\\-\dfrac32&-3&\dfrac52\\1&1&-1},\quad
+  \LAV B^{-1}=\LAMat{3&-1\\-5&2},
+\]
+\noindent 于是
+\[
+ \begin{aligned}
+  \LAV X=\LAV A^{-1}\LAV C\LAV B^{-1}
+    &=\LAMat{1&3&-2\\-\dfrac32&-3&\dfrac52\\1&1&-1}
+      \LAMat{1&3\\2&0\\3&1}\LAMat{3&-1\\-5&2}\\
+    &=\LAMat{1&1\\0&-2\\0&2}\LAMat{3&-1\\-5&2}
+     =\LAMat{-2&1\\10&-4\\-10&4}.
+ \end{aligned}
+\]
+\end{LASolution}
+\end{LAExample}
+
+\begin{LAExample}{laCh02Ex14}
+设 \(\LAV P=\LAMat{1&2\\1&4},\LAV\Lambda=\LAMat{1&0\\0&2}\)，\(\LAV A\LAV P=\LAV P\LAV\Lambda\)，求 \(\LAV A^n\)。
+\begin{LASolution}[laCh02Sol14]
+\[
+  \lvert\LAV P\rvert=2,\quad\LAV P^{-1}=\frac12\LAMat{4&-2\\-1&1},
+\]
+\[
+  \LAV A=\LAV P\LAV\Lambda\LAV P^{-1},\quad
+  \LAV A^2=\LAV P\LAV\Lambda\LAV P^{-1}\LAV P\LAV\Lambda\LAV P^{-1}
+           =\LAV P\LAV\Lambda^2\LAV P^{-1},\quad\cdots,\quad
+  \LAV A^n=\LAV P\LAV\Lambda^n\LAV P^{-1},
+\]
+\noindent 而
+\[
+ \LAV\Lambda=\LAMat{1&0\\0&2},\quad
+ \LAV\Lambda^2=\LAMat{1&0\\0&2}\LAMat{1&0\\0&2}=\LAMat{1&0\\0&2^2},\quad
+ \cdots,\quad \LAV\Lambda^n=\LAMat{1&0\\0&2^n},
+\]
+\noindent 故
+\[
+ \begin{aligned}
+   \LAV A^n&=\LAMat{1&2\\1&4}\LAMat{1&0\\0&2^n}\frac12\LAMat{4&-2\\-1&1}
+       =\frac12\LAMat{1&2^{n+1}\\1&2^{n+2}}\LAMat{4&-2\\-1&1}\\
+       &=\frac12\LAMat{4-2^{n+1}&2^{n+1}-2\\4-2^{n+2}&2^{n+2}-2}
+        =\LAMat{2-2^n&2^n-1\\2-2^{n+1}&2^{n+1}-1}.
+ \end{aligned}
+\]
+\end{LASolution}
+\end{LAExample}
+
+设 \(\varphi(x)=a_0+a_1x+\cdots+a_mx^m\) 为 \(x\) 的 \(m\) 次多项式，\(\LAV A\) 为 \(n\) 阶矩阵，记
+\[
+   \varphi(\LAV A)=a_0\LAV E+a_1\LAV A+\cdots+a_m\LAV A^m,
+\]
+\noindent \(\varphi(\LAV A)\) 称为\LATerm{矩阵 \(\LAV A\) 的 \(m\) 次多项式}。

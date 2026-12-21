@@ -1,0 +1,38 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{tongji-linear-block-grid}[2026/12/21 Complete drawn partitions for printed matrix blocks]
+\RequirePackage{nicematrix,tikz}
+% Keep mathematical cells editable. Numbered nodes are actual measured array boundaries.
+% One segment runs from top to bottom, including the first row.
+\newdimen\TLABlockHorizontalShift
+\newcommand\TLABlockGrid[6]{%
+  \left(\begin{NiceArray}{@{}#1@{}}%
+  #6%
+  \CodeAfter
+    \tikz{%
+      \foreach \TLAboundary in {#4}{%
+        \draw[line width=.32bp,dash pattern=on .62pt off .70pt] (1-|\TLAboundary)--(#3-|\TLAboundary);%
+      }%
+      \ifnum#5>0\relax
+         \ifdim\TLABlockHorizontalShift=0pt
+          \draw[line width=.32bp,dash pattern=on .62pt off .70pt] (#5-|1)--(#5-|#2);%
+        \else
+          \draw[line width=.32bp,dash pattern=on .62pt off .70pt]
+            ([yshift=\TLABlockHorizontalShift]#5-|1)--([yshift=\TLABlockHorizontalShift]#5-|#2);%
+        \fi
+      \fi
+    }%
+  \end{NiceArray}\right)%
+}
+
+% Paired local wrapper for the original early block role only.
+\newcommand\TLAChapterTwoBlockGrid[6]{%
+  \begingroup\renewcommand{\arraystretch}{1.12}\TLABlockGrid{#1}{#2}{#3}{#4}{#5}{#6}\endgroup
+}
+
+% Specific first-row display fraction: move the horizontal rule into the enlarged
+% inter-row space, not into the fraction glyph box.
+\newcommand\TLABlockGridFraction[6]{%
+ \begingroup\TLABlockHorizontalShift=-2.35bp\relax
+ \TLABlockGrid{#1}{#2}{#3}{#4}{#5}{#6}\endgroup
+}
+\endinput

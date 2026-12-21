@@ -1,0 +1,50 @@
+%! source: pages-033
+\noindent 等。总之，矩阵的乘法不满足交换律，即在一般情形下，\(\LAV A\LAV B\ne\LAV B\LAV A\)。
+
+对于两个 \(n\) 阶方阵 \(\LAV A,\LAV B\)，若 \(\LAV A\LAV B=\LAV B\LAV A\)，则称方阵 \(\LAV A\) 与 \(\LAV B\) 是\LATerm{可交换}的。
+
+\LARef{laCh02Ex06}{例6}还表明，矩阵 \(\LAV A\ne\LAV O,\LAV B\ne\LAV O\)，但却有 \(\LAV B\LAV A=\LAV O\)。这就提醒读者要特别注意：若有两个矩阵 \(\LAV A,\LAV B\) 满足 \(\LAV A\LAV B=\LAV O\)，不能得出 \(\LAV A=\LAV O\) 或 \(\LAV B=\LAV O\) 的结论；若 \(\LAV A\ne\LAV O\) 而 \(\LAV A(\LAV X-\LAV Y)=\LAV O\)，也不能得出 \(\LAV X=\LAV Y\) 的结论。
+
+矩阵的乘法虽不满足交换律，但仍满足下列结合律和分配律（假设运算都是可行的）：
+\begin{LAObservations}
+\item \((\LAV A\LAV B)\LAV C=\LAV A(\LAV B\LAV C)\)；
+\item \(\lambda(\LAV A\LAV B)=(\lambda\LAV A)\LAV B=\LAV A(\lambda\LAV B)\)（其中 \(\lambda\) 为数）；
+\item \(\LAV A(\LAV B+\LAV C)=\LAV A\LAV B+\LAV A\LAV C,\ 
+   (\LAV B+\LAV C)\LAV A=\LAV B\LAV A+\LAV C\LAV A\)。
+\end{LAObservations}
+
+对于单位矩阵 \(\LAV E\)，容易验证
+\[
+  \LAV E_m\LAV A_{m\times n}=\LAV A_{m\times n},\quad
+  \LAV A_{m\times n}\LAV E_n=\LAV A_{m\times n},
+\]
+\noindent 或简写成
+\[
+  \LAV E\LAV A=\LAV A\LAV E=\LAV A.
+\]
+\noindent 可见单位矩阵 \(\LAV E\) 在矩阵乘法中的作用类似于数 \(1\)。
+
+矩阵
+\[
+  \lambda\LAV E=\LAMat{\lambda&&&\\ &\lambda&&\\ &&\ddots&\\ &&&\lambda}
+\]
+\noindent 称为\LATerm{纯量阵}。由 \((\lambda\LAV E)\LAV A=\lambda\LAV A,\LAV A(\lambda\LAV E)=\lambda\LAV A\)，可知纯量阵 \(\lambda\LAV E\) 与矩阵 \(\LAV A\) 的乘积等于数 \(\lambda\) 与 \(\LAV A\) 的乘积。当 \(\LAV A\) 为 \(n\) 阶方阵时，有
+\[
+  (\lambda\LAV E_n)\LAV A_n=\lambda\LAV A_n=\LAV A_n(\lambda\LAV E_n),
+\]
+\noindent 表明纯量阵 \(\lambda\LAV E\) 与任何同阶方阵都是可交换的。
+
+有了矩阵的乘法，就可以定义\LATerm{矩阵的幂}。设 \(\LAV A\) 是 \(n\) 阶方阵，定义
+\[
+  \LAV A^1=\LAV A,\quad\LAV A^2=\LAV A^1\LAV A^1,\quad\cdots,\quad
+  \LAV A^{k+1}=\LAV A^k\LAV A^1,
+\]
+\noindent 其中 \(k\) 为正整数，这就是说，\(\LAV A^k\) 就是 \(k\) 个 \(\LAV A\) 连乘。显然只有方阵的幂才有意义。
+
+由于矩阵乘法适合结合律，所以矩阵的幂满足以下运算规律：
+\[
+  \LAV A^k\LAV A^l=\LAV A^{k+l},\quad (\LAV A^k)^l=\LAV A^{kl},
+\]
+\noindent 其中 \(k,l\) 为正整数。又因矩阵乘法一般不满足交换律，所以对于两个 \(n\) 阶矩阵 \(\LAV A\) 与 \(\LAV B\)，一般说来 \((\LAV A\LAV B)^k\ne\LAV A^k\LAV B^k\)，只有当 \(\LAV A\) 与 \(\LAV B\) 可交换时，才有 \((\LAV A\LAV B)^k=\LAV A^k\LAV B^k\)。类似可知，例如 \((\LAV A+\LAV B)^2=\LAV A^2+2\LAV A\LAV B+\LAV B^2\)、\((\LAV A-\LAV B)(\LAV A+\LAV B)=\LAV A^2-\LAV B^2\) 等公式，也只有当 \(\LAV A\) 与 \(\LAV B\) 可交换时才成立。
+
+矩阵的乘法有着多方面的应用，下面举两个例子。

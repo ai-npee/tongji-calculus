@@ -1,0 +1,33 @@
+% Source page: pages-098
+\[
+ \begin{pmatrix}x_1\\\vdots\\x_r\\x_{r+1}\\x_{r+2}\\\vdots\\x_n\end{pmatrix}
+ =c_1\begin{pmatrix}-b_{11}\\\vdots\\-b_{r1}\\1\\0\\\vdots\\0\end{pmatrix}
+ +c_2\begin{pmatrix}-b_{12}\\\vdots\\-b_{r2}\\0\\1\\\vdots\\0\end{pmatrix}
+ +\cdots+c_{n-r}\begin{pmatrix}-b_{1,n-r}\\\vdots\\-b_{r,n-r}\\0\\0\\\vdots\\1\end{pmatrix}.
+\]
+把上式记作
+\[
+ \TJFMat x=c_1\TJFMat\xi_1+c_2\TJFMat\xi_2+\cdots+c_{n-r}\TJFMat\xi_{n-r},
+\]
+\noindent 可知解集 \(S\) 中的任一向量 \(\TJFMat x\) 能由 \(\TJFMat\xi_1,\TJFMat\xi_2,\dots,\TJFMat\xi_{n-r}\) 线性表示，又因为矩阵 \((\TJFMat\xi_1,\TJFMat\xi_2,\dots,\TJFMat\xi_{n-r})\) 中有 \(n-r\) 阶子式 \(\lvert\TJFMat E_{n-r}\rvert\ne0\)，故 \(R(\TJFMat\xi_1,\TJFMat\xi_2,\dots,\TJFMat\xi_{n-r})=n-r\)，所以 \(\TJFMat\xi_1,\TJFMat\xi_2,\dots,\TJFMat\xi_{n-r}\) 线性无关。根据\LARef{cor04s03maxIndependent}{最大无关组的等价定义}，即知 \(\TJFMat\xi_1,\TJFMat\xi_2,\dots,\TJFMat\xi_{n-r}\) 是解集 \(S\) 的最大无关组，即 \(\TJFMat\xi_1,\TJFMat\xi_2,\dots,\TJFMat\xi_{n-r}\) 是方程组\LARef{eq04s04eq01}{(1)} 的基础解系。
+
+在上面的讨论中，我们先求出齐次线性方程组的通解，再从通解求得基础解系。其实我们也可先求基础解系，再写出通解。这只需在得到方程组\LARef{eq04s04eq03}{(3)} 以后，令自由未知数 \(x_{r+1},x_{r+2},\dots,x_n\) 取下列 \(n-r\) 组数
+\[
+ \begin{pmatrix}x_{r+1}\\x_{r+2}\\\vdots\\x_n\end{pmatrix}
+ =\begin{pmatrix}1\\0\\\vdots\\0\end{pmatrix},
+ \begin{pmatrix}0\\1\\\vdots\\0\end{pmatrix},\dots,
+ \begin{pmatrix}0\\0\\\vdots\\1\end{pmatrix},
+\]
+\noindent 由\LARef{eq04s04eq03}{(3)} 即依次可得
+\[
+ \begin{pmatrix}x_1\\\vdots\\x_r\end{pmatrix}
+ =\begin{pmatrix}-b_{11}\\\vdots\\-b_{r1}\end{pmatrix},
+ \begin{pmatrix}-b_{12}\\\vdots\\-b_{r2}\end{pmatrix},\dots,
+ \begin{pmatrix}-b_{1,n-r}\\\vdots\\-b_{r,n-r}\end{pmatrix},
+\]
+\noindent 合起来便得基础解系
+\[
+ \TJFMat\xi_1=\begin{pmatrix}-b_{11}\\\vdots\\-b_{r1}\\1\\0\\\vdots\\0\end{pmatrix},
+ \TJFMat\xi_2=\begin{pmatrix}-b_{12}\\\vdots\\-b_{r2}\\0\\1\\\vdots\\0\end{pmatrix},
+ \dots, \TJFMat\xi_{n-r}=\begin{pmatrix}-b_{1,n-r}\\\vdots\\-b_{r,n-r}\\0\\0\\\vdots\\1\end{pmatrix}.
+\]

@@ -1,0 +1,59 @@
+% 原印153，物理165；续像空间证明，§5从页末实际开始。
+\LESecondDense{9.35}{13.04}
+\[
+ \lambda\LEv\beta_1=\lambda T\LEv\alpha_1=T(\lambda\LEv\alpha_1)\in T(V_n)\ (\text{因 }\lambda\LEv\alpha_1\in V_n),
+\]
+\noindent 由上述证明知它对 \(V_n\) 中的线性运算封闭，故它是一个线性空间．\LAProofEnd
+\end{LAProof}
+\LESecondDense{9.35}{13.04}
+\begin{LAObservations}[resume*=letransform]
+\item\label{laCh06TrPropV} \textbf{使 \(T\LEv\alpha=\LEv0\) 的 \(\LEv\alpha\) 的全体}
+\[
+ N_T=\{\,\LEv\alpha\mid\LEv\alpha\in V_n,\ T\LEv\alpha=\LEv0\,\}
+\]
+\end{LAObservations}
+\noindent \textbf{也是一个线性空间．\(N_T\) 称为线性变换 \(T\) 的\LATerm{核}．}
+\begin{LAProof}[laCh06ProofKernel]
+\(N_T\subseteq V_n\)，且
+
+若 \(\LEv\alpha_1,\LEv\alpha_2\in N_T\)，即 \(T\LEv\alpha_1=\LEv0,T\LEv\alpha_2=\LEv0\)，则 \(T(\LEv\alpha_1+\LEv\alpha_2)=T\LEv\alpha_1+T\LEv\alpha_2=\LEv0\)，所以 \(\LEv\alpha_1+\LEv\alpha_2\in N_T\)；
+
+若 \(\LEv\alpha_1\in N_T,\lambda\in\LEreal\)，则 \(T(\lambda\LEv\alpha_1)=\lambda T\LEv\alpha_1=\lambda\LEv0=\LEv0\)，所以 \(\lambda\LEv\alpha_1\in N_T\)，
+\par\noindent 以上表明 \(N_T\) 对 \(V_n\) 中的线性运算封闭，所以 \(N_T\) 是一个线性空间．\LAProofEnd
+\end{LAProof}
+\begin{LAExample}{laCh06Ex10}
+设有 \(n\) 阶矩阵
+\[
+ \LEv A=\LEmat{a_{11}&a_{12}&\cdots&a_{1n}\\
+               a_{21}&a_{22}&\cdots&a_{2n}\\
+               \vdots&\vdots&&\vdots\\
+               a_{n1}&a_{n2}&\cdots&a_{nn}}
+       =(\LEv\alpha_1,\LEv\alpha_2,\cdots,\LEv\alpha_n),
+\]
+其中
+\[
+ \LEv\alpha_i=\LEcol{a_{1i}\\a_{2i}\\\vdots\\a_{ni}},
+\]
+定义 \(\LEreal^n\) 中的变换 \(\LEv y=T(\LEv x)\) 为
+\[
+ T(\LEv x)=\LEv A\LEv x\ (\LEv x\in\LEreal^n),
+\]
+则 \(T\) 为线性变换．这是因为
+
+设 \(\LEv a,\LEv b\in\LEreal^n\)，则
+\[
+ \begin{aligned}
+ T(\LEv a+\LEv b)&=\LEv A(\LEv a+\LEv b)=\LEv A\LEv a+\LEv A\LEv b=T(\LEv a)+T(\LEv b),\\
+ T(\lambda\LEv a)&=\LEv A(\lambda\LEv a)=\lambda\LEv A\LEv a=\lambda T(\LEv a).
+ \end{aligned}
+\]
+又，\(T\) 的像空间就是由 \(\LEv\alpha_1,\LEv\alpha_2,\cdots,\LEv\alpha_n\) 所生成的向量空间
+% 原印本式为 a_i，不自行将它改成上一行的 alpha_i。
+\[
+ T(\LEreal^n)=\{\,\LEv y=x_1\LEv a_1+x_2\LEv a_2+\cdots+x_n\LEv a_n\mid x_1,x_2,\cdots,x_n\in\LEreal\,\},
+\]
+\(T\) 的核 \(N_T\) 就是齐次线性方程组 \(\LEv A\LEv x=\LEv0\) 的解空间．
+\end{LAExample}
+
+\LASection{线性变换的矩阵表示式}{laSec0605}
+上节\LARef{laCh06Ex10}{例10}中，关系式

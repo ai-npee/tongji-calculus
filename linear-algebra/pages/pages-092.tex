@@ -1,0 +1,36 @@
+% Source page: pages-092
+根据\LARef{def04s03d05}{定义 5}，本节一开始给出的向量组 \(A\) 的秩 \(R_A=1\)，\(\begin{pmatrix}1\\1\end{pmatrix}\) 是它的一个最大无关组；向量组 \(B\) 的秩 \(R_B=2\)，\(\begin{pmatrix}1\\2\end{pmatrix},\begin{pmatrix}2\\3\end{pmatrix}\) 是它的一个最大无关组，显然两者的最大无关组都不唯一（甚至都有无限多个）。
+
+若向量组 \(A\) 线性无关，则 \(A\) 自身就是它的最大无关组，而其秩就等于它所含向量的个数。
+
+向量组 \(A\) 和它自己的最大无关组 \(A_0\) 是等价的。这是因为 \(A_0\) 组是 \(A\) 组的一个部分组，故 \(A_0\) 组总能由 \(A\) 组线性表示（\(A\) 中每个向量都能由 \(A\) 组表示）；而由\LARef{def04s03d05}{定义 5}的条件 (ii) 知，对于 \(A\) 中任一向量 \(\TJFMat a\)，\(r+1\) 个向量 \(\TJFMat a_1,\dots,\TJFMat a_r,\TJFMat a\) 线性相关，而 \(\TJFMat a_1,\dots,\TJFMat a_r\) 线性无关，根据\LARef{th04s02t05}{定理 5 (3)}知 \(\TJFMat a\) 能由 \(\TJFMat a_1,\dots,\TJFMat a_r\) 线性表示，即 \(A\) 组能由 \(A_0\) 组线性表示。所以 \(A\) 组与 \(A_0\) 组等价。\(n\) 维向量组 \(A\) 可能含有许多个甚至无限多个向量，但 \(A_0\) 至多含 \(n\) 个向量。用 \(A_0\) 来“代表”\(A\)，就把 \(A\) 组的问题转化为相应的 \(A_0\) 组的问题了。
+
+上述结论的逆命题也是成立的，即能与向量组自身等价的线性无关部分组一定是最大无关组，现把它作为\LARef{th04s01t03}{定理 3}的推论叙述如下：
+\begin{LACorollary}{cor04s03maxIndependent}
+（最大无关组的等价定义）\quad 设向量组 \(A_0:\TJFMat a_1,\TJFMat a_2,\dots,\TJFMat a_r\) 是向量组 \(A\) 的一个部分组，且满足
+\begin{LAObservations}
+\item 向量组 \(A_0\) 线性无关；
+\item 向量组 \(A\) 的任一向量都能由向量组 \(A_0\) 线性表示，
+\end{LAObservations}
+\noindent 那么向量组 \(A_0\) 便是向量组 \(A\) 的一个最大无关组。
+\begin{LAProof}[proof04s03maxIndependent]
+只要证向量组 \(A\) 中任意 \(r+1\) 个向量线性相关。设 \(\TJFMat b_1,\TJFMat b_2,\dots,\TJFMat b_{r+1}\) 是 \(A\) 中任意 \(r+1\) 个向量，由条件 (ii) 知这 \(r+1\) 个向量能由向量组 \(A_0\) 线性表示，从而根据\LARef{th04s01t03}{定理 3}，有
+\[
+ R(\TJFMat b_1,\TJFMat b_2,\dots,\TJFMat b_{r+1})\le
+ R(\TJFMat a_1,\TJFMat a_2,\dots,\TJFMat a_r)=r,
+\]
+\noindent 再据\LARef{th04s02t04}{定理 4}知 \(r+1\) 个向量 \(\TJFMat b_1,\TJFMat b_2,\dots,\TJFMat b_{r+1}\) 线性相关。因此向量组 \(A_0\) 满足\LARef{def04s03d05}{定义 5}所规定的最大无关组的条件。\LAProofEnd
+\end{LAProof}
+\end{LACorollary}
+
+下面给出分别按定义 5 和它的等价定义求向量组的秩的例题。
+\begin{LAExample}{ex04e08}
+全体 \(n\) 维向量构成的向量组记作 \(\mathbb R^n\)，求 \(\mathbb R^n\) 的一个最大无关组及 \(\mathbb R^n\) 的秩。
+\begin{LASolution}[sol04e08]
+在\LARef{ex04e04}{例 4}中，我们证明了 \(n\) 维单位坐标向量构成的向量组
+\[
+ E:\TJFMat e_1,\TJFMat e_2,\dots,\TJFMat e_n
+\]
+\noindent 是线性无关的，又根据\LARef{th04s02t05}{定理 5} 的结论 (2)，知 \(\mathbb R^n\) 中的任意 \(n+1\) 个向量都线性相关，因此向量组 \(E\) 是 \(\mathbb R^n\) 的一个最大无关组，且 \(\mathbb R^n\) 的秩等于 \(n\)。
+
+显然，\(\mathbb R^n\) 的最大无关组很多，任何 \(n\) 个线性无关的 \(n\) 维向量都是 \(\mathbb R^n\) 的最大

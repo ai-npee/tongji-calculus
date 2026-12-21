@@ -1,0 +1,46 @@
+%! source: pages-047
+\noindent\begin{LAChTwoInlineParts}[roman]
+\LAChTwoPartLabel\label{laCh02BlockFormI}
+ \(\TLAChapterTwoBlockGrid{cccc}{5}{4}{3}{3}{a_{11}&a_{12}&a_{13}&a_{14}\\a_{21}&a_{22}&a_{23}&a_{24}\\
+                                                  a_{31}&a_{32}&a_{33}&a_{34}}\)，\enspace
+\LAChTwoPartLabel\label{laCh02BlockFormII}
+ \(\TLAChapterTwoBlockGrid{cccc}{5}{4}{2,4}{3}{a_{11}&a_{12}&a_{13}&a_{14}\\a_{21}&a_{22}&a_{23}&a_{24}\\
+                                                  a_{31}&a_{32}&a_{33}&a_{34}}\)，
+\par\indent
+\LAChTwoPartLabel\label{laCh02BlockFormIII}
+ \(\TLAChapterTwoBlockGrid{cccc}{5}{4}{2,3,4}{0}{a_{11}&a_{12}&a_{13}&a_{14}\\a_{21}&a_{22}&a_{23}&a_{24}\\
+                                                  a_{31}&a_{32}&a_{33}&a_{34}}\)。
+\end{LAChTwoInlineParts}
+
+分法\LARef{laCh02BlockFormI}{（i）}可记为
+\[
+  \LAV A=\LAMat{\LAV A_{11}&\LAV A_{12}\\\LAV A_{21}&\LAV A_{22}},
+\]
+\noindent 其中
+\[
+ \LAFitDisplay{\LAV A_{11}=\LAMat{a_{11}&a_{12}\\a_{21}&a_{22}},\quad
+ \LAV A_{12}=\LAMat{a_{13}&a_{14}\\a_{23}&a_{24}},\quad
+ \LAV A_{21}=(a_{31},a_{32}),\quad\LAV A_{22}=(a_{33},a_{34}),}
+\]
+\noindent 即 \(\LAV A_{11},\LAV A_{12},\LAV A_{21},\LAV A_{22}\) 为 \(\LAV A\) 的子块，而 \(\LAV A\) 形式上成为以这些子块为元的分块矩阵。分法\LARef{laCh02BlockFormII}{（ii）}及\LARef{laCh02BlockFormIII}{（iii）}的分块矩阵请读者写出。
+
+\LARef{laSec0202}{本章第2节}证明公式 \LARef{laCh02DetProductProof}{\(\lvert\LAV A\LAV B\rvert=\lvert\LAV A\rvert\lvert\LAV B\rvert\)} 时出现的矩阵
+ \(\LAMat{\LAV A&\LAV O\\-\LAV E&\LAV B}\) 及\linebreak[4]
+ \(\LAMat{\LAV A&\LAV A\LAV B\\-\LAV E&\LAV O}\) 正是分块矩阵，在那里是把四个矩阵拼成一个大矩阵，这与把大矩阵分成多个小矩阵是同一个概念的两个方面。
+
+分块矩阵的运算规则与普通矩阵的运算规则相似，分别说明如下：
+\begin{LAObservations}
+\item 设矩阵 \(\LAV A\) 与 \(\LAV B\) 的行数相同、列数相同，采用相同的分块法，有
+\[
+  \LAV A=\LAMat{\LAV A_{11}&\cdots&\LAV A_{1r}\\\vdots&&\vdots\\
+    \LAV A_{s1}&\cdots&\LAV A_{sr}},\quad
+  \LAV B=\LAMat{\LAV B_{11}&\cdots&\LAV B_{1r}\\\vdots&&\vdots\\
+    \LAV B_{s1}&\cdots&\LAV B_{sr}},
+\]
+\noindent 其中 \(\LAV A_{ij}\) 与 \(\LAV B_{ij}\) 的行数相同、列数相同，那么
+\[
+  \LAV A+\LAV B=\LAMat{\LAV A_{11}+\LAV B_{11}&\cdots&\LAV A_{1r}+\LAV B_{1r}\\
+           \vdots&&\vdots\\ \LAV A_{s1}+\LAV B_{s1}&\cdots&\LAV A_{sr}+\LAV B_{sr}}.
+\]
+\item 设 \(\LAV A=\LAMat{\LAV A_{11}&\cdots&\LAV A_{1r}\\
+   \vdots&&\vdots\\\LAV A_{s1}&\cdots&\LAV A_{sr}}\)，\(\lambda\) 为数，那么

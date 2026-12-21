@@ -1,0 +1,9 @@
+% Figure belonging to pages-002: original visual lines and four mathematical labels.
+\begin{tikzpicture}[x=1mm,y=1mm,line width=.42bp]
+  \draw (-10.6,-7.25)--(-10.6,7.25) (10.6,-7.25)--(10.6,7.25);
+  \draw (-6.8,4.55)--(6.8,-4.55);
+  \draw[densely dashed] (-6.8,-4.55)--(6.8,4.55);
+  \foreach \x/\y/\letters in {-6.8/4.55/11,6.8/4.55/12,-6.8/-4.55/21,6.8/-4.55/22}{
+    \node[fill=white,inner xsep=.9mm,inner ysep=.55mm] at (\x,\y) {\(\scriptstyle a_{\letters}\)};
+  }
+\end{tikzpicture}

@@ -1,0 +1,55 @@
+%! source: pages-130
+\[
+ \LAV P=(\LAV p_1,\LAV p_2,\LAV p_3)=
+ \LAMat{-\dfrac{1}{\sqrt3}&-\dfrac{1}{\sqrt2}&\dfrac{1}{\sqrt6}\\[4pt]\noalign{\vskip 2.4bp}
+        -\dfrac{1}{\sqrt3}& \dfrac{1}{\sqrt2}&\dfrac{1}{\sqrt6}\\[4pt]\noalign{\vskip 2.4bp}
+         \dfrac{1}{\sqrt3}&0&\dfrac{2}{\sqrt6}},
+\]
+\noindent 有
+\[
+  \LAV P^{-1}\LAV A\LAV P=\LAV P^{\mathrm T}\LAV A\LAV P=\LAV\Lambda
+  =\LAMat{-2&0&0\\0&1&0\\0&0&1}.
+\]
+\end{LASolution}
+\end{LAExample}
+
+\begin{LAExample}{ex05s04e13}
+设 \(\LAV A=\LAMat{2&-1\\-1&2}\)，求 \(\LAV A^n\)。
+\begin{LASolution}[sol05s04e13]
+因 \(\LAV A\) 对称，故 \(\LAV A\) 可对角化，即有可逆矩阵 \(\LAV P\) 及对角矩阵 \(\LAV\Lambda\)，使 \(\LAV P^{-1}\LAV A\LAV P=\LAV\Lambda\)。于是 \(\LAV A=\LAV P\LAV\Lambda\LAV P^{-1}\)，从而 \(\LAV A^n=\LAV P\LAV\Lambda^n\LAV P^{-1}\)。由
+\[
+  \lvert\LAV A-\lambda\LAV E\rvert
+  =\begin{vmatrix}2-\lambda&-1\\-1&2-\lambda\end{vmatrix}
+  =\lambda^2-4\lambda+3=(\lambda-1)(\lambda-3),
+\]
+\noindent 得 \(\LAV A\) 的特征值 \(\lambda_1=1,\lambda_2=3\)。于是
+\[
+  \LAV\Lambda=\LAMat{1&0\\0&3},\quad
+  \LAV\Lambda^n=\LAMat{1&0\\0&3^n}.
+\]
+
+对应 \(\lambda_1=1\)，由
+\(\LAV A-\LAV E=\LAMat{1&-1\\-1&1}\LARowOp{r}\LAMat{1&-1\\0&0}\)，得
+\(\LAV\xi_1=\LACol{1\\1}\)；
+
+对应 \(\lambda_2=3\)，由
+\(\LAV A-3\LAV E=\LAMat{-1&-1\\-1&-1}\LARowOp{r}\LAMat{1&1\\0&0}\)，得
+\(\LAV\xi_2=\LACol{1\\-1}\)。
+
+\noindent 并有 \(\LAV P=(\LAV\xi_1,\LAV\xi_2)=\LAMat{1&1\\1&-1}\)，再求出
+\(\LAV P^{-1}=\dfrac12\LAMat{1&1\\1&-1}\)。于是
+\[
+ \LAV A^n=\LAV P\LAV\Lambda^n\LAV P^{-1}
+ =\frac12\LAMat{1&1\\1&-1}\LAMat{1&0\\0&3^n}\LAMat{1&1\\1&-1}
+ =\frac12\LAMat{1+3^n&1-3^n\\1-3^n&1+3^n}.
+\]
+\end{LASolution}
+\end{LAExample}
+
+\LASection{二次型及其标准形}{sec05s05}
+
+在解析几何中，为了便于研究二次曲线
+\begin{equation}\label{eq05e04}
+  ax^2+bxy+cy^2=1
+\end{equation}
+\noindent 的几何性质，可以选择适当的坐标旋转变换

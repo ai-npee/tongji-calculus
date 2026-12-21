@@ -1,0 +1,109 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{tongjila-rear}[2026/12/21 Tongji linear algebra 6e native printed answers]
+\RequirePackage{amsmath,mathtools,tikz,adjustbox,hyperref}
+\usetikzlibrary{calc}
+\makeatletter
+\newcounter{RAchapter}
+\newcounter{RAquestion}
+\newcounter{RAsub}
+\newcount\RAseenpage
+\RAseenpage=0
+% Body font scales with the approved trim ratio, just as the authored x/y layout grid.
+% Source reference: 475.937 x 651.775 bp. The shared class itself stays untouched.
+\newcommand\RAmeasurex[1]{\dimexpr\paperwidth*#1/475937\relax}
+\newcommand\RAmeasurey[1]{\dimexpr\paperheight*#1/651775\relax}
+\newcommand\RAfont{\normalfont\rmfamily\mdseries\linespread{1}%
+  \fontsize{\RAmeasurex{9100}}{\RAmeasurey{12550}}\selectfont}
+\newcommand\RAheadingfont{\normalfont\sffamily\fontsize{11.25bp}{14.75bp}\selectfont}
+\IfFontExistsTF{SimHei}{\setCJKfamilyfont{RAbannerHei}[AutoFakeBold=2.15]{SimHei}}%
+ {\setCJKfamilyfont{RAbannerHei}[BoldFont=FandolHei-Bold.otf]{FandolHei-Regular.otf}}
+\newcommand\RAtitlefont{\normalfont\sffamily\CJKfamily{RAbannerHei}\bfseries\fontsize{17bp}{20bp}\selectfont}
+\newcommand\RAfoliofont{\normalfont\rmfamily\itshape\fontsize{10.25bp}{12bp}\selectfont}
+\newcommand\RAskip[1]{\hspace{#1em}}
+\newcommand\RAm[1]{\ensuremath{\displaystyle #1}}
+\newcommand\RAtr{\mathrm T}
+\newcommand\RAarrayfactor{1.10}
+\newcommand\RAcompact[1]{{\def\RAarrayfactor{.93}#1}}
+\newcommand\RAdense[1]{{\thinmuskip=1.5mu\relax\medmuskip=1.7mu\relax\thickmuskip=2mu\relax #1}}
+\newcommand\RAfit[2]{\adjustbox{max width={\dimexpr\paperwidth/1653*#1\relax}}{#2}}
+\newcommand\RAsep{\\[2.10bp]}
+\newcommand\RAb[1]{\ifdefined\symbfit\symbfit{#1}\else\boldsymbol{#1}\fi}
+\newcommand\RAmx[1]{\begingroup\let\frac\dfrac\setlength\arraycolsep{\RAmeasurex{4150}}%
+ \renewcommand\arraystretch{\RAarrayfactor}\begin{pmatrix}#1\end{pmatrix}\endgroup}
+\newcommand\RAcol[1]{\begingroup\let\frac\dfrac\setlength\arraycolsep{\RAmeasurex{2000}}%
+ \renewcommand\arraystretch{\RAarrayfactor}\begin{pmatrix}#1\end{pmatrix}\endgroup}
+\newcommand\RAcase[1]{\begingroup\setlength\jot{\RAmeasurey{3000}}\left\{\begin{aligned}#1\end{aligned}\right.\endgroup}
+\newcommand\RApad[1]{\ifnum#1<10 0\fi\number#1}
+\newcommand\RAconditional[2]{\@ifundefined{r@#1}{#2}{\hyperref[#1]{#2}}}
+\newcommand\RAat[3]{\RAplaced{base west}{#1}{#2}{#3}}
+\newcommand\RAplaced[4]{%
+ \par\nointerlineskip\hbox{\tikz[remember picture,overlay,x={\dimexpr\paperwidth/1653\relax},y={\dimexpr\paperheight/2264\relax}]{%
+   \node[inner sep=0pt,outer sep=0pt,anchor=#1] at ($(current page.north west)+(#2,-#3)$) {\RAfont #4};}}}
+\newcommand\RArule[4]{%
+ \par\nointerlineskip\hbox{\tikz[remember picture,overlay,x={\dimexpr\paperwidth/1653\relax},y={\dimexpr\paperheight/2264\relax}]{%
+   \draw[black!78,line width=.33bp] ($(current page.north west)+(#1,-#2)$) -- ($(current page.north west)+(#3,-#4)$);}}}
+\newcommand\RAgrayband{%
+ \par\nointerlineskip\hbox{\tikz[remember picture,overlay,x={\dimexpr\paperwidth/1653\relax},y={\dimexpr\paperheight/2264\relax}]{%
+   \path[fill=black!15] ($(current page.north west)+(200,-374)$) rectangle ($(current page.north west)+(1448,-470)$);}}}
+\newcommand\RAposition[4]{\gdef\RAnumx{#1}\gdef\RAcontx{#2}\gdef\RAgroupx{#3}\gdef\RAfootx{#4}}
+\newcommand\RApositions[1]{%
+ \ifcase\numexpr#1-160\relax
+  \RAposition{256}{302}{199}{220}\or
+  \RAposition{278}{327}{222}{1430}\or
+  \RAposition{270}{310}{208}{233}\or
+  \RAposition{264}{314}{211}{1413}\or
+  \RAposition{280}{344}{224}{250}\or
+  \RAposition{263}{323}{213}{1417}\or
+  \RAposition{294}{336}{239}{257}\or
+  \RAposition{263}{320}{211}{1413}\or
+  \RAposition{291}{332}{233}{257}\or
+  \RAposition{271}{313}{211}{1420}\else
+  \PackageError{tongjila-rear}{Unexpected print folio #1}{}\fi}
+\newcommand\RApage[1]{%
+ \ifnum\RAseenpage=0 \relax\else\clearpage\fi
+ \global\advance\RAseenpage by 1
+ \ifnum\value{page}=#1\relax\else
+  \PackageError{tongjila-rear}{Print folio #1 expected, TeX page counter is \thepage}{Do not reset the original folios inside the answer leaves.}%
+ \fi
+ \thispagestyle{empty}\null
+ \RApositions{#1}%
+ \ifnum#1>160
+  \RArule{\RAgroupx}{151}{1473}{151}%
+  \ifodd#1
+   \RAplaced{base east}{1473}{129}{部分习题答案}%
+  \else
+   \RAat{\RAgroupx}{129}{部分习题答案}%
+  \fi
+ \fi
+ \ifodd#1
+  \RAplaced{base east}{\RAfootx}{2100}{\RAfoliofont\(\cdot\)\enspace\arabic{page}\enspace\(\cdot\)}%
+ \else
+  \RAat{\RAfootx}{2111}{\RAfoliofont\(\cdot\)\enspace\arabic{page}\enspace\(\cdot\)}%
+ \fi
+}
+\newcommand\RAemitappendixentry{\addcontentsline{toc}{chapter}{部分习题答案}}
+\newcommand\RAappendixtitle{\RAgrayband
+ \RAplaced{base}{825}{446}{\RAtitlefont\phantomsection\protected@edef\@currentlabel{部分习题答案}\label{laAnswers}\label{answers}%
+   \RAemitappendixentry 部分习题答案}}
+\newenvironment{RAgroup}[2]{%
+ \setcounter{RAchapter}{#1}\edef\RAchkey{\RApad{\value{RAchapter}}}%
+ \RAat{\RAgroupx}{#2}{\RAheadingfont
+  \phantomsection\label{answers_ch\RAchkey}%
+  \pdfbookmark[1]{习题\chinese{RAchapter}}{ra_outline_ch\RAchkey}%
+  \RAconditional{exercise_ch\RAchkey}{习题\chinese{RAchapter}}}}{}
+\newenvironment{RAanswer}[1]{%
+ % Original answer appendix is deliberately partial: assign each original item
+ % number semantically; gaps correspond to items the publisher did not answer.
+ \setcounter{RAquestion}{#1}\setcounter{RAsub}{0}%
+ \edef\RAitemkey{ch\RAchkey _q\RApad{\value{RAquestion}}}}{}
+\newcommand\RAfirst[2]{%
+ \RAat{\RAnumx}{#1}{\phantomsection\protected@edef\@currentlabel{\arabic{RAquestion}}\label{ans_\RAitemkey}%
+  \makebox[\dimexpr\paperwidth/1653*46\relax][l]{%
+    \RAconditional{ex_\RAitemkey}{\arabic{RAquestion}.}}\ignorespaces#2}}
+\newcommand\RAcont[2]{\RAat{\RAcontx}{#1}{#2}}
+\newcommand\RApart[1]{%
+ \setcounter{RAsub}{#1}\edef\RAsubkey{\RAitemkey _a\RApad{\value{RAsub}}}%
+ \phantomsection\protected@edef\@currentlabel{\arabic{RAsub}}\label{ans_\RAsubkey}%
+ \RAconditional{ex_\RAsubkey}{(\kern.12em\arabic{RAsub}\kern.12em)}\kern.25em}
+\makeatother
+\endinput

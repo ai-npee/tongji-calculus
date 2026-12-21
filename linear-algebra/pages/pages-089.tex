@@ -1,0 +1,51 @@
+% Source page: pages-089
+\noindent 可见 \(R(\TJFMat a_1,\TJFMat a_2,\TJFMat a_3)=2\)，故向量组 \(\TJFMat a_1,\TJFMat a_2,\TJFMat a_3\) 线性相关；同时可见 \(R(\TJFMat a_1,\TJFMat a_2)=2\)，故向量组 \(\TJFMat a_1,\TJFMat a_2\) 线性无关。
+\end{LASolution}
+\end{LAExample}
+
+\begin{LAExample}{ex04e06}
+已知向量组 \(\TJFMat a_1,\TJFMat a_2,\TJFMat a_3\) 线性无关，
+\(\TJFMat b_1=\TJFMat a_1+\TJFMat a_2,\TJFMat b_2=\TJFMat a_2+\TJFMat a_3,\TJFMat b_3=\TJFMat a_3+\TJFMat a_1\)，试证向量组 \(\TJFMat b_1,\TJFMat b_2,\TJFMat b_3\) 线性无关。
+
+\TJIProofsStart
+\begin{TJIProofVariant}{proof04e06a}
+设有 \(x_1,x_2,x_3\) 使
+\[
+ x_1\TJFMat b_1+x_2\TJFMat b_2+x_3\TJFMat b_3=\TJFMat0,
+\]
+\noindent 即
+\[
+ x_1(\TJFMat a_1+\TJFMat a_2)+x_2(\TJFMat a_2+\TJFMat a_3)+x_3(\TJFMat a_3+\TJFMat a_1)=\TJFMat0,
+\]
+\noindent 亦即
+\[
+ (x_1+x_3)\TJFMat a_1+(x_1+x_2)\TJFMat a_2+(x_2+x_3)\TJFMat a_3=\TJFMat0,
+\]
+\noindent 因 \(\TJFMat a_1,\TJFMat a_2,\TJFMat a_3\) 线性无关，故有
+\[
+ \begin{cases}x_1+x_3=0,\\x_1+x_2=0,\\x_2+x_3=0,\end{cases}
+\]
+\noindent 由于此方程组的系数矩阵
+\[
+ \TJFMat K=\begin{pmatrix}1&0&1\\1&1&0\\0&1&1\end{pmatrix}
+\]
+\noindent 的行列式 \(\lvert\TJFMat K\rvert=2\ne0\)，故方程组只有零解 \(x_1=x_2=x_3=0\)，所以向量组 \(\TJFMat b_1,\TJFMat b_2,\TJFMat b_3\) 线性无关。
+\end{TJIProofVariant}
+
+\begin{TJIProofVariant}{proof04e06b}
+把已知的三个向量等式写成一个矩阵等式
+\[
+ (\TJFMat b_1,\TJFMat b_2,\TJFMat b_3)=(\TJFMat a_1,\TJFMat a_2,\TJFMat a_3)
+ \begin{pmatrix}1&0&1\\1&1&0\\0&1&1\end{pmatrix},
+\]
+\noindent 记作 \(\TJFMat B=\TJFMat A\TJFMat K\)。设 \(\TJFMat B\TJFMat x=\TJFMat0\)，以 \(\TJFMat B=\TJFMat A\TJFMat K\) 代入得 \(\TJFMat A(\TJFMat K\TJFMat x)=\TJFMat0\)。因为矩阵 \(\TJFMat A\) 的列向量组线性无关，根据向量组线性无关的定义，知 \(\TJFMat K\TJFMat x=\TJFMat0\)。又因 \(\lvert\TJFMat K\rvert=2\ne0\)，知方程 \(\TJFMat K\TJFMat x=\TJFMat0\) 只有零解 \(\TJFMat x=\TJFMat0\)。所以矩阵 \(\TJFMat B\) 的列向量组 \(\TJFMat b_1,\TJFMat b_2,\TJFMat b_3\) 线性无关。
+\end{TJIProofVariant}
+
+\begin{TJIProofVariant}{proof04e06c}
+把已知条件合写成
+\[
+ (\TJFMat b_1,\TJFMat b_2,\TJFMat b_3)=(\TJFMat a_1,\TJFMat a_2,\TJFMat a_3)
+ \begin{pmatrix}1&0&1\\1&1&0\\0&1&1\end{pmatrix},
+\]
+\noindent 记作 \(\TJFMat B=\TJFMat A\TJFMat K\)。因 \(\lvert\TJFMat K\rvert=2\ne0\)，知 \(\TJFMat K\) 可逆，根据上章所述矩阵秩的性质\LARef{laCh03RankFact04}{\TJFCirc{4}}知 \(R(\TJFMat B)=R(\TJFMat A)\)。
+% Example 6 and its third proof continue on pages-090.

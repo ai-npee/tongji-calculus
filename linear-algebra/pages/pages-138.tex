@@ -1,0 +1,60 @@
+%! source: pages-138
+\noindent 这个定理称为\LATerm{赫尔维茨定理}，这里不予证明。
+
+\begin{LAExample}{ex05s07e17}
+判定二次型 \(f=-5x^2-6y^2-4z^2+4xy+4xz\) 的正定性。
+\begin{LASolution}[sol05s07e17]
+\(f\) 的矩阵为
+\[
+  \LAV A=\LAMat{-5&2&2\\2&-6&0\\2&0&-4},
+\]
+\noindent 其中
+\[
+ a_{11}=-5<0,\ 
+ \begin{vmatrix}a_{11}&a_{12}\\a_{21}&a_{22}\end{vmatrix}
+ =\begin{vmatrix}-5&2\\2&-6\end{vmatrix}=26>0,\quad
+ \lvert\LAV A\rvert=-80<0,
+\]
+\noindent 根据\LARef{th05t09}{定理9}知 \(f\) 为负定。
+\end{LASolution}
+\end{LAExample}
+
+设 \(f(x,y)\) 是二元正定二次型，则 \(f(x,y)=c\)（\(c>0\) 为常数）的图形是以原点为中心的椭圆。当把 \(c\) 看作任意常数时则是一族椭圆，这族椭圆随着 \(c\to0\) 而收缩到原点。当 \(f\) 为三元正定二次型时，\(f(x,y,z)=c\)（\(c>0\)）的图形是一族椭球。
+
+\LAExerciseHeading{exercise_ch05}
+
+\begin{LAExercise}{ex_ch05_q01}
+设 \(\LAV a=\LACol{1\\0\\-2},\LAV b=\LACol{-4\\2\\3}\)，\(\LAV c\) 与 \(\LAV a\) 正交，且 \(\LAV b=\lambda\LAV a+\LAV c\)，求 \(\lambda\) 和 \(\LAV c\)。
+\end{LAExercise}
+
+\begin{LAExercise}{ex_ch05_q02}
+试把下列向量组施密特正交化，然后再单位化：
+\par\indent
+\begin{LAInlineParts}
+\LAInlinePart{\((\LAV a_1,\LAV a_2,\LAV a_3)=\LAMat{1&1&1\\1&2&4\\1&3&9}\)；}\qquad
+\LAInlinePart{\((\LAV a_1,\LAV a_2,\LAV a_3)=\LAMat{1&1&-1\\0&-1&1\\-1&0&1\\1&1&0}\)。}
+\end{LAInlineParts}
+\end{LAExercise}
+
+\begin{LAExercise}{ex_ch05_q03}
+下列矩阵是不是正交矩阵？并说明理由：
+\par\indent
+\begin{LAInlineParts}
+\LAInlinePart{\(\LAMat{1&-\dfrac12&\dfrac13\\[2pt]\noalign{\vskip 2.7bp}-\dfrac12&1&\dfrac12\\[2pt]\noalign{\vskip 2.7bp}\dfrac13&\dfrac12&-1}\)；}\qquad
+\LAInlinePart{\(\LAMat{\dfrac19&-\dfrac89&-\dfrac49\\[2pt]\noalign{\vskip 2.7bp}-\dfrac89&\dfrac19&-\dfrac49\\[2pt]\noalign{\vskip 2.7bp}-\dfrac49&-\dfrac49&\dfrac79}\)。}
+\end{LAInlineParts}
+\end{LAExercise}
+
+\begin{LAExercise}{ex_ch05_q04}
+\begin{LAInlineParts}
+\LAInlinePart{设 \(\LAV x\) 为 \(n\) 维列向量，\(\LAV x^{\mathrm T}\LAV x=1\)，令 \(\LAV H=\LAV E-2\LAV x\LAV x^{\mathrm T}\)，证明 \(\LAV H\) 是对称的正交矩阵；}
+\LAInlinePart{设 \(\LAV A,\LAV B\) 都是正交矩阵，证明 \(\LAV A\LAV B\) 也是正交矩阵。}
+\end{LAInlineParts}
+\end{LAExercise}
+
+\begin{LAExercise}{ex_ch05_q05}
+设 \(\LAV a_1,\LAV a_2,\LAV a_3\) 为两两正交的单位向量组，
+\(\LAV b_1=-\dfrac13\LAV a_1+\dfrac23\LAV a_2+\dfrac23\LAV a_3\)，
+\(\LAV b_2=\dfrac23\LAV a_1+\dfrac23\LAV a_2-\dfrac13\LAV a_3\)，
+\(\LAV b_3=-\dfrac23\LAV a_1+\dfrac13\LAV a_2-\dfrac23\LAV a_3\)，证明 \(\LAV b_1,\LAV b_2,\LAV b_3\) 也是两两正交的单位向量组。
+\end{LAExercise}

@@ -1,0 +1,93 @@
+%! source: pages-112
+\begin{LAExercise}{ex_ch04_q20}
+已知 \(3\) 阶矩阵 \(\LAV A\) 与 \(3\) 维列向量 \(\LAV x\) 满足 \(\LAV A^3\LAV x=3\LAV A\LAV x-\LAV A^2\LAV x\)，且向量组 \(\LAV x,\LAV A\LAV x,\LAV A^2\LAV x\) 线性无关。
+\par\indent
+\begin{LAInlineParts}
+\LAInlinePart{记 \(\LAV y=\LAV A\LAV x,\LAV z=\LAV A\LAV y,\LAV P=(\LAV x,\LAV y,\LAV z)\)，求 \(3\) 阶矩阵 \(\LAV B\)，使 \(\LAV A\LAV P=\LAV P\LAV B\)；}\enspace
+\LAInlinePart{求 \(\lvert\LAV A\rvert\)。}
+\end{LAInlineParts}
+\end{LAExercise}
+
+\begin{LAExercise}{ex_ch04_q21}
+求下列齐次线性方程组的基础解系：
+\par\indent
+\begin{LAInlineParts}
+\LAInlinePart{\(\LASystem{x_1-8x_2+10x_3+2x_4&=0,\\
+ 2x_1+4x_2+5x_3-x_4&=0,\\
+ 3x_1+8x_2+6x_3-2x_4&=0;}\)}\qquad
+\LAInlinePart{\(\LASystem{2x_1-3x_2-2x_3+x_4&=0,\\
+ 3x_1+5x_2+4x_3-2x_4&=0,\\
+ 8x_1+7x_2+6x_3-3x_4&=0;}\)}
+\par\indent \LAInlinePart{\(nx_1+(n-1)x_2+\cdots+2x_{n-1}+x_n=0\)。}
+\end{LAInlineParts}
+\end{LAExercise}
+
+\begin{LAExercise}{ex_ch04_q22}
+设 \(\LAV A=\LAMat{2&-2&1&3\\9&-5&2&8}\)，求一个 \(4\times2\) 矩阵 \(\LAV B\)，使 \(\LAV A\LAV B=\LAV O\)，且 \(R(\LAV B)=2\)。
+\end{LAExercise}
+
+\begin{LAExercise}{ex_ch04_q23}
+求一个齐次线性方程组，使它的基础解系为
+\[
+  \LAV\xi_1=(0,1,2,3)^{\mathrm T},\quad \LAV\xi_2=(3,2,1,0)^{\mathrm T}.
+\]
+\end{LAExercise}
+
+\begin{LAExercise}{ex_ch04_q24}
+设四元齐次线性方程组
+\[
+  \text{I\,:}\LASystem{x_1+x_2&=0,\\x_2-x_4&=0;}
+  \qquad
+  \text{II\,:}\LASystem{x_1-x_2+x_3&=0,\\x_2-x_3+x_4&=0,}
+\]
+\noindent 求：\begin{LAInlineParts}
+\LAInlinePart{方程组 I 与 II 的基础解系；}%
+\LAInlinePart{I 与 II 的公共解。}
+\end{LAInlineParts}
+\end{LAExercise}
+
+\begin{LAExercise}{ex_ch04_q25}
+设 \(n\) 阶矩阵 \(\LAV A\) 满足 \(\LAV A^2=\LAV A\)，\(\LAV E\) 为 \(n\) 阶单位矩阵，证明
+\[
+  R(\LAV A)+R(\LAV A-\LAV E)=n.
+\]
+\begin{LAHint}
+利用矩阵秩的性质\LARef{laCh03RankFact06}{\LACircDigit{6}}和\LARef{laCh03RankFact08}{\LACircDigit{8}}。
+\end{LAHint}
+\end{LAExercise}
+
+\begin{LAExercise}{ex_ch04_q26}
+设 \(\LAV A\) 为 \(n\) 阶矩阵（\(n\geqslant2\)），\(\LAV A^*\) 为 \(\LAV A\) 的伴随矩阵，证明
+\[
+ R(\LAV A^*)=\begin{cases}
+        n, &\text{当 }R(\LAV A)=n,\\
+        1, &\text{当 }R(\LAV A)=n-1,\\
+        0, &\text{当 }R(\LAV A)\leqslant n-2.
+     \end{cases}
+\]
+\end{LAExercise}
+
+\begin{LAExercise}{ex_ch04_q27}
+求下列非齐次线性方程组的一个解及对应的齐次线性方程组的基础解系：
+\par\indent
+\begin{LAInlineParts}
+\LAInlinePart{\(\LASystem{x_1+x_2&=5,\\2x_1+x_2+x_3+2x_4&=1,\\5x_1+3x_2+2x_3+2x_4&=3;}\)}\qquad
+\LAInlinePart{\(\LASystem{x_1-5x_2+2x_3-3x_4&=11,\\5x_1+3x_2+6x_3-x_4&=-1,\\2x_1+4x_2+2x_3+x_4&=-6.}\)}
+\end{LAInlineParts}
+\end{LAExercise}
+
+\begin{LAExercise}{ex_ch04_q28}
+设四元非齐次线性方程组的系数矩阵的秩为 \(3\)，已知 \(\LAV\eta_1,\LAV\eta_2,\LAV\eta_3\) 是它的三个解向量，且
+\[
+  \LAV\eta_1=\LACol{2\\3\\4\\5},\quad
+  \LAV\eta_2+\LAV\eta_3=\LACol{1\\2\\3\\4},
+\]
+\noindent 求该方程组的通解。
+\end{LAExercise}
+
+\begin{LAExercise}{ex_ch04_q29}
+设有向量组 \(A:\LAV a_1=\LACol{\alpha\\2\\10},\LAV a_2=\LACol{-2\\1\\5},
+ \LAV a_3=\LACol{-1\\1\\4}\) 及向量 \(\LAV b=\LACol{1\\\beta\\-1}\)，问 \(\alpha,\beta\) 为何值时：
+\begin{LAParts}
+\item 向量 \(\LAV b\) 不能由向量组 \(A\) 线性表示；
+\item 向量 \(\LAV b\) 能由向量组 \(A\) 线性表示，且表示式惟一；

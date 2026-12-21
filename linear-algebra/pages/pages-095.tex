@@ -1,0 +1,50 @@
+% Source page: pages-095
+\[
+ \TJFMat b_5=4\TJFMat b_1+3\TJFMat b_2-3\TJFMat b_4,
+\]
+\noindent 因此
+\[
+ \TJFMat a_3=-\TJFMat a_1-\TJFMat a_2,\qquad
+ \TJFMat a_5=4\TJFMat a_1+3\TJFMat a_2-3\TJFMat a_4.
+\]
+本例的解法表明：如果矩阵 \(\TJFMat A_{m\times n}\) 与 \(\TJFMat B_{l\times n}\) 的行向量组等价（这时齐次线性方程组 \(\TJFMat A\TJFMat x=\TJFMat0\) 与 \(\TJFMat B\TJFMat x=\TJFMat0\) 可互推），则方程 \(\TJFMat A\TJFMat x=\TJFMat0\) 与 \(\TJFMat B\TJFMat x=\TJFMat0\) 同解，从而 \(\TJFMat A\) 的列向量组各向量之间与 \(\TJFMat B\) 的列向量组各向量之间有相同的线性关系。如果 \(\TJFMat B\) 是一个行最简形矩阵，则容易看出 \(\TJFMat B\) 的列向量组各向量之间的线性关系，从而也就得到 \(\TJFMat A\) 的列向量组各向量之间的线性关系（一个向量组的这种线性关系一般很多，但只要求出这个向量组的最大无关组及不属于最大无关组的向量用最大无关组线性表示的表示式，有了这些，就能推知其余的线性关系）。
+\end{LASolution}
+\end{LAExample}
+
+依据向量组的秩的定义及\LARef{th04s03t06}{定理 6}可知前面介绍的定理 1、2、3、4 中出现的矩阵的秩都可改为向量组的秩。例如\LARef{th04s01t02}{定理 2}可叙述为
+\begin{TJKTheoremVariant}{th04s03t02prime}{th04s01t02}{2}
+向量组 \(\TJFMat b_1,\TJFMat b_2,\dots,\TJFMat b_l\) 能由向量组 \(\TJFMat a_1,\TJFMat a_2,\dots,\TJFMat a_m\) 线性表示的充分必要条件是
+\[
+ R(\TJFMat a_1,\TJFMat a_2,\dots,\TJFMat a_m)
+ =R(\TJFMat a_1,\dots,\TJFMat a_m,\TJFMat b_1,\dots,\TJFMat b_l).
+\]
+\end{TJKTheoremVariant}
+这里记号 \(R(\TJFMat a_1,\TJFMat a_2,\dots,\TJFMat a_m)\) 既可理解为矩阵的秩，也可理解成向量组的秩。
+
+前面我们建立定理 1、2、3 时，限制向量组只含有限个向量，现在我们要去掉这一限制，把定理 1、2、3 推广到一般情形。推广的方法是利用向量组的最大无关组作过渡。下面仅推广\LARef{th04s01t03}{定理 3}，定理 1 和 2 的推广请读者自行完成。
+\begin{TJKTheoremVariant}{th04s03t03prime}{th04s01t03}{3}
+若向量组 \(B\) 能由向量组 \(A\) 线性表示，则 \(R_B\le R_A\)。
+\begin{LAProof}[proof04s03t03prime]
+设 \(R_A=s,R_B=t\)，并设向量组 \(A\) 和 \(B\) 的最大无关组依次为
+\[
+ A_0:\TJFMat a_1,\TJFMat a_2,\dots,\TJFMat a_s
+ \quad\text{和}\quad
+ B_0:\TJFMat b_1,\TJFMat b_2,\dots,\TJFMat b_t,
+\]
+\noindent 由于向量组 \(B_0\) 能由向量组 \(B\) 表示，向量组 \(B\) 能由向量组 \(A\) 表示，向量组 \(A\) 能由向量组 \(A_0\) 表示，因此向量组 \(B_0\) 能由向量组 \(A_0\) 表示，根据\LARef{th04s01t03}{定理 3}有
+\[
+ R(\TJFMat b_1,\TJFMat b_2,\dots,\TJFMat b_t)
+ \le R(\TJFMat a_1,\TJFMat a_2,\dots,\TJFMat a_s),
+\]
+\noindent 即 \(t\le s\)。\LAProofEnd
+\end{LAProof}
+\end{TJKTheoremVariant}
+
+今后，定理 3 与 \LARef{th04s03t03prime}{\(3^\prime\)} 将不加区别，都称定理 3。定理 1 和 2 与推广后的定理也不加区别。
+
+\begin{LAExample}{ex04e11}
+设向量组 \(B\) 能由向量组 \(A\) 线性表示，且它们的秩相等，证明向量组 \(A\) 与向量组 \(B\) 等价。
+\begin{LAProof}[proof04e11]
+设向量组 \(A\) 和 \(B\) 合并成向量组 \(C\)，根据\LARef{th04s03t02prime}{定理 2}，因 \(B\) 组能由 \(A\) 组表示，故 \(R_A=R_C\)，又已知 \(R_B=R_A\)，故有 \(R_A=R_B=R_C\)。根据\LARef{cor04s01t02}{定理 2 的推论}，知 \(A\) 组与 \(B\) 组等价。
+\end{LAProof}
+\end{LAExample}

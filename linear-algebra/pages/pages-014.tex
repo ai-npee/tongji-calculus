@@ -1,0 +1,55 @@
+% Source page: pages-014
+\noindent 或化为下三角形行列式（这时要先把 \(a_{1n},\dots,a_{n-1,n}\) 化为 \(0\)）．类似地，利用列运算 \(c_i+kc_j\)，也可把行列式化为上三角形行列式或下三角形行列式．
+
+\begin{LAExample}{laCh01Ex10}
+设
+\[
+D=\begin{vmatrix}
+a_{11}&\cdots&a_{1k}&&&\\
+\vdots&&\vdots&&0&\\
+a_{k1}&\cdots&a_{kk}&&&\\
+c_{11}&\cdots&c_{1k}&b_{11}&\cdots&b_{1n}\\
+\vdots&&\vdots&\vdots&&\vdots\\
+c_{n1}&\cdots&c_{nk}&b_{n1}&\cdots&b_{nn}
+\end{vmatrix},
+\]
+\[
+D_1=\det(a_{ij})=\begin{vmatrix}
+a_{11}&\cdots&a_{1k}\\ \vdots&&\vdots\\ a_{k1}&\cdots&a_{kk}
+\end{vmatrix},\quad
+D_2=\det(b_{ij})=\begin{vmatrix}
+b_{11}&\cdots&b_{1n}\\ \vdots&&\vdots\\ b_{n1}&\cdots&b_{nn}
+\end{vmatrix},
+\]
+\noindent 证明：\(D=D_1D_2\)．
+\begin{LAProof}
+对 \(D_1\) 作运算 \(r_i+\lambda r_j\)，把 \(D_1\) 化为下三角形行列式，设为
+\[
+D_1=\begin{vmatrix}p_{11}&&0\\ \vdots&\ddots&\\p_{k1}&\cdots&p_{kk}\end{vmatrix}
+=p_{11}\cdots p_{kk},
+\]
+\noindent 对 \(D_2\) 作运算 \(c_i+\lambda c_j\)，把 \(D_2\) 化为下三角形行列式，设为
+\[
+D_2=\begin{vmatrix}q_{11}&&0\\ \vdots&\ddots&\\q_{n1}&\cdots&q_{nn}\end{vmatrix}
+=q_{11}\cdots q_{nn}.
+\]
+
+于是，对 \(D\) 的前 \(k\) 行作运算 \(r_i+\lambda r_j\)，再对后 \(n\) 列作运算 \(c_i+\lambda c_j\)，把 \(D\) 化为下三角形行列式
+\[
+D=\begin{vmatrix}
+p_{11}&&&&&\\
+\vdots&\ddots&&&0&\\
+p_{k1}&\cdots&p_{kk}&&&\\
+c_{11}&\cdots&c_{1k}&q_{11}&&\\
+\vdots&&\vdots&\vdots&\ddots&\\
+c_{n1}&\cdots&c_{nk}&q_{n1}&\cdots&q_{nn}
+\end{vmatrix},
+\]
+\noindent 故
+\[
+D=p_{11}\cdots p_{kk}q_{11}\cdots q_{nn}=D_1D_2.
+\]
+\end{LAProof}
+\end{LAExample}
+\begin{LAExample}{laCh01Ex11}
+计算 \(2n\) 阶行列式

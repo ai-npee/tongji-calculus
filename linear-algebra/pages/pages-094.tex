@@ -1,0 +1,38 @@
+% Source page: pages-094
+今后向量组 \(\TJFMat a_1,\TJFMat a_2,\dots,\TJFMat a_m\) 的秩也记作 \(R(\TJFMat a_1,\TJFMat a_2,\dots,\TJFMat a_m)\)。
+
+从上述证明中可见：若 \(D_r\) 是矩阵 \(\TJFMat A\) 的一个最高阶非零子式，则 \(D_r\) 所在的 \(r\) 列即是 \(\TJFMat A\) 的列向量组的一个最大无关组，\(D_r\) 所在的 \(r\) 行即是 \(\TJFMat A\) 的行向量组的一个最大无关组。这一事实在下面的例题中得到应用。
+
+\begin{LAExample}{ex04e10}
+设矩阵
+\[
+ \TJFMat A=\begin{pmatrix}2&-1&-1&1&2\\1&1&-2&1&4\\4&-6&2&-2&4\\3&6&-9&7&9\end{pmatrix},
+\]
+\noindent 求矩阵 \(\TJFMat A\) 的列向量组的一个最大无关组，并把不属于最大无关组的列向量用最大无关组线性表示。
+\begin{LASolution}[sol04e10]
+对 \(\TJFMat A\) 施行初等行变换变为行阶梯形矩阵（参看\LARef{laCh03Intro}{第 3 章 §1 引例}）
+\[
+ \TJFMat A\ \overset r\sim\ \TJKEchelonRankThree,
+\]
+\noindent 知 \(R(\TJFMat A)=3\)，故列向量组的最大无关组含 \(3\) 个向量。而三个非零行的首非零元在 \(1,2,4\) 三列，故 \(\TJFMat a_1,\TJFMat a_2,\TJFMat a_4\) 为列向量组的一个最大无关组。
+
+为把 \(\TJFMat a_3,\TJFMat a_5\) 用 \(\TJFMat a_1,\TJFMat a_2,\TJFMat a_4\) 线性表示，把 \(\TJFMat A\) 再变成行最简形矩阵
+\[
+ \TJFMat A\ \overset r\sim\
+ \begin{pmatrix}1&0&-1&0&4\\0&1&-1&0&3\\0&0&0&1&-3\\0&0&0&0&0\end{pmatrix},
+\]
+\noindent 把上列行最简形矩阵记作 \(\TJFMat B=(\TJFMat b_1,\TJFMat b_2,\TJFMat b_3,\TJFMat b_4,\TJFMat b_5)\)，由于方程 \(\TJFMat A\TJFMat x=\TJFMat0\) 与 \(\TJFMat B\TJFMat x=\TJFMat0\) 同解，即方程
+\[
+ x_1\TJFMat a_1+x_2\TJFMat a_2+x_3\TJFMat a_3+x_4\TJFMat a_4+x_5\TJFMat a_5=\TJFMat0
+\]
+\noindent 与
+\[
+ x_1\TJFMat b_1+x_2\TJFMat b_2+x_3\TJFMat b_3+x_4\TJFMat b_4+x_5\TJFMat b_5=\TJFMat0
+\]
+\noindent 同解，因此向量 \(\TJFMat a_1,\TJFMat a_2,\TJFMat a_3,\TJFMat a_4,\TJFMat a_5\) 之间的线性关系与向量 \(\TJFMat b_1,\TJFMat b_2,\TJFMat b_3,\TJFMat b_4,\TJFMat b_5\) 之间的线性关系是相同的。现在
+\[
+ \TJFMat b_3=\begin{pmatrix}-1\\-1\\0\\0\end{pmatrix}
+ =(-1)\begin{pmatrix}1\\0\\0\\0\end{pmatrix}
+ +(-1)\begin{pmatrix}0\\1\\0\\0\end{pmatrix}
+ =-\TJFMat b_1-\TJFMat b_2,
+\]

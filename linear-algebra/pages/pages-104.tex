@@ -1,0 +1,39 @@
+%! source: pages-104
+\noindent 取 \(x_2=x_4=0\)，则 \(x_1=x_3=\dfrac12\)，即得方程组的一个解
+\[
+  \LAV\eta^*=\LACol{\dfrac12\\0\\\dfrac12\\0},
+\]
+\noindent 在对应的齐次线性方程组
+\(\LASystem{x_1&=x_2+x_4,\\x_3&=2x_4}\) 中，取
+\[
+  \LACol{x_2\\x_4}=\LACol{1\\0}\text{ 及 }\LACol{0\\1},
+  \text{ 则 }\LACol{x_1\\x_3}=\LACol{1\\0}\text{ 及 }\LACol{1\\2},
+\]
+\noindent 即得对应的齐次线性方程组的基础解系
+\[
+  \LAV\xi_1=\LACol{1\\1\\0\\0},\quad
+  \LAV\xi_2=\LACol{1\\0\\2\\1},
+\]
+\noindent 于是所求通解为
+\[
+  \LACol{x_1\\x_2\\x_3\\x_4}
+  =c_1\LACol{1\\1\\0\\0}
+   +c_2\LACol{1\\0\\2\\1}
+   +\LACol{\dfrac12\\0\\\dfrac12\\0}
+  \quad(c_1,c_2\in\mathbb R).
+\]
+\end{LASolution}
+\end{LAExample}
+
+\LASection{向量空间}{sec04s05}
+
+本章\LARef{sec04s01}{§1}中把 \(n\) 维向量的全体所构成的集合 \(\mathbb R^n\) 叫做 \(n\) 维向量空间。下面介绍向量空间的有关知识。
+
+\begin{LADefinition}{def04d06}
+设 \(V\) 为 \(n\) 维向量的集合，如果集合 \(V\) 非空，且集合 \(V\) 对于向量的加法及数乘两种运算封闭，那么就称集合 \(V\) 为\LATerm{向量空间}。
+\end{LADefinition}
+
+所谓\LATerm{封闭}，是指在集合 \(V\) 中可以进行向量的加法及数乘两种运算。具体地说，就是：若 \(\LAV a\in V,\LAV b\in V\)，则 \(\LAV a+\LAV b\in V\)；若 \(\LAV a\in V,\lambda\in\mathbb R\)，则 \(\lambda\LAV a\in V\)。
+
+\begin{LAExample}{ex04s05e17}
+\(3\) 维向量的全体 \(\mathbb R^3\) 是一个向量空间。因为任意两个 \(3\) 维向量之和仍然是 \(3\) 维向量，数 \(\lambda\) 乘 \(3\) 维向量也仍然是 \(3\) 维向量，它们都属于 \(\mathbb R^3\)。我们可以用

@@ -1,0 +1,60 @@
+% Source page: pages-071
+\TJGRankFact{laCh03RankFact08}{若 \(\TJFMat A_{m\times n}\TJFMat B_{n\times l}=\TJFMat O\)，则 \(R(\TJFMat A)+R(\TJFMat B)\leq n\)（见下章\LARef{ex04s04e13}{例 13}）。}
+
+\begin{LAExample}{laCh03Ex08}
+设 \(\TJFMat A\) 为 \(n\) 阶矩阵，证明 \(R(\TJFMat A+\TJFMat E)+R(\TJFMat A-\TJFMat E)\geq n\)。
+\begin{LAProof}[laCh03ProofEx08]
+因 \((\TJFMat A+\TJFMat E)+(\TJFMat E-\TJFMat A)=2\TJFMat E\)，由性质\LARef{laCh03RankFact06}{\TJFCirc{6}}，有
+\[
+ R(\TJFMat A+\TJFMat E)+R(\TJFMat E-\TJFMat A)\geq R(2\TJFMat E)=n,
+\]
+\noindent 而 \(R(\TJFMat E-\TJFMat A)=R(\TJFMat A-\TJFMat E)\)，所以
+\[
+ R(\TJFMat A+\TJFMat E)+R(\TJFMat A-\TJFMat E)\geq n.
+\]
+\end{LAProof}
+\end{LAExample}
+
+\begin{LAExample}{laCh03Ex09}
+证明：若 \(\TJFMat A_{m\times n}\TJFMat B_{n\times l}=\TJFMat C\)，且 \(R(\TJFMat A)=n\)，则 \(R(\TJFMat B)=R(\TJFMat C)\)。
+\begin{LAProof}[laCh03ProofEx09]
+因 \(R(\TJFMat A)=n\)，知 \(\TJFMat A\) 的行最简形矩阵为
+\(\begin{pmatrix}\TJFMat E_n\\\TJFMat O\end{pmatrix}_{m\times n}\)，并有 \(m\) 阶可逆矩阵 \(\TJFMat P\)，使
+\(\TJFMat P\TJFMat A=\begin{pmatrix}\TJFMat E_n\\\TJFMat O\end{pmatrix}\)。于是
+\[
+ \TJFMat P\TJFMat C=\TJFMat P\TJFMat A\TJFMat B=
+ \begin{pmatrix}\TJFMat E_n\\\TJFMat O\end{pmatrix}\TJFMat B=
+ \begin{pmatrix}\TJFMat B\\\TJFMat O\end{pmatrix}.
+\]
+\noindent 由矩阵秩的性质\LARef{laCh03RankFact04}{\TJFCirc{4}}，知 \(R(\TJFMat C)=R(\TJFMat P\TJFMat C)\)，而
+\(R\begin{pmatrix}\TJFMat B\\\TJFMat O\end{pmatrix}=R(\TJFMat B)\)，故
+\[
+ R(\TJFMat C)=R(\TJFMat B).
+\]
+\end{LAProof}
+
+本例中的矩阵 \(\TJFMat A\) 的秩等于它的列数，这样的矩阵称为\LATerm{列满秩矩阵}。当 \(\TJFMat A\) 为方阵时，列满秩矩阵就成为满秩矩阵，也就是可逆矩阵。因此，本例的结论当 \(\TJFMat A\) 为方阵这一特殊情形时就是矩阵秩的性质\LARef{laCh03RankFact04}{\TJFCirc{4}}。
+
+本例另一种重要的特殊情形是 \(\TJFMat C=\TJFMat O\)，这时结论为
+
+\textbf{设 \(\TJFMat A\TJFMat B=\TJFMat O\)，若 \(\TJFMat A\) 为列满秩矩阵，则 \(\TJFMat B=\TJFMat O\)。}
+
+这是因为，按本例的结论，这时有 \(R(\TJFMat B)=0\)，故 \(\TJFMat B=\TJFMat O\)。这一结论通常称为\LATerm{矩阵乘法的消去律}。
+\end{LAExample}
+
+\LASection{线性方程组的解}{laSec0303}
+
+设有 \(n\) 个未知数 \(m\) 个方程的线性方程组
+\begin{equation}\label{laCh03Eq03}
+\left\{\begin{aligned}
+ a_{11}x_1+a_{12}x_2+\cdots+a_{1n}x_n&=b_1,\\
+ a_{21}x_1+a_{22}x_2+\cdots+a_{2n}x_n&=b_2,\\
+ \cdots\cdots\cdots\qquad\qquad &\\
+ a_{m1}x_1+a_{m2}x_2+\cdots+a_{mn}x_n&=b_m,
+\end{aligned}\right.
+\end{equation}
+\noindent \eqref{laCh03Eq03}式可以写成以向量 \(\TJFMat x\) 为未知元的向量方程
+\begin{equation}\label{laCh03Eq04}
+ \TJFMat A\TJFMat x=\TJFMat b,
+\end{equation}
+\noindent 第二章中已经说明，线性方程组\eqref{laCh03Eq03}与向量方程\eqref{laCh03Eq04}将混同使用而不加区分，解

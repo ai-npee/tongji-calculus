@@ -1,0 +1,45 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{la-batch-0060-0069}[2026/12/22 Tongji linear algebra elementary matrices and rank]
+\RequirePackage{la-batch-0050-0059}
+
+% Row annotations belong to the original selectable formulas, not separate figures.
+\newcommand\TJGTaggedMatrix[2]{%
+ \begin{tikzpicture}[baseline=(TJGM.center)]
+  \matrix (TJGM)[matrix of math nodes,left delimiter=(,right delimiter=),
+    ampersand replacement=\&,nodes in empty cells,
+    nodes={anchor=base,inner xsep=1.2pt,inner ysep=.45pt,minimum width=3.1mm},
+    column sep=1.15pt,row sep=.78mm]{#1};
+   #2
+ \end{tikzpicture}}
+\newcommand\TJGSideRow[2]{%
+ \node[anchor=west,inner sep=0pt] at ([xshift=2.7mm]TJGM.east|-TJGM-#1-1.center)
+   {\(\leftarrow\)第 \(#2\) 行};}
+\newcommand\TJGLowPunctuation[1]{%
+ \node[anchor=south west,inner sep=0pt]at([xshift=2.2mm]TJGM.south east){#1};}
+
+% The final example has pivots in columns 1, 3, and 5, not the 1, 2, 4 of pages-059.
+\newcommand\TJGRankStairMatrix[1]{%
+ \begin{tikzpicture}[baseline=(TJGM.center)]
+  \matrix (TJGM)[matrix of math nodes,left delimiter=(,right delimiter=),
+   ampersand replacement=\&,
+   nodes={anchor=base,inner xsep=1.4pt,inner ysep=.55pt},
+   column sep=2.2pt,row sep=1.5mm]{#1};
+  \coordinate (TJGa) at ([xshift=-.7pt]TJGM-1-1.west);
+  \coordinate (TJGp) at ($(TJGM-2-2.east)!.60!(TJGM-2-3.west)$);
+  \coordinate (TJGq) at ($(TJGM-3-4.east)!.54!(TJGM-3-5.west)$);
+  \coordinate (TJGb) at (TJGM-4-5.east);
+  \coordinate (TJGy1) at ($(TJGM-1-1.south)!.35!(TJGM-2-1.north)$);
+  \coordinate (TJGy2) at ($(TJGM-2-2.south)!.47!(TJGM-3-2.north)$);
+  \coordinate (TJGy3) at ($(TJGM-3-4.south)!.64!(TJGM-4-4.north)$);
+  \draw[densely dashed,line width=.22pt]
+   (TJGa|-TJGM-1-1.base)--(TJGa|-TJGy1)--
+   (TJGp|-TJGy1)--(TJGp|-TJGy2)--(TJGq|-TJGy2)--
+   (TJGq|-TJGy3)--(TJGb|-TJGy3);
+ \end{tikzpicture}}
+% This circle sequence is distinct from the numbered textbook properties in pages-062.
+\newcounter{TJGrankfact}
+\newcommand\TJGStartRankFacts{\setcounter{TJGrankfact}{0}}
+\newcommand\TJGRankFact[2]{\par\stepcounter{TJGrankfact}%
+  \noindent\hspace*{\parindent}\LATarget{#1}{\arabic{TJGrankfact}}%
+  \TJFCirc{\value{TJGrankfact}}\enspace #2\par}
+\endinput

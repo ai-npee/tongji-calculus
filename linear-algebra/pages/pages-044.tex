@@ -1,0 +1,52 @@
+%! source: pages-044
+\[
+ \LAV A=\LAV P\LAV\Lambda\LAV P^{-1},\quad
+ \varphi(\LAV A)=\LAV P\varphi(\LAV\Lambda)\LAV P^{-1}.
+\]
+\noindent 而 \(\varphi(1)=0,\varphi(2)=10,\varphi(-3)=0\)，故 \(\varphi(\LAV\Lambda)=\operatorname{diag}(0,10,0)\)。
+\[
+ \LAFitDisplay{\begin{aligned}
+  \varphi(\LAV A)=\LAV P\varphi(\LAV\Lambda)\LAV P^{-1}
+    &=\LAMat{-1&1&1\\1&0&2\\1&1&-1}\LAMat{0&&\\&10&\\&&0}
+      \frac{1}{\lvert\LAV P\rvert}\LAV P^*\\
+    &=\frac{10}{6}\LAMat{0&1&0\\0&0&0\\0&1&0}
+      \LAMat{A_{11}&A_{21}&A_{31}\\A_{12}&A_{22}&A_{32}\\A_{13}&A_{23}&A_{33}}
+      =\frac53\LAMat{A_{12}&A_{22}&A_{32}\\0&0&0\\A_{12}&A_{22}&A_{32}},
+ \end{aligned}}
+\]
+\noindent 而
+\[
+  A_{12}=-\begin{vmatrix}1&2\\1&-1\end{vmatrix}=3,\quad
+  A_{22}=\begin{vmatrix}-1&1\\1&-1\end{vmatrix}=0,\quad
+  A_{32}=-\begin{vmatrix}-1&1\\1&2\end{vmatrix}=3,
+\]
+\noindent 于是
+\[
+  \varphi(\LAV A)=5\LAMat{1&0&1\\0&0&0\\1&0&1}.
+\]
+\end{LASolution}
+\end{LAExample}
+
+\LASection{克拉默法则}{laSec0204}
+
+在\LARef{laCh01Ex01}{第1章例1}中，我们利用二阶行列式求解了由两个二元线性方程组成的方程组。现在进行推广，介绍求解由 \(n\) 个 \(n\) 元线性方程组成的方程组的克拉默法则。
+
+含有 \(n\) 个未知数 \(x_1,x_2,\cdots,x_n\) 的 \(n\) 个线性方程的方程组
+\begin{equation}\label{laCh02EqCramerSystem}
+ \LASystem{a_{11}x_1+a_{12}x_2+\cdots+a_{1n}x_n&=b_1,\\
+  a_{21}x_1+a_{22}x_2+\cdots+a_{2n}x_n&=b_2,\\
+  \cdots\cdots\cdots\cdots&\\
+  a_{n1}x_1+a_{n2}x_2+\cdots+a_{nn}x_n&=b_n}
+\end{equation}
+\noindent 它的解可以用 \(n\) 阶行列式表示，即有
+\begin{LANamedRule}{克拉默法则}{laCh02CramerRule}
+如果线性方程组\LARef{laCh02EqCramerSystem}{（9）}的系数矩阵 \(\LAV A\) 的行列式不等于零，即
+\[
+  \lvert\LAV A\rvert=\begin{vmatrix}a_{11}&\cdots&a_{1n}\\\vdots&&\vdots\\a_{n1}&\cdots&a_{nn}\end{vmatrix}\ne0,
+\]
+\noindent 那么，方程组\LARef{laCh02EqCramerSystem}{（9）}有惟一解
+\[
+  x_1=\frac{\lvert\LAV A_1\rvert}{\lvert\LAV A\rvert},\quad
+  x_2=\frac{\lvert\LAV A_2\rvert}{\lvert\LAV A\rvert},\ \cdots,\quad
+  x_n=\frac{\lvert\LAV A_n\rvert}{\lvert\LAV A\rvert},
+\]

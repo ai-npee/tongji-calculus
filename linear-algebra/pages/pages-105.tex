@@ -1,0 +1,78 @@
+%! source: pages-105
+\noindent 有向线段形象地表示 \(3\) 维向量，从而向量空间 \(\mathbb R^3\) 可形象地看作以坐标原点为起点的有向线段的全体。由于以原点为起点的有向线段与其终点一一对应，因此 \(\mathbb R^3\) 也可看作取定坐标原点的点空间。
+
+类似地，\(n\) 维向量的全体 \(\mathbb R^n\) 也是一个向量空间。不过当 \(n>3\) 时，它没有直观的几何意义。
+\end{LAExample}
+
+\begin{LAExample}{ex04s05e18}
+集合
+\[
+  V=\{\LAV x=(0,x_2,\cdots,x_n)^{\mathrm T}\mid x_2,\cdots,x_n\in\mathbb R\}
+\]
+\noindent 是一个向量空间。因为若 \(\LAV a=(0,a_2,\cdots,a_n)^{\mathrm T}\in V,\LAV b=(0,b_2,\cdots,b_n)^{\mathrm T}\in V,\lambda\in\mathbb R\)，则
+\[
+ \begin{gathered}
+  \LAV a+\LAV b=(0,a_2+b_2,\cdots,a_n+b_n)^{\mathrm T}\in V,\\
+  \lambda\LAV a=(0,\lambda a_2,\cdots,\lambda a_n)^{\mathrm T}\in V.
+ \end{gathered}
+\]
+\end{LAExample}
+
+\begin{LAExample}{ex04s05e19}
+集合
+\[
+  V=\{\LAV x=(1,x_2,\cdots,x_n)^{\mathrm T}\mid x_2,\cdots,x_n\in\mathbb R\}
+\]
+\noindent 不是向量空间，因为若 \(\LAV a=(1,a_2,\cdots,a_n)^{\mathrm T}\in V\)，则
+\[
+  2\LAV a=(2,2a_2,\cdots,2a_n)^{\mathrm T}\notin V.
+\]
+\end{LAExample}
+
+\begin{LAExample}{ex04s05e20}
+\(n\) 元齐次线性方程组的解集
+\[
+  S=\{\LAV x\mid\LAV A\LAV x=\LAV 0\}
+\]
+\noindent 是一个向量空间（称为齐次线性方程组的\LATerm{解空间}）。因为由齐次线性方程组的解的\LARef{prop04s04p01}{性质1}和\LARef{prop04s04p02}{性质2}，即知其解集 \(S\) 对向量的线性运算封闭。
+\end{LAExample}
+
+\begin{LAExample}{ex04s05e21}
+非齐次线性方程组的解集
+\[
+  S=\{\LAV x\mid\LAV A\LAV x=\LAV b\}
+\]
+\noindent 不是向量空间。因为当 \(S\) 为空集时，\(S\) 不是向量空间；当 \(S\) 非空时，若 \(\LAV\eta\in S\)，则 \(\LAV A(2\LAV\eta)=2\LAV b\ne\LAV b\)，故 \(2\LAV\eta\notin S\)。
+\end{LAExample}
+
+\begin{LAExample}{ex04s05e22}
+设 \(\LAV a,\LAV b\) 为两个已知的 \(n\) 维向量，集合
+\[
+  L=\{\LAV x=\lambda\LAV a+\mu\LAV b\mid\lambda,\mu\in\mathbb R\}
+\]
+\noindent 是一个向量空间。因为若 \(\LAV x_1=\lambda_1\LAV a+\mu_1\LAV b,\LAV x_2=\lambda_2\LAV a+\mu_2\LAV b,k\in\mathbb R\)，则有
+\[
+ \begin{gathered}
+  \LAV x_1+\LAV x_2=(\lambda_1+\lambda_2)\LAV a+(\mu_1+\mu_2)\LAV b\in L,\\
+  k\LAV x_1=(k\lambda_1)\LAV a+(k\mu_1)\LAV b\in L.
+ \end{gathered}
+\]
+\noindent 这个向量空间称为由向量 \(\LAV a,\LAV b\) 所生成的向量空间。
+\end{LAExample}
+
+一般地，\LATerm{由向量组 \(\LAV a_1,\LAV a_2,\cdots,\LAV a_m\) 所生成的向量空间}为
+\[
+  L=\{\LAV x=\lambda_1\LAV a_1+\lambda_2\LAV a_2+\cdots+\lambda_m\LAV a_m
+              \mid\lambda_1,\lambda_2,\cdots,\lambda_m\in\mathbb R\}.
+\]
+
+\begin{LAExample}{ex04s05e23}
+设向量组 \(\LAV a_1,\cdots,\LAV a_m\) 与向量组 \(\LAV b_1,\cdots,\LAV b_s\) 等价，记
+\[
+ \begin{gathered}
+  L_1=\{\LAV x=\lambda_1\LAV a_1+\cdots+\lambda_m\LAV a_m\mid
+          \lambda_1,\cdots,\lambda_m\in\mathbb R\},\\
+  L_2=\{\LAV x=\mu_1\LAV b_1+\cdots+\mu_s\LAV b_s\mid
+          \mu_1,\cdots,\mu_s\in\mathbb R\},
+ \end{gathered}
+\]

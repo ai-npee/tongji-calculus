@@ -1,0 +1,14 @@
+% Projection onto the x-axis, original Figure 2.2.
+\begin{tikzpicture}[x=12.7mm,y=12.7mm,>=Latex,font=\small]
+\coordinate (O) at (0,0);
+\coordinate (P) at (1.27,1.45);
+\coordinate (Q) at (1.27,0);
+\draw[->,line width=.45pt] (-.27,0)--(2.28,0) node[below left=-.3mm and -.1mm] {$x$};
+\draw[->,line width=.45pt] (0,-.28)--(0,1.92) node[left=1pt] {$y$};
+\draw[->,line width=.75pt] (O)--(P);
+\draw[->,line width=.75pt] (O)--(Q);
+\draw[densely dashed,line width=.45pt] (P)--(Q);
+\node[below left,inner sep=1pt] at (O) {$O$};
+\node[right,inner sep=1pt] at (P) {$P$};
+\node[below,inner sep=1pt] at (Q) {$P_1$};
+\end{tikzpicture}

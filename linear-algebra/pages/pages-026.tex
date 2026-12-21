@@ -1,0 +1,54 @@
+% Source page: pages-026
+\noindent 称为\LATerm{\(m\) 行 \(n\) 列矩阵}，简称\LATerm{\(m\times n\) 矩阵}．为表示它是一个整体，总是加一个括弧，并用大写黑体字母表示它，记作
+\[
+\bm A=\begin{pmatrix}
+a_{11}&a_{12}&\cdots&a_{1n}\\
+a_{21}&a_{22}&\cdots&a_{2n}\\
+\vdots&\vdots&&\vdots\\
+a_{m1}&a_{m2}&\cdots&a_{mn}
+\end{pmatrix},
+\]
+\noindent 这 \(m\times n\) 个数称为矩阵 \(\bm A\) 的\LATerm{元素}，简称为\LATerm{元}，数 \(a_{ij}\) 位于矩阵 \(\bm A\) 的第 \(i\) 行第 \(j\) 列，称为矩阵 \(\bm A\) 的\LATerm{\((i,j)\) 元}．以数 \(a_{ij}\) 为 \((i,j)\) 元的矩阵可简记作 \((a_{ij})\) 或 \((a_{ij})_{m\times n}\)．\(m\times n\) 矩阵 \(\bm A\) 也记作 \(\bm A_{m\times n}\)．
+\end{LADefinition}
+
+元素是实数的矩阵称为\LATerm{实矩阵}，元素是复数的矩阵称为\LATerm{复矩阵}，本书中的矩阵除特别说明外，都指实矩阵．
+
+行数与列数都等于 \(n\) 的矩阵称为\LATerm{\(n\) 阶矩阵}或\LATerm{\(n\) 阶方阵}．\(n\) 阶矩阵 \(\bm A\) 也记作 \(\bm A_n\)．
+
+只有一行的矩阵
+\[
+\bm A=(\,a_1\ a_2\ \cdots\ a_n\,)
+\]
+\noindent 称为\LATerm{行矩阵}，又称\LATerm{行向量}．为避免元素间的混淆，行矩阵也记作
+\[
+\bm A=(a_1,a_2,\dots,a_n).
+\]
+
+只有一列的矩阵
+\[
+\bm B=\begin{pmatrix}b_1\\b_2\\\vdots\\b_m\end{pmatrix}
+\]
+\noindent 称为\LATerm{列矩阵}，又称\LATerm{列向量}．
+
+两个矩阵的行数相等、列数也相等时，就称它们是\LATerm{同型矩阵}．如果 \(\bm A=(a_{ij})\) 与 \(\bm B=(b_{ij})\) 是同型矩阵，并且它们的对应元素相等，即
+\[
+a_{ij}=b_{ij}\quad(i=1,2,\dots,m;\ j=1,2,\dots,n),
+\]
+\noindent 那么就称矩阵 \(\bm A\) 与矩阵 \(\bm B\) \LATerm{相等}，记作
+\[
+\bm A=\bm B.
+\]
+
+元素都是零的矩阵称为\LATerm{零矩阵}，记作 \(\bm O\)．注意不同型的零矩阵是不同的．
+
+\begin{LAExample}{laCh02Ex01}
+对于非齐次线性方程组
+\begin{equation*}
+\begin{cases}
+a_{11}x_1+a_{12}x_2+\cdots+a_{1n}x_n=b_1,\\
+a_{21}x_1+a_{22}x_2+\cdots+a_{2n}x_n=b_2,\\
+\cdots\cdots\cdots\\
+a_{m1}x_1+a_{m2}x_2+\cdots+a_{mn}x_n=b_m,
+\end{cases}
+\tag{\ref{laCh02EqGeneralSystem}}
+\end{equation*}

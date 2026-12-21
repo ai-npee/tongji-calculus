@@ -1,0 +1,65 @@
+%! source: pages-127
+\[
+  \LAV P^{-1}\LAV A\LAV P=\operatorname{diag}(-1,2,2).
+\]
+\noindent 要注意上式中对角矩阵的对角元的排列次序应与 \(\LAV P\) 中列向量的排列次序一致。
+\end{LASolution}
+\end{LAExample}
+
+\begin{LAExample}{ex05s03e11}
+设
+\[
+  \LAV A=\LAMat{0&0&1\\1&1&t\\1&0&0},
+\]
+\noindent 问 \(t\) 为何值时，矩阵 \(\LAV A\) 能对角化？
+\begin{LASolution}[sol05s03e11]
+\(\lvert\LAV A-\lambda\LAV E\rvert
+ =\begin{vmatrix}-\lambda&0&1\\1&1-\lambda&t\\1&0&-\lambda\end{vmatrix}
+ =(1-\lambda)\begin{vmatrix}-\lambda&1\\1&-\lambda\end{vmatrix}
+ =-(\lambda-1)^2(\lambda+1)\)，
+\par\noindent 得 \(\lambda_1=-1,\lambda_2=\lambda_3=1\)。
+
+当单根 \(\lambda_1=-1\) 时，可求得线性无关的特征向量恰有 \(1\) 个，故矩阵 \(\LAV A\) 可对角化的充分必要条件是对应重根 \(\lambda_2=\lambda_3=1\)，有 \(2\) 个线性无关的特征向量，即方程 \((\LAV A-\LAV E)\LAV x=\LAV 0\) 有 \(2\) 个线性无关的解，亦即系数矩阵 \(\LAV A-\LAV E\) 的秩 \(R(\LAV A-\LAV E)=1\)。
+
+\noindent 由
+\[
+  \LAV A-\LAV E=\LAMat{-1&0&1\\1&0&t\\1&0&-1}
+       \LARowOp{r}\LAMat{1&0&-1\\0&0&t+1\\0&0&0},
+\]
+\noindent 要 \(R(\LAV A-\LAV E)=1\)，得 \(t+1=0\)，即 \(t=-1\)。
+
+因此，当 \(t=-1\) 时，矩阵 \(\LAV A\) 能对角化。
+\end{LASolution}
+\end{LAExample}
+
+\LASection{对称矩阵的对角化}{sec05s04}
+
+一个 \(n\) 阶矩阵具备什么条件才能对角化？这是一个较复杂的问题。我们对此不进行一般性的讨论，而仅讨论当 \(\LAV A\) 为对称矩阵的情形。
+
+先介绍两个关于对称矩阵的特征值和特征向量的性质。
+
+\begin{LAProperty}{prop05s04p01}
+\textbf{对称矩阵的特征值为实数。}
+\begin{LAProof}[prf05s04p01]
+先介绍一个记号。设复数矩阵 \(\LAV X=(x_{ij})\)，\(\overline{x}_{ij}\) 为 \(x_{ij}\) 的共轭复数，记 \(\overline{\LAV X}=(\overline{x}_{ij})\)，即 \(\overline{\LAV X}\) 是由 \(\LAV X\) 的对应元素的共轭复数构成的矩阵。
+
+设复数 \(\lambda\) 为对称矩阵 \(\LAV A\) 的特征值，复向量 \(\LAV x\) 为对应的特征向量，即 \(\LAV A\LAV x=\lambda\LAV x,\LAV x\ne\LAV 0\)。
+
+用 \(\overline\lambda\) 表示 \(\lambda\) 的共轭复数，而 \(\LAV A\) 为实矩阵，有 \(\LAV A=\overline{\LAV A}\)，故
+\(\LAV A\overline{\LAV x}=\overline{\LAV A}\,\overline{\LAV x}
+=\overline{\LAV A\LAV x}=\overline{\lambda\LAV x}
+=\overline\lambda\,\overline{\LAV x}\)。于是有
+\[
+  \overline{\LAV x}^{\mathrm T}\LAV A\LAV x
+  =\overline{\LAV x}^{\mathrm T}(\LAV A\LAV x)
+  =\overline{\LAV x}^{\mathrm T}\lambda\LAV x
+  =\lambda\overline{\LAV x}^{\mathrm T}\LAV x,
+\]
+\noindent 及
+\[
+  \overline{\LAV x}^{\mathrm T}\LAV A\LAV x
+  =(\overline{\LAV x}^{\mathrm T}\LAV A^{\mathrm T})\LAV x
+  =(\LAV A\overline{\LAV x})^{\mathrm T}\LAV x
+  =(\overline\lambda\,\overline{\LAV x})^{\mathrm T}\LAV x
+  =\overline\lambda\,\overline{\LAV x}^{\mathrm T}\LAV x,
+\]

@@ -1,0 +1,66 @@
+%! source: pages-102
+\begin{LAProof}[sol04s04e13]
+记 \(\LAV B=(\LAV b_1,\LAV b_2,\cdots,\LAV b_l)\)，则
+\[
+  \LAV A(\LAV b_1,\LAV b_2,\cdots,\LAV b_l)
+  =(\LAV 0,\LAV 0,\cdots,\LAV 0),
+\]
+\noindent 即
+\[
+  \LAV A\LAV b_i=\LAV 0\quad(i=1,2,\cdots,l),
+\]
+\noindent 表明矩阵 \(\LAV B\) 的 \(l\) 个列向量都是齐次方程 \(\LAV A\LAV x=\LAV 0\) 的解。记方程 \(\LAV A\LAV x=\LAV 0\) 的解集为 \(S\)，由 \(\LAV b_i\in S\)，知有 \(R(\LAV b_1,\LAV b_2,\cdots,\LAV b_l)\leqslant R_S\)，即 \(R(\LAV B)\leqslant R_S\)。而由\LARef{th04s04t07}{定理7}有 \(R(\LAV A)+R_S=n\)，故 \(R(\LAV A)+R(\LAV B)\leqslant n\)。
+\end{LAProof}
+\end{LAExample}
+
+\begin{LAExample}{ex04s04e14}
+设 \(n\) 元齐次线性方程组 \(\LAV A\LAV x=\LAV 0\) 与 \(\LAV B\LAV x=\LAV 0\) 同解，证明 \(R(\LAV A)=R(\LAV B)\)。
+\begin{LAProof}[sol04s04e14]
+由于方程组 \(\LAV A\LAV x=\LAV 0\) 与 \(\LAV B\LAV x=\LAV 0\) 有相同的解集，设为 \(S\)，则由\LARef{th04s04t07}{定理7}即有 \(R(\LAV A)=n-R_S,\ R(\LAV B)=n-R_S\)。因此 \(R(\LAV A)=R(\LAV B)\)。
+\end{LAProof}
+
+本例的结论表明，当矩阵 \(\LAV A\) 与 \(\LAV B\) 的列数相等时，要证 \(R(\LAV A)=R(\LAV B)\)，只需证明齐次方程 \(\LAV A\LAV x=\LAV 0\) 与 \(\LAV B\LAV x=\LAV 0\) 同解。
+\end{LAExample}
+
+\begin{LAExample}{ex04s04e15}
+证明 \(R(\LAV A^{\mathrm T}\LAV A)=R(\LAV A)\)。
+\begin{LAProof}[sol04s04e15]
+根据\LARef{ex04s04e14}{例14}的结论，欲证齐次方程 \(\LAV A\LAV x=\LAV 0\) 与 \((\LAV A^{\mathrm T}\LAV A)\LAV x=\LAV 0\) 同解：
+
+若 \(\LAV x\) 满足 \(\LAV A\LAV x=\LAV 0\)，则有 \(\LAV A^{\mathrm T}(\LAV A\LAV x)=\LAV 0\)，即 \((\LAV A^{\mathrm T}\LAV A)\LAV x=\LAV 0\)；
+
+若 \(\LAV x\) 满足 \((\LAV A^{\mathrm T}\LAV A)\LAV x=\LAV 0\)，则 \(\LAV x^{\mathrm T}(\LAV A^{\mathrm T}\LAV A)\LAV x=0\)，即 \((\LAV A\LAV x)^{\mathrm T}(\LAV A\LAV x)=0\)，从而 \(\LAV A\LAV x=\LAV 0\)（参看\LARef{laCh02Ex19}{第2章例19}）。
+
+综上可知方程组 \(\LAV A\LAV x=\LAV 0\) 与 \((\LAV A^{\mathrm T}\LAV A)\LAV x=\LAV 0\) 同解，因此 \(R(\LAV A^{\mathrm T}\LAV A)=R(\LAV A)\)。
+\end{LAProof}
+\end{LAExample}
+
+下面讨论非齐次线性方程组。
+
+设有非齐次线性方程组
+\begin{equation}\label{eq04s04e04}
+ \LASystem{a_{11}x_1+a_{12}x_2+\cdots+a_{1n}x_n&=b_1,\\
+ a_{21}x_1+a_{22}x_2+\cdots+a_{2n}x_n&=b_2,\\
+ \cdots\cdots\cdots\cdots&\\
+ a_{m1}x_1+a_{m2}x_2+\cdots+a_{mn}x_n&=b_m,}
+\end{equation}
+\noindent 它也可写作向量方程
+\begin{equation}\label{eq04s04e05}
+  \LAV A\LAV x=\LAV b,
+\end{equation}
+\noindent 向量方程\LARef{eq04s04e05}{（5）}的解也就是方程组\LARef{eq04s04e04}{（4）}的解向量，它具有
+
+\begin{LAProperty}{prop04s04p03}
+设 \(\LAV x=\LAV\eta_1\) 及 \(\LAV x=\LAV\eta_2\) 都是向量方程\LARef{eq04s04e05}{（5）}的解，则 \(\LAV x=\LAV\eta_1-\LAV\eta_2\) 为\LATerm{对应的齐次线性方程组}
+\begin{equation}\label{eq04s04e06}
+  \LAV A\LAV x=\LAV 0
+\end{equation}
+\noindent 的解。
+\begin{LAProof}[prf04s04p03]
+\(\LAV A(\LAV\eta_1-\LAV\eta_2)=\LAV A\LAV\eta_1-\LAV A\LAV\eta_2=\LAV b-\LAV b=\LAV 0\)，
+\par\noindent 即 \(\LAV x=\LAV\eta_1-\LAV\eta_2\) 满足方程\LARef{eq04s04e06}{（6）}。\LAProofEnd
+\end{LAProof}
+\end{LAProperty}
+
+\begin{LAProperty}{prop04s04p04}
+设 \(\LAV x=\LAV\eta\) 是方程\LARef{eq04s04e05}{（5）}的解，\(\LAV x=\LAV\xi\) 是方程\LARef{eq04s04e06}{（6）}的解，则 \(\LAV x=\LAV\xi+\LAV\eta\) 仍是方程

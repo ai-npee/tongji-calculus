@@ -1,0 +1,39 @@
+% Source page: pages-060
+\begin{equation*}
+ \TJFMat x=\begin{pmatrix}x_1\\x_2\\x_3\\x_4\end{pmatrix}
+ =\begin{pmatrix}c+4\\c+3\\c\\-3\end{pmatrix}
+ =c\begin{pmatrix}1\\1\\1\\0\end{pmatrix}+\begin{pmatrix}4\\3\\0\\-3\end{pmatrix},
+ \tag{\LARef{laCh03Eq02}{\ref*{laCh03Eq02}}}
+\end{equation*}
+\noindent 其中 \(c\) 为任意常数。
+
+矩阵 \(\TJFMat B_4\) 和 \(\TJFMat B_5\) 的特点是：都可画出一条从第一行某元左方的竖线开始到最后一列某元下方的横线结束的阶梯线，它的左下方的元全为 \(0\)；每段竖线的高度为一行，竖线的右方的第一个元为非零元，称为该非零行的\LATerm{首非零元}。具有这样特点的矩阵称为\LATerm{行阶梯形矩阵}。为明确起见给出如下定义：
+
+\begin{LADefinition}{laCh03Def02}
+\TJFPartsStart
+\TJFInlinePart 非零矩阵若满足 (i) 非零行在零行的上面；(ii) 非零行的首非零元所在列在上一行（如果存在的话）的首非零元所在列的右面，则称此矩阵为\LATerm{行阶梯形矩阵}；
+\TJFPart 进一步，若 \(\TJFMat A\) 是行阶梯形矩阵，并且还满足：(i) 非零行的首非零元为 \(1\)；(ii) 首非零元所在的列的其他元均为 \(0\)，则称 \(\TJFMat A\) 为\LATerm{行最简形矩阵}。
+\end{LADefinition}
+
+于是 \(\TJFMat B_4\) 和 \(\TJFMat B_5\) 都是行阶梯形矩阵，且 \(\TJFMat B_5\) 还是行最简形矩阵。
+
+用归纳法不难证明（这里不证）：对于任何非零矩阵 \(\TJFMat A_{m\times n}\)，总可经有限次初等行变换把它变为行阶梯形矩阵和行最简形矩阵。
+
+利用初等行变换，把一个矩阵化为行阶梯形矩阵和行最简形矩阵，是一种很重要的运算。由\LARef{laCh03Intro}{引例}可知，要解线性方程组只需把增广矩阵化为行最简形矩阵。
+
+由行最简形矩阵 \(\TJFMat B_5\)，即可写出方程组的解\eqref{laCh03Eq02}；反之，由方程组的解\eqref{laCh03Eq02}也可写出矩阵 \(\TJFMat B_5\)。由此可猜想到一个矩阵的行最简形矩阵是惟一确定的（行阶梯形矩阵中非零行的行数也是惟一确定的）。
+
+对行最简形矩阵再施以初等列变换，可变成一种形状更简单的矩阵，称为\LATerm{标准形}。例如
+\[
+ \TJFMat B_5=\begin{pmatrix}1&0&-1&0&4\\0&1&-1&0&3\\0&0&0&1&-3\\0&0&0&0&0\end{pmatrix}
+ \LARowOp[c_5-4c_1-3c_2+3c_3]{\substack{c_3\leftrightarrow c_4\\c_4+c_1+c_2}}
+ \begin{pmatrix}1&0&0&0&0\\0&1&0&0&0\\0&0&1&0&0\\0&0&0&0&0\end{pmatrix}
+ =\TJFMat F,
+\]
+\noindent 矩阵 \(\TJFMat F\) 称为矩阵 \(\TJFMat B\) 的标准形，其特点是：\(\TJFMat F\) 的左上角是一个单位矩阵，其余元全为 \(0\)。
+
+对于 \(m\times n\) 矩阵 \(\TJFMat A\)，总可经过初等变换（行变换和列变换）把它化为标准形
+\[
+ \TJFMat F=\begin{pmatrix}\TJFMat E_r&\TJFMat O\\\TJFMat O&\TJFMat O\end{pmatrix}_{m\times n},
+\]
+\noindent 此标准形由 \(m,n,r\) 三个数完全确定，其中 \(r\) 就是行阶梯形矩阵中非零行的行数。

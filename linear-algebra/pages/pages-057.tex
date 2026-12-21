@@ -1,0 +1,35 @@
+% Source page: pages-057
+\TJFRowStart
+\begin{equation*}
+ \xrightarrow[\TJFCirc{4}-2\TJFCirc{3}]{\TJFCirc{3}\leftrightarrow\TJFCirc{4}}
+ \TJFStairSystem
+ \TJFStageTag{laCh03StageB4}
+\end{equation*}
+
+\begingroup\emergencystretch=2em
+这里，\eqref{laCh03Eq01}\(\to\)\eqref{laCh03StageB1}是为消 \(x_1\) 作准备。\allowbreak{}
+\eqref{laCh03StageB1}\(\to\)\eqref{laCh03StageB2}是保留\TJFCirc{1}中的 \(x_1\)，消去\TJFCirc{2}、\TJFCirc{3}、\TJFCirc{4}中的 \(x_1\)。\allowbreak{}
+\eqref{laCh03StageB2}\(\to\)\eqref{laCh03StageB3}是保留\TJFCirc{2}中的 \(x_2\) 并把它的系数变为 \(1\)，然后消去\TJFCirc{3}、\TJFCirc{4}中的 \(x_2\)，在此同时恰好把 \(x_3\) 也消去了。\allowbreak{}
+\eqref{laCh03StageB3}\(\to\)\eqref{laCh03StageB4}是消去 \(x_4\)，在此同时恰好把常数也消去了，得到恒等式 \(0=0\)（若常数项不能消去，就将得到矛盾方程 \(0=1\)，则说明方程组无解）。至此消元完毕。\par\endgroup
+
+\eqref{laCh03StageB4}是 \(4\) 个未知数 \(3\) 个有效方程的方程组，应有一个自由未知数，由于方程组\eqref{laCh03StageB4}呈阶梯形，可把每个台阶的第一个未知数（即 \(x_1,x_2,x_4\)）选为非自由未知数，剩下的 \(x_3\) 选为自由未知数。这样，就只需用“回代”的方法便能求出解：由\TJFCirc{3}得 \(x_4=-3\)；将 \(x_4=-3\) 代入\TJFCirc{2}，得 \(x_2=x_3+3\)；以 \(x_4=-3,x_2=x_3+3\) 代入\TJFCirc{1}，得 \(x_1=x_3+4\)。于是解得
+\[
+ \left\{\begin{aligned}
+   x_1&=x_3+4,\\
+   x_2&=x_3+3,\\
+   x_4&=\phantom{x_3+{}}-3,
+ \end{aligned}\right.
+\]
+\noindent 其中 \(x_3\) 可任意取值。或令 \(x_3=c\)，方程组的解可记作
+\[
+ \TJFMat x=\begin{pmatrix}x_1\\x_2\\x_3\\x_4\end{pmatrix}
+ =\begin{pmatrix}c+4\\c+3\\c\\-3\end{pmatrix},
+\]
+\noindent 即
+\begin{equation}\label{laCh03Eq02}
+ \TJFMat x=c\begin{pmatrix}1\\1\\1\\0\end{pmatrix}
+ +\begin{pmatrix}4\\3\\0\\-3\end{pmatrix},
+\end{equation}
+\noindent 其中 \(c\) 为任意常数。
+
+在上述消元过程中，始终把方程组看作一个整体，即不是着眼于某一个方程的变形，而是着眼于整个方程组变成另一个方程组。其中用到三种变换，即：(i) 交换方程次序（\TJFVarCircle{i}与\TJFVarCircle{j}相互替换）；(ii) 以不等于 \(0\) 的数乘某个方程（以 \(\TJFVarCircle{i}\times k\) 替换\TJFVarCircle{i}）；(iii) 一个方程加上另一个方程的 \(k\) 倍（以 \(\TJFVarCircle{i}+k\TJFVarCircle{j}\) 替换 \(\TJFVarCircle{i}\)）。由于这三种变换都是可逆的，即

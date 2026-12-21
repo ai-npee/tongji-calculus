@@ -1,0 +1,61 @@
+% Source page: pages-051
+\noindent 其中
+\[
+ c_{ij}=\TJFMat\alpha_i^{\mathrm T}\TJFMat b_j
+  =(a_{i1},a_{i2},\dots,a_{is})
+  \begin{pmatrix}b_{1j}\\b_{2j}\\\vdots\\b_{sj}\end{pmatrix}
+  =\sum_{k=1}^{s}a_{ik}b_{kj},
+\]
+\noindent 由此可进一步领会矩阵相乘的定义。
+
+\begin{LAExample}{laCh02Ex19}
+证明矩阵 \(\TJFMat A=\TJFMat O\) 的充分必要条件是方阵
+\(\TJFMat A^{\mathrm T}\TJFMat A=\TJFMat O\)。
+\begin{LAProof}
+条件的必要性是显然的，下面证明条件的充分性。
+
+设 \(\TJFMat A=(a_{ij})_{m\times n}\)，把 \(\TJFMat A\) 按列分块为
+\(\TJFMat A=(\TJFMat a_1,\TJFMat a_2,\dots,\TJFMat a_n)\)，则
+\[
+ \TJFMat A^{\mathrm T}\TJFMat A=
+ \begin{pmatrix}\TJFMat a_1^{\mathrm T}\\\TJFMat a_2^{\mathrm T}\\\vdots\\\TJFMat a_n^{\mathrm T}\end{pmatrix}
+ (\TJFMat a_1,\TJFMat a_2,\dots,\TJFMat a_n)=
+ \begin{pmatrix}
+ \TJFMat a_1^{\mathrm T}\TJFMat a_1&\TJFMat a_1^{\mathrm T}\TJFMat a_2&\cdots&\TJFMat a_1^{\mathrm T}\TJFMat a_n\\
+ \TJFMat a_2^{\mathrm T}\TJFMat a_1&\TJFMat a_2^{\mathrm T}\TJFMat a_2&\cdots&\TJFMat a_2^{\mathrm T}\TJFMat a_n\\
+ \vdots&\vdots&&\vdots\\
+ \TJFMat a_n^{\mathrm T}\TJFMat a_1&\TJFMat a_n^{\mathrm T}\TJFMat a_2&\cdots&\TJFMat a_n^{\mathrm T}\TJFMat a_n
+ \end{pmatrix},
+\]
+\noindent 即 \(\TJFMat A^{\mathrm T}\TJFMat A\) 的 \((i,j)\) 元为
+\(\TJFMat a_i^{\mathrm T}\TJFMat a_j\)，因 \(\TJFMat A^{\mathrm T}\TJFMat A=\TJFMat O\)，故
+\[
+ \TJFMat a_i^{\mathrm T}\TJFMat a_j=0\quad(i,j=1,2,\dots,n),
+\]
+\noindent 特殊地，有
+\[
+ \TJFMat a_j^{\mathrm T}\TJFMat a_j=0\quad(j=1,2,\dots,n),
+\]
+\noindent 而
+\[
+ \TJFMat a_j^{\mathrm T}\TJFMat a_j=(a_{1j},a_{2j},\dots,a_{mj})
+ \begin{pmatrix}a_{1j}\\a_{2j}\\\vdots\\a_{mj}\end{pmatrix}
+ =a_{1j}^{2}+a_{2j}^{2}+\cdots+a_{mj}^{2},
+\]
+\noindent 由 \(a_{1j}^{2}+a_{2j}^{2}+\cdots+a_{mj}^{2}=0\)，（因 \(a_{ij}\) 为实数）得
+\[
+ a_{1j}=a_{2j}=\cdots=a_{mj}=0\quad(j=1,2,\dots,n),
+\]
+\noindent 即
+\begin{equation*}\TJFMat A=\TJFMat O.\TJFProofOnLine\end{equation*}
+\end{LAProof}
+\end{LAExample}
+
+本例阐明了矩阵 \(\TJFMat A\) 与方阵 \(\TJFMat A^{\mathrm T}\TJFMat A\) 之间的一种关系。特别地，当
+\(\TJFMat A=\TJFMat a\) 为列向量时，由于 \(\TJFMat a^{\mathrm T}\TJFMat a\) 为 \(1\times1\) 矩阵，即
+\(\TJFMat a^{\mathrm T}\TJFMat a\) 是一个数，这时，本例的结论可叙述为：列向量
+\(\TJFMat a=\TJFMat 0\) 的充分必要条件是 \(\TJFMat a^{\mathrm T}\TJFMat a=0\)。
+
+利用矩阵的按列（按行）分块，还可以给出线性方程组的另一矩阵表示形式。
+
+重新回到线性方程组

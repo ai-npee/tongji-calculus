@@ -1,0 +1,45 @@
+% Source page: pages-029
+例如矩阵 \(\begin{pmatrix}1&0\\0&0\end{pmatrix}\) 所对应的线性变换
+\[
+\begin{cases}x_1=x,\\y_1=0\end{cases}
+\]
+\noindent 可看作是 \(xOy\) 平面上把向量 \(\overrightarrow{OP}=\begin{pmatrix}x\\y\end{pmatrix}\)
+变换为向量 \(\overrightarrow{OP_1}=\begin{pmatrix}x_1\\y_1\end{pmatrix}=\begin{pmatrix}x\\0\end{pmatrix}\)
+的变换（或看作把点 \(P\) 变换为点 \(P_1\) 的变换，参看\LARef{laFigCh02Projection}{图~\ref*{laFigCh02Projection}}），由于向量 \(\overrightarrow{OP_1}\) 是向量 \(\overrightarrow{OP}\) 在 \(x\) 轴上的投影向量（即点 \(P_1\) 是点 \(P\) 在 \(x\) 轴上的投影），因此这是一个投影变换．
+
+\medskip
+\noindent
+\begin{minipage}[t]{.48\linewidth}
+\centering
+\input{pages/figures/figure-029-022}
+\captionsetup{type=figure,labelsep=none}\caption{}\label{laFigCh02Projection}
+\end{minipage}\hfill
+\begin{minipage}[t]{.48\linewidth}
+\centering
+\input{pages/figures/figure-029-023}
+\captionsetup{type=figure,labelsep=none}\caption{}\label{laFigCh02Rotation}
+\end{minipage}\par
+\medskip
+
+又如矩阵 \(\begin{pmatrix}\cos\varphi&-\sin\varphi\\\sin\varphi&\cos\varphi\end{pmatrix}\) 对应的线性变换
+\[
+\begin{cases}
+x_1=x\cos\varphi-y\sin\varphi,\\
+y_1=x\sin\varphi+y\cos\varphi
+\end{cases}
+\]
+\noindent 把 \(xOy\) 平面上的向量 \(\overrightarrow{OP}=\begin{pmatrix}x\\y\end{pmatrix}\) 变换为向量
+\(\overrightarrow{OP_1}=\begin{pmatrix}x_1\\y_1\end{pmatrix}\)．设 \(\overrightarrow{OP}\) 的长度为 \(r\)，辐角为 \(\theta\)，即设 \(x=r\cos\theta,\ y=r\sin\theta\)，那么
+\[
+\begin{aligned}
+x_1&=r(\cos\varphi\cos\theta-\sin\varphi\sin\theta)=r\cos(\theta+\varphi),\\
+y_1&=r(\sin\varphi\cos\theta+\cos\varphi\sin\theta)=r\sin(\theta+\varphi),
+\end{aligned}
+\]
+\noindent 表明 \(\overrightarrow{OP_1}\) 的长度为 \(r\) 而辐角为 \(\theta+\varphi\)．因此，这是把向量 \(\overrightarrow{OP}\)（依逆时针方向）旋转 \(\varphi\) 角（即把点 \(P\) 以原点为中心逆时针旋转 \(\varphi\) 角）的旋转变换（参看\LARef{laFigCh02Rotation}{图~\ref*{laFigCh02Rotation}}）．
+\end{LAExample}
+
+\LASection{矩阵的运算}{laSec0202}
+\LASubsection{矩阵的加法}{laSub020201}
+\begin{LADefinition}{laCh02Def02}
+设有两个 \(m\times n\) 矩阵 \(\bm A=(a_{ij})\) 和 \(\bm B=(b_{ij})\)，那么\LATerm{矩阵 \(\bm A\) 与 \(\bm B\) 的和}记

@@ -1,0 +1,53 @@
+% Source page: pages-050
+\[
+ \TJFMat A=
+ \TLABlockGrid{ccc}{4}{4}{2}{2}{5&0&0\\  0&3&1\\0&2&1}
+ =
+ \begin{pmatrix}\TJFMat A_1&\TJFMat O\\\TJFMat O&\TJFMat A_2\end{pmatrix},
+\]
+\[
+ \TJFMat A_1=(5),\quad \TJFMat A_1^{-1}=\left(\frac15\right);\quad
+ \TJFMat A_2=\begin{pmatrix}3&1\\2&1\end{pmatrix},\quad
+ \TJFMat A_2^{-1}=\begin{pmatrix}1&-1\\-2&3\end{pmatrix},
+\]
+\noindent 所以
+\[
+ \TJFMat A^{-1}=
+ \TLABlockGridFraction{ccc}{4}{4}{2}{2}{\dfrac15&0&0\\\noalign{\kern3.8bp}  0&1&-1\\0&-2&3}.
+\]
+\end{LASolution}
+\end{LAExample}
+
+对矩阵分块时，有两种分块法应予特别重视，这就是按列分块和按行分块。
+
+\(m\times n\) 矩阵 \(\TJFMat A\) 有 \(n\) 列，称为矩阵 \(\TJFMat A\) 的 \(n\) 个列向量，若第 \(j\) 列记作
+\[
+ \TJFMat a_j=\begin{pmatrix}a_{1j}\\ a_{2j}\\\vdots\\a_{mj}\end{pmatrix},
+\]
+\noindent 则 \(\TJFMat A\) 可按列分块为
+\[
+ \TJFMat A=(\TJFMat a_1,\TJFMat a_2,\dots,\TJFMat a_n);
+\]
+\(m\times n\) 矩阵 \(\TJFMat A\) 有 \(m\) 行，称为矩阵 \(\TJFMat A\) 的 \(m\) 个行向量。若第 \(i\) 行记作
+\[
+ \TJFMat\alpha_i^{\mathrm T}=(a_{i1},a_{i2},\dots,a_{in})\TJFMathFootnoteMark,
+\]
+\footnotetext{今后列向量（列矩阵）常用小写黑体字母表示，如 \(\TJFMat a,\TJFMat\alpha,\TJFMat x\) 等，而行向量（行矩阵）则用列向量的转置表示，如 \(\TJFMat a^{\mathrm T},\TJFMat\alpha^{\mathrm T},\TJFMat x^{\mathrm T}\) 等。}
+\noindent 则 \(\TJFMat A\) 可按行分块为
+\[
+ \TJFMat A=\begin{pmatrix}\TJFMat\alpha_1^{\mathrm T}\\\TJFMat\alpha_2^{\mathrm T}\\\vdots\\\TJFMat\alpha_m^{\mathrm T}\end{pmatrix}.
+\]
+对于矩阵 \(\TJFMat A=(a_{ij})_{m\times s}\) 与矩阵 \(\TJFMat B=(b_{ij})_{s\times n}\) 的乘积矩阵
+\(\TJFMat A\TJFMat B=\TJFMat C=(c_{ij})_{m\times n}\)，若把 \(\TJFMat A\) 按行分成 \(m\) 块，把 \(\TJFMat B\) 按列分成 \(n\) 块，便有
+\[
+ \TJFMat A\TJFMat B=
+ \begin{pmatrix}\TJFMat\alpha_1^{\mathrm T}\\\TJFMat\alpha_2^{\mathrm T}\\\vdots\\\TJFMat\alpha_m^{\mathrm T}\end{pmatrix}
+ (\TJFMat b_1,\TJFMat b_2,\dots,\TJFMat b_n)=
+ \begin{pmatrix}
+ \TJFMat\alpha_1^{\mathrm T}\TJFMat b_1&\TJFMat\alpha_1^{\mathrm T}\TJFMat b_2&\cdots&\TJFMat\alpha_1^{\mathrm T}\TJFMat b_n\\
+ \TJFMat\alpha_2^{\mathrm T}\TJFMat b_1&\TJFMat\alpha_2^{\mathrm T}\TJFMat b_2&\cdots&\TJFMat\alpha_2^{\mathrm T}\TJFMat b_n\\
+ \vdots&\vdots&&\vdots\\
+ \TJFMat\alpha_m^{\mathrm T}\TJFMat b_1&\TJFMat\alpha_m^{\mathrm T}\TJFMat b_2&\cdots&\TJFMat\alpha_m^{\mathrm T}\TJFMat b_n
+ \end{pmatrix}
+ =(c_{ij})_{m\times n},
+\]

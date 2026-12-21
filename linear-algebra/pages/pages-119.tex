@@ -1,0 +1,50 @@
+%! source: pages-119
+\[
+  \LACol{\LAV a_1^{\mathrm T}\\\LAV a_2^{\mathrm T}\\\vdots\\\LAV a_n^{\mathrm T}}
+  (\LAV a_1,\LAV a_2,\cdots,\LAV a_n)=\LAV E,
+\]
+\noindent 这也就是 \(n^2\) 个关系式
+\[
+  \LAV a_i^{\mathrm T}\LAV a_j=
+  \begin{cases}1,&\text{当 }i=j,\\0,&\text{当 }i\ne j\end{cases}
+  \quad(i,j=1,2,\cdots,n),
+\]
+\noindent 这就说明：方阵 \(\LAV A\) 为正交矩阵的充分必要条件是 \(\LAV A\) 的列向量都是单位向量，且两两正交。
+
+因为 \(\LAV A^{\mathrm T}\LAV A=\LAV E\) 与 \(\LAV A\LAV A^{\mathrm T}=\LAV E\) 等价，所以上述结论对 \(\LAV A\) 的行向量亦成立。
+
+由此可见，\(n\) 阶正交矩阵 \(\LAV A\) 的 \(n\) 个列（行）向量构成向量空间 \(\mathbb R^n\) 的一个标准正交基。
+
+\begin{LAExample}{ex05s01e04}
+验证矩阵
+\[
+  \LAV P=\LAMat{\dfrac12&-\dfrac12&\dfrac12&-\dfrac12\\[3pt]\noalign{\vskip 2.6bp}
+               \dfrac12&-\dfrac12&-\dfrac12&\dfrac12\\[3pt]\noalign{\vskip 2.6bp}
+               \dfrac{1}{\sqrt2}&\dfrac{1}{\sqrt2}&0&0\\[3pt]
+               0&0&\dfrac{1}{\sqrt2}&\dfrac{1}{\sqrt2}}
+\]
+\noindent 是正交矩阵。
+\begin{LAProof}[sol05s01e04]
+\(\LAV P\) 的每个列向量都是单位向量，且两两正交，所以 \(\LAV P\) 是正交矩阵。
+\end{LAProof}
+\end{LAExample}
+
+正交矩阵有下述性质：
+\begin{LAObservations}
+\item 若 \(\LAV A\) 为正交矩阵，则 \(\LAV A^{-1}=\LAV A^{\mathrm T}\) 也是正交矩阵，且 \(\lvert\LAV A\rvert=1\) 或 \((-1)\)；
+\item 若 \(\LAV A\) 和 \(\LAV B\) 都是正交矩阵，则 \(\LAV A\LAV B\) 也是正交矩阵。
+\end{LAObservations}
+\noindent 这些性质都可根据正交矩阵的定义直接证得，请读者证明之。
+
+\begin{LADefinition}{def05d05}
+若 \(\LAV P\) 为正交矩阵，则线性变换 \(\LAV y=\LAV P\LAV x\) 称为\LATerm{正交变换}。
+\end{LADefinition}
+
+设 \(\LAV y=\LAV P\LAV x\) 为正交变换，则有
+\[
+  \lVert\LAV y\rVert=\sqrt{\LAV y^{\mathrm T}\LAV y}
+    =\sqrt{\LAV x^{\mathrm T}\LAV P^{\mathrm T}\LAV P\LAV x}
+    =\sqrt{\LAV x^{\mathrm T}\LAV x}=\lVert\LAV x\rVert.
+\]
+
+由于 \(\lVert\LAV x\rVert\) 表示向量的长度，相当于线段的长度，因此 \(\lVert\LAV y\rVert=\lVert\LAV x\rVert\) 说明经正交变换线段长度保持不变（从而三角形的形状保持不变），这是正交变换的优良特性。

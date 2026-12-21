@@ -1,0 +1,50 @@
+% Source page: pages-093
+\noindent 无关组。
+\end{LASolution}
+\end{LAExample}
+
+\begin{LAExample}{ex04e09}
+设齐次线性方程组
+\[
+ \TJFSystem{x_1+2x_2+x_3-2x_4&=0,\\
+ 2x_1+3x_2\hphantom{{}+x_3}-x_4&=0,\\
+ x_1-x_2-5x_3+7x_4&=0}
+\]
+\noindent 的全体解向量构成的向量组为 \(S\)，求 \(S\) 的秩。
+\begin{LASolution}[sol04e09]
+先解方程，为此把系数矩阵 \(\TJFMat A\) 化成行最简形矩阵：
+\[
+ \TJFMat A=\begin{pmatrix}1&2&1&-2\\2&3&0&-1\\1&-1&-5&7\end{pmatrix}
+ \LARowOp[r_3-r_1]{r_2-2r_1}
+ \begin{pmatrix}1&2&1&-2\\0&-1&-2&3\\0&-3&-6&9\end{pmatrix}
+ \LARowOp[r_2\times(-1)]{\substack{r_1+2r_2\\r_3-3r_2}}
+ \begin{pmatrix}1&0&-3&4\\0&1&2&-3\\0&0&0&0\end{pmatrix},
+\]
+\noindent 得
+\[
+ \TJFSystem{x_1&=3x_3-4x_4,\\x_2&=-2x_3+3x_4,}
+\]
+\noindent 令自由未知数 \(x_3=c_1,x_4=c_2\)，得通解
+\[
+ \begin{pmatrix}x_1\\x_2\\x_3\\x_4\end{pmatrix}
+ =c_1\begin{pmatrix}3\\-2\\1\\0\end{pmatrix}
+ +c_2\begin{pmatrix}-4\\3\\0\\1\end{pmatrix}
+ \quad\text{（\(c_1,c_2\) 为任意常数）},
+\]
+\noindent 把上式记作 \(\TJFMat x=c_1\TJFMat\xi_1+c_2\TJFMat\xi_2\)，知
+\[
+ S=\{\TJFMat x=c_1\TJFMat\xi_1+c_2\TJFMat\xi_2\mid c_1,c_2\in\mathbb R\},
+\]
+\noindent 即 \(S\) 能由向量组 \(\TJFMat\xi_1,\TJFMat\xi_2\) 线性表示。又因 \(\TJFMat\xi_1,\TJFMat\xi_2\) 的四个分量显然不成比例，故 \(\TJFMat\xi_1,\TJFMat\xi_2\) 线性无关。因此根据\LARef{cor04s03maxIndependent}{最大无关组的等价定义}知 \(\TJFMat\xi_1,\TJFMat\xi_2\) 是 \(S\) 的最大无关组，从而 \(R_S=2\)。
+\end{LASolution}
+\end{LAExample}
+
+对于只含有有限个 \(n\) 维向量的向量组 \(A:\TJFMat a_1,\TJFMat a_2,\dots,\TJFMat a_m\)，它可以构成矩阵 \(\TJFMat A=\allowbreak(\TJFMat a_1,\allowbreak\TJFMat a_2,\allowbreak\dots,\allowbreak\TJFMat a_m)\)。把\LARef{def04s03d05}{定义 5}与上章矩阵的最高阶非零子式及矩阵的秩的定义作比较，容易想到向量组 \(A\) 的秩就等于矩阵 \(\TJFMat A\) 的秩，即有
+\begin{LATheorem}{th04s03t06}
+矩阵的秩等于它的列向量组的秩，也等于它的行向量组的秩。
+\begin{LAProof}[proof04s03t06]
+设 \(\TJFMat A=(\TJFMat a_1,\TJFMat a_2,\dots,\TJFMat a_m)\)，\(R(\TJFMat A)=r\)，并设 \(r\) 阶子式 \(D_r\ne0\)。根据\LARef{th04s02t04}{定理 4}，由 \(D_r\ne0\) 知 \(D_r\) 所在的 \(r\) 列构成的 \(n\times r\) 矩阵的秩为 \(r\)，故此 \(r\) 列线性无关；又由 \(\TJFMat A\) 中所有 \(r+1\) 阶子式均为零，知 \(\TJFMat A\) 中任意 \(r+1\) 个列向量构成的 \(n\times(r+1)\) 矩阵的秩 \(<r+1\)，故此 \(r+1\) 列线性相关。因此 \(D_r\) 所在的 \(r\) 列是 \(\TJFMat A\) 的列向量组的一个最大无关组，所以列向量组的秩等于 \(r\)。
+
+类似可证矩阵 \(\TJFMat A\) 的行向量组的秩也等于 \(R(\TJFMat A)\)。\LAProofEnd
+\end{LAProof}
+\end{LATheorem}

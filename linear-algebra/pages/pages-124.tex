@@ -1,0 +1,60 @@
+%! source: pages-124
+用反证法，假设 \(\LAV p_1+\LAV p_2\) 是 \(\LAV A\) 的特征向量，则应存在数 \(\lambda\)，使 \(\LAV A(\LAV p_1+\LAV p_2)=\lambda(\LAV p_1+\LAV p_2)\)，于是
+\[
+  \lambda(\LAV p_1+\LAV p_2)=\lambda_1\LAV p_1+\lambda_2\LAV p_2,
+\]
+\noindent 即
+\[
+  (\lambda_1-\lambda)\LAV p_1+(\lambda_2-\lambda)\LAV p_2=\LAV 0,
+\]
+\noindent 因 \(\lambda_1\ne\lambda_2\)，按\LARef{th05t02}{定理2}知 \(\LAV p_1,\LAV p_2\) 线性无关，故由上式得 \(\lambda_1-\lambda=\lambda_2-\lambda=0\)，即 \(\lambda_1=\lambda_2\)，与题设矛盾。因此 \(\LAV p_1+\LAV p_2\) 不是 \(\LAV A\) 的特征向量。
+\end{LAProof}
+\end{LAExample}
+
+\LASection{相似矩阵}{sec05s03}
+
+\begin{LADefinition}{def05d07}
+设 \(\LAV A,\LAV B\) 都是 \(n\) 阶矩阵，若有可逆矩阵 \(\LAV P\)，使
+\[
+  \LAV P^{-1}\LAV A\LAV P=\LAV B,
+\]
+\noindent 则称 \(\LAV B\) 是 \(\LAV A\) 的\LATerm{相似矩阵}，或说矩阵 \(\LAV A\) 与 \(\LAV B\) 相似。对 \(\LAV A\) 进行运算 \(\LAV P^{-1}\LAV A\LAV P\) 称为对 \(\LAV A\) 进行\LATerm{相似变换}，可逆矩阵 \(\LAV P\) 称为把 \(\LAV A\) 变成 \(\LAV B\) 的相似变换矩阵。
+\end{LADefinition}
+
+\begin{LATheorem}{th05t03}
+若 \(n\) 阶矩阵 \(\LAV A\) 与 \(\LAV B\) 相似，则 \(\LAV A\) 与 \(\LAV B\) 的特征多项式相同，从而 \(\LAV A\) 与 \(\LAV B\) 的特征值亦相同。
+\end{LATheorem}
+\begin{LAProof}[prf05t03]
+因 \(\LAV A\) 与 \(\LAV B\) 相似，即有可逆矩阵 \(\LAV P\)，使 \(\LAV P^{-1}\LAV A\LAV P=\LAV B\)。故
+\begin{equation*}
+ \begin{aligned}[b]
+  \lvert\LAV B-\lambda\LAV E\rvert
+   &=\lvert\LAV P^{-1}\LAV A\LAV P-\LAV P^{-1}(\lambda\LAV E)\LAV P\rvert
+    =\lvert\LAV P^{-1}(\LAV A-\lambda\LAV E)\LAV P\rvert\\
+   &=\lvert\LAV P^{-1}\rvert\,\lvert\LAV A-\lambda\LAV E\rvert\,\lvert\LAV P\rvert
+    =\lvert\LAV A-\lambda\LAV E\rvert.
+ \end{aligned}\tag*{\text{证毕}}
+\end{equation*}
+\end{LAProof}
+
+\begin{LACorollary}{cor05t03}
+若 \(n\) 阶矩阵 \(\LAV A\) 与对角矩阵
+\[
+  \LAV\Lambda=\LAMat{\lambda_1&&&\\&\lambda_2&&\\&&\ddots&\\&&&\lambda_n}
+\]
+\noindent 相似，则 \(\lambda_1,\lambda_2,\cdots,\lambda_n\) 即是 \(\LAV A\) 的 \(n\) 个特征值。
+\end{LACorollary}
+\begin{LAProof}[prf05cor03]
+因 \(\lambda_1,\lambda_2,\cdots,\lambda_n\) 即是 \(\LAV\Lambda\) 的 \(n\) 个特征值，由\LARef{th05t03}{定理3}知 \(\lambda_1,\lambda_2,\cdots,\lambda_n\) 也就是 \(\LAV A\) 的 \(n\) 个特征值。\LAProofEnd
+\end{LAProof}
+
+在第 \(2\) 章中我们曾指出：若 \(\LAV A=\LAV P\LAV B\LAV P^{-1}\)，则 \(\LAV A^k=\LAV P\LAV B^k\LAV P^{-1}\)。\(\LAV A\) 的多项式
+\[
+  \varphi(\LAV A)=\LAV P\varphi(\LAV B)\LAV P^{-1}.
+\]
+\noindent 特别，若有可逆矩阵 \(\LAV P\) 使 \(\LAV P^{-1}\LAV A\LAV P=\LAV\Lambda\) 为对角矩阵，即若 \(\LAV A\) 相似于对角矩阵 \(\LAV\Lambda\)，则
+\[
+  \LAV A^k=\LAV P\LAV\Lambda^k\LAV P^{-1},\quad
+  \varphi(\LAV A)=\LAV P\varphi(\LAV\Lambda)\LAV P^{-1}.
+\]
+\noindent 而对于对角矩阵 \(\LAV\Lambda\)，有

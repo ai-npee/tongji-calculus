@@ -1,0 +1,47 @@
+%! source: pages-116
+\noindent 正交，试求一个非零向量 \(\LAV a_3\)，使 \(\LAV a_1,\LAV a_2,\LAV a_3\) 两两正交。
+\begin{LASolution}[sol05s01e01]
+记
+\[
+  \LAV A=\LACol{\LAV a_1^{\mathrm T}\\\LAV a_2^{\mathrm T}}
+  =\LAMat{1&1&1\\1&-2&1},
+\]
+\noindent \(\LAV a_3\) 应满足齐次线性方程 \(\LAV A\LAV x=\LAV 0\)，即
+\[
+  \LAMat{1&1&1\\1&-2&1}\LACol{x_1\\x_2\\x_3}=\LACol{0\\0},
+\]
+\noindent 由
+\[
+ \LAV A\LARowOp{r}\LAMat{1&1&1\\0&-3&0}
+         \LARowOp{r}\LAMat{1&0&1\\0&1&0},
+\]
+\noindent 得 \(\LASystem{x_1&=-x_3,\\x_2&=0}\)，从而有基础解系 \(\LACol{-1\\0\\1}\)。取 \(\LAV a_3=\LACol{-1\\0\\1}\) 即合所求。
+\end{LASolution}
+\end{LAExample}
+
+\begin{LADefinition}{def05d03}
+设 \(n\) 维向量 \(\LAV e_1,\LAV e_2,\cdots,\LAV e_r\) 是向量空间 \(V\)（\(V\subseteq\mathbb R^n\)）的一个基，如果 \(\LAV e_1,\cdots,\LAV e_r\) 两两正交，且都是单位向量，则称 \(\LAV e_1,\cdots,\LAV e_r\) 是 \(V\) 的一个\LATerm{标准正交基}。
+\end{LADefinition}
+
+例如
+\[
+ \LAV e_1=\LACol{\dfrac{1}{\sqrt2}\\[2pt]\noalign{\vskip 2.7bp}\dfrac{1}{\sqrt2}\\0\\0},\quad
+ \LAV e_2=\LACol{\dfrac{1}{\sqrt2}\\[2pt]\noalign{\vskip 2.7bp}-\dfrac{1}{\sqrt2}\\0\\0},\quad
+ \LAV e_3=\LACol{0\\0\\\dfrac{1}{\sqrt2}\\[2pt]\noalign{\vskip 2.7bp}\dfrac{1}{\sqrt2}},\quad
+ \LAV e_4=\LACol{0\\0\\\dfrac{1}{\sqrt2}\\[2pt]\noalign{\vskip 2.7bp}-\dfrac{1}{\sqrt2}}
+\]
+\noindent 就是 \(\mathbb R^4\) 的一个标准正交基。
+
+若 \(\LAV e_1,\cdots,\LAV e_r\) 是 \(V\) 的一个标准正交基，那么 \(V\) 中任一向量 \(\LAV a\) 应能由 \(\LAV e_1,\cdots,\LAV e_r\) 线性表示，设表示式为
+\[
+  \LAV a=\lambda_1\LAV e_1+\lambda_2\LAV e_2+\cdots+\lambda_r\LAV e_r,
+\]
+\noindent 为求其中的系数 \(\lambda_i\)（\(i=1,\cdots,r\)），可用 \(\LAV e_i^{\mathrm T}\) 左乘上式，有
+\[
+  \LAV e_i^{\mathrm T}\LAV a=\lambda_i\LAV e_i^{\mathrm T}\LAV e_i=\lambda_i,
+\]
+\noindent 即
+\[
+  \lambda_i=\LAV e_i^{\mathrm T}\LAV a=[\LAV a,\LAV e_i],
+\]
+\noindent 这就是向量在标准正交基中的坐标的计算公式。利用这个公式能方便地求得向量的坐标，因此，我们在给向量空间取基时常常取标准正交基。

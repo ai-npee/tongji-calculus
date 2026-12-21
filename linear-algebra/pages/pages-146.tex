@@ -1,0 +1,45 @@
+% 原印146，物理158；定理1已闭，本页开始真实§2。
+\LEBodyPage
+\LASection{维数、基与坐标}{laSec0602}
+在\LARef{ch04}{第四章}中，我们用线性运算来讨论 \(n\) 维数组向量之间的关系，介绍了一些重要概念，如线性组合、线性相关与线性无关等等．这些概念以及有关的性质只涉及线性运算，因此，对于一般的线性空间中的向量仍然适用．以后我们将直接引用这些概念和性质．
+
+在\LARef{ch04}{第四章}中我们已经提出了基与维数的概念，这当然也适用于一般的线性空间．这是线性空间的主要特性，特再叙述如下．
+\begin{LADefinition}{laCh06Def03}
+在线性空间 \(V\) 中，如果存在 \(n\) 个向量 \(\LEv\alpha_1,\LEv\alpha_2,\cdots,\LEv\alpha_n\)，满足：
+\begin{LEObservations}
+\item \(\LEv\alpha_1,\LEv\alpha_2,\cdots,\LEv\alpha_n\) 线性无关；
+\item \(V\) 中任一向量 \(\LEv\alpha\) 总可由 \(\LEv\alpha_1,\LEv\alpha_2,\cdots,\LEv\alpha_n\) 线性表示，
+\end{LEObservations}
+\noindent 那么，\(\LEv\alpha_1,\LEv\alpha_2,\cdots,\LEv\alpha_n\) 就称为线性空间 \(V\) 的一个\LATerm{基}，\(n\) 称为线性空间 \(V\) 的\LATerm{维数}．只含一个零向量的线性空间没有基，规定它的维数为 \(0\)．
+\end{LADefinition}
+维数为 \(n\) 的线性空间称为\LATerm{\(n\) 维线性空间}，记作 \(V_n\)．
+
+这里要指出：线性空间的维数可以是无穷．对于无穷维的线性空间，本书不作讨论．
+
+对于 \(n\) 维线性空间 \(V_n\)，若知 \(\LEv\alpha_1,\LEv\alpha_2,\cdots,\LEv\alpha_n\) 为 \(V_n\) 的一个基，则 \(V_n\) 可表示为
+\[
+ V_n=\{\,\LEv\alpha=x_1\LEv\alpha_1+x_2\LEv\alpha_2+\cdots+x_n\LEv\alpha_n\mid x_1,x_2,\cdots,x_n\in\LEreal\,\},
+\]
+即 \(V_n\) 是基所生成的线性空间，这就较清楚地显示出线性空间 \(V_n\) 的构造．
+
+若 \(\LEv\alpha_1,\LEv\alpha_2,\cdots,\LEv\alpha_n\) 为 \(V_n\) 的一个基，则对任何 \(\LEv\alpha\in V_n\)，都有惟一的一组有序数 \(x_1,x_2,\cdots,x_n\)，使
+\[
+ \LEv\alpha=x_1\LEv\alpha_1+x_2\LEv\alpha_2+\cdots+x_n\LEv\alpha_n;
+\]
+反之，任给一组有序数 \(x_1,x_2,\cdots,x_n\)，总有惟一的向量
+\[
+ \LEv\alpha=x_1\LEv\alpha_1+x_2\LEv\alpha_2+\cdots+x_n\LEv\alpha_n\in V_n.
+\]
+这样 \(V_n\) 的向量 \(\LEv\alpha\) 与有序数组 \((x_1,x_2,\cdots,x_n)^{\LEt}\) 之间存在着一一对应的关系，因此可以用这组有序数来表示向量 \(\LEv\alpha\)．于是我们有
+\begin{LADefinition}{laCh06Def04}
+设 \(\LEv\alpha_1,\LEv\alpha_2,\cdots,\LEv\alpha_n\) 是线性空间 \(V_n\) 的一个基．对于任一向量 \(\LEv\alpha\in V_n\)，总有且仅有一组有序数 \(x_1,x_2,\cdots,x_n\) 使
+\[
+ \LEv\alpha=x_1\LEv\alpha_1+x_2\LEv\alpha_2+\cdots+x_n\LEv\alpha_n,
+\]
+\(x_1,x_2,\cdots,x_n\) 这组有序数就称为向量 \(\LEv\alpha\) 在 \(\LEv\alpha_1,\LEv\alpha_2,\cdots,\LEv\alpha_n\) 这个基中的\LATerm{坐标}，并记作
+\[
+ \LEv\alpha=(x_1,x_2,\cdots,x_n)^{\LEt}.
+\]
+\end{LADefinition}
+\begin{LAExample}{laCh06Ex06}
+在线性空间 \(P[x]_4\) 中，\(\thickmuskip=2.75mu\relax\LEv p_1=1,\LEv p_2=x,\LEv p_3=x^2,\LEv p_4=x^3,\LEv p_5=x^4\) 就是它的一

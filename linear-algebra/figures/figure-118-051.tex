@@ -1,0 +1,38 @@
+% Editable projection diagram, Tongji Linear Algebra 6e, printed p118, Fig. 5.1.
+\begin{tikzpicture}[x=.213bp,y=-.213bp,
+   vector/.style={draw=black,line width=.56bp,-{Stealth[length=3.8bp,width=2.8bp]}},
+   guide/.style={draw=black,line width=.40bp,dash pattern=on 3.15bp off 1.65bp},
+   label/.style={font=\fontsize{7.4bp}{8.6bp}\selectfont,inner sep=.5bp}]
+ \coordinate (O) at (275,306);
+ \coordinate (Aone) at (111,471);
+ \coordinate (Atwo) at (438,420);
+ \coordinate (Athree) at (59,114);
+ \coordinate (Btwo) at (558,306);
+ \coordinate (Bthree) at (275,51);
+ \coordinate (Ctwo) at (172,419);
+ \coordinate (Cthree) at (59,365);
+ \coordinate (Cthirtyone) at (216,365);
+ \coordinate (Cthirtytwo) at (115,306);
+ \draw[guide] (Athree)--(Bthree) (Athree)--(Cthree) (Athree)--(Cthirtytwo)
+    (Athree)--(Cthirtyone) (Cthree)--(Cthirtyone) (Cthree)--(Cthirtytwo)
+    (Atwo)--(Ctwo) (Atwo)--(Btwo);
+ \draw[vector] (O)--(Aone);
+ \draw[vector] (O)--(Atwo);
+ \draw[vector] (O)--(Athree);
+ \draw[vector] (O)--(Btwo);
+ \draw[vector] (O)--(Bthree);
+ \draw[vector] (O)--(Cthree);
+ \draw[vector] (O)--(Ctwo);
+ \draw[vector] (O)--(Cthirtyone);
+ \draw[vector] (O)--(Cthirtytwo);
+ \node[label,anchor=north east] at (Aone) {$\LAV a_1$};
+ \node[label,anchor=north west] at (126,460) {$\LAV b_1$};
+ \node[label,anchor=north] at (Atwo) {$\LAV a_2$};
+ \node[label,anchor=west] at (81,126) {$\LAV a_3$};
+ \node[label,anchor=south east] at (Btwo) {$\LAV b_2$};
+ \node[label,anchor=north west] at (Bthree) {$\LAV b_3$};
+ \node[label,anchor=south east] at (171,407) {$\LAV c_2$};
+ \node[label,anchor=north east] at (64,361) {$\LAV c_3$};
+ \node[label,anchor=north west] at (231,354) {$\LAV c_{31}$};
+ \node[label,anchor=south west] at (115,306) {$\LAV c_{32}$};
+\end{tikzpicture}

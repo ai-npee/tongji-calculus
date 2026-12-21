@@ -1,0 +1,67 @@
+% Source page: pages-008
+\[
+  D=\begin{vmatrix}
+    a_{11}&a_{12}&\cdots&a_{1n}\\
+    a_{21}&a_{22}&\cdots&a_{2n}\\
+    \vdots&\vdots&&\vdots\\
+    a_{n1}&a_{n2}&\cdots&a_{nn}
+  \end{vmatrix},\quad
+  D^{\mathrm T}=\begin{vmatrix}
+    a_{11}&a_{21}&\cdots&a_{n1}\\
+    a_{12}&a_{22}&\cdots&a_{n2}\\
+    \vdots&\vdots&&\vdots\\
+    a_{1n}&a_{2n}&\cdots&a_{nn}
+  \end{vmatrix},
+\]
+行列式 \(D^{\mathrm T}\) 称为行列式 \(D\) 的\LATerm{转置行列式}．
+
+\begin{LAProperty}{laCh01Prop01}
+行列式与它的转置行列式相等．
+\end{LAProperty}
+\begin{LAProof}
+记 \(D=\det(a_{ij})\) 的转置行列式 \(D^{\mathrm T}=\det(b_{ij})\)，
+
+\noindent 即 \(D^{\mathrm T}\) 的 \((i,j)\) 元为 \(b_{ij}\)，则 \(b_{ij}=a_{ji}\)（\(i,j=1,2,\ldots,n\)），按定义
+\[
+  D^{\mathrm T}=\sum(-1)^t b_{1p_1}b_{2p_2}\cdots b_{np_n}
+  =\sum(-1)^t a_{p_1 1}a_{p_2 2}\cdots a_{p_n n}.
+\]
+下证 \(D=D^{\mathrm T}\)．
+
+对于行列式 \(D\) 的任一项
+\[
+  (-1)^t a_{1p_1}\cdots a_{ip_i}\cdots a_{jp_j}\cdots a_{np_n},
+\]
+其中 \(1\cdots i\cdots j\cdots n\) 为标准排列，\(t\) 为排列 \(p_1\cdots\allowbreak  p_i\cdots\allowbreak  p_j\cdots\allowbreak  p_n\) 的逆序数，对换元素 \(a_{ip_i}\) 与 \(a_{jp_j}\) 成
+\[
+  (-1)^t a_{1p_1}\cdots a_{jp_j}\cdots a_{ip_i}\cdots a_{np_n},
+\]
+这时，这一项的值不变，而行标排列与列标排列同时作了一次相应的对换．设新的行标排列 \(1\cdots j\cdots i\cdots n\) 的逆序数为 \(r\)，则 \(r\) 为奇数；设新的列标排列 \(p_1\cdots\allowbreak  p_j\cdots\allowbreak  p_i\cdots\allowbreak  p_n\) 的逆序数为 \(t_1\)，则
+\[
+  (-1)^{t_1}=-(-1)^t.
+\]
+故
+\[
+  (-1)^t=-(-1)^{t_1}=(-1)^r(-1)^{t_1}=(-1)^{r+t_1},
+\]
+于是
+\[
+  (-1)^t a_{1p_1}\cdots a_{ip_i}\cdots a_{jp_j}\cdots a_{np_n}
+  =(-1)^{r+t_1}a_{1p_1}\cdots a_{jp_j}\cdots a_{ip_i}\cdots a_{np_n}.
+\]
+
+这就表明，对换乘积中两元素的次序，从而行标排列与列标排列同时作了相应的对换，则行标排列与列标排列的逆序数之和并不改变奇偶性．经一次对换是如此，经多次对换当然还是如此．于是，经过若干次对换，使
+
+列标排列 \(p_1p_2\cdots p_n\)（逆序数为 \(t\)）变为标准排列（逆序数为 \(0\)）；
+
+行标排列则相应地从标准排列变为某个新的排列，设此新排列为 \(q_1q_2\cdots q_n\)，其逆序数为 \(s\)，则有
+\[
+  (-1)^t a_{1p_1}a_{2p_2}\cdots a_{np_n}
+    =(-1)^s a_{q_1 1}a_{q_2 2}\cdots a_{q_n n}.
+\]
+又，如果上式左边乘积的第 \(i\) 个元素 \(a_{ip_i}\) 为 \(a_{ij}\)，那么它必定是上式右边乘积的第 \(j\) 个元素，即 \(a_{ip_i}=a_{ij}=a_{q_jj}\)．可见排列 \(q_1q_2\cdots q_n\) 由排列 \(p_1p_2\cdots p_n\) 所惟一确定．
+
+综上可知：对于 \(D\) 中任一项\allowbreak \((-1)^t a_{1p_1}a_{2p_2}\cdots\allowbreak  a_{np_n}\)，总有且仅有 \(D^{\mathrm T}\) 中的某一项\linebreak \((-1)^s a_{q_1 1}a_{q_2 2}\cdots\allowbreak  a_{q_n n}\) 与之对应并相等；反之，对于 \(D^{\mathrm T}\) 中的任一项\allowbreak \((-1)^t a_{p_1 1}a_{p_2 2}\cdots\allowbreak  a_{p_n n}\)，也总有且仅有 \(D\) 中的某一项\allowbreak \((-1)^s a_{1q_1}a_{2q_2}\cdots\allowbreak  a_{nq_n}\) 与之对应并相等，于是 \(D\) 与 \(D^{\mathrm T}\) 中的项可以一一对应并相等，从而 \(D=D^{\mathrm T}\)．\LAProofEnd
+\end{LAProof}
+
+由此性质可知，行列式中的行与列具有同等的地位，行列式的性质凡是对行

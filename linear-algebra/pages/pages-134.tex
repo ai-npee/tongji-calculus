@@ -1,0 +1,48 @@
+%! source: pages-134
+\[
+  k_i=\begin{cases}
+    \dfrac{1}{\sqrt{\lvert\lambda_i\rvert}},&i\leqslant r,\\
+    1,&i>r,
+  \end{cases}
+\]
+\noindent 则 \(\LAV K\) 可逆，变换 \(\LAV y=\LAV K\LAV z\) 把 \(f(\LAV P\LAV y)\) 化为
+\[
+  f(\LAV P\LAV K\LAV z)=\LAV z^{\mathrm T}\LAV K^{\mathrm T}\LAV P^{\mathrm T}\LAV A\LAV P\LAV K\LAV z
+                  =\LAV z^{\mathrm T}\LAV K^{\mathrm T}\LAV\Lambda\LAV K\LAV z,
+\]
+\noindent 而
+\[
+ \LAV K^{\mathrm T}\LAV\Lambda\LAV K
+   =\operatorname{diag}\left(\frac{\lambda_1}{\lvert\lambda_1\rvert},
+                \cdots,\frac{\lambda_r}{\lvert\lambda_r\rvert},0,\cdots,0\right),
+\]
+\noindent 记 \(\LAV C=\LAV P\LAV K\)，即知可逆变换 \(\LAV x=\LAV C\LAV z\) 把 \(f\) 化成规范形
+\begin{equation*}
+  f(\LAV C\LAV z)=\frac{\lambda_1}{\lvert\lambda_1\rvert}z_1^2
+                   +\cdots+\frac{\lambda_r}{\lvert\lambda_r\rvert}z_r^2.
+  \tag*{\text{证毕}}
+\end{equation*}
+\end{LAProof}
+
+\begin{LAExample}{ex05s05e14}
+求一个正交变换 \(\LAV x=\LAV P\LAV y\)，把二次型
+\[
+  f=-2x_1x_2+2x_1x_3+2x_2x_3.
+\]
+\noindent 化为标准形。
+\begin{LASolution}[sol05s05e14]
+二次型 \(f\) 的矩阵为
+\[
+  \LAV A=\LAMat{0&-1&1\\-1&0&1\\1&1&0},
+\]
+\noindent 这与\LARef{ex05s04e12}{例12}所给矩阵相同。按\LARef{sol05s04e12}{例12}的结果，有正交矩阵
+\[
+ \LAV P=\LAMat{-\dfrac{1}{\sqrt3}&-\dfrac{1}{\sqrt2}&\dfrac{1}{\sqrt6}\\[4pt]\noalign{\vskip 2.4bp}
+        -\dfrac{1}{\sqrt3}&\dfrac{1}{\sqrt2}&\dfrac{1}{\sqrt6}\\[4pt]\noalign{\vskip 2.4bp}
+         \dfrac{1}{\sqrt3}&0&\dfrac{2}{\sqrt6}},
+\]
+\noindent 使
+\[
+  \LAV P^{\mathrm T}\LAV A\LAV P=\LAV\Lambda=\LAMat{-2&0&0\\0&1&0\\0&0&1},
+\]
+\noindent 于是有正交变换

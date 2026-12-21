@@ -1,0 +1,57 @@
+%! source: pages-115
+\noindent 利用内积来定义 \(n\) 维向量的长度和夹角：
+
+\begin{LADefinition}{def05d02}
+令
+\[
+ \lVert\LAV x\rVert=\sqrt{[\LAV x,\LAV x]}=\sqrt{x_1^2+x_2^2+\cdots+x_n^2},
+\]
+\noindent \(\lVert\LAV x\rVert\) 称为 \(n\) 维向量 \(\LAV x\) 的\LATerm{长度}（或\LATerm{范数}）。
+\end{LADefinition}
+
+向量的长度具有下述性质：
+\begin{LAObservations}
+\item \textbf{非负性}\quad 当 \(\LAV x\ne\LAV 0\) 时，\(\lVert\LAV x\rVert>0\)；当 \(\LAV x=\LAV 0\) 时，\(\lVert\LAV x\rVert=0\)；
+\item \textbf{齐次性}\quad \(\lVert\lambda\LAV x\rVert=\lvert\lambda\rvert\lVert\LAV x\rVert\)；
+\end{LAObservations}
+\noindent 可见这里所定义的向量长度具有解析几何中向量长度的基本属性。
+
+当 \(\lVert\LAV x\rVert=1\) 时，称 \(\LAV x\) 为\LATerm{单位向量}。若 \(\LAV a\ne\LAV 0\)，取 \(\LAV x=\dfrac{\LAV a}{\lVert\LAV a\rVert}\)，则 \(\LAV x\) 是一个单位向量。由向量 \(\LAV a\) 得到 \(\LAV x\) 的过程称为把向量 \(\LAV a\) \LATerm{单位化}。
+
+由施瓦茨不等式，有
+\[
+  -1\leqslant\frac{[\LAV x,\LAV y]}{\lVert\LAV x\rVert\lVert\LAV y\rVert}
+  \leqslant1\quad(\text{当 }\lVert\LAV x\rVert\lVert\LAV y\rVert\ne0\text{ 时}),
+\]
+\noindent 于是有下面的定义：
+
+当 \(\LAV x\ne\LAV 0,\LAV y\ne\LAV 0\) 时，
+\[
+  \theta=\arccos\frac{[\LAV x,\LAV y]}{\lVert\LAV x\rVert\lVert\LAV y\rVert}
+\]
+\noindent 称为 \(n\) 维向量 \(\LAV x\) 与 \(\LAV y\) 的\LATerm{夹角}。
+
+当 \([\LAV x,\LAV y]=0\) 时，称向量 \(\LAV x\) 与 \(\LAV y\) \LATerm{正交}。显然，若 \(\LAV x=\LAV 0\)，则 \(\LAV x\) 与任何向量都正交。
+
+下面讨论\LATerm{正交向量组}的性质。所谓正交向量组，是指一组两两正交的非零向量。
+
+\begin{LATheorem}{th05t01}
+若 \(n\) 维向量 \(\LAV a_1,\LAV a_2,\cdots,\LAV a_r\) 是一组两两正交的非零向量，则 \(\LAV a_1,\)\linebreak[4]\(\LAV a_2,\cdots,\LAV a_r\) 线性无关。
+\end{LATheorem}
+\begin{LAProof}[prf05t01]
+设有 \(\lambda_1,\lambda_2,\cdots,\lambda_r\)，使
+\[
+ \lambda_1\LAV a_1+\lambda_2\LAV a_2+\cdots+\lambda_r\LAV a_r=\LAV 0,
+\]
+\noindent 以 \(\LAV a_1\) 与上式两端作内积，因当 \(i\geqslant2\) 时，\([\LAV a_1,\LAV a_i]=0\)，故得
+\[
+  \lambda_1[\LAV a_1,\LAV a_1]=0,
+\]
+\noindent 因 \(\LAV a_1\ne\LAV 0\)，故 \([\LAV a_1,\LAV a_1]=\lVert\LAV a_1\rVert^2\ne0\)，从而必有 \(\lambda_1=0\)。类似可证 \(\lambda_2=0,\cdots,\lambda_r=0\)。于是向量组 \(\LAV a_1,\LAV a_2,\cdots,\LAV a_r\) 线性无关。\LAProofEnd
+\end{LAProof}
+
+\begin{LAExample}{ex05s01e01}
+已知 \(3\) 维向量空间 \(\mathbb R^3\) 中两个向量
+\[
+  \LAV a_1=\LACol{1\\1\\1},\quad\LAV a_2=\LACol{1\\-2\\1}
+\]

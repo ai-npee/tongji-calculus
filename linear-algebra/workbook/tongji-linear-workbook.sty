@@ -1,0 +1,50 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{tongji-linear-workbook}[2026/12/21 question-only extension for Tongji linear algebra]
+% Keep the ordinary volume's true titles and counters; adapt only question spacing.
+\makeatletter
+\newsavebox\LAWWave
+\sbox\LAWWave{\tikz[x=1bp,y=1bp,baseline=-.15bp]\draw[line width=.30bp]%
+  (0,0) sin (1.24,.48) cos (2.49,0) sin (3.73,-.48) cos (4.98,0);}
+\DeclareRobustCommand\LAWTerm[1]{\CJKunderwave[symbol={\usebox{\LAWWave}}]{#1}}
+\let\LATerm\LAWTerm
+\newcommand\LAWBodyFont{%
+  \normalfont\linespread{1}\fontsize{9.60bp}{13.1bp}\selectfont
+  \setlength{\parindent}{2em}\setlength{\parskip}{0pt}%
+  \setlength{\abovedisplayskip}{4.2bp plus 1bp minus 1bp}%
+  \setlength{\belowdisplayskip}{4.2bp plus 1bp minus 1bp}%
+  \setlength{\abovedisplayshortskip}{2.7bp plus 1bp minus .5bp}%
+  \setlength{\belowdisplayshortskip}{3.2bp plus .8bp minus .5bp}%
+  \setlength{\jot}{2.2bp}\setlength{\arraycolsep}{4bp}%
+  \setlength{\emergencystretch}{.5em}}
+\newcommand\LAWSection[4]{%
+  \TongjiWorkbookReserveHeading{#1}{14}%
+  \setcounter{section}{\numexpr #2-1\relax}%
+  \LASection{#3}{#4}%
+  \renewcommand\WorkbookItemLevel{2}}
+\newcommand\LAWExerciseHeading[2]{%
+  \TongjiWorkbookReserveHeading{#1}{12}%
+  \LAExerciseHeading{#2}%
+  \renewcommand\WorkbookItemLevel{2}}
+\newcommand\LAWExample[4]{%
+  \WorkbookStart[#1]%
+  \WorkbookItemBookmark{例 #3}{lawb.#2}%
+  \setcounter{example}{\numexpr #3-1\relax}%
+  \begin{LAExample}{#2}\input{#4}\end{LAExample}%
+  \WorkbookSpace}
+\newcommand\LAWSystemPair[2]{%
+  \TJFPart #1\par
+  \TJFPart #2\par}
+\newcommand\LAWIntro[3]{%
+  \WorkbookStart[#1]%
+  \WorkbookItemBookmark{引例}{lawb.#2}%
+  \begin{LAIntroExample}{#2}\input{#3}\end{LAIntroExample}%
+  \WorkbookSpace}
+\newcommand\LAWExercise[4]{%
+  \WorkbookStart[#1]%
+  \WorkbookItemBookmark{习题\chinese{chapter} 第 #3 题}{lawb.#2}%
+  \ifnum\numexpr\value{laexercise}+1\relax=#3\relax\else
+    \PackageError{tongji-linear-workbook}{Original exercise numbering breaks at #2}{Check the question manifest.}\fi
+  \begin{LAExercise}{#2}\input{#4}\end{LAExercise}%
+  \WorkbookSpace}
+\makeatother
+\endinput

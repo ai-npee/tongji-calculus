@@ -1,0 +1,54 @@
+% 原印147，物理159；首段承原印146例6，不重开编号。
+\LEBodyPage
+\noindent 个基．任一不超过 \(4\) 次的多项式
+\[
+ \LEv p=a_4x^4+a_3x^3+a_2x^2+a_1x+a_0
+\]
+都可表示为
+\[
+ \LEv p=a_0\LEv p_1+a_1\LEv p_2+a_2\LEv p_3+a_3\LEv p_4+a_4\LEv p_5,
+\]
+因此 \(\LEv p\) 在这个基中的坐标为 \((a_0,a_1,a_2,a_3,a_4)^{\LEt}\)．
+
+若另取一个基 \(\LEv q_1=1,\LEv q_2=1+x,\LEv q_3=2x^2,\LEv q_4=x^3,\LEv q_5=x^4\)，则
+\[
+\begin{aligned}
+ \LEv p&=a_0+a_1x+a_2x^2+a_3x^3+a_4x^4\\
+       &=(a_0-a_1)+a_1(1+x)+\frac{a_2}{2}2x^2+a_3x^3+a_4x^4\\
+       &=(a_0-a_1)\LEv q_1+a_1\LEv q_2+\frac{1}{2}a_2\LEv q_3+a_3\LEv q_4+a_4\LEv q_5,
+\end{aligned}
+\]
+因此 \(\LEv p\) 在这个基中的坐标为 \(\left(a_0-a_1,a_1,\dfrac{1}{2}a_2,a_3,a_4\right)^{\LEt}\)．
+\end{LAExample}
+建立了坐标以后，就把抽象的向量 \(\LEv\alpha\) 与具体的数组向量 \((x_1,x_2,\cdots,x_n)^{\LEt}\) 联系起来了，并且还可把 \(V_n\) 中抽象的线性运算与 \(\LEreal^n\) 中数组向量的线性运算联系起来．
+
+设 \(\LEv\alpha,\LEv\beta\in V_n\)，有 \(\LEv\alpha=x_1\LEv\alpha_1+\cdots+x_n\LEv\alpha_n,\LEv\beta=y_1\LEv\alpha_1+\cdots+y_n\LEv\alpha_n\)，于是
+\[
+\begin{aligned}
+ \LEv\alpha+\LEv\beta&=(x_1+y_1)\LEv\alpha_1+\cdots+(x_n+y_n)\LEv\alpha_n,\\
+ \lambda\LEv\alpha&=(\lambda x_1)\LEv\alpha_1+\cdots+(\lambda x_n)\LEv\alpha_n,
+\end{aligned}
+\]
+即 \(\LEv\alpha+\LEv\beta\) 的坐标是
+\[
+ (x_1+y_1,\cdots,x_n+y_n)^{\LEt}
+  =(x_1,\cdots,x_n)^{\LEt}+(y_1,\cdots,y_n)^{\LEt},
+\]
+
+\(\lambda\LEv\alpha\) 的坐标是
+\[
+ (\lambda x_1,\cdots,\lambda x_n)^{\LEt}=\lambda(x_1,\cdots,x_n)^{\LEt}.
+\]
+
+总之，设在 \(n\) 维线性空间 \(V_n\) 中取定一个基 \(\LEv\alpha_1,\cdots,\LEv\alpha_n\)，则 \(V_n\) 中的向量 \(\LEv\alpha\) 与 \(\LEreal^n\) 中 \(n\) 维数组向量空间的向量 \((x_1,\cdots,x_n)^{\LEt}\) 之间就有一个一一对应的关系，且这个对应关系具有下述性质：
+
+设 \(\LEv\alpha\leftrightarrow(x_1,\cdots,x_n)^{\LEt},\ \LEv\beta\leftrightarrow(y_1,\cdots,y_n)^{\LEt}\)，则
+\begin{LEObservations}
+\item \(\LEv\alpha+\LEv\beta\leftrightarrow(x_1,\cdots,x_n)^{\LEt}+(y_1,\cdots,y_n)^{\LEt}\)；
+\item \(\lambda\LEv\alpha\leftrightarrow\lambda(x_1,\cdots,x_n)^{\LEt}\)．
+\end{LEObservations}
+\noindent 也就是说，这个对应关系保持线性组合的对应．因此，我们可以说 \(V_n\) 与 \(\LEreal^n\) 有相同的结构，我们称 \(V_n\) 与 \(\LEreal^n\) 同构．
+
+一般地，设 \(V\) 与 \(U\) 是两个线性空间，如果在它们的向量之间有一一对应关系，且这个对应关系保持线性组合的对应，那么就说线性空间 \(V\) 与 \(U\) \LATerm{同构}．
+
+显然，任何 \(n\) 维线性空间都与 \(\LEreal^n\) 同构，即维数相等的线性空间都同构．从而

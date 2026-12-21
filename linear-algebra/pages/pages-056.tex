@@ -1,0 +1,58 @@
+% Source page: pages-056
+\LAChapter{矩阵的初等变换与线性方程组}{laCh03}
+
+本章先引进矩阵的初等变换，建立矩阵的秩的概念，并利用初等变换讨论矩阵的秩的性质；然后利用矩阵的秩讨论线性方程组无解、有惟一解或有无穷多解的充分必要条件，并介绍用初等变换解线性方程组的方法。
+
+\LASection{矩阵的初等变换}{laSec0301}
+
+矩阵的初等变换是矩阵的一种十分重要的运算，它在解线性方程组、求逆矩阵及矩阵理论的探讨中都可起重要的作用。为引进矩阵的初等变换，先来分析用消元法解线性方程组的例子。
+
+\begin{LAIntroExample}{laCh03Intro}
+求解线性方程组
+\TJFRowStart
+\begin{equation}\label{laCh03Eq01}
+ \TJFSystem{
+  2x_1-x_2-x_3+x_4&=2,&\quad\TJFRowID\\
+  x_1+x_2-2x_3+x_4&=4,&\quad\TJFRowID\\
+  4x_1-6x_2+2x_3-2x_4&=4,&\quad\TJFRowID\\
+  3x_1+6x_2-9x_3+7x_4&=9.&\quad\TJFRowID
+ }
+\end{equation}
+
+\begin{LASolution}
+\TJFStageStart
+\TJFRowStart
+\begin{equation*}
+ \eqref{laCh03Eq01}
+ \xrightarrow[\TJFCirc{3}\div2]{\TJFCirc{1}\leftrightarrow\TJFCirc{2}}
+ \TJFSystem{
+  x_1+x_2-2x_3+x_4&=4,&\quad\TJFRowID\\
+  2x_1-x_2-x_3+x_4&=2,&\quad\TJFRowID\\
+  2x_1-3x_2+x_3-x_4&=2,&\quad\TJFRowID\\
+  3x_1+6x_2-9x_3+7x_4&=9,&\quad\TJFRowID
+ }
+ \TJFStageTag{laCh03StageB1}
+\end{equation*}
+\TJFRowStart
+\begin{equation*}
+ \xrightarrow[\TJFCirc{4}-3\TJFCirc{1}]{\substack{\TJFCirc{2}-\TJFCirc{3}\\\TJFCirc{3}-2\TJFCirc{1}}}
+ \TJFSystem{
+  x_1+x_2-2x_3+x_4&=4,&\quad\TJFRowID\\
+  2x_2-2x_3+2x_4&=0,&\quad\TJFRowID\\
+  -5x_2+5x_3-3x_4&=-6,&\quad\TJFRowID\\
+  3x_2-3x_3+4x_4&=-3,&\quad\TJFRowID
+ }
+ \TJFStageTag{laCh03StageB2}
+\end{equation*}
+\TJFRowStart
+\begin{equation*}
+ \xrightarrow[\substack{\TJFCirc{3}+5\TJFCirc{2}\\\TJFCirc{4}-3\TJFCirc{2}}]{\TJFCirc{2}\times\frac12}
+ \TJFSystem{
+  x_1+x_2-2x_3+x_4&=4,&\quad\TJFRowID\\
+  x_2-x_3+x_4&=0,&\quad\TJFRowID\\
+  2x_4&=-6,&\quad\TJFRowID\\
+  x_4&=-3,&\quad\TJFRowID
+ }
+ \TJFStageTag{laCh03StageB3}
+\end{equation*}
+% Keep the same introductory example and solution open into pages-057.

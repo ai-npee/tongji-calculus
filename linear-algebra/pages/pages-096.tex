@@ -1,0 +1,39 @@
+% Source page: pages-096
+\LASection{线性方程组的解的结构}{sec04s04}
+在上一章中，我们已经介绍了用矩阵的初等变换解线性方程组的方法，并建立了两个重要定理，即
+\TJFPartsStart
+\TJFPart \(n\) 个未知数的齐次线性方程组 \(\TJFMat A\TJFMat x=\TJFMat0\) 有非零解的充分必要条件是系数矩阵的秩 \(R(\TJFMat A)<n\)。
+\TJFPart \(n\) 个未知数的非齐次线性方程组 \(\TJFMat A\TJFMat x=\TJFMat b\) 有解的充分必要条件是系数矩阵 \(\TJFMat A\) 的秩等于增广矩阵 \(\TJFMat B\) 的秩，且当 \(R(\TJFMat A)=R(\TJFMat B)=n\) 时方程组有唯一解，当 \(R(\TJFMat A)=R(\TJFMat B)=r<n\) 时方程组有无限多个解。
+
+下面我们用向量组线性相关性的理论来讨论线性方程组的解。先讨论齐次线性方程组。
+
+设有齐次线性方程组
+\begin{equation}\label{eq04s04eq01}
+ \TJFSystem{a_{11}x_1+a_{12}x_2+\cdots+a_{1n}x_n&=0,\\
+ a_{21}x_1+a_{22}x_2+\cdots+a_{2n}x_n&=0,\\
+ \cdots\cdots\cdots\\
+ a_{m1}x_1+a_{m2}x_2+\cdots+a_{mn}x_n&=0,}
+\end{equation}
+\noindent 记
+\[
+ \TJFMat A=\begin{pmatrix}
+ a_{11}&a_{12}&\cdots&a_{1n}\\
+ a_{21}&a_{22}&\cdots&a_{2n}\\
+ \vdots&\vdots&&\vdots\\
+ a_{m1}&a_{m2}&\cdots&a_{mn}
+ \end{pmatrix},\quad
+ \TJFMat x=\begin{pmatrix}x_1\\x_2\\\vdots\\x_n\end{pmatrix},
+\]
+\noindent 则\LARef{eq04s04eq01}{(1)} 式可写成向量方程
+\begin{equation}\label{eq04s04eq02}
+ \TJFMat A\TJFMat x=\TJFMat0.
+\end{equation}
+若 \(x_1=\xi_{11},\allowbreak x_2=\xi_{21},\allowbreak\dots,\allowbreak x_n=\xi_{n1}\) 为\LARef{eq04s04eq01}{(1)} 的解，则
+\[
+ \TJFMat x=\TJFMat\xi_1=\begin{pmatrix}\xi_{11}\\\xi_{21}\\\vdots\\\xi_{n1}\end{pmatrix}
+\]
+\noindent 称为方程组\LARef{eq04s04eq01}{(1)} 的\LATerm{解向量}，它也就是向量方程\LARef{eq04s04eq02}{(2)} 的解。
+
+根据向量方程\LARef{eq04s04eq02}{(2)}，我们来讨论解向量的性质。
+\begin{LAProperty}{prop04s04p01}
+若 \(\TJFMat x=\TJFMat\xi_1,\allowbreak\TJFMat x=\TJFMat\xi_2\) 为向量方程\LARef{eq04s04eq02}{(2)} 的解，则 \(\TJFMat x=\TJFMat\xi_1+\TJFMat\xi_2\) 也是向量方程\LARef{eq04s04eq02}{(2)} 的解。

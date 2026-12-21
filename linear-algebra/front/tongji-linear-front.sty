@@ -1,0 +1,60 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{tongji-linear-front}[2026/12/21 Engineering Mathematics Linear Algebra 6e front matter]
+% Only the source-observed front leaf art and paratext. The body inherits classical.
+\newCJKfontfamily\TLATitleSong{FandolSong-Bold.otf}
+\IfFontExistsTF{SimHei}{\newCJKfontfamily\TLAFrontHei{SimHei}}%
+ {\newCJKfontfamily\TLAFrontHei{FandolHei-Regular.otf}}
+\newfontfamily\TLAISBNLatin{Latin Modern Mono}
+\IfFontExistsTF{Microsoft YaHei}{\newCJKfontfamily\TLAPrefaceHei{Microsoft YaHei}}%
+ {\let\TLAPrefaceHei\TLAFrontHei}
+\IfFontExistsTF{KaiTi}{\newCJKfontfamily\TLAPrefaceKai{KaiTi}}%
+ {\newCJKfontfamily\TLAPrefaceKai{FandolKai-Regular.otf}}
+\definecolor{TLAPaleLilac}{HTML}{EADEF4}
+\definecolor{TLALilac}{HTML}{DACDEB}
+\definecolor{TLAViolet}{HTML}{8A75B9}
+\definecolor{TLAVioletDeep}{HTML}{7D66A7}
+\definecolor{TLAFineRim}{HTML}{B9A6D4}
+\definecolor{TLARed}{HTML}{AF4F47}
+\definecolor{TLAInk}{HTML}{28232D}
+\newcommand\TLAFrontLeaf[2]{%
+  \clearpage\thispagestyle{empty}%
+  \thispdfpagelabel{#1}\pdfbookmark[0]{#1}{#2}}
+\newenvironment{TLAFrontCanvas}{%
+  \begin{tikzpicture}[remember picture,overlay,shift={(current page.north west)},
+    x=\paperwidth,y=-\paperheight]%
+  \clip (0,0) rectangle (1,1);}{\end{tikzpicture}\null}
+% Series curves reuse the same geometric vocabulary as the two classical calculus covers;
+% color and placements below were measured on the linear algebra scan.
+\newcommand\TLAFrontSweep{%
+  \shade[top color=TLALilac,bottom color=TLALilac,middle color=TLAPaleLilac] (0,0) rectangle (1,1);
+  \fill[white,opacity=.14] (0,0) rectangle (.239,1);
+  \fill[white,opacity=.19] (.875,0) rectangle (1,1);
+  \foreach \stripe in {0,...,29}{\draw[TLAFineRim,opacity=.48,line width=.20bp]
+    (0,{.585+\stripe*.0077})--(1,{.585+\stripe*.0077});}
+  \foreach \stroke/\salpha in {.17/.09,.14/.11,.11/.16,.085/.20,.060/.26,.035/.34,.018/.38}{
+    \draw[white,opacity=\salpha,line width={1.15*\stroke*\paperwidth}]
+      (-.2,.012)..controls(.41,-.012)and(1.05,.092)..(.773,.460)
+      ..controls(.647,.698)and(.96,.93)..(-.092,.945);}
+  \foreach \curve in {0,.017,.04,.08,.125}{\draw[white,opacity=.68,line width=.74bp]
+    (-.15,{.094+\curve})..controls({.29+\curve},.005)and({1.12-\curve},.068)..({.92-\curve},{.542-\curve})
+    ..controls(.8,.679)and(.4,{.872-\curve})..(-.05,{.782-\curve});}
+  \draw[white,opacity=.54,line width=1.55bp](-.05,.272)..controls(.60,.17)and(.84,.286)..(.709,.509)
+    ..controls(.65,.64)and(.14,.647)..(-.05,.645);}
+\newcommand\TLABookPublisher{\includegraphics[width=.185\paperwidth]{../shared/assets/publisher.pdf}}
+\newsavebox{\TLAPrefaceBox}
+% Calendar dates are transcribed values, not references to current publication data.
+\NewDocumentEnvironment{TLAPrefacePage}{m m m m m m}{%
+  \TLAFrontLeaf{#1}{#2}%
+  \begin{lrbox}{\TLAPrefaceBox}\begin{minipage}[t]{\dimexpr\paperwidth-92bp\relax}%
+  \normalfont\TLAPrefaceKai\linespread{1}\fontsize{10.0bp}{15.7bp}\selectfont
+  \setlength{\parindent}{2em}\setlength{\parskip}{0pt}\ignorespaces
+}{%
+  \par\end{minipage}\end{lrbox}%
+  \begin{TLAFrontCanvas}
+  \node[inner sep=0pt,font=\sffamily\TLAPrefaceHei\fontsize{15.2bp}{19bp}\selectfont] at (.514,#3){#1};
+  \node[anchor=north west,inner sep=0pt] at (.113,#4){\usebox{\TLAPrefaceBox}};
+  \node[inner sep=0pt,font=\TLAPrefaceKai\fontsize{9.4bp}{12bp}\selectfont] at (.807,#5){编\quad 著};
+  \node[inner sep=0pt,font=\fontsize{9.2bp}{12bp}\selectfont] at (.807,{#5+.023}){#6};
+  \end{TLAFrontCanvas}%
+}
+\endinput

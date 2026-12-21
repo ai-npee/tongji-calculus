@@ -1,0 +1,56 @@
+%! source: pages-031
+\begin{equation}\label{laCh02EqComposeFirst}
+ \LASystem{y_1&=a_{11}x_1+a_{12}x_2+a_{13}x_3,\\
+           y_2&=a_{21}x_1+a_{22}x_2+a_{23}x_3,}
+\end{equation}
+\begin{equation}\label{laCh02EqComposeSecond}
+ \LASystem{x_1&=b_{11}t_1+b_{12}t_2,\\
+           x_2&=b_{21}t_1+b_{22}t_2,\\
+           x_3&=b_{31}t_1+b_{32}t_2,}
+\end{equation}
+\noindent 若想求出从 \(t_1,t_2\) 到 \(y_1,y_2\) 的线性变换，可将\LARef{laCh02EqComposeSecond}{（5）}代入\LARef{laCh02EqComposeFirst}{（4）}，便得
+\begin{equation}\label{laCh02EqComposeResult}
+ \LASystem{y_1&=(a_{11}b_{11}+a_{12}b_{21}+a_{13}b_{31})t_1+
+                 (a_{11}b_{12}+a_{12}b_{22}+a_{13}b_{32})t_2,\\
+           y_2&=(a_{21}b_{11}+a_{22}b_{21}+a_{23}b_{31})t_1+
+                 (a_{21}b_{12}+a_{22}b_{22}+a_{23}b_{32})t_2.}
+\end{equation}
+
+线性变换\LARef{laCh02EqComposeResult}{（6）}可看成是先作线性变换\LARef{laCh02EqComposeSecond}{（5）}再作线性变换\LARef{laCh02EqComposeFirst}{（4）}的结果。我们把线性变换\LARef{laCh02EqComposeResult}{（6）}叫做\LATerm{线性变换}\LARef{laCh02EqComposeFirst}{\LATerm{（4）}}\LATerm{与}\LARef{laCh02EqComposeSecond}{\LATerm{（5）}}\LATerm{的乘积}，相应地把\LARef{laCh02EqComposeResult}{（6）}所对应的矩阵定义为\LARef{laCh02EqComposeFirst}{（4）}与\LARef{laCh02EqComposeSecond}{（5）}所对应的矩阵的乘积，即
+\[
+ \LAFitDisplay{\LACompactAlignment[.74]{\LACompactMath{
+   \LAMat{a_{11}&a_{12}&a_{13}\\a_{21}&a_{22}&a_{23}}
+   \LAMat{b_{11}&b_{12}\\b_{21}&b_{22}\\b_{31}&b_{32}}
+   =\LAMat{a_{11}b_{11}+a_{12}b_{21}+a_{13}b_{31}&
+      a_{11}b_{12}+a_{12}b_{22}+a_{13}b_{32}\\
+      a_{21}b_{11}+a_{22}b_{21}+a_{23}b_{31}&
+      a_{21}b_{12}+a_{22}b_{22}+a_{23}b_{32}}.}}}
+\]
+
+一般地，我们有
+\begin{LADefinition}{laCh02Def04}
+设 \(\LAV A=(a_{ij})\) 是一个 \(m\times s\) 矩阵，\(\LAV B=(b_{ij})\) 是一个 \(s\times n\) 矩阵，那么规定\LATerm{矩阵 \(\LAV A\) 与矩阵 \(\LAV B\) 的乘积}是一个 \(m\times n\) 矩阵 \(\LAV C=(c_{ij})\)，其中
+\begin{equation}\label{laCh02EqMatrixProduct}
+ \begin{gathered}[b]
+  c_{ij}=a_{i1}b_{1j}+a_{i2}b_{2j}+\cdots+a_{is}b_{sj}
+     =\sum_{k=1}^s a_{ik}b_{kj}\\
+  (i=1,2,\cdots,m;\ j=1,2,\cdots,n),
+ \end{gathered}
+\end{equation}
+\noindent 并把此乘积记作
+\[
+  \LAV C=\LAV A\LAV B.
+\]
+\end{LADefinition}
+
+按此定义，一个 \(1\times s\) 行矩阵与一个 \(s\times1\) 列矩阵的乘积是一个 \(1\) 阶方阵，也就是一个数
+\[
+  (a_{i1},a_{i2},\cdots,a_{is})\LACol{b_{1j}\\b_{2j}\\\vdots\\b_{sj}}
+   =a_{i1}b_{1j}+a_{i2}b_{2j}+\cdots+a_{is}b_{sj}=\sum_{k=1}^s a_{ik}b_{kj}=c_{ij},
+\]
+\noindent 由此表明乘积矩阵 \(\LAV A\LAV B=\LAV C\) 的 \((i,j)\) 元 \(c_{ij}\) 就是 \(\LAV A\) 的第 \(i\) 行与 \(\LAV B\) 的第 \(j\) 列的乘积。
+
+必须注意：只有当第一个矩阵（左矩阵）的列数等于第二个矩阵（右矩阵）的行数时，两个矩阵才能相乘。
+
+\begin{LAExample}{laCh02Ex05}
+求矩阵

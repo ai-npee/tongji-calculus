@@ -1,0 +1,49 @@
+% Source page: pages-086
+\[
+ (\TJFMat A,\TJFMat B)=\begin{pmatrix}
+ 1&3&2&1&3\\-1&1&0&1&-1\\1&1&1&0&2\\-1&3&1&2&0
+ \end{pmatrix}
+ \overset r\sim
+ \begin{pmatrix}1&3&2&1&3\\0&4&2&2&2\\0&-2&-1&-1&-1\\0&6&3&3&3\end{pmatrix}
+ \overset r\sim
+ \begin{pmatrix}1&3&2&1&3\\0&2&1&1&1\\0&0&0&0&0\\0&0&0&0&0\end{pmatrix},
+\]
+\noindent 可见，\(R(\TJFMat A)=2,R(\TJFMat A,\TJFMat B)=2\)。
+
+容易看出矩阵 \(\TJFMat B\) 中有不等于 \(0\) 的 \(2\) 阶子式，故 \(R(\TJFMat B)\geq2\)。又
+\[
+ R(\TJFMat B)\leq R(\TJFMat A,\TJFMat B)=2,
+\]
+\noindent 于是知 \(R(\TJFMat B)=2\)。因此，
+\[
+ R(\TJFMat A)=R(\TJFMat B)=R(\TJFMat A,\TJFMat B),
+\]
+\noindent 故向量组 \(\TJFMat a_1,\TJFMat a_2\) 与向量组 \(\TJFMat b_1,\TJFMat b_2,\TJFMat b_3\) 等价。
+\end{LAProof}
+\end{LAExample}
+
+\begin{LATheorem}{th04s01t03}
+设向量组 \(B:\TJFMat b_1,\TJFMat b_2,\dots,\TJFMat b_l\) 能由向量组 \(A:\TJFMat a_1,\TJFMat a_2,\dots,\TJFMat a_m\) 线性表示，则\linebreak[4] \(R(\TJFMat b_1,\TJFMat b_2,\dots,\TJFMat b_l)\leq R(\TJFMat a_1,\TJFMat a_2,\dots,\TJFMat a_m)\)。
+\begin{LAProof}[proof04s01t03]
+记 \(\TJFMat A=(\TJFMat a_1,\TJFMat a_2,\dots,\TJFMat a_m)\)，\(\TJFMat B=(\TJFMat b_1,\TJFMat b_2,\dots,\TJFMat b_l)\)。按定理的条件，根据\LARef{th04s01t02}{定理 2}有 \(R(\TJFMat A)=R(\TJFMat A,\TJFMat B)\)，而 \(R(\TJFMat B)\leq R(\TJFMat A,\TJFMat B)\)，因此
+\begin{equation*}R(\TJFMat B)\leq R(\TJFMat A).\TJFProofOnLine\end{equation*}
+\end{LAProof}
+\end{LATheorem}
+
+前面我们把\LARef{th04s01t01}{定理 1}与上章\LARef{laCh03Thm05}{定理 5}对应，把\LARef{th04s01t02}{定理 2}与上章\LARef{laCh03Thm06}{定理 6}对应，而\LARef{th04s01t03}{定理 3}可与上章\LARef{laCh03Thm07}{定理 7}对应。事实上，按\LARef{th04s01t03}{定理 3}的条件，知有矩阵 \(\TJFMat K\)，使 \(\TJFMat B=\TJFMat A\TJFMat K\)，从而根据上章\LARef{laCh03Thm07}{定理 7}，即有 \(R(\TJFMat B)\leq R(\TJFMat A)\)。
+
+上述各定理之间的对应，其基础是向量组与矩阵的对应，从而有下述对应：
+\[
+ \begin{aligned}
+ &\quad \text{向量组 }B:\TJFMat b_1,\TJFMat b_2,\dots,\TJFMat b_l
+   \text{ 能由向量组 }A:\TJFMat a_1,\TJFMat a_2,\dots,\TJFMat a_m\text{ 线性表示}\\
+ &\iff\text{ 有矩阵 }\TJFMat K,\text{使 }\TJFMat B=\TJFMat A\TJFMat K\\
+ &\iff\text{ 方程 }\TJFMat A\TJFMat X=\TJFMat B\text{ 有解。}
+ \end{aligned}
+\]
+上述对应的三种叙述都可对应到充分必要条件：\(R(\TJFMat A)=R(\TJFMat A,\TJFMat B)\)，并都有必要条件：\(R(\TJFMat A)\geq R(\TJFMat B)\)。这里，第一种可称为几何语言，后两种以及充分必要条件和必要条件则都是矩阵语言。我们要掌握用矩阵语言表述几何问题，还要掌握用几何语言来解释矩阵表述的结论。
+
+上一章中把线性方程组写成矩阵形式，通过矩阵的运算求得它的解，还用矩阵的语言给出了线性方程组有解、有惟一解的充分必要条件；本章中将向量组的问题表达成矩阵形式，通过矩阵的运算得出结果，然后把矩阵形式的结果“翻译”成几何问题的结论。这种用矩阵来表述问题，并通过矩阵的运算解决问题的方法，通常叫做矩阵方法，这正是线性代数的基本方法，读者应有意识地去加强这一方法的练习。
+
+\begin{LAExample}{ex04e03}
+设 \(n\) 维向量组 \(A:\TJFMat a_1,\TJFMat a_2,\dots,\TJFMat a_m\) 构成 \(n\times m\) 矩阵 \(\TJFMat A=(\TJFMat a_1,\TJFMat a_2,\dots,\TJFMat a_m)\)，\(n\)

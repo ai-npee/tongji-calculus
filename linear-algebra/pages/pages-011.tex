@@ -1,0 +1,63 @@
+% Source page: pages-011
+用运算 \(r_i+kr_j\) 把行列式化为上三角形行列式，从而算得行列式的值．请看以下几个例题．
+
+\begin{LAExample}{laCh01Ex06}
+计算 \(n\) 阶行列式
+\begin{center}
+\begin{enumerate*}[label={(\arabic*)},ref={(\arabic*)},itemjoin={\quad}]
+\item \label{laCh01Ex06Part01}\(\displaystyle
+ D=\begin{vmatrix}
+ &&&a_{1n}\\
+ 0&&a_{2,n-1}&a_{2n}\\
+ &\reflectbox{\(\ddots\)}&\vdots&\vdots\\
+ a_{n1}&\cdots&a_{n,n-1}&a_{nn}
+ \end{vmatrix};\)
+\item \(\displaystyle
+ \begin{vmatrix}
+ &&&\lambda_1\\
+ &&\lambda_2&\\
+ &\reflectbox{\(\ddots\)}&&\\
+ \lambda_n&&&
+ \end{vmatrix}.\)
+\end{enumerate*}
+\end{center}
+\begin{LASolution}
+\begin{LAParts}
+\item 应注意 \(D\) 不是上（下）三角形行列式，但可以通过行的对换化为上三角形行列式．先把 \(D\) 的第 \(n\) 行依次与第 \(n-1\) 行……第一行对换（共 \(n-1\) 次对换），得行列式 \(D_1\)．由\LARef{laCh01Prop02}{性质~\ref*{laCh01Prop02}}，\(D_1=(-1)^{n-1}D\)，或 \(D=(-1)^{n-1}D_1\)，这里
+\[
+ D_1=\begin{vmatrix}
+ a_{n1}&a_{n2}&\cdots&a_{n,n-1}&a_{nn}\\
+ 0&0&\cdots&0&a_{1n}\\
+ \vdots&\vdots&&\vdots&\vdots\\
+ 0&a_{n-1,2}&\cdots&a_{n-1,n-1}&a_{n-1,n}
+ \end{vmatrix},
+\]
+再把 \(D_1\) 的第 \(n\) 行依次与第 \(n-1\) 行……第二行对换（共 \(n-2\) 次对换），得一新的行列式……循此，\(D\) 经过共
+\[
+ (n-1)+(n-2)+\cdots+1=\frac12 n(n-1)
+\]
+次行的对换成为上三角形行列式
+\[
+ \begin{vmatrix}
+ a_{n1}&a_{n2}&\cdots&a_{nn}\\
+ &a_{n-1,2}&\cdots&a_{n-1,n}\\
+ &&\ddots&\vdots\\
+ &0&&a_{1n}
+ \end{vmatrix},
+\]
+于是 \(D=(-1)^{n-1}D_1=\cdots=(-1)^{\frac12 n(n-1)} a_{1n}a_{2,n-1}\cdots a_{n1}\)；
+\item 由\LARef{laCh01Ex06Part01}{\ref*{laCh01Ex06Part01}}得
+\[
+ \begin{vmatrix}
+ &&&\lambda_1\\
+ &&\lambda_2&\\
+ &\reflectbox{\(\ddots\)}&&\\
+ \lambda_n&&&
+ \end{vmatrix}=(-1)^{\frac{n(n-1)}{2}}\lambda_1\lambda_2\cdots\lambda_n.
+\]
+\end{LAParts}
+\end{LASolution}
+\end{LAExample}
+
+\begin{LAExample}{laCh01Ex07}
+计算

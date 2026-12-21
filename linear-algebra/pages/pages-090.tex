@@ -1,0 +1,32 @@
+% Source page: pages-090
+因为 \(\TJFMat A\) 的列向量组线性无关，根据\LARef{th04s02t04}{定理 4}知 \(R(\TJFMat A)=3\)，从而 \(R(\TJFMat B)=3\)，再由\LARef{th04s02t04}{定理 4}知 \(\TJFMat B\) 的 \(3\) 个列向量线性无关，即 \(\TJFMat b_1,\TJFMat b_2,\TJFMat b_3\) 线性无关。
+\end{TJIProofVariant}
+
+本例给出三种证法，这三种证法都是常用的。\LARef{proof04e06a}{证 1} 是按线性相关性的定义，通过向量的运算得到以 \(\TJFMat K\) 为系数矩阵的齐次方程，再把问题转化为它只有零解；\LARef{proof04e06b}{证 2} 和\LARef{proof04e06c}{证 3} 都首先把已知三个向量等式合并成矩阵等式，立即得到矩阵 \(\TJFMat K\)；之后，证 2 把证明向量组线性无关转化为证明齐次方程没有非零解，因而去考察方程 \(\TJFMat B\TJFMat x=\TJFMat0\)，证 3 用了矩阵的秩的有关知识，还用了\LARef{th04s02t04}{定理 4}，从而可以不涉及线性方程而直接证得结论。
+\end{LAExample}
+
+线性相关性是向量组的一个重要性质，下面介绍与之有关的一些简单的结论。
+\begin{LATheorem}{th04s02t05}
+\TJFPartsStart\TJFInlinePart 若向量组 \(A:\TJFMat a_1,\dots,\TJFMat a_m\) 线性相关，则向量组 \(B:\TJFMat a_1,\dots,\TJFMat a_m,\TJFMat a_{m+1}\) 也线性相关。反之，若向量组 \(B\) 线性无关，则向量组 \(A\) 也线性无关。
+\TJFPart \(m\) 个 \(n\) 维向量组成的向量组，当维数 \(n\) 小于向量个数 \(m\) 时一定线性相关。特别地 \(n+1\) 个 \(n\) 维向量一定线性相关。
+\TJFPart 设向量组 \(A:\TJFMat a_1,\TJFMat a_2,\dots,\TJFMat a_m\) 线性无关，而向量组 \(B:\TJFMat a_1,\dots,\TJFMat a_m,\TJFMat b\) 线性相关，则向量 \(\TJFMat b\) 必能由向量组 \(A\) 线性表示，且表示式是唯一的。
+\begin{LAProof}[proof04s02t05]
+这些结论都可利用\LARef{th04s02t04}{定理 4}来证明。
+\TJFPartsStart
+\TJFPart 记 \(\TJFMat A=(\TJFMat a_1,\dots,\TJFMat a_m)\)，\(\TJFMat B=(\TJFMat a_1,\dots,\TJFMat a_m,\TJFMat a_{m+1})\)，有 \(R(\TJFMat B)\le R(\TJFMat A)+1\)。因向量组 \(A\) 线性相关，故根据定理 4，有 \(R(\TJFMat A)<m\)，从而 \(R(\TJFMat B)\le R(\TJFMat A)+1<m+1\)，因此根据定理 4 知向量组 \(B\) 线性相关。
+
+结论 (1) 是对向量组增加 \(1\) 个向量而言的，增加多个向量结论也仍然成立。即设向量组 \(A\) 是向量组 \(B\) 的一部分（这时称向量组 \(A\) 是向量组 \(B\) 的\LATerm{部分组}），于是结论 (1) 可一般地叙述为：一个向量组若有线性相关的部分组，则该向量组线性相关。特别地，含零向量的向量组必线性相关。一个向量组若线性无关，则它的任何部分组都线性无关。
+\TJFPart \(m\) 个 \(n\) 维向量 \(\TJFMat a_1,\TJFMat a_2,\dots,\TJFMat a_m\) 构成矩阵 \(\TJFMat A_{n\times m}=(\TJFMat a_1,\TJFMat a_2,\dots,\TJFMat a_m)\)，有 \(R(\TJFMat A)\le n\)。当 \(n<m\) 时，有 \(R(\TJFMat A)<m\)，故 \(m\) 个向量 \(\TJFMat a_1,\TJFMat a_2,\dots,\TJFMat a_m\) 线性相关。
+\TJFPart 记 \(\TJFMat A=(\TJFMat a_1,\dots,\TJFMat a_m)\)，\(\TJFMat B=(\TJFMat a_1,\dots,\TJFMat a_m,\TJFMat b)\)，有 \(R(\TJFMat A)\le R(\TJFMat B)\)。因向量组 \(A\) 线性无关，有 \(R(\TJFMat A)=m\)；因向量组 \(B\) 线性相关，有 \(R(\TJFMat B)<m+1\)。所以 \(m\le R(\TJFMat B)<m+1\)，即有 \(R(\TJFMat B)=m\)。
+
+由 \(R(\TJFMat A)=R(\TJFMat B)=m\)，根据上章\LARef{laCh03Thm03}{定理 3}，知方程组
+\[
+ (\TJFMat a_1,\dots,\TJFMat a_m)\TJFMat x=\TJFMat b
+\]
+\noindent 有唯一解，即向量 \(\TJFMat b\) 能由向量组 \(A\) 线性表示，且表示式是唯一的。\LAProofEnd
+\end{LAProof}
+\end{LATheorem}
+
+\begin{LAExample}{ex04e07}
+设向量组 \(\TJFMat a_1,\TJFMat a_2,\TJFMat a_3\) 线性相关，向量组 \(\TJFMat a_2,\TJFMat a_3,\TJFMat a_4\) 线性无关，证明：
+\TJFPartsStart\TJFPart \(\TJFMat a_1\) 能由 \(\TJFMat a_2,\TJFMat a_3\) 线性表示；

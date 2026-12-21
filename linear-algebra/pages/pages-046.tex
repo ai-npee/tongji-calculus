@@ -1,0 +1,51 @@
+%! source: pages-046
+\noindent 它有惟一解，并且
+\[
+ \LACompactAlignment[.75]{\LACompactMath{
+ \begin{aligned}
+  x_1&=\frac{1}{\lvert\LAV A\rvert}
+       \begin{vmatrix}2&-1&-1\\1&-1&-3\\0&2&-5\end{vmatrix}
+       \LAAnnotatedEquals{r_1\leftrightarrow r_2}
+        -\frac13\begin{vmatrix}1&-1&-3\\2&-1&-1\\0&2&-5\end{vmatrix}
+       \LAAnnotatedEquals[r_3-2r_2]{r_2-2r_1}
+        -\frac13\begin{vmatrix}1&-1&-3\\0&1&5\\0&0&-15\end{vmatrix}=5;\\
+  x_2&=\frac{1}{\lvert\LAV A\rvert}\begin{vmatrix}1&2&-1\\2&1&-3\\3&0&-5\end{vmatrix}
+       \LAAnnotatedEquals[r_3-3r_1]{r_2-2r_1}
+        \frac13\begin{vmatrix}1&2&-1\\0&-3&-1\\0&-6&-2\end{vmatrix}=0;\\
+  x_3&=\frac{1}{\lvert\LAV A\rvert}\begin{vmatrix}1&-1&2\\2&-1&1\\3&2&0\end{vmatrix}
+       \LAAnnotatedEquals[r_3-3r_1]{r_2-2r_1}
+        \frac13\begin{vmatrix}1&-1&2\\0&1&-3\\0&5&-6\end{vmatrix}
+       =\frac13\begin{vmatrix}1&-3\\5&-6\end{vmatrix}=3.
+ \end{aligned}}}
+\]
+
+\LAChTwoPartLabel 用逆矩阵方法
+
+因 \(\lvert\LAV A\rvert=3\ne0\)，故 \(\LAV A\) 可逆，于是
+\[
+ \LACompactAlignment[.79]{\LACompactMath{
+ \begin{aligned}
+  \LAV x&=\LAV A^{-1}\LAV b\\
+  &=\LAMat{1&-1&-1\\2&-1&-3\\3&2&-5}^{-1}\LACol{2\\1\\0}
+   =\frac13\LAMat{11&-7&2\\1&-2&1\\7&-5&1}\LACol{2\\1\\0}
+   =\frac13\LACol{15\\0\\9}=\LACol{5\\0\\3},
+ \end{aligned}}}
+\]
+\noindent 即有
+\[
+  \LASystem{x_1&=5,\\x_2&=0,\\x_3&=3.}
+\]
+\end{LAChTwoInlineParts}
+\end{LASolution}
+\end{LAExample}
+
+\LASection{矩阵分块法}{laSec0205}
+
+对于行数和列数较高的矩阵 \(\LAV A\)，运算时常采用\LATerm{分块法}，使大矩阵的运算化成小矩阵的运算。将矩阵 \(\LAV A\) 用若干条纵线和横线分成许多个小矩阵，每一个小矩阵称为 \(\LAV A\) 的\LATerm{子块}，以子块为元素的形式上的矩阵称为\LATerm{分块矩阵}。
+
+例如将 \(3\times4\) 矩阵
+\[
+  \LAV A=\LAMat{a_{11}&a_{12}&a_{13}&a_{14}\\
+     a_{21}&a_{22}&a_{23}&a_{24}\\a_{31}&a_{32}&a_{33}&a_{34}}
+\]
+\noindent 分成子块的分法很多，下面举出三种分块形式：

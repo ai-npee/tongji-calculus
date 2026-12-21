@@ -1,0 +1,51 @@
+% Source page: pages-024
+\LAChapter{矩阵及其运算}{laCh02}
+\LASection{线性方程组和矩阵}{laSec0201}
+
+\LASubsection{线性方程组}{laSub020101}
+设有 \(n\) 个未知数 \(m\) 个方程的线性方程组
+\begin{equation}\label{laCh02EqGeneralSystem}
+\begin{cases}
+a_{11}x_1+a_{12}x_2+\cdots+a_{1n}x_n=b_1,\\
+a_{21}x_1+a_{22}x_2+\cdots+a_{2n}x_n=b_2,\\
+\cdots\cdots\cdots\\
+a_{m1}x_1+a_{m2}x_2+\cdots+a_{mn}x_n=b_m,
+\end{cases}
+\end{equation}
+\noindent 其中 \(a_{ij}\) 是第 \(i\) 个方程的第 \(j\) 个未知数的系数，\(b_i\) 是第 \(i\) 个方程的常数项，\(i=1,2,\dots,m\)；\(j=1,2,\dots,n\)，当常数项 \(b_1,b_2,\dots,b_m\) 不全为零时，线性方程组\eqref{laCh02EqGeneralSystem}叫做\LATerm{\(n\) 元非齐次线性方程组}，当 \(b_1,b_2,\dots,b_m\) 全为零时，\eqref{laCh02EqGeneralSystem}式成为
+\begin{equation}\label{laCh02EqHomogeneousSystem}
+\begin{cases}
+a_{11}x_1+a_{12}x_2+\cdots+a_{1n}x_n=0,\\
+a_{21}x_1+a_{22}x_2+\cdots+a_{2n}x_n=0,\\
+\cdots\cdots\cdots\\
+a_{m1}x_1+a_{m2}x_2+\cdots+a_{mn}x_n=0,
+\end{cases}
+\end{equation}
+\noindent 叫做\LATerm{\(n\) 元齐次线性方程组}．
+
+\(n\) 元线性方程组往往简称为线性方程组或方程组．
+
+对于 \(n\) 元齐次线性方程组\eqref{laCh02EqHomogeneousSystem}，\(x_1=x_2=\cdots=x_n=0\) 一定是它的解，这个解叫做\LATerm{齐次线性方程组\eqref{laCh02EqHomogeneousSystem}的零解}．如果一组不全为零的数是\eqref{laCh02EqHomogeneousSystem}的解，则它叫做齐次线性方程组\eqref{laCh02EqHomogeneousSystem}的非零解．齐次线性方程组\eqref{laCh02EqHomogeneousSystem}一定有零解，但不一定有非零解．
+
+\IfFontExistsTF{SimSun}{%
+  \newfontfamily\LAChTwoCircFont{SimSun}%
+  \newcommand*\LAChTwoCirc[1]{{\LAChTwoCircFont\char\numexpr"245F+#1\relax}}%
+}{\newcommand*\LAChTwoCirc[1]{\ding{\number\numexpr171+#1\relax}}}
+\newcommand*\LAChTwoCircRef[1]{%
+  \ifcsname r@laCh02SystemCasesLead\endcsname
+    \hyperlink{laCh02SystemCase#1}{\LAChTwoCirc{#1}}%
+  \else\LAChTwoCirc{#1}\fi
+}
+\LATarget{laCh02SystemCasesLead}{方程组示例}例如
+\[
+\mbox{\hypertarget{laCh02SystemCase1}{\LAChTwoCirc{1}}}\quad
+\begin{cases}x-y=0,\\x+y=2;\end{cases}
+\qquad
+\mbox{\hypertarget{laCh02SystemCase2}{\LAChTwoCirc{2}}}\quad
+\begin{cases}x-y=0,\\x+y=1,\\x+y=2;\end{cases}
+\qquad
+\mbox{\hypertarget{laCh02SystemCase3}{\LAChTwoCirc{3}}}\quad
+\begin{cases}
+x_1-x_2=0,\\2x_1-2x_2=0,\\3x_1-3x_2=0
+\end{cases}
+\]

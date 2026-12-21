@@ -1,0 +1,53 @@
+% Source page: pages-068
+\noindent 小于矩阵的阶数。因此，可逆矩阵又称\LATerm{满秩矩阵}，不可逆矩阵（奇异矩阵）又称\LATerm{降秩矩阵}。
+
+矩阵的初等变换作为一种运算，其深刻意义在于它不改变矩阵的秩，即有
+\begin{LATheorem}{laCh03Thm02}
+若 \(\TJFMat A\sim\TJFMat B\)，则 \(R(\TJFMat A)=R(\TJFMat B)\)。
+\begin{LAProof}[laCh03ProofThm02]
+由\LARef{laCh03RankLemma}{引理}，只须证明 \(\TJFMat A\) 经初等列变换变成 \(\TJFMat B\) 的情形，这时 \(\TJFMat A^{\mathrm T}\) 经初等行变换变为 \(\TJFMat B^{\mathrm T}\)，由\LARef{laCh03RankLemma}{引理}知 \(R(\TJFMat A^{\mathrm T})=R(\TJFMat B^{\mathrm T})\)，又 \(R(\TJFMat A)=R(\TJFMat A^{\mathrm T}),R(\TJFMat B)=R(\TJFMat B^{\mathrm T})\)，因此 \(R(\TJFMat A)=R(\TJFMat B)\)。
+
+总之，若 \(\TJFMat A\) 经有限次初等变换变为 \(\TJFMat B\)（即 \(\TJFMat A\sim\TJFMat B\)），则 \(R(\TJFMat A)=R(\TJFMat B)\)。\LAProofEnd
+\end{LAProof}
+\end{LATheorem}
+
+由于 \(\TJFMat A\sim\TJFMat B\) 的充分必要条件是有可逆矩阵 \(\TJFMat P,\TJFMat Q\)，使 \(\TJFMat P\TJFMat A\TJFMat Q=\TJFMat B\)，因此可得
+\begin{LACorollary}{laCh03Cor02}
+若可逆矩阵 \(\TJFMat P,\TJFMat Q\) 使 \(\TJFMat P\TJFMat A\TJFMat Q=\TJFMat B\)，则 \(R(\TJFMat A)=R(\TJFMat B)\)。
+\end{LACorollary}
+
+对于一般的矩阵，当行数与列数较高时，按定义求秩是很麻烦的。然而对于行阶梯形矩阵，如前所示，它的秩就等于非零行的行数，一看便知毋须计算。因此依据\LARef{laCh03Thm02}{定理 \ref*{laCh03Thm02}} 把矩阵化为行阶梯形矩阵来求秩是方便而有效的方法。
+
+\begin{LAExample}{laCh03Ex05}
+求矩阵 \(\TJFMat A\) 和 \(\TJFMat B\) 的秩，其中
+\[
+ \TJFMat A=\begin{pmatrix}1&2&3\\2&3&-5\\4&7&1\end{pmatrix},\quad
+ \TJFMat B=\begin{pmatrix}3&2&0&5&0\\3&-2&3&6&-1\\2&0&1&5&-3\\1&6&-4&-1&4\end{pmatrix}.
+\]
+\begin{LASolution}[laCh03Sol05]
+在 \(\TJFMat A\) 中，容易看出一个 \(2\) 阶子式 \(\begin{vmatrix}1&2\\2&3\end{vmatrix}\ne0\)，
+\(\TJFMat A\) 的 \(3\) 阶子式只有一个 \(\lvert\TJFMat A\rvert\)，经计算可知 \(\lvert\TJFMat A\rvert=0\)，因此 \(R(\TJFMat A)=2\)。
+
+对 \(\TJFMat B\) 作初等行变换变成行阶梯形矩阵
+\[
+\begin{aligned}
+ \TJFMat B&=\begin{pmatrix}3&2&0&5&0\\3&-2&3&6&-1\\2&0&1&5&-3\\1&6&-4&-1&4\end{pmatrix}
+ \LARowOp[\substack{r_3-2r_1\\r_4-3r_1}]{\substack{r_1\leftrightarrow r_4\\r_2-r_4}}
+ \begin{pmatrix}1&6&-4&-1&4\\0&-4&3&1&-1\\0&-12&9&7&-11\\0&-16&12&8&-12\end{pmatrix}\\
+ &\LARowOp[r_4-4r_2]{r_3-3r_2}
+ \begin{pmatrix}1&6&-4&-1&4\\0&-4&3&1&-1\\0&0&0&4&-8\\0&0&0&4&-8\end{pmatrix}
+ \LARowOp{r_4-r_3}
+ \begin{pmatrix}1&6&-4&-1&4\\0&-4&3&1&-1\\0&0&0&4&-8\\0&0&0&0&0\end{pmatrix},
+\end{aligned}
+\]
+\noindent 因为行阶梯形矩阵有 \(3\) 个非零行，所以 \(R(\TJFMat B)=3\)。
+\end{LASolution}
+\end{LAExample}
+
+\begin{LAExample}{laCh03Ex06}
+设
+\[
+ \TJFMat A=\begin{pmatrix}1&-2&2&-1\\2&-4&8&0\\-2&4&-2&3\\3&-6&0&-6\end{pmatrix},\quad
+ \TJFMat b=\begin{pmatrix}1\\2\\3\\4\end{pmatrix},
+\]
+% Same question continues at pages-069 before the solution starts.

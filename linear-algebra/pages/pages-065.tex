@@ -1,0 +1,51 @@
+% Source page: pages-065
+\begin{LASolution}[laCh03Sol03]
+设可逆矩阵 \(\TJFMat P\) 使 \(\TJFMat P\TJFMat A=\TJFMat F\) 为行最简形矩阵，则
+\[
+ \TJFMat P(\TJFMat A,\TJFMat B)=(\TJFMat F,\TJFMat P\TJFMat B),
+\]
+\noindent 因此对矩阵 \((\TJFMat A,\TJFMat B)\) 作初等行变换把 \(\TJFMat A\) 变为 \(\TJFMat F\)，同时把 \(\TJFMat B\) 变为 \(\TJFMat P\TJFMat B\)。若 \(\TJFMat F=\TJFMat E\)，则 \(\TJFMat A\) 可逆，且 \(\TJFMat P=\TJFMat A^{-1}\)，这时所给方程有惟一解 \(\TJFMat X=\TJFMat P\TJFMat B=\TJFMat A^{-1}\TJFMat B\)。由
+\[
+ \begin{aligned}
+ (\TJFMat A,\TJFMat B)&=\begin{pmatrix}2&1&-3&1&-1\\1&2&-2&2&0\\-1&3&2&-2&5\end{pmatrix}
+ \LARowOp[r_3+r_1]{\substack{r_1\leftrightarrow r_2\\r_2-2r_1}}
+ \begin{pmatrix}1&2&-2&2&0\\0&-3&1&-3&-1\\0&5&0&0&5\end{pmatrix}\\
+ &\LARowOp[r_3+3r_2]{\substack{r_3\leftrightarrow r_2\\r_2\div5}}
+ \begin{pmatrix}1&2&-2&2&0\\0&1&0&0&1\\0&0&1&-3&2\end{pmatrix}
+ \LARowOp{r_1-2r_2+2r_3}
+ \begin{pmatrix}1&0&0&-4&2\\0&1&0&0&1\\0&0&1&-3&2\end{pmatrix},
+ \end{aligned}
+\]
+\noindent 可见 \(\TJFMat A\overset r\sim\TJFMat E\)，因此 \(\TJFMat A\) 可逆，且
+\[
+ \TJFMat X=\TJFMat A^{-1}\TJFMat B=\begin{pmatrix}-4&2\\0&1\\-3&2\end{pmatrix}
+\]
+\noindent 即为所给方程的惟一解。
+\end{LASolution}
+\end{LAExample}
+
+\LARef{laCh03Ex02}{例 \ref*{laCh03Ex02}} 和\LARef{laCh03Ex03}{例 \ref*{laCh03Ex03}} 是一种用初等行变换求 \(\TJFMat A^{-1}\) 或 \(\TJFMat A^{-1}\TJFMat B\) 的方法，当 \(\TJFMat A\) 为 \(3\) 阶或更高阶的矩阵时，求 \(\TJFMat A^{-1}\) 或 \(\TJFMat A^{-1}\TJFMat B\) 通常都用此方法。这是当 \(\TJFMat A\) 为可逆矩阵时，求解方程 \(\TJFMat A\TJFMat X=\TJFMat B\) 的方法（求 \(\TJFMat A^{-1}\) 也就是求方程 \(\TJFMat A\TJFMat X=\TJFMat E\) 的解）。这方法就是把方程 \(\TJFMat A\TJFMat X=\TJFMat B\) 的增广矩阵 \((\TJFMat A,\TJFMat B)\) 化为行最简形矩阵，从而求得方程的解。这与求解线性方程组 \(\TJFMat A\TJFMat x=\TJFMat b\) 时把增广矩阵 \((\TJFMat A,\TJFMat b)\) 化为行最简形矩阵的方法是一样的。特别当 \(\TJFMat B\) 为列向量时，得到了一个求解线性方程组的新途径。
+
+\begin{LAExample}{laCh03Ex04}
+求解线性方程组
+\[
+ \left\{\begin{aligned}
+  x_1-x_2-x_3&=2,\\
+  2x_1-x_2-3x_3&=1,\\
+  3x_1+2x_2-5x_3&=0.
+ \end{aligned}\right.
+\]
+\begin{LASolution}[laCh03Sol04]
+记此方程组为 \(\TJFMat A\TJFMat x=\TJFMat b\)，则增广矩阵
+\[
+ \begin{aligned}
+ (\TJFMat A,\TJFMat b)&=\begin{pmatrix}1&-1&-1&2\\2&-1&-3&1\\3&2&-5&0\end{pmatrix}
+ \LARowOp[r_3-3r_1]{r_2-2r_1}
+ \begin{pmatrix}1&-1&-1&2\\0&1&-1&-3\\0&5&-2&-6\end{pmatrix}\\
+ &\LARowOp[\substack{r_3-5r_2\\r_3\times\frac13}]{r_1+r_2}
+ \begin{pmatrix}1&0&-2&-1\\0&1&-1&-3\\0&0&1&3\end{pmatrix}
+ \LARowOp[r_2+r_3]{r_1+2r_3}
+ \begin{pmatrix}1&0&0&5\\0&1&0&0\\0&0&1&3\end{pmatrix}.
+ \end{aligned}
+\]
+% The conclusion to this solution is on pages-066.

@@ -1,0 +1,51 @@
+% 原印156，物理168；首开例11的真实解，末开定理3之证。
+\LEBodyPage
+\begin{LASolution}[laCh06Sol11]
+\hspace{5.5em}\(\left\{\begin{aligned}
+ \mathrm D\LEv p_1&=3x^2=0\LEv p_1+3\LEv p_2+0\LEv p_3+0\LEv p_4,\\
+ \mathrm D\LEv p_2&=2x=0\LEv p_1+0\LEv p_2+2\LEv p_3+0\LEv p_4,\\
+ \mathrm D\LEv p_3&=1=0\LEv p_1+0\LEv p_2+0\LEv p_3+1\LEv p_4,\\
+ \mathrm D\LEv p_4&=0=0\LEv p_1+0\LEv p_2+0\LEv p_3+0\LEv p_4,
+ \end{aligned}\right.\)
+\par\noindent 所以 \(\mathrm D\) 在这组基下的矩阵为
+\[
+ \LEv A=\LEmat{0&0&0&0\\3&0&0&0\\0&2&0&0\\0&0&1&0}.
+\]
+\end{LASolution}
+\end{LAExample}
+\begin{LAExample}{laCh06Ex12}
+在 \(\LEreal^3\) 中，\(T\) 表示将向量投影到 \(xOy\) 平面的线性变换，即
+\[
+ T(x\LEv i+y\LEv j+z\LEv k)=x\LEv i+y\LEv j.
+\]
+\begin{LEParts}
+\item\label{laCh06Ex12Part01} 取基为 \(\LEv i,\LEv j,\LEv k\)，求 \(T\) 的矩阵；
+\item\label{laCh06Ex12Part02} 取基为 \(\LEv\alpha=\LEv i,\LEv\beta=\LEv j,\LEv\gamma=\LEv i+\LEv j+\LEv k\)，求 \(T\) 的矩阵．
+\end{LEParts}
+\begin{LASolution}[laCh06Sol12]
+\LARef{laCh06Ex12Part01}{(1)}\hspace{7.3em}
+\(\left\{\begin{aligned}T\LEv i&=\LEv i,\\T\LEv j&=\LEv j,\\T\LEv k&=\LEv0,\end{aligned}\right.\)
+\par\noindent 即
+\[
+ T(\LEv i,\LEv j,\LEv k)=(\LEv i,\LEv j,\LEv k)\LEmat{1&0&0\\0&1&0\\0&0&0}.
+\]
+\par\noindent\hspace*{\parindent}\LARef{laCh06Ex12Part02}{(2)}\hspace{7.5em}
+\(\left\{\begin{aligned}T\LEv\alpha&=\LEv i=\LEv\alpha,\\T\LEv\beta&=\LEv j=\LEv\beta,\\T\LEv\gamma&=\LEv i+\LEv j=\LEv\alpha+\LEv\beta,\end{aligned}\right.\)
+\par\noindent 即
+\[
+ T(\LEv\alpha,\LEv\beta,\LEv\gamma)
+  =(\LEv\alpha,\LEv\beta,\LEv\gamma)\LEmat{1&0&1\\0&1&1\\0&0&0}.
+\]
+\end{LASolution}
+\end{LAExample}
+由上例可见，同一个线性变换在不同的基下有不同的矩阵．一般地，我们有
+\begin{LATheorem}{laCh06Thm03}
+设线性空间 \(V_n\) 中取定两个基
+\[
+ \LEv\alpha_1,\LEv\alpha_2,\cdots,\LEv\alpha_n;\qquad
+ \LEv\beta_1,\LEv\beta_2,\cdots,\LEv\beta_n,
+\]
+由基 \(\LEv\alpha_1,\LEv\alpha_2,\cdots,\LEv\alpha_n\) 到基 \(\LEv\beta_1,\LEv\beta_2,\cdots,\LEv\beta_n\) 的过渡矩阵为 \(\LEv P\)，\(V_n\) 中的线性变换 \(T\) 在这两个基下的矩阵依次为 \(\LEv A\) 和 \(\LEv B\)，那么 \(\LEv B=\LEv P^{-1}\LEv A\LEv P\)．
+\end{LATheorem}
+\begin{LAProof}[laCh06ProofThm03]
+按定理的假设，有

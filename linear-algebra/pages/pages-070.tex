@@ -1,0 +1,66 @@
+% Source page: pages-070
+\TJGRankFact{laCh03RankFact05}{\(\max\{R(\TJFMat A),R(\TJFMat B)\}\leq R(\TJFMat A,\TJFMat B)\leq R(\TJFMat A)+R(\TJFMat B)\)，}
+\noindent 特别地，当 \(\TJFMat B=\TJFMat b\) 为非零列向量时，有
+\[
+ R(\TJFMat A)\leq R(\TJFMat A,\TJFMat b)\leq R(\TJFMat A)+1.
+\]
+\begin{LAProof}[laCh03ProofRankFact05]
+因为 \(\TJFMat A\) 的最高阶非零子式总是 \((\TJFMat A,\TJFMat B)\) 的非零子式，所以 \(R(\TJFMat A)\leq R(\TJFMat A,\TJFMat B)\)。同理有 \(R(\TJFMat B)\leq R(\TJFMat A,\TJFMat B)\)。两式合起来，即为
+\[
+ \max\{R(\TJFMat A),R(\TJFMat B)\}\leq R(\TJFMat A,\TJFMat B).
+\]
+设 \(R(\TJFMat A)=r,R(\TJFMat B)=t\)。把 \(\TJFMat A^{\mathrm T}\) 和 \(\TJFMat B^{\mathrm T}\) 分别作初等行变换化为行阶梯形矩阵 \(\widetilde{\TJFMat A}\) 和 \(\widetilde{\TJFMat B}\)。
+因由\LARef{laCh03RankFact02}{性质 2}，\(R(\TJFMat A^{\mathrm T})=r,R(\TJFMat B^{\mathrm T})=t\)，故 \(\widetilde{\TJFMat A}\) 和 \(\widetilde{\TJFMat B}\) 中分别含 \(r\) 个和 \(t\) 个非零行，从而
+\(\begin{pmatrix}\widetilde{\TJFMat A}\\\widetilde{\TJFMat B}\end{pmatrix}\)
+中只含 \(r+t\) 个非零行，并且
+\(\begin{pmatrix}\TJFMat A^{\mathrm T}\\\TJFMat B^{\mathrm T}\end{pmatrix}\overset r\sim
+\begin{pmatrix}\widetilde{\TJFMat A}\\\widetilde{\TJFMat B}\end{pmatrix}\)。于是
+\begin{equation*}
+ R(\TJFMat A,\TJFMat B)
+ =R\begin{pmatrix}\TJFMat A^{\mathrm T}\\\TJFMat B^{\mathrm T}\end{pmatrix}^{\mathrm T}
+ =R\begin{pmatrix}\TJFMat A^{\mathrm T}\\\TJFMat B^{\mathrm T}\end{pmatrix}
+ =R\begin{pmatrix}\widetilde{\TJFMat A}\\\widetilde{\TJFMat B}\end{pmatrix}
+ \leq r+t=R(\TJFMat A)+R(\TJFMat B).\TJFProofOnLine
+\end{equation*}
+\end{LAProof}
+
+例如令
+\[
+ \TJFMat A=\begin{pmatrix}1&0\\0&1\\0&0\end{pmatrix},\quad
+ \TJFMat B=\begin{pmatrix}0\\0\\1\end{pmatrix},\quad
+ \TJFMat C=\begin{pmatrix}1\\1\\0\end{pmatrix},
+\]
+\noindent 则
+\[
+ \begin{aligned}
+ R(\TJFMat A,\TJFMat B)&=R\begin{pmatrix}1&0&0\\0&1&0\\0&0&1\end{pmatrix}
+   =3=R(\TJFMat A)+R(\TJFMat B),\\
+ R(\TJFMat A,\TJFMat C)&=R\begin{pmatrix}1&0&1\\0&1&1\\0&0&0\end{pmatrix}
+   =2<R(\TJFMat A)+R(\TJFMat C).
+ \end{aligned}
+\]
+\TJGRankFact{laCh03RankFact06}{\(R(\TJFMat A+\TJFMat B)\leq R(\TJFMat A)+R(\TJFMat B)\)。}
+\begin{LAProof}[laCh03ProofRankFact06]
+无妨设 \(\TJFMat A,\TJFMat B\) 为 \(m\times n\) 矩阵。对矩阵
+\(\begin{pmatrix}\TJFMat A+\TJFMat B\\\TJFMat B\end{pmatrix}\)
+作初等行变换 \(r_i-r_{n+i}\quad(i=1,2,\dots,n)\) 即得
+\[
+ \begin{pmatrix}\TJFMat A+\TJFMat B\\\TJFMat B\end{pmatrix}\overset r\sim
+ \begin{pmatrix}\TJFMat A\\\TJFMat B\end{pmatrix},
+\]
+\noindent 于是
+\begin{equation*}
+\begin{aligned}
+ R(\TJFMat A+\TJFMat B)&\leq R\begin{pmatrix}\TJFMat A+\TJFMat B\\\TJFMat B\end{pmatrix}
+   =R\begin{pmatrix}\TJFMat A\\\TJFMat B\end{pmatrix}
+   =R(\TJFMat A^{\mathrm T},\TJFMat B^{\mathrm T})^{\mathrm T}
+   =R(\TJFMat A^{\mathrm T},\TJFMat B^{\mathrm T})
+   \overset{\text{由\LARef{laCh03RankFact05}{\TJFCirc{5}}}}{\leq}R(\TJFMat A^{\mathrm T})+R(\TJFMat B^{\mathrm T})\\
+ &=R(\TJFMat A)+R(\TJFMat B).
+\end{aligned}
+\TJFProofOnLine
+\end{equation*}
+\end{LAProof}
+
+后面我们还要介绍两条常用的性质，现先罗列于下：
+\TJGRankFact{laCh03RankFact07}{\(R(\TJFMat A\TJFMat B)\leq\min\{R(\TJFMat A),R(\TJFMat B)\}\)（见下节\LARef{laCh03Thm07}{定理 7}）。}

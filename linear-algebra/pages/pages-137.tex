@@ -1,0 +1,58 @@
+%! source: pages-137
+\[
+    f=k_1y_1^2+k_2y_2^2+\cdots+k_ry_r^2\quad(k_i\ne0)
+\]
+\noindent 及
+\[
+    f=\lambda_1z_1^2+\lambda_2z_2^2+\cdots+\lambda_rz_r^2\quad(\lambda_i\ne0),
+\]
+\noindent 则 \(k_1,\cdots,k_r\) 中正数的个数与 \(\lambda_1,\cdots,\lambda_r\) 中正数的个数相等。
+\end{LATheorem}
+
+这个定理称为\LATerm{惯性定理}，这里不予证明。
+
+二次型的标准形中正系数的个数称为二次型的\LATerm{正惯性指数}，负系数的个数称为\LATerm{负惯性指数}。若二次型 \(f\) 的正惯性指数为 \(p\)，秩为 \(r\)，则 \(f\) 的规范形便可确定为
+\[
+  f=y_1^2+\cdots+y_p^2-y_{p+1}^2-\cdots-y_r^2.
+\]
+
+科学技术上用得较多的二次型是正惯性指数为 \(n\) 或负惯性指数为 \(n\) 的 \(n\) 元二次型，我们有下述定义。
+
+\begin{LADefinition}{def05d10}
+设二次型 \(f(\LAV x)=\LAV x^{\mathrm T}\LAV A\LAV x\)，如果对任何 \(\LAV x\ne\LAV 0\)，都有 \(f(\LAV x)>0\)（显然 \(f(\LAV 0)=0\)），则称 \(f\) 为\LATerm{正定二次型}，并称\LATerm{对称矩阵 \(\LAV A\) 是正定的}；如果对任何 \(\LAV x\ne\LAV 0\) 都有 \(f(\LAV x)<0\)，则称 \(f\) 为\LATerm{负定二次型}，并称\LATerm{对称矩阵 \(\LAV A\) 是负定的}。
+\end{LADefinition}
+
+\begin{LATheorem}{th05t08}
+\(n\) 元二次型 \(f=\LAV x^{\mathrm T}\LAV A\LAV x\) 为正定的充分必要条件是：它的标准形的 \(n\) 个系数全为正，即它的规范形的 \(n\) 个系数全为 \(1\)，亦即它的正惯性指数等于 \(n\)。
+\end{LATheorem}
+\begin{LAProof}[prf05t08]
+设可逆变换 \(\LAV x=\LAV C\LAV y\) 使
+\[
+  f(\LAV x)=f(\LAV C\LAV y)=\sum_{i=1}^n k_i y_i^2.
+\]
+
+先证充分性。设 \(k_i>0\)（\(i=1,\cdots,n\)）。任给 \(\LAV x\ne\LAV 0\)，则 \(\LAV y=\LAV C^{-1}\LAV x\ne\LAV 0\)，故
+\[
+  f(\LAV x)=\sum_{i=1}^n k_i y_i^2>0.
+\]
+
+再证必要性。用反证法。假设有 \(k_s\leqslant0\)，则当 \(\LAV y=\LAV e_s\)（单位坐标向量）时，\(f(\LAV C\LAV e_s)=k_s\leqslant0\)。显然 \(\LAV C\LAV e_s\ne\LAV 0\)，这与 \(f\) 为正定相矛盾。这就证明了 \(k_i>0\)（\(i=1,\cdots,n\)）。\LAProofEnd
+\end{LAProof}
+
+\begin{LACorollary}{cor05t08}
+对称矩阵 \(\LAV A\) 为正定的充分必要条件是：\(\LAV A\) 的特征值全为正。
+\end{LACorollary}
+
+\begin{LATheorem}{th05t09}
+对称矩阵 \(\LAV A\) 为正定的充分必要条件是：\(\LAV A\) 的各阶主子式都为正，即
+\[
+ a_{11}>0,\ 
+ \begin{vmatrix}a_{11}&a_{12}\\a_{21}&a_{22}\end{vmatrix}>0,\ \cdots,\ 
+ \begin{vmatrix}a_{11}&\cdots&a_{1n}\\\vdots&&\vdots\\ a_{n1}&\cdots&a_{nn}\end{vmatrix}>0,
+\]
+\noindent 对称矩阵 \(\LAV A\) 为负定的充分必要条件是：奇数阶主子式为负，而偶数阶主子式为正，即
+\[
+ (-1)^r\begin{vmatrix}a_{11}&\cdots&a_{1r}\\\vdots&&\vdots\\a_{r1}&\cdots&a_{rr}\end{vmatrix}>0
+ \quad(r=1,2,\cdots,n).
+\]
+\end{LATheorem}

@@ -1,0 +1,66 @@
+% Source page: pages-077
+\begingroup
+\setlength\abovedisplayskip{1.7pt}\setlength\belowdisplayskip{1.7pt}\jot=.55pt
+\[
+ \TJFMat X=(\TJFMat x_1,\TJFMat x_2,\dots,\TJFMat x_l),\quad
+ \TJFMat B=(\TJFMat b_1,\TJFMat b_2,\dots,\TJFMat b_l),
+\]
+\noindent 则矩阵方程 \(\TJFMat A\TJFMat X=\TJFMat B\) 等价于 \(l\) 个向量方程
+\[
+ \TJFMat A\TJFMat x_i=\TJFMat b_i\quad(i=1,2,\dots,l).
+\]
+又，设 \(R(\TJFMat A)=r\)，且 \(\TJFMat A\) 的行最简形矩阵为 \(\widetilde{\TJFMat A}\)，则 \(\widetilde{\TJFMat A}\) 有 \(r\) 个非零行，且 \(\widetilde{\TJFMat A}\) 的后 \(m-r\) 行全为零行。再设
+\[
+ (\TJFMat A,\TJFMat B)=(\TJFMat A,\TJFMat b_1,\TJFMat b_2,\dots,\TJFMat b_l)
+ \overset r\sim(\widetilde{\TJFMat A},\bar{\TJFMat b}_1,\bar{\TJFMat b}_2,\dots,\bar{\TJFMat b}_l),
+\]
+\noindent 从而
+\[
+ (\TJFMat A,\TJFMat b_i)\overset r\sim(\widetilde{\TJFMat A},\bar{\TJFMat b}_i)\quad(i=1,2,\dots,l).
+\]
+由上述讨论并依据\LARef{laCh03Thm05}{定理 5}，可得
+\begin{equation*}
+ \begin{aligned}[b]
+ \TJFMat A\TJFMat X=\TJFMat B\text{ 有解}
+ &\iff \TJFMat A\TJFMat x_i=\TJFMat b_i\text{ 有解 }\quad (i=1,2,\dots,l)\\
+ &\iff R(\TJFMat A,\TJFMat b_i)=R(\TJFMat A)\quad (i=1,2,\dots,l)\\
+ &\iff \bar{\TJFMat b}_i\text{ 的后 }m-r\text{ 个元全为零 }\quad (i=1,2,\dots,l)\\
+ &\iff (\bar{\TJFMat b}_1,\bar{\TJFMat b}_2,\dots,\bar{\TJFMat b}_l)\text{ 的后 }m-r\text{ 行全为零行}\\
+ &\iff R(\TJFMat A,\TJFMat B)=r=R(\TJFMat A).
+ \end{aligned}
+ \TJFProofOnLine
+\end{equation*}
+\endgroup
+\end{LAProof}
+\end{LATheorem}
+
+利用\LARef{laCh03Thm06}{定理 6}，容易得出矩阵的秩的\LARef{laCh03RankFact07}{性质 7}，即
+\begin{LATheorem}{laCh03Thm07}
+设 \(\TJFMat A\TJFMat B=\TJFMat C\)，则 \(R(\TJFMat C)\leq\min\{R(\TJFMat A),R(\TJFMat B)\}\)。
+\begin{LAProof}[laCh03ProofThm07]
+因 \(\TJFMat A\TJFMat B=\TJFMat C\)，知矩阵方程 \(\TJFMat A\TJFMat X=\TJFMat C\) 有解 \(\TJFMat X=\TJFMat B\)，于是据\LARef{laCh03Thm06}{定理 6}有 \(R(\TJFMat A)=R(\TJFMat A,\TJFMat C)\)。而 \(R(\TJFMat C)\leq R(\TJFMat A,\TJFMat C)\)，因此 \(R(\TJFMat C)\leq R(\TJFMat A)\)。
+
+又 \(\TJFMat B^{\mathrm T}\TJFMat A^{\mathrm T}=\TJFMat C^{\mathrm T}\)，由上段证明知有 \(R(\TJFMat C^{\mathrm T})\leq R(\TJFMat B^{\mathrm T})\)，即 \(R(\TJFMat C)\leq R(\TJFMat B)\)。
+
+综合便得 \(R(\TJFMat C)\leq\min\{R(\TJFMat A),R(\TJFMat B)\}\)。\LAProofEnd
+\end{LAProof}
+\end{LATheorem}
+
+\LARef{laCh03Thm06}{定理 6}和\LARef{laCh03Thm07}{定理 7}的应用，我们在下一章中讨论。
+
+\LAExerciseHeading{exercise_ch03}
+\begingroup\renewcommand\arraystretch{.79}\setlength\baselineskip{.97\baselineskip}
+\begin{LAExercise}{ex_ch03_q01}
+用初等行变换把下列矩阵化为行最简形矩阵：
+\TJFPartsStart
+\TJFPair
+ {\(\begin{pmatrix}1&0&2&-1\\2&0&3&1\\3&0&4&3\end{pmatrix}\)；}
+ {\(\begin{pmatrix}0&2&-3&1\\0&3&-4&3\\0&4&-7&-1\end{pmatrix}\)；}
+\TJFPair
+ {\(\begin{pmatrix}1&-1&3&-4&3\\3&-3&5&-4&1\\2&-2&3&-2&0\\3&-3&4&-2&-1\end{pmatrix}\)；}
+ {\(\begin{pmatrix}2&3&1&-3&-7\\1&2&0&-2&-4\\3&-2&8&3&0\\2&-3&7&4&3\end{pmatrix}\)。}
+\end{LAExercise}
+\begin{LAExercise}{ex_ch03_q02}
+设 \(\TJFMat A=\begin{pmatrix}1&2&3&4\\2&3&4&5\\5&4&3&2\end{pmatrix}\)，求一个可逆矩阵 \(\TJFMat P\)，使 \(\TJFMat P\TJFMat A\) 为行最简形矩阵。
+\end{LAExercise}
+\endgroup

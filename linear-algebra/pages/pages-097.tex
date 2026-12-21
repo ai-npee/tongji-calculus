@@ -1,0 +1,51 @@
+% Source page: pages-097
+\begin{LAProof}[proof04s04p01]
+只要验证 \(\TJFMat x=\TJFMat\xi_1+\TJFMat\xi_2\) 满足方程\LARef{eq04s04eq02}{(2)}：
+\begin{equation*}
+ \TJFMat A(\TJFMat\xi_1+\TJFMat\xi_2)
+ =\TJFMat A\TJFMat\xi_1+\TJFMat A\TJFMat\xi_2
+ =\TJFMat0+\TJFMat0=\TJFMat0.\TJFProofOnLine
+\end{equation*}
+\end{LAProof}
+\end{LAProperty}
+
+\begin{LAProperty}{prop04s04p02}
+若 \(\TJFMat x=\TJFMat\xi_1\) 为向量方程\LARef{eq04s04eq02}{(2)} 的解，\(k\) 为实数，则 \(\TJFMat x=k\TJFMat\xi_1\) 也是向量方程\LARef{eq04s04eq02}{(2)} 的解。
+\begin{LAProof}[proof04s04p02]
+只要验证 \(\TJFMat x=k\TJFMat\xi\)，满足向量方程\LARef{eq04s04eq02}{(2)}：
+\begin{equation*}
+ \TJFMat A(k\TJFMat\xi_1)=k(\TJFMat A\TJFMat\xi_1)
+ =k\TJFMat0=\TJFMat0.\TJFProofOnLine
+\end{equation*}
+\end{LAProof}
+\end{LAProperty}
+
+把方程\LARef{eq04s04eq02}{(2)} 的全体解所组成的集合记作 \(S\)，如果能求得解集 \(S\) 的一个最大无关组 \(S_0:\TJFMat\xi_1,\TJFMat\xi_2,\dots,\TJFMat\xi_t\)，那么方程\LARef{eq04s04eq02}{(2)} 的任一解都可由最大无关组 \(S_0\) 线性表示；另一方面，由上述\LARef{prop04s04p01}{性质 1}、\LARef{prop04s04p02}{2} 可知，最大无关组 \(S_0\) 的任何线性组合
+\[
+ \TJFMat x=k_1\TJFMat\xi_1+k_2\TJFMat\xi_2+\cdots+k_t\TJFMat\xi_t
+ \quad\text{（\(k_1,k_2,\dots,k_t\) 为任意实数）}
+\]
+\noindent 都是方程\LARef{eq04s04eq02}{(2)} 的解，因此上式便是方程\LARef{eq04s04eq02}{(2)} 的通解。
+
+齐次线性方程组的解集的最大无关组称为该齐次线性方程组的\LATerm{基础解系}。由上面的讨论可知，要求齐次线性方程组的通解，只需求出它的基础解系。
+
+上一章我们用初等变换的方法求线性方程组的通解，下面我们用同一方法来求齐次线性方程组的基础解系。
+
+设方程组\LARef{eq04s04eq01}{(1)} 的系数矩阵 \(\TJFMat A\) 的秩为 \(r\)，并不妨设 \(\TJFMat A\) 的前 \(r\) 个列向量线性无关，于是 \(\TJFMat A\) 的行最简形矩阵为
+\[
+ \TJFMat B=\begin{pmatrix}
+ 1&\cdots&0&b_{11}&\cdots&b_{1,n-r}\\
+ \vdots&&\vdots&\vdots&&\vdots\\
+ 0&\cdots&1&b_{r1}&\cdots&b_{r,n-r}\\
+ 0&&&\cdots&&0\\
+ \vdots&&&&&\vdots\\
+ 0&&&\cdots&&0
+ \end{pmatrix},
+\]
+\noindent 与 \(\TJFMat B\) 对应，即有方程组
+\begin{equation}\label{eq04s04eq03}
+ \TJFSystem{x_1&=-b_{11}x_{r+1}-\cdots-b_{1,n-r}x_n,\\
+ \cdots\cdots\cdots\\
+ x_r&=-b_{r1}x_{r+1}-\cdots-b_{r,n-r}x_n,}
+\end{equation}
+\noindent 把 \(x_{r+1},\dots,x_n\) 作为自由未知数，并令它们依次等于 \(c_1,\dots,c_{n-r}\)，可得方程组\LARef{eq04s04eq01}{(1)} 的通解

@@ -1,0 +1,61 @@
+% 原印145，物理157；首行承原印144性质1同一证明。
+\LEBodyPage
+\noindent \(\LEv\alpha+\LEv0_2=\LEv\alpha\)．于是特别有
+\[
+ \LEv0_2+\LEv0_1=\LEv0_2,\quad \LEv0_1+\LEv0_2=\LEv0_1,
+\]
+所以
+\begin{equation*}
+ \LEv0_1=\LEv0_1+\LEv0_2=\LEv0_2+\LEv0_1=\LEv0_2.\LEProofTag
+\end{equation*}
+\end{LAProof}
+
+\LEFact{任一向量的负向量是惟一的，\(\LEv\alpha\) 的负向量记作 \(-\LEv\alpha\)．}{laCh06FactNegative}
+\begin{LAProof}[laCh06ProofNegative]
+设 \(\LEv\beta,\LEv\gamma\) 是 \(\LEv\alpha\) 的负向量，即 \(\LEv\alpha+\LEv\beta=\LEv0,\LEv\alpha+\LEv\gamma=\LEv0\)．于是
+\begin{equation*}
+ \LEv\beta=\LEv\beta+\LEv0=\LEv\beta+(\LEv\alpha+\LEv\gamma)
+ =(\LEv\alpha+\LEv\beta)+\LEv\gamma=\LEv0+\LEv\gamma=\LEv\gamma.\LEProofTag
+\end{equation*}
+\end{LAProof}
+
+\LEFact{\(0\LEv\alpha=\LEv0,\ (-1)\LEv\alpha=-\LEv\alpha,\ \lambda\LEv0=\LEv0\)．}{laCh06FactScalars}
+\begin{LAProof}[laCh06ProofScalars]
+\(\LEv\alpha+0\LEv\alpha=1\LEv\alpha+0\LEv\alpha=(1+0)\LEv\alpha=1\LEv\alpha=\LEv\alpha\)，所以 \(0\LEv\alpha=\LEv0\)，
+\[
+  \LEv\alpha+(-1)\LEv\alpha=1\LEv\alpha+(-1)\LEv\alpha
+  =[1+(-1)]\LEv\alpha=0\LEv\alpha=\LEv0,
+\]
+所以
+\begin{gather*}
+ (-1)\LEv\alpha=-\LEv\alpha;\\
+ \lambda\LEv0=\lambda[\LEv\alpha+(-1)\LEv\alpha]
+ =\lambda\LEv\alpha+(-\lambda)\LEv\alpha
+ =[\lambda+(-\lambda)]\LEv\alpha=0\LEv\alpha=\LEv0.\LEProofTag
+\end{gather*}
+\end{LAProof}
+
+\LEFact{如果 \(\lambda\LEv\alpha=\LEv0\)，则 \(\lambda=0\) 或 \(\LEv\alpha=\LEv0\)．}{laCh06FactProductZero}
+\begin{LAProof}[laCh06ProofProductZero]
+若 \(\lambda\ne0\)，在 \(\lambda\LEv\alpha=\LEv0\) 两边乘 \(\dfrac{1}{\lambda}\)，得
+\[
+ \frac{1}{\lambda}(\lambda\LEv\alpha)=\frac{1}{\lambda}\LEv0=\LEv0,
+\]
+而
+\[
+ \frac{1}{\lambda}(\lambda\LEv\alpha)=\left(\frac{1}{\lambda}\lambda\right)\LEv\alpha=1\LEv\alpha=\LEv\alpha,
+\]
+所以
+\begin{equation*}
+ \LEv\alpha=\LEv0.\LEProofTag
+\end{equation*}
+\end{LAProof}
+
+在\LARef{ch04}{第四章}中，我们提出过子空间的定义，今稍作修正．
+\begin{LADefinition}{laCh06Def02}
+设 \(V\) 是一个线性空间，\(L\) 是 \(V\) 的一个非空子集，如果 \(L\) 对于 \(V\) 中所定义的加法和数乘两种运算也构成一个线性空间，则称 \(L\) 为 \(V\) 的\LATerm{子空间}．
+\end{LADefinition}
+一个非空子集要满足什么条件才构成子空间？因 \(L\) 是 \(V\) 的一部分，\(V\) 中的运算对于 \(L\) 而言，规律\LARef{laCh06AxI}{(i)}、\LARef{laCh06AxII}{(ii)}、\LARef{laCh06AxV}{(v)}、\LARef{laCh06AxVI}{(vi)}、\LARef{laCh06AxVII}{(vii)}、\LARef{laCh06AxVIII}{(viii)}显然是满足的，因此只要 \(L\) 对运算封闭且满足规律\LARef{laCh06AxIII}{(iii)}、\LARef{laCh06AxIV}{(iv)}即可．但由线性空间的性质知，若 \(L\) 对运算封闭，则即能满足规律\LARef{laCh06AxIII}{(iii)}、\LARef{laCh06AxIV}{(iv)}．因此我们有
+\begin{LATheorem}{laCh06Thm01}
+线性空间 \(V\) 的非空子集 \(L\) 构成子空间的充分必要条件是：\(L\) 对于 \(V\) 中的线性运算封闭．
+\end{LATheorem}

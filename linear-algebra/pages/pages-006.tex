@@ -1,0 +1,55 @@
+% Source page: pages-006
+\begingroup\medmuskip=2.0mu\thickmuskip=3.5mu
+\begin{align*}
+  &\begin{vmatrix}
+    a_{11}&a_{12}&a_{13}\\
+    a_{21}&a_{22}&a_{23}\\
+    a_{31}&a_{32}&a_{33}
+  \end{vmatrix}\notag\\
+  &\enspace=a_{11}a_{22}a_{33}+a_{12}a_{23}a_{31}+a_{13}a_{21}a_{32}
+    -a_{11}a_{23}a_{32}-a_{12}a_{21}a_{33}-a_{13}a_{22}a_{31}.
+  \tag{\ref{laCh01EqDetThree}}
+\end{align*}
+\endgroup
+容易看出：
+\begin{LAObservations}
+\item \eqref{laCh01EqDetThree}式右边的每一项都恰是三个元素的乘积，这三个元素位于不同的行、不同的列．因此，\eqref{laCh01EqDetThree}式右端的任一项除正负号外可以写成 \(a_{1p_1}a_{2p_2}a_{3p_3}\)．这里第一个下标（行标）排成标准次序 \(123\)，而第二个下标（列标）排成 \(p_1p_2p_3\)，它是 \(1,2,3\) 三个数的某个排列．这样的排列共有 \(6\) 种，对应\eqref{laCh01EqDetThree}式右端共含 \(6\) 项．
+\item 各项的正负号与列标的排列对照．
+
+带正号的三项列标排列是 \(123,231,312\)；
+
+带负号的三项列标排列是 \(132,213,321\)．
+
+经计算可知前三个排列都是偶排列，而后三个排列都是奇排列．因此各项所带的正负号可以表示为 \((-1)^t\)，其中 \(t\) 为列标排列的逆序数．
+\end{LAObservations}
+总之，三阶行列式可以写成
+\[
+  \begin{vmatrix}
+    a_{11}&a_{12}&a_{13}\\
+    a_{21}&a_{22}&a_{23}\\
+    a_{31}&a_{32}&a_{33}
+  \end{vmatrix}
+  =\sum(-1)^t a_{1p_1}a_{2p_2}a_{3p_3},
+\]
+其中 \(t\) 为排列 \(p_1p_2p_3\) 的逆序数，\(\sum\) 表示对 \(1,2,3\) 三个数的所有排列 \(p_1p_2p_3\) 取和．
+
+仿此，可以把行列式推广到一般情形．
+
+\begin{LADefinition}{laCh01Def02}
+设有 \(n^2\) 个数，排成 \(n\) 行 \(n\) 列的数表
+\[
+  \begin{matrix}
+    a_{11}&a_{12}&\cdots&a_{1n}\\
+    a_{21}&a_{22}&\cdots&a_{2n}\\
+    \multicolumn{4}{c}{\cdots\cdots\cdots\cdots}\\
+    a_{n1}&a_{n2}&\cdots&a_{nn}\mathpunct{,}
+  \end{matrix}
+\]
+作出表中位于不同行不同列的 \(n\) 个数的乘积，并冠以符号 \((-1)^t\)，得到形如
+\begin{equation}\label{laCh01EqPermutationTerm}
+  (-1)^t a_{1p_1}a_{2p_2}\cdots a_{np_n}
+\end{equation}
+的项，其中 \(p_1p_2\cdots p_n\) 为自然数 \(1,2,\ldots,n\) 的一个排列，\(t\) 为这个排列的逆序数．由于这样的排列共有 \(n!\) 个，因而形如\eqref{laCh01EqPermutationTerm}式的项共有 \(n!\) 项．所有这 \(n!\) 项的代数和
+\[
+  \sum(-1)^t a_{1p_1}a_{2p_2}\cdots a_{np_n}
+\]

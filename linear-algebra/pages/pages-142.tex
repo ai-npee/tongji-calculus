@@ -1,0 +1,28 @@
+% 原印142，物理154；原刊星号选学章，不用人工章序。
+\LEBodyPage
+\LAChapter[optional]{线性空间与线性变换}{laCh06}
+\LEChapterStarMark{线性空间与线性变换}
+向量空间又称线性空间，是线性代数中一个最基本的概念．在\LARef{ch04}{第四章}中，我们把有序数组叫做向量，并介绍过向量空间的概念．在这一章中，我们要把这些概念推广，使向量及向量空间的概念更具一般性．当然，推广后的向量概念也就更加抽象化了．
+
+\LASection{线性空间的定义与性质}{laSec0601}
+\begin{LADefinition}{laCh06Def01}
+设 \(V\) 是一个非空集合，\(\LEreal\) 为实数域．如果在 \(V\) 中定义了一个\LATerm{加法}，即对于任意两个元素 \(\LEv\alpha,\LEv\beta\in V\)，总有惟一的一个元素 \(\LEv\gamma\in V\) 与之对应，称为 \(\LEv\alpha\) 与 \(\LEv\beta\) 的\LATerm{和}，记作 \(\LEv\gamma=\LEv\alpha+\LEv\beta\)；在 \(V\) 中又定义了一个数与元素的乘法（简称\LATerm{数乘}），即对于任一数 \(\lambda\in\LEreal\) 与任一元素 \(\LEv\alpha\in V\)，总有惟一的一个元素 \(\LEv\delta\in V\) 与之对应，称为 \(\lambda\) 与 \(\LEv\alpha\) 的\LATerm{数量乘积}，记作 \(\LEv\delta=\lambda\LEv\alpha\)，并且这两种运算满足以下八条运算规律（设 \(\LEv\alpha,\LEv\beta,\LEv\gamma\in V,\lambda,\mu\in\LEreal\)）：
+\begin{LEObservations}
+\item\label{laCh06AxI} \(\LEv\alpha+\LEv\beta=\LEv\beta+\LEv\alpha\)；
+\item\label{laCh06AxII} \((\LEv\alpha+\LEv\beta)+\LEv\gamma=\LEv\alpha+(\LEv\beta+\LEv\gamma)\)；
+\item\label{laCh06AxIII} 在 \(V\) 中存在\LATerm{零元素}\(\LEv 0\)，对任何 \(\LEv\alpha\in V\)，都有 \(\LEv\alpha+\LEv 0=\LEv\alpha\)；
+\item\label{laCh06AxIV} 对任何 \(\LEv\alpha\in V\)，都有 \(\LEv\alpha\) 的\LATerm{负元素} \(\LEv\beta\in V\)，使 \(\LEv\alpha+\LEv\beta=\LEv 0\)；
+\item\label{laCh06AxV} \(1\LEv\alpha=\LEv\alpha\)；
+\item\label{laCh06AxVI} \(\lambda(\mu\LEv\alpha)=(\lambda\mu)\LEv\alpha\)；
+\item\label{laCh06AxVII} \((\lambda+\mu)\LEv\alpha=\lambda\LEv\alpha+\mu\LEv\alpha\)；
+\item\label{laCh06AxVIII} \(\lambda(\LEv\alpha+\LEv\beta)=\lambda\LEv\alpha+\lambda\LEv\beta\)，
+\end{LEObservations}
+\noindent 那么，\(V\) 就称为（实数域 \(\LEreal\) 上的）\LATerm{向量空间}（或\LATerm{线性空间}），\(V\) 中的元素不论其本来的性质如何，统称为\LATerm{（实）向量}．
+\end{LADefinition}
+简言之，凡满足上述八条规律的加法及数乘运算，就称为\LATerm{线性运算}；凡定义了线性运算的集合，就称\LATerm{向量空间}，其中的元素就称为向量．
+
+这八条规律中，规律\LARef{laCh06AxI}{(i)}与\LARef{laCh06AxII}{(ii)}是我们熟知的加法的交换律和结合律，而规\newline 律\LARef{laCh06AxIII}{(iii)}和\LARef{laCh06AxIV}{(iv)}则保证了加法有逆运算，即
+\[
+  \text{若 }\LEv\alpha+\LEv\beta=\LEv\gamma,\ \LEv\beta\text{ 的负元素为 }\LEv\delta,\ \text{则 }\LEv\gamma+\LEv\delta=\LEv\alpha;
+\]
+\noindent 规律\LARef{laCh06AxVI}{(vi)}、\LARef{laCh06AxVII}{(vii)}、\LARef{laCh06AxVIII}{(viii)}是数乘的结合律和分配律，而规律\LARef{laCh06AxV}{(v)}则保证了非零数乘\newline 有逆运算，即

@@ -1,0 +1,47 @@
+%! source: pages-114
+\LAChapter{相似矩阵及二次型}{chap05}
+
+本章主要讨论方阵的特征值与特征向量、方阵的相似对角化和二次型的化简等问题，其中涉及向量的内积、长度及正交等知识，下面先介绍这些知识。
+
+\LASection{向量的内积、长度及正交性}{sec05s01}
+
+\begin{LADefinition}{def05d01}
+设有 \(n\) 维向量
+\[
+  \LAV x=\LACol{x_1\\x_2\\\vdots\\x_n},\quad
+  \LAV y=\LACol{y_1\\y_2\\\vdots\\y_n},
+\]
+\noindent 令
+\[
+  [\LAV x,\LAV y]=x_1y_1+x_2y_2+\cdots+x_ny_n,
+\]
+\noindent \([\LAV x,\LAV y]\) 称为向量 \(\LAV x\) 与 \(\LAV y\) 的\LATerm{内积}。
+\end{LADefinition}
+
+内积是两个向量之间的一种运算，其结果是一个实数，用矩阵记号表示，当 \(\LAV x\) 与 \(\LAV y\) 都是列向量时，有
+\[
+  [\LAV x,\LAV y]=\LAV x^{\mathrm T}\LAV y.
+\]
+
+内积具有下列性质（其中 \(\LAV x,\LAV y,\LAV z\) 为 \(n\) 维向量，\(\lambda\) 为实数）：
+\begin{LAObservations}
+\item \([\LAV x,\LAV y]=[\LAV y,\LAV x]\)；
+\item \([\lambda\LAV x,\LAV y]=\lambda[\LAV x,\LAV y]\)；
+\item \([\LAV x+\LAV y,\LAV z]=[\LAV x,\LAV z]+[\LAV y,\LAV z]\)；
+\item 当 \(\LAV x=\LAV 0\) 时，\([\LAV x,\LAV x]=0\)；当 \(\LAV x\ne\LAV 0\) 时，\([\LAV x,\LAV x]>0\)。
+\end{LAObservations}
+
+这些性质可根据内积定义直接证明，请读者给出相关证明。利用这些性质，还可证明\LATerm{施瓦茨（Schwarz）不等式}（这里不证）
+\[
+ [\LAV x,\LAV y]^2\leqslant [\LAV x,\LAV x][\LAV y,\LAV y].
+\]
+
+在解析几何中，我们曾引进向量的数量积
+\[
+ \LAV x\cdot\LAV y=\lvert\LAV x\rvert\lvert\LAV y\rvert\cos\theta,
+\]
+\noindent 且在直角坐标系中，有数量积的计算公式
+\[
+ (x_1,x_2,x_3)\cdot(y_1,y_2,y_3)=x_1y_1+x_2y_2+x_3y_3,
+\]
+\noindent \(n\) 维向量的内积是数量积的一种推广，但 \(n\) 维向量没有 \(3\) 维向量那样直观的长度和夹角的概念，因此只能按数量积的直角坐标计算公式来推广。并且反过来，

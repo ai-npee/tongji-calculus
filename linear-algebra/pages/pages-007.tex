@@ -1,0 +1,54 @@
+% Source page: pages-007
+称为\LATerm{\(n\) 阶行列式}，记作
+\[
+  D=\begin{vmatrix}
+    a_{11}&a_{12}&\cdots&a_{1n}\\
+    a_{21}&a_{22}&\cdots&a_{2n}\\
+    \vdots&\vdots&&\vdots\\
+    a_{n1}&a_{n2}&\cdots&a_{nn}
+  \end{vmatrix},
+\]
+简记作 \(\det(a_{ij})\)，其中数 \(a_{ij}\) 为行列式 \(D\) 的 \((i,j)\) 元．
+\end{LADefinition}
+
+按此定义的二阶、三阶行列式，与\LARef{laSec0101}{§~\ref*{laSec0101}}中用对角线法则定义的二阶、三阶行列式显然是一致的．当 \(n=1\) 时，一阶行列式 \(\lvert a\rvert=a\)，注意不要与绝对值记号相混淆．
+
+主对角线以下（上）的元素都为 \(0\) 的行列式叫做\LATerm{上（下）三角形行列式}；特别，主对角线以下和以上的元素都为 \(0\) 的行列式叫做\LATerm{对角行列式}．
+
+\begin{LAExample}{laCh01Ex05}
+证明
+\begin{LAParts}
+\item 下三角形行列式\label{laCh01Ex05Part01}
+\[
+  D=\begin{vmatrix}
+    a_{11}&&&\\
+    a_{21}&a_{22}&&0\\
+    \vdots&\vdots&\ddots&\\
+    a_{n1}&a_{n2}&\cdots&a_{nn}
+  \end{vmatrix}=a_{11}a_{22}\cdots a_{nn};
+\]
+\item 对角行列式
+\[
+  \begin{vmatrix}
+    \lambda_1&&&\\
+    &\lambda_2&&\\
+    &&\ddots&\\
+    &&&\lambda_n
+  \end{vmatrix}=\lambda_1\lambda_2\cdots\lambda_n.
+\]
+\end{LAParts}
+
+\begin{LAProof}
+\begin{LAParts}
+\item 由于当 \(j>i\) 时，\(a_{ij}=0\)，故 \(D\) 中可能不为 \(0\) 的元素 \(a_{ip_i}\)，其下标应有 \(p_i\le i\)，即 \(p_1\le1,\ldots,p_n\le n\)，而 \(p_1+\cdots+p_n=1+\cdots+n\)，因此 \(p_1=1,\ldots,p_n=n\)，所以 \(D\) 中可能不为 \(0\) 的项只有一项 \((-1)^t a_{11}a_{22}\cdots a_{nn}\)．此项的符号 \((-1)^t=(-1)^0=1\)，所以
+\[
+  D=a_{11}a_{22}\cdots a_{nn}.
+\]
+\item 由\LARef{laCh01Ex05Part01}{\ref*{laCh01Ex05Part01}}即得．
+\end{LAParts}
+\end{LAProof}
+\end{LAExample}
+
+\LASection{行列式的性质}{laSec0104}
+
+记

@@ -1,0 +1,84 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{la-batch-0050-0059}[2026/12/22 Tongji linear algebra editable matrix helpers]
+\RequirePackage{amsmath,amssymb,arydshln,tikz,pifont}
+\usetikzlibrary{matrix,calc}
+
+\newcommand\TJFMat[1]{\boldsymbol{#1}}
+\newcommand\TJFDashMatrix[2]{\left(\begin{array}{@{}#1@{}}#2\end{array}\right)}
+\newcommand\TJFProofOnLine{\tag*{\text{证毕}}}
+\newcommand\TJFMathFootnoteMark{\mbox{\footnotemark}}
+
+% Original first print occurrences in chapter 2; the restatements create no extra anchors.
+% These two keys are replaced with the upstream true source labels after handoff.
+\providecommand\TJFSystemKey{laCh02LinearSystem}
+\providecommand\TJFSystemProductKey{laCh02MatrixProductSystem}
+\newcommand\TJFSystemRef{\LARef{\TJFSystemKey}{\ensuremath{(1)}}}
+\newcommand\TJFSystemProductRef{\LARef{\TJFSystemProductKey}{\ensuremath{(1^{\prime})}}}
+\newcommand\TJFTagSystem{\tag{\LARef{\TJFSystemKey}{1}}}
+\newcommand\TJFTagSystemProduct{\tag{\LARef{\TJFSystemProductKey}{\ensuremath{1^{\prime}}}}}
+
+% Rows of paired matrices in the original exercises (each subpart is counted once).
+\newcounter{TJFpart}
+\newcommand\TJFPartsStart{\setcounter{TJFpart}{0}}
+\newcommand\TJFInlinePart{\stepcounter{TJFpart}\nobreak\hspace{.10em}(\arabic{TJFpart})\enspace\ignorespaces}
+\newcommand\TJFPart{\par\noindent\hspace*{1.6em}\TJFInlinePart}
+\newcommand\TJFPair[2]{\par\noindent\hspace*{1.6em}%
+  \begin{tabular*}{\dimexpr\linewidth-1.6em\relax}
+   {@{}p{.36\linewidth}@{\extracolsep{\fill}}p{.57\linewidth}@{}}
+   \TJFInlinePart #1 & \TJFInlinePart #2
+  \end{tabular*}\par}
+
+% Only row indicators—not formula numbers. Re-start for each shown system.
+\newcounter{TJFrow}
+\newcommand\TJFCirc[1]{\mbox{\ding{\numexpr171+#1\relax}}}
+\newcommand\TJFRowStart{\setcounter{TJFrow}{0}}
+\newcommand\TJFRowID{\stepcounter{TJFrow}\TJFCirc{\value{TJFrow}}}
+\newcommand\TJFVarCircle[1]{\tikz[baseline=(TJFcirc.base)]{
+  \node[draw,circle,inner sep=.42pt,line width=.25pt,minimum size=1.12em]
+  (TJFcirc) {\(\scriptstyle #1\)};}}
+\newcommand\TJFSystem[1]{\left\{\begin{alignedat}{2}#1\end{alignedat}\right.}
+\newcounter{TJFbstage}
+\newcommand\TJFStageStart{\setcounter{TJFbstage}{0}}
+\newcommand\TJFStageTag[1]{\stepcounter{TJFbstage}\tag{\ensuremath{B_{\arabic{TJFbstage}}}}\label{#1}}
+
+% Original staircase overlay for the four equations; all symbols are native text.
+\newcommand\TJFStairSystem{%
+ \begin{tikzpicture}[baseline=(TJFsy.center)]
+  \matrix(TJFsy)[matrix of math nodes,left delimiter=\{,ampersand replacement=\&,
+    nodes in empty cells,
+    nodes={anchor=base,inner xsep=0pt,inner ysep=.5pt},
+    column sep=.45mm,row sep=1.8mm]{
+    x_1+\&x_2-\&2x_3+\&x_4\&=\,4,\&\quad\TJFRowID\\
+    \&x_2-\&x_3+\&x_4\&=\,0,\&\quad\TJFRowID\\
+    \&\&\&x_4\&=-3,\&\quad\TJFRowID\\
+    \&\&\&0\&=\,0.\&\quad\TJFRowID\\};
+  \coordinate(TJFa)at([xshift=1pt]TJFsy-1-1.west);
+  \coordinate(TJFb)at($(TJFsy-2-1.east)!.43!(TJFsy-2-2.west)$);
+  \coordinate(TJFc)at($(TJFsy-3-3.east)!.36!(TJFsy-3-4.west)$);
+  \coordinate(TJFd)at(TJFsy-4-5.east);
+  \coordinate(TJFya)at($(TJFsy-1-1.south)!.38!(TJFsy-2-1.north)$);
+  \coordinate(TJFyb)at($(TJFsy-2-2.south)!.40!(TJFsy-3-2.north)$);
+  \coordinate(TJFyc)at($(TJFsy-3-4.south)!.44!(TJFsy-4-4.north)$);
+  \draw[densely dashed,line width=.22pt]
+   (TJFa|-TJFya)--(TJFb|-TJFya)--(TJFb|-TJFyb)--
+   (TJFc|-TJFyb)--(TJFc|-TJFyc)--(TJFd|-TJFyc);
+ \end{tikzpicture}}
+% Same three-corner dotted line on each of the two printed row-echelon matrices.
+\newcommand\TJFStairMatrix[1]{%
+ \begin{tikzpicture}[baseline=(TJFmx.center)]
+  \matrix(TJFmx)[matrix of math nodes,left delimiter=(,right delimiter=),ampersand replacement=\&,
+    nodes={anchor=base,inner xsep=1.4pt,inner ysep=.55pt},
+    column sep=2.2pt,row sep=1.5mm]{#1};
+  \coordinate(TJFa)at([xshift=-.7pt]TJFmx-1-1.west);
+  \coordinate(TJFb)at($(TJFmx-2-1.east)!.6!(TJFmx-2-2.west)$);
+  \coordinate(TJFc)at($(TJFmx-3-3.east)!.45!(TJFmx-3-4.west)$);
+  \coordinate(TJFd)at(TJFmx-4-5.east);
+  \coordinate(TJFya)at($(TJFmx-1-1.south)!.35!(TJFmx-2-1.north)$);
+  \coordinate(TJFyb)at($(TJFmx-2-2.south)!.47!(TJFmx-3-2.north)$);
+  \coordinate(TJFyc)at($(TJFmx-3-4.south)!.64!(TJFmx-4-4.north)$);
+  \draw[densely dashed,line width=.22pt]
+   (TJFa|-TJFmx-1-1.base)--(TJFa|-TJFya)--
+   (TJFb|-TJFya)--(TJFb|-TJFyb)--(TJFc|-TJFyb)--
+   (TJFc|-TJFyc)--(TJFd|-TJFyc);
+ \end{tikzpicture}}
+\endinput

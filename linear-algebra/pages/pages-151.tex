@@ -1,0 +1,61 @@
+% 原印151，物理163；接定义5；真例8(1)续到下一印页。
+\LESecondDense{9.25}{13.22}
+\noindent\LATerm{集合 \(B\) 的映射}．我们常用字母表示一个映射，譬如把上述映射记作 \(T\)，并记
+\begin{equation}\label{laCh06Eq04}
+  \beta=T(\alpha)\qquad\text{或}\qquad \beta=T\alpha\ (\alpha\in A).
+\end{equation}
+
+设 \(\alpha_1\in A,\ T(\alpha_1)=\beta_1\)，就说映射 \(T\) 把元素 \(\alpha_1\) 变为 \(\beta_1\)，\(\beta_1\) 称为 \(\alpha_1\) 在映射 \(T\) 下的像，\(\alpha_1\) 称为 \(\beta_1\) 在映射 \(T\) 下的原像．\(A\) 称为映射 \(T\) 的定义域，像的全体所构成的集合称为\LATerm{像集}，记作 \(T(A)\)，即
+\[
+ T(A)=\{\,\beta=T(\alpha)\mid\alpha\in A\,\},
+\]
+显然 \(T(A)\subseteq B\)．
+\end{LADefinition}
+\LESecondDense{9.25}{13.22}
+映射的概念是函数概念的推广．例如，设二元函数 \(z=f(x,y)\) 的定义域为平面区域 \(G\)，函数值域为 \(Z\)，那么，函数关系 \(f\) 就是一个从定义域 \(G\) 到实数域 \(\LEreal\) 的映射；函数值 \(f(x_0,y_0)=z_0\) 就是元素 \((x_0,y_0)\) 的像，\((x_0,y_0)\) 就是 \(z_0\) 的原像；\(Z\) 就是像集．
+
+\begin{LADefinition}{laCh06Def06}
+设 \(V_n,U_m\) 分别是 \(n\) 维和 \(m\) 维线性空间，\(T\) 是一个从 \(V_n\) 到 \(U_m\) 的映射，如果映射 \(T\) 满足：
+\begin{LEObservations}
+\item\label{laCh06LinAdd} 任给 \(\LEv\alpha_1,\LEv\alpha_2\in V_n\)（从而 \(\LEv\alpha_1+\LEv\alpha_2\in V_n\)），有
+\[
+ T(\LEv\alpha_1+\LEv\alpha_2)=T(\LEv\alpha_1)+T(\LEv\alpha_2);
+\]
+\item\label{laCh06LinMultiply} 任给 \(\LEv\alpha\in V_n,\lambda\in\LEreal\)（从而 \(\lambda\LEv\alpha\in V_n\)），有
+\[
+ T(\lambda\LEv\alpha)=\lambda T(\LEv\alpha),
+\]
+\end{LEObservations}
+\noindent 那么，\(T\) 就称为从 \(V_n\) 到 \(U_m\) 的\LATerm{线性映射}，或称为\LATerm{线性变换}．
+\end{LADefinition}
+
+简言之，线性映射就是保持线性组合的对应的映射．
+
+例如，关系式
+\[
+ \LEcol{y_1\\y_2\\\vdots\\y_m}
+ =\LEmat{a_{11}&a_{12}&\cdots&a_{1n}\\
+         a_{21}&a_{22}&\cdots&a_{2n}\\
+         \vdots&\vdots&&\vdots\\
+         a_{m1}&a_{m2}&\cdots&a_{mn}}
+ \LEcol{x_1\\x_2\\\vdots\\x_n}
+\]
+就确定了一个从 \(\LEreal^n\) 到 \(\LEreal^m\) 的映射，并且是个线性映射（参看后面的\LARef{laCh06Ex10}{例10}）．
+
+特别，在\LARef{laCh06Def06}{定义6}中，如果 \(U_m=V_n\)，那么 \(T\) 是一个从线性空间 \(V_n\) 到其自身的线性映射，称为\LATerm{线性空间 \(V_n\) 中的线性变换}．
+
+下面我们只讨论线性空间 \(V_n\) 中的线性变换．
+\begin{LAExample}{laCh06Ex08}
+在线性空间 \(P[x]_3\) 中，
+\begin{LEParts}
+\item\label{laCh06Ex08Part01} 微分运算 \(\mathrm D\) 是一个线性变换．这是因为任取
+\[
+ \begin{aligned}
+ \LEv p=a_3x^3+a_2x^2+a_1x+a_0\in P[x]_3,\ &\text{则 }\mathrm D\LEv p=3a_3x^2+2a_2x+a_1;\\
+ \LEv q=b_3x^3+b_2x^2+b_1x+b_0\in P[x]_3,\ &\text{则 }\mathrm D\LEv q=3b_3x^2+2b_2x+b_1,
+ \end{aligned}
+\]
+从而有
+\[
+ \mathrm D(\LEv p+\LEv q)=\mathrm D[(a_3+b_3)x^3+(a_2+b_2)x^2+(a_1+b_1)x+(a_0+b_0)]
+\]

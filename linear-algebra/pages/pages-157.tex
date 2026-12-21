@@ -1,0 +1,67 @@
+% 原印157，物理169；真续定理3之证，习题六从本叶开始。
+\LEpage{9.45}{13.2}\renewcommand*\arraystretch{.90}
+\[
+ (\LEv\beta_1,\cdots,\LEv\beta_n)=(\LEv\alpha_1,\cdots,\LEv\alpha_n)\LEv P,
+\]
+\noindent \(\LEv P\) 可逆；及
+\[
+\begin{aligned}
+ T(\LEv\alpha_1,\cdots,\LEv\alpha_n)&=(\LEv\alpha_1,\cdots,\LEv\alpha_n)\LEv A,\\
+ T(\LEv\beta_1,\cdots,\LEv\beta_n)&=(\LEv\beta_1,\cdots,\LEv\beta_n)\LEv B,
+\end{aligned}
+\]
+于是
+\[
+\begin{aligned}
+ (\LEv\beta_1,\cdots,\LEv\beta_n)\LEv B
+ &=T(\LEv\beta_1,\cdots,\LEv\beta_n)
+   =T[(\LEv\alpha_1,\cdots,\LEv\alpha_n)\LEv P]\\
+ &=[T(\LEv\alpha_1,\cdots,\LEv\alpha_n)]\LEv P
+  =(\LEv\alpha_1,\cdots,\LEv\alpha_n)\LEv A\LEv P\\
+ &=(\LEv\beta_1,\cdots,\LEv\beta_n)\LEv P^{-1}\LEv A\LEv P,
+\end{aligned}
+\]
+因为 \(\LEv\beta_1,\cdots,\LEv\beta_n\) 线性无关，所以
+\begin{equation*}
+ \LEv B=\LEv P^{-1}\LEv A\LEv P.\LEProofTag
+\end{equation*}
+\end{LAProof}
+
+这定理表明 \(\LEv A\) 与 \(\LEv B\) 相似，且两个基之间的过渡矩阵 \(\LEv P\) 就是相似变换矩阵．
+\begin{LAExample}{laCh06Ex13}
+设 \(V_2\) 中的线性变换 \(T\) 在基 \(\LEv\alpha_1,\LEv\alpha_2\) 下的矩阵为
+\[
+ \LEv A=\LEmat{a_{11}&a_{12}\\a_{21}&a_{22}},
+\]
+求 \(T\) 在基 \(\LEv\alpha_2,\LEv\alpha_1\) 下的矩阵．
+\begin{LASolution}[laCh06Sol13]
+\hspace{5.7em}\((\LEv\alpha_2,\LEv\alpha_1)=(\LEv\alpha_1,\LEv\alpha_2)\LEmat{0&1\\1&0},\)
+\par\noindent 即 \(\LEv P=\LEmat{0&1\\1&0}\)，求得 \(\LEv P^{-1}=\LEmat{0&1\\1&0}\)，于是 \(T\) 在基 \((\LEv\alpha_2,\LEv\alpha_1)\) 下的矩阵为
+\[
+ \LEv B=\LEmat{0&1\\1&0}\LEmat{a_{11}&a_{12}\\a_{21}&a_{22}}\LEmat{0&1\\1&0}
+ =\LEmat{a_{21}&a_{22}\\a_{11}&a_{12}}\LEmat{0&1\\1&0}
+ =\LEmat{a_{22}&a_{21}\\a_{12}&a_{11}}.
+\]
+\end{LASolution}
+\end{LAExample}
+\begin{LADefinition}{laCh06Def08}
+线性变换 \(T\) 的像空间 \(T(V_n)\) 的维数，称为\LATerm{线性变换 \(T\) 的秩}．
+\end{LADefinition}
+显然，若 \(\LEv A\) 是 \(T\) 的矩阵，则 \(T\) 的秩就是 \(R(\LEv A)\)．
+
+若 \(T\) 的秩为 \(r\)，则 \(T\) 的核 \(N_T\) 的维数为 \(n-r\)．
+
+\LAExerciseHeading{exercise_ch06}
+\LEExercisePage
+\begin{LAExercise}{ex_ch06_q01}
+验证：
+\begin{LEParts}
+\item\label{ex_ch06_q01_a01} \(2\) 阶矩阵的全体 \(S_1\)；
+\item\label{ex_ch06_q01_a02} 主对角线上的元素之和等于 \(0\) 的 \(2\) 阶矩阵的全体 \(S_2\)；
+\item\label{ex_ch06_q01_a03} \(2\) 阶对称矩阵的全体 \(S_3\)，
+\end{LEParts}
+\noindent 对于矩阵的加法和数乘运算构成线性空间，并写出各个空间的一个基．
+\end{LAExercise}
+\begin{LAExercise}{ex_ch06_q02}
+验证：与向量 \((0,0,1)^{\LEt}\) 不平行的全体 \(3\) 维数组向量，对于数组向量的加法和数乘运算不构成线性空间．
+\end{LAExercise}

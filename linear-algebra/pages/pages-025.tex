@@ -1,0 +1,38 @@
+% Source page: pages-025
+\noindent 就是三个二元线性方程组，并且\LAChTwoCircRef{3}是齐次方程组．
+
+下面讨论这三个方程组的解．方程组\LAChTwoCircRef{1}：因其系数行列式 \(D=\begin{vmatrix}1&-1\\1&1\end{vmatrix}\ne0\)，知其有惟一解 \(x=y=1\)；方程组\LAChTwoCircRef{2}：显然不存在数 \(x\) 和 \(y\) 使 \(x+y=1\) 和 \(x+y=2\) 同时成立，故方程组\LAChTwoCircRef{2}无解；方程组\LAChTwoCircRef{3}：设 \(s\) 为任一数，那么 \(x_1=x_2=s\) 是\LAChTwoCircRef{3}的解，从而方程组\LAChTwoCircRef{3}有无限多个解．
+
+这样看来，对于线性方程组需要讨论以下问题：(1) 它是否有解？(2) 在有解时它的解是否惟一？(3) 如果有多个解，如何求出它的所有解？
+
+要强调的是，对于线性方程组\eqref{laCh02EqGeneralSystem}上述诸问题的答案完全取决于它的 \(m\times n\) 个系数 \(a_{ij}\)（\(i=1,2,\dots,m;\ j=1,2,\dots,n\)）和右端的常数项 \(b_1,b_2,\dots,b_m\) 所构成的 \(m\) 行 \(n+1\) 列的矩形数表：
+\[
+\begin{matrix}
+a_{11}&a_{12}&\cdots&a_{1n}&b_1\\
+a_{21}&a_{22}&\cdots&a_{2n}&b_2\\
+\vdots&\vdots&&\vdots&\vdots\\
+a_{m1}&a_{m2}&\cdots&a_{mn}&b_m\mathpunct{,}
+\end{matrix}
+\]
+\noindent 这里横排称为行，竖排称为列；而对于齐次线性方程组\eqref{laCh02EqHomogeneousSystem}的相应问题的答案也完全取决于它的 \(m\times n\) 个系数 \(a_{ij}\)（\(i=1,2,\dots,m;\ j=1,2,\dots,n\)）所构成的 \(m\) 行 \(n\) 列的矩形数表：
+\[
+\begin{matrix}
+a_{11}&a_{12}&\cdots&a_{1n}\\
+a_{21}&a_{22}&\cdots&a_{2n}\\
+\vdots&\vdots&&\vdots\\
+a_{m1}&a_{m2}&\cdots&a_{mn}\mathpunct{.}
+\end{matrix}
+\]
+\noindent 由此我们来引入矩阵的概念．
+
+\LASubsection{矩阵的定义}{laSub020102}
+\begin{LADefinition}{laCh02Def01}
+由 \(m\times n\) 个数 \(a_{ij}\)（\(i=1,2,\dots,m;\ j=1,2,\dots,n\)）排成的 \(m\) 行 \(n\) 列的数表
+\[
+\begin{matrix}
+a_{11}&a_{12}&\cdots&a_{1n}\\
+a_{21}&a_{22}&\cdots&a_{2n}\\
+\vdots&\vdots&&\vdots\\
+a_{m1}&a_{m2}&\cdots&a_{mn}
+\end{matrix}
+\]

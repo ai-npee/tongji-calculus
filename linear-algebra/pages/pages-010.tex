@@ -1,0 +1,76 @@
+% Source page: pages-010
+\[
+ D=\begin{vmatrix}
+ a_{11}&a_{12}&\cdots&a_{1n}\\
+ \vdots&\vdots&&\vdots\\
+ a_{i1}+a'_{i1}&a_{i2}+a'_{i2}&\cdots&a_{in}+a'_{in}\\
+ \vdots&\vdots&&\vdots\\
+ a_{n1}&a_{n2}&\cdots&a_{nn}
+ \end{vmatrix},
+\]
+则 \(D\) 等于下列两个行列式之和：
+\[
+ D=\begin{vmatrix}
+ a_{11}&a_{12}&\cdots&a_{1n}\\
+ \vdots&\vdots&&\vdots\\
+ a_{i1}&a_{i2}&\cdots&a_{in}\\
+ \vdots&\vdots&&\vdots\\
+ a_{n1}&a_{n2}&\cdots&a_{nn}
+ \end{vmatrix}
+ +\begin{vmatrix}
+ a_{11}&a_{12}&\cdots&a_{1n}\\
+ \vdots&\vdots&&\vdots\\
+ a'_{i1}&a'_{i2}&\cdots&a'_{in}\\
+ \vdots&\vdots&&\vdots\\
+ a_{n1}&a_{n2}&\cdots&a_{nn}
+ \end{vmatrix}.
+\]
+\end{LAProperty}
+
+\begin{LAProperty}{laCh01Prop06}
+把行列式的某一行（列）的各元素乘同一数然后加到另一行（列）对应的元素上去，行列式不变．
+\end{LAProperty}
+
+例如以数 \(k\) 乘第 \(i\) 行加到第 \(j\) 行上（记作 \(r_j+kr_i\)），有
+\[
+ \begin{vmatrix}
+ a_{11}&a_{12}&\cdots&a_{1n}\\
+ \vdots&\vdots&&\vdots\\
+ a_{i1}&a_{i2}&\cdots&a_{in}\\
+ \vdots&\vdots&&\vdots\\
+ a_{j1}&a_{j2}&\cdots&a_{jn}\\
+ \vdots&\vdots&&\vdots\\
+ a_{n1}&a_{n2}&\cdots&a_{nn}
+ \end{vmatrix}
+ \LAAnnotatedEquals{r_j+kr_i}
+ \begin{vmatrix}
+ a_{11}&a_{12}&\cdots&a_{1n}\\
+ \vdots&\vdots&&\vdots\\
+ a_{i1}&a_{i2}&\cdots&a_{in}\\
+ \vdots&\vdots&&\vdots\\
+ a_{j1}+ka_{i1}&a_{j2}+ka_{i2}&\cdots&a_{jn}+ka_{in}\\
+ \vdots&\vdots&&\vdots\\
+ a_{n1}&a_{n2}&\cdots&a_{nn}
+ \end{vmatrix}
+ \quad(i\ne j).
+\]
+（以数 \(k\) 乘第 \(i\) 列加到第 \(j\) 列上，记作 \(c_j+kc_i\)．）
+
+以上诸性质请读者证明之．
+
+上述\LARef{laCh01Prop05}{性质~\ref*{laCh01Prop05}}表明：当某一行（或列）的元素为两数之和时，行列式关于该行（或列）可分解为两个行列式．若 \(n\) 阶行列式每个元素都表示成两数之和，则它可分解成 \(2^n\) 个行列式．例如二阶行列式
+\[
+ \begin{aligned}
+ \begin{vmatrix}a+x&b+y\\c+z&d+w\end{vmatrix}
+ &=
+ \begin{vmatrix}a&b+y\\c&d+w\end{vmatrix}
+ +\begin{vmatrix}x&b+y\\z&d+w\end{vmatrix}\\
+ &=
+ \begin{vmatrix}a&b\\c&d\end{vmatrix}
+ +\begin{vmatrix}a&y\\c&w\end{vmatrix}
+ +\begin{vmatrix}x&b\\z&d\end{vmatrix}
+ +\begin{vmatrix}x&y\\z&w\end{vmatrix}.
+ \end{aligned}
+\]
+
+性质\LARef{laCh01Prop02}{\ref*{laCh01Prop02}}、\LARef{laCh01Prop03}{\ref*{laCh01Prop03}}、\LARef{laCh01Prop06}{\ref*{laCh01Prop06}}介绍了行列式关于行和关于列的三种运算，即 \(r_i\leftrightarrow r_j,r_i\times k,r_i+kr_j\) 和 \(c_i\leftrightarrow c_j,c_i\times k,c_i+kc_j\)，利用这些运算可简化行列式的计算，特别是利用运算 \(r_i+kr_j\)（或 \(c_i+kc_j\)）可以把行列式中许多元素化为 \(0\)．计算行列式常用的一种方法就是利

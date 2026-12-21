@@ -1,0 +1,54 @@
+% 原印154，物理166；首式续上一印页真正关系式。
+\LEpage{9.45}{13.40}\renewcommand*\arraystretch{.92}
+\[
+ T(\LEv x)=\LEv A\LEv x\ (\LEv x\in\LEreal^n)
+\]
+简单明了地表示出 \(\LEreal^n\) 中的一个线性变换．我们自然希望 \(\LEreal^n\) 中任何一个线性变换都能用这样的关系式来表示．为此，考虑到 \(\LEv\alpha_1=\LEv A\LEv e_1,\cdots,\LEv\alpha_n=\LEv A\LEv e_n\)（\(\LEv e_1,\cdots,\LEv e_n\) 为单位坐标向量），即
+\[
+ \LEv\alpha_i=T(\LEv e_i)\ (i=1,2,\cdots,n),
+\]
+可见如果线性变换 \(T\) 有关系式 \(T(\LEv x)=\LEv A\LEv x\)，那么矩阵 \(\LEv A\) 应以 \(T(\LEv e_i)\) 为列向量．反之，如果一个线性变换 \(T\) 使 \(T(\LEv e_i)=\LEv\alpha_i\ (i=1,2,\cdots,n)\)，那么 \(T\) 必有关系式
+\[
+ \begin{aligned}
+ T(\LEv x)&=T[(\LEv e_1,\cdots,\LEv e_n)\LEv x]=T(x_1\LEv e_1+x_2\LEv e_2+\cdots+x_n\LEv e_n)\\
+   &=x_1T(\LEv e_1)+x_2T(\LEv e_2)+\cdots+x_nT(\LEv e_n)\\
+   &=(T(\LEv e_1),\cdots,T(\LEv e_n))\LEv x=(\LEv\alpha_1,\cdots,\LEv\alpha_n)\LEv x=\LEv A\LEv x.
+ \end{aligned}
+\]
+
+总之，\(\LEreal^n\) 中任何线性变换 \(T\)，都能用关系式
+\[
+ T(\LEv x)=\LEv A\LEv x\ (\LEv x\in\LEreal^n)
+\]
+表示，其中 \(\LEv A=(T(\LEv e_1),\cdots,T(\LEv e_n))\)．
+
+把上面的讨论推广到一般的线性空间，我们有
+\begin{LADefinition}{laCh06Def07}
+设 \(T\) 是线性空间 \(V_n\) 中的线性变换，在 \(V_n\) 中取定一个基 \(\LEv\alpha_1,\LEv\alpha_2,\cdots,\LEv\alpha_n\)，如果这个基在变换 \(T\) 下的像（用这个基线性表示）为
+\[
+ \left\{\begin{aligned}
+ T(\LEv\alpha_1)&=a_{11}\LEv\alpha_1+a_{21}\LEv\alpha_2+\cdots+a_{n1}\LEv\alpha_n,\\
+ T(\LEv\alpha_2)&=a_{12}\LEv\alpha_1+a_{22}\LEv\alpha_2+\cdots+a_{n2}\LEv\alpha_n,\\
+ &\hspace{-1.35em}\cdots\cdots\\
+ T(\LEv\alpha_n)&=a_{1n}\LEv\alpha_1+a_{2n}\LEv\alpha_2+\cdots+a_{nn}\LEv\alpha_n,
+ \end{aligned}\right.
+\]
+记 \(T(\LEv\alpha_1,\LEv\alpha_2,\cdots,\LEv\alpha_n)=(T(\LEv\alpha_1),T(\LEv\alpha_2),\cdots,T(\LEv\alpha_n))\)，上式可表示为
+\begin{equation}\label{laCh06Eq05}
+ T(\LEv\alpha_1,\LEv\alpha_2,\cdots,\LEv\alpha_n)
+  =(\LEv\alpha_1,\LEv\alpha_2,\cdots,\LEv\alpha_n)\LEv A,
+\end{equation}
+其中
+\[
+ \LEv A=\LEmat{a_{11}&a_{12}&\cdots&a_{1n}\\
+               a_{21}&a_{22}&\cdots&a_{2n}\\
+               \vdots&\vdots&&\vdots\\
+               a_{n1}&a_{n2}&\cdots&a_{nn}},
+\]
+那么，\(\LEv A\) 就称为\LATerm{线性变换 \(T\) 在基 \(\LEv\alpha_1,\LEv\alpha_2,\cdots,\LEv\alpha_n\) 下的矩阵}．
+\end{LADefinition}
+显然，矩阵 \(\LEv A\) 由基的像 \(T(\LEv\alpha_1),\cdots,T(\LEv\alpha_n)\) 惟一确定．
+
+如果给出一个矩阵 \(\LEv A\) 作为线性变换 \(T\) 在基 \(\LEv\alpha_1,\LEv\alpha_2,\cdots,\LEv\alpha_n\) 下的矩阵，也就是给出了这个基在变换 \(T\) 下的像，那么，根据变换 \(T\) 保持线性关系的特性，我们来推导变换 \(T\) 必须满足的关系式．
+
+\(V_n\) 中的任意元素记为 \(\LEv\alpha=\displaystyle\sum_{i=1}^n x_i\LEv\alpha_i\)，有

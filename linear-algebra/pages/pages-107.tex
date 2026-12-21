@@ -1,0 +1,50 @@
+%! source: pages-107
+例如齐次线性方程组的解空间 \(S=\{\LAV x\mid\LAV A\LAV x=\LAV 0\}\)，若能找到解空间的一个基 \(\LAV\xi_1,\LAV\xi_2,\cdots,\LAV\xi_{n-r}\)，则解空间可表示为
+\[
+ S=\{\LAV x=c_1\LAV\xi_1+c_2\LAV\xi_2+\cdots+c_{n-r}\LAV\xi_{n-r}\mid
+       c_1,c_2,\cdots,c_{n-r}\in\mathbb R\}.
+\]
+
+\begin{LADefinition}{def04d09}
+如果在向量空间 \(V\) 中取定一个基 \(\LAV a_1,\LAV a_2,\cdots,\LAV a_r\)，那么 \(V\) 中任一向量 \(\LAV x\) 可惟一地表示为
+\[
+  \LAV x=\lambda_1\LAV a_1+\lambda_2\LAV a_2+\cdots+\lambda_r\LAV a_r,
+\]
+\noindent 数组 \(\lambda_1,\lambda_2,\cdots,\lambda_r\) 称为向量 \(\LAV x\) 在基 \(\LAV a_1,\LAV a_2,\cdots,\LAV a_r\) 中的\LATerm{坐标}。
+\end{LADefinition}
+
+特别地，在 \(n\) 维向量空间 \(\mathbb R^n\) 中取单位坐标向量组 \(\LAV e_1,\LAV e_2,\cdots,\LAV e_n\) 为基，则以 \(x_1,x_2,\cdots,x_n\) 为分量的向量 \(\LAV x\)，可表示为
+\[
+  \LAV x=x_1\LAV e_1+x_2\LAV e_2+\cdots+x_n\LAV e_n,
+\]
+\noindent 可见向量在基 \(\LAV e_1,\LAV e_2,\cdots,\LAV e_n\) 中的坐标就是该向量的分量。因此，\(\LAV e_1,\LAV e_2,\cdots,\LAV e_n\) 叫做 \(\mathbb R^n\) 中的\LATerm{自然基}。
+
+\begin{LAExample}{ex04s05e24}
+设
+\[
+ \LAV A=(\LAV a_1,\LAV a_2,\LAV a_3)=\LAMat{2&2&-1\\2&-1&2\\-1&2&2},\quad
+ \LAV B=(\LAV b_1,\LAV b_2)=\LAMat{1&4\\0&3\\-4&2}.
+\]
+\noindent 验证 \(\LAV a_1,\LAV a_2,\LAV a_3\) 是 \(\mathbb R^3\) 的一个基，并求 \(\LAV b_1,\LAV b_2\) 在这个基中的坐标。
+\begin{LASolution}[sol04s05e24]
+要证 \(\LAV a_1,\LAV a_2,\LAV a_3\) 是 \(\mathbb R^3\) 的一个基，只要证 \(\LAV a_1,\LAV a_2,\LAV a_3\) 线性无关，即只要证 \(\LAV A\sim\LAV E\)。
+
+设 \(\LAV b_1=x_{11}\LAV a_1+x_{21}\LAV a_2+x_{31}\LAV a_3,\LAV b_2=x_{12}\LAV a_1+x_{22}\LAV a_2+x_{32}\LAV a_3\) 即
+\[
+  (\LAV b_1,\LAV b_2)=(\LAV a_1,\LAV a_2,\LAV a_3)
+  \LAMat{x_{11}&x_{12}\\x_{21}&x_{22}\\x_{31}&x_{32}},
+\]
+\noindent 记作 \(\LAV B=\LAV A\LAV X\)。
+
+对矩阵 \((\LAV A,\LAV B)\) 施行初等行变换，若 \(\LAV A\) 能变为 \(\LAV E\)，则 \(\LAV a_1,\LAV a_2,\LAV a_3\) 为 \(\mathbb R^3\) 的一个基，且当 \(\LAV A\) 变为 \(\LAV E\) 时，\(\LAV B\) 变为 \(\LAV X=\LAV A^{-1}\LAV B\)。
+\[
+ \begin{aligned}
+  (\LAV A,\LAV B)&=\LAMat{2&2&-1&1&4\\2&-1&2&0&3\\-1&2&2&-4&2}
+  \LARowOp[\substack{r_2-2r_1\\r_3+r_1}]{\frac13(r_1+r_2+r_3)}
+  \LAMat{1&1&1&-1&3\\0&-3&0&2&-3\\0&3&3&-5&5}\\
+  &\LARowOp[r_3\div 3]{r_2\div(-3)}
+  \LAMat{1&1&1&-1&3\\0&1&0&-\dfrac23&1\\\noalign{\vskip 2.8bp}0&1&1&-\dfrac53&\dfrac53}
+  \LARowOp[r_3-r_2]{r_1-r_3}
+  \LAMat{1&0&0&\dfrac23&\dfrac43\\\noalign{\vskip 2.8bp}0&1&0&-\dfrac23&1\\\noalign{\vskip 2.8bp}0&0&1&-1&\dfrac23}.
+ \end{aligned}
+\]

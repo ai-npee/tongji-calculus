@@ -1,0 +1,56 @@
+%! source: pages-131
+\[
+  \LASystem{x&=x'\cos\theta-y'\sin\theta,\\y&=x'\sin\theta+y'\cos\theta,}
+\]
+\noindent 把方程\LARef{eq05e04}{（4）}化为标准形
+\[
+  mx'^2+ny'^2=1.
+\]
+
+\LARef{eq05e04}{（4）}式的左边是一个二次齐次多项式，从代数学的观点看，化标准形的过程就是通过变量的线性变换化简一个二次齐次多项式，使它只含有平方项。这样一个问题，在许多理论问题或实际问题中常会遇到。现在我们把这类问题一般化，讨论 \(n\) 个变量的二次齐次多项式的化简问题。
+
+\begin{LADefinition}{def05d08}
+含有 \(n\) 个变量 \(x_1,x_2,\cdots,x_n\) 的二次齐次函数
+\begin{equation}\label{eq05e05}
+ \begin{aligned}[b]
+  f(x_1,x_2,\cdots,x_n)&=a_{11}x_1^2+a_{22}x_2^2+\cdots+a_{nn}x_n^2+\\
+   &\quad 2a_{12}x_1x_2+2a_{13}x_1x_3+\cdots+2a_{n-1,n}x_{n-1}x_n
+ \end{aligned}
+\end{equation}
+\noindent 称为\LATerm{二次型}。
+\end{LADefinition}
+
+当 \(j>i\) 时，取 \(a_{ji}=a_{ij}\)，则 \(2a_{ij}x_ix_j=a_{ij}x_ix_j+a_{ji}x_jx_i\)，于是\LARef{eq05e05}{（5）}式可写成
+\begin{align}
+ f&\LACompactMath{{}=a_{11}x_1^2+a_{12}x_1x_2+\cdots+a_{1n}x_1x_n+
+      a_{21}x_2x_1+a_{22}x_2^2+\cdots+a_{2n}x_2x_n+\cdots+}\notag\\
+  &\quad\LACompactMath{a_{n1}x_nx_1+a_{n2}x_nx_2+\cdots+a_{nn}x_n^2}\notag\\
+  &=\sum_{i,j=1}^n a_{ij}x_ix_j.\label{eq05e06}
+\end{align}
+
+对于二次型，我们讨论的主要问题是：寻求可逆的线性变换
+\begin{equation}\label{eq05e07}
+ \LASystem{x_1&=c_{11}y_1+c_{12}y_2+\cdots+c_{1n}y_n,\\
+   x_2&=c_{21}y_1+c_{22}y_2+\cdots+c_{2n}y_n,\\
+   \cdots\cdots\cdots\cdots&\\
+   x_n&=c_{n1}y_1+c_{n2}y_2+\cdots+c_{nn}y_n,}
+\end{equation}
+\noindent 使二次型只含平方项，也就是用\LARef{eq05e07}{（7）}式代入\LARef{eq05e05}{（5）}式，能使
+\[
+  f=k_1y_1^2+k_2y_2^2+\cdots+k_ny_n^2,
+\]
+\noindent 这种只含平方项的二次型，称为二次型的\LATerm{标准形}（或\LATerm{法式}）。
+
+如果标准形的系数 \(k_1,k_2,\cdots,k_n\) 只在 \(1,-1,0\) 三个数中取值，也就是用\LARef{eq05e07}{（7）}式代入\LARef{eq05e05}{（5）}式，能使
+\[
+  f=y_1^2+\cdots+y_p^2-y_{p+1}^2-\cdots-y_r^2,
+\]
+\noindent 则称上式为二次型的\LATerm{规范形}。
+
+当 \(a_{ij}\) 为复数时，\(f\) 称为\LATerm{复二次型}；当 \(a_{ij}\) 为实数时，\(f\) 称为\LATerm{实二次型}。这里，我们仅讨论实二次型，所求的线性变换\LARef{eq05e07}{（7）}也限于实系数范围。
+
+利用矩阵，二次型\LARef{eq05e06}{（6）}可表示为
+\begin{LAContinuedDerivation}
+\[
+  f=x_1(a_{11}x_1+a_{12}x_2+\cdots+a_{1n}x_n)+x_2(a_{21}x_1+a_{22}x_2+\cdots+a_{2n}x_n)+\cdots+
+\]

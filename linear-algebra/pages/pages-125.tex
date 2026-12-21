@@ -1,0 +1,46 @@
+%! source: pages-125
+\[
+  \LAV\Lambda^k=\LAMat{\lambda_1^k&&&\\&\lambda_2^k&&\\&&\ddots&\\&&&\lambda_n^k},
+  \quad
+  \varphi(\LAV\Lambda)=\LAMat{\varphi(\lambda_1)&&&\\&\varphi(\lambda_2)&&\\&&\ddots&\\&&&\varphi(\lambda_n)},
+\]
+\noindent 由此可方便地计算 \(\LAV A\) 的多项式 \(\varphi(\LAV A)\)。
+
+下面我们要讨论的主要问题是：对 \(n\) 阶矩阵 \(\LAV A\)，寻求相似变换矩阵 \(\LAV P\)，使 \(\LAV P^{-1}\LAV A\LAV P=\LAV\Lambda\) 为对角矩阵，这就称为\LATerm{把矩阵 \(\LAV A\) 对角化}。
+
+假设已经找到可逆矩阵 \(\LAV P\)，使 \(\LAV P^{-1}\LAV A\LAV P=\LAV\Lambda\) 为对角矩阵，我们来讨论 \(\LAV P\) 应满足什么关系。
+
+把 \(\LAV P\) 用其列向量表示为
+\[
+  \LAV P=(\LAV p_1,\LAV p_2,\cdots,\LAV p_n),
+\]
+\noindent 由 \(\LAV P^{-1}\LAV A\LAV P=\LAV\Lambda\)，得 \(\LAV A\LAV P=\LAV P\LAV\Lambda\)，即
+\[
+ \begin{aligned}
+  \LAV A(\LAV p_1,\LAV p_2,\cdots,\LAV p_n)
+   &=(\LAV p_1,\LAV p_2,\cdots,\LAV p_n)
+      \LAMat{\lambda_1&&&\\&\lambda_2&&\\&&\ddots&\\&&&\lambda_n}\\
+   &=(\lambda_1\LAV p_1,\lambda_2\LAV p_2,\cdots,\lambda_n\LAV p_n),
+ \end{aligned}
+\]
+\noindent 于是有
+\[
+  \LAV A\LAV p_i=\lambda_i\LAV p_i\quad(i=1,2,\cdots,n).
+\]
+\noindent 可见 \(\lambda_i\) 是 \(\LAV A\) 的特征值，而 \(\LAV P\) 的列向量 \(\LAV p_i\) 就是 \(\LAV A\) 的对应于特征值 \(\lambda_i\) 的特征向量。
+
+反之，由\LARef{sec05s02}{上节}知 \(\LAV A\) 恰好有 \(n\) 个特征值，并可对应地求得 \(n\) 个特征向量，这 \(n\) 个特征向量即可构成矩阵 \(\LAV P\)，使 \(\LAV A\LAV P=\LAV P\LAV\Lambda\)。（因特征向量不是惟一的，所以矩阵 \(\LAV P\) 也不是惟一的，并且 \(\LAV P\) 可能是复矩阵。）
+
+余下的问题是：\(\LAV P\) 是否可逆？即 \(\LAV p_1,\LAV p_2,\cdots,\LAV p_n\) 是否线性无关？如果 \(\LAV P\) 可逆，那么便有 \(\LAV P^{-1}\LAV A\LAV P=\LAV\Lambda\)，即 \(\LAV A\) 与对角矩阵相似。
+
+由上面的讨论即有
+\begin{LATheorem}{th05t04}
+\(n\) 阶矩阵 \(\LAV A\) 与对角矩阵相似（即 \(\LAV A\) 能对角化）的充分必要条件是 \(\LAV A\) 有 \(n\) 个线性无关的特征向量。
+\end{LATheorem}
+
+联系\LARef{th05t02}{定理2}，可得
+\begin{LACorollary}{cor05t04}
+如果 \(n\) 阶矩阵 \(\LAV A\) 的 \(n\) 个特征值互不相等，则 \(\LAV A\) 与对角矩阵相似。
+\end{LACorollary}
+
+当 \(\LAV A\) 的特征方程有重根时，就不一定有 \(n\) 个线性无关的特征向量，从而不一定能对角化。例如在\LARef{ex05s02e06}{例6}中 \(\LAV A\) 的特征方程有重根，确实找不到 \(3\) 个线性无关的

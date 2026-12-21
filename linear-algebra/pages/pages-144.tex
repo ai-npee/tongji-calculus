@@ -1,0 +1,52 @@
+% 原印144，物理156；叶末开同一真实性质1的证明。
+\LEpage{9.45}{12.60}\renewcommand*\arraystretch{.92}
+\noindent 细检验是否满足八条线性运算规律．
+\begin{LAExample}{laCh06Ex04}
+\(n\) 个有序实数组成的数组的全体
+\[
+ S^n=\{\,\LEv x=(x_1,x_2,\cdots,x_n)^{\LEt}\mid x_1,x_2,\cdots,x_n\in\LEreal\,\}
+\]
+对于通常的有序数组的加法及如下定义的乘法
+\[
+ \lambda\circ(x_1,\cdots,x_n)^{\LEt}=(0,\cdots,0)^{\LEt}
+\]
+不构成向量空间．
+
+可以验证 \(S^n\) 对运算封闭．但因 \(1\circ\LEv x=\LEv0\)，不满足运算规律\LARef{laCh06AxV}{(v)}，即所定义的运算不是线性运算，所以 \(S^n\) 不是向量空间．
+\end{LAExample}
+比较 \(S^n\) 与 \(\LEreal^n\)，作为集合它们是一样的，但由于在其中所定义的运算不同，以至 \(\LEreal^n\) 构成向量空间而 \(S^n\) 不是向量空间．由此可见，向量空间的概念是集合与运算二者的结合．一般来说，同一个集合，若定义两种不同的线性运算，就构成不同的向量空间；若定义的运算不是线性运算，就不能构成向量空间．所以，所定义的线性运算是向量空间的本质，而其中的元素是什么并不重要．由此可以说，把向量空间叫做线性空间\mbox{更为合适．}
+
+为了对线性运算的理解更具有一般性，请看下例．
+\begin{LAExample}{laCh06Ex05}
+正实数的全体，记作 \(\LEreal^+\)，在其中定义加法及数乘运算为
+\[
+\begin{aligned}
+ a\oplus b&=ab\quad (a,b\in\LEreal^+),\\
+ \lambda\circ a&=a^\lambda\quad (\lambda\in\LEreal,\ a\in\LEreal^+),
+\end{aligned}
+\]
+验证 \(\LEreal^+\) 对上述加法与数乘运算构成线性空间．
+\begin{LAProof}[laCh06ProofEx05]
+实际上要验证十条：
+
+对加法封闭：对任意的 \(a,b\in\LEreal^+\)，有 \(a\oplus b=ab\in\LEreal^+\)；
+
+对数乘封闭：对任意的 \(\lambda\in\LEreal,\ a\in\LEreal^+\)，有 \(\lambda\circ a=a^\lambda\in\LEreal^+\)．
+\begin{LEObservations}
+\item \(a\oplus b=ab=ba=b\oplus a\)；
+\item \((a\oplus b)\oplus c=(ab)\oplus c=(ab)c=a(bc)=a\oplus(b\oplus c)\)；
+\item \(\LEreal^+\) 中存在零元素 \(1\)，对任何 \(a\in\LEreal^+\)，有 \(a\oplus1=a\cdot1=a\)；
+\item 对任何 \(a\in\LEreal^+\)，有负元素 \(a^{-1}\in\LEreal^+\)，使 \(a\oplus a^{-1}=aa^{-1}=1\)；
+\item \(1\circ a=a^1=a\)；
+\item \(\lambda\circ(\mu\circ a)=\lambda\circ a^\mu=(a^\mu)^\lambda=a^{\lambda\mu}=(\lambda\mu)\circ a\)；
+\item \((\lambda+\mu)\circ a=a^{\lambda+\mu}=a^\lambda a^\mu=a^\lambda\oplus a^\mu=\lambda\circ a\oplus\mu\circ a\)；
+\item \(\lambda\circ(a\oplus b)=\lambda\circ(ab)=(ab)^\lambda=a^\lambda b^\lambda=a^\lambda\oplus b^\lambda=\lambda\circ a\oplus\lambda\circ b\)，
+\end{LEObservations}
+\noindent 因此，\(\LEreal^+\) 对于所定义的运算构成线性空间．
+\end{LAProof}
+\end{LAExample}
+下面讨论线性空间的性质．
+
+\LEFact{零向量是惟一的}{laCh06FactZero}
+\begin{LAProof}[laCh06ProofZero]
+设 \(\LEv0_1,\LEv0_2\) 是线性空间 \(V\) 中的两个零向量，即对任何 \(\LEv\alpha\in V\)，有 \(\LEv\alpha+\LEv0_1=\LEv\alpha\)，

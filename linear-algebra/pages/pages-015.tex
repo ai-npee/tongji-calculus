@@ -1,0 +1,48 @@
+% Source page: pages-015
+\[
+D_{2n}=\underbrace{\begin{vmatrix}
+a&&&&&b\\ &\ddots&&&\reflectbox{\(\ddots\)}&\\
+&&a&b&&\\&&c&d&&\\
+&\reflectbox{\(\ddots\)}&&&\ddots&\\c&&&&&d
+\end{vmatrix}}_{2n},
+\]
+\noindent 其中未写出的元素为 \(0\)．
+\begin{LASolution}
+把 \(D_{2n}\) 中的第 \(2n\) 行依次与第 \(2n-1\) 行……第 \(2\) 行对换（作 \(2n-2\) 次相邻两行的对换），再把第 \(2n\) 列依次与第 \(2n-1\) 列……第 \(2\) 列对换，得
+\[
+D_{2n}=(-1)^{2(2n-2)}
+\begin{tikzpicture}[baseline=(det.base)]
+\node[inner sep=0pt] (det) {$\displaystyle
+\begin{vmatrix}
+a&b&0&&\cdots&&&0\\
+c&d&0&&\cdots&&&0\\
+0&0&a&&&&&b\\
+&&&\ddots&&&\reflectbox{\(\ddots\)}&\\
+\vdots&\vdots&&&a&b&&\\
+&&&&c&d&&\\
+&&&\reflectbox{\(\ddots\)}&&&\ddots&\\
+0&0&c&&&&&d
+\end{vmatrix}$};
+\draw[decorate,decoration={brace,mirror,amplitude=2.3pt}]
+  ($(det.south west)!.31!(det.south east)+(0,-3pt)$) --
+  ($(det.south east)+(0,-3pt)$) node[midway,below=3pt,inner sep=0pt] {$\scriptstyle 2(n-1)$};
+\end{tikzpicture},
+\]
+\noindent 根据\LARef{laCh01Ex10}{例 \(10\)} 的结果，有
+\[
+D_{2n}=D_2D_{2(n-1)}=(ad-bc)D_{2(n-1)}.
+\]
+\noindent 以此作递推公式，即得
+\[
+D_{2n}=(ad-bc)^2D_{2(n-2)}=\cdots=(ad-bc)^{n-1}D_2=(ad-bc)^n.
+\]
+\end{LASolution}
+\end{LAExample}
+
+\LASection{行列式按行（列）展开}{laSec0105}
+一般说来，低阶行列式的计算比高阶行列式的计算要简便，于是，我们自然地考虑用低阶行列式来表示高阶行列式的问题．为此，先引进余子式和代数余子式的概念．
+
+在 \(n\) 阶行列式中，把 \((i,j)\) 元 \(a_{ij}\) 所在的第 \(i\) 行和第 \(j\) 列划去后，留下来的 \(n-1\) 阶行列式叫做 \((i,j)\) 元 \(a_{ij}\) 的\LATerm{余子式}，记作 \(M_{ij}\)；记
+\[
+A_{ij}=(-1)^{i+j}M_{ij},
+\]

@@ -1,0 +1,37 @@
+\TLAFrontLeaf{封底}{laFrontBackCover}
+\begin{TLAFrontCanvas}
+\begin{scope}[xscale=-1,xshift=-\paperwidth]\TLAFrontSweep\end{scope}
+\fill[TLAViolet] (.789,.331) rectangle (1,.585);
+\fill[TLARed,rounded corners=12bp] (.854,.616) rectangle (1.17,.654);
+\node[inner sep=0pt,text=TLAInk,font=\sffamily\fontsize{10.7bp}{14bp}\selectfont]
+  at (.480,.090){本书第三版获2000年中国高校科学技术二等奖};
+% Preserve the original series list and its active book marker. The scan's individually
+% numbered access sticker is not part of the editable series artwork.
+\foreach \idx/\seriesTitle in {
+0/{高等数学\enspace 第七版\enspace 上册},
+1/{高等数学\enspace 第七版\enspace 下册},
+2/{高等数学附册\enspace 学习辅导与习题选解\enspace 同济·第七版},
+3/{高等数学习题全解指南\enspace 上册\enspace 同济·第七版},
+4/{高等数学习题全解指南\enspace 下册\enspace 同济·第七版},
+5/{工程数学——线性代数\enspace 第六版},
+6/{线性代数附册\enspace 学习辅导与习题全解\enspace 同济·第六版},
+7/{工程数学——概率统计简明教程\enspace 第二版},
+8/{概率统计简明教程附册\enspace 学习辅导与习题全解\enspace 第二版},
+9/{工程数学——新编统计学}}{
+ \pgfmathsetmacro{\seriey}{.203+\idx*.037}
+ \ifnum\idx=5
+   \fill[TLAViolet] (.209,{\seriey-.0056}) rectangle (.223,{\seriey+.0056});
+ \else
+   \draw[TLAVioletDeep!45,line width=.35bp] (.209,{\seriey-.0056}) rectangle (.223,{\seriey+.0056});
+ \fi
+ \node[anchor=west,inner sep=0pt,text=TLAInk!76,font=\sffamily\fontsize{7.48bp}{10bp}\selectfont]
+   at (.233,\seriey){\seriesTitle};
+ \node[anchor=west,inner sep=0pt,text=TLAInk!76,font=\sffamily\fontsize{8.1bp}{10bp}\selectfont]
+   at (.637,\seriey){同济大学数学系};
+}
+\fill[white] (.708,.799) rectangle (.910,.940);
+\node[font=\TLAISBNLatin\fontsize{6.7bp}{8bp}\selectfont] at (.809,.814){ISBN 978-7-04-039661-4};
+\input{front/figures/isbn-bars.tex}
+\node[font=\TLAISBNLatin\fontsize{6.8bp}{8bp}\selectfont] at (.809,.904){9\enspace 787040\enspace 396614};
+\node[font=\sffamily\fontsize{9.8bp}{12bp}\selectfont] at (.809,.929){定价 17.10 元};
+\end{TLAFrontCanvas}

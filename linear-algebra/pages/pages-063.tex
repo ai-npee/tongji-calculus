@@ -1,0 +1,58 @@
+% Source page: pages-063
+\noindent 可逆。
+
+再证必要性。设 \(n\) 阶方阵 \(\TJFMat A\) 可逆，它经有限次初等行变换成为行最简形矩阵 \(\TJFMat B\)。由\LARef{laCh03Prop01}{性质 \ref*{laCh03Prop01}}，知有初等矩阵 \(\TJFMat Q_1,\dots,\TJFMat Q_l\) 使
+\[
+ \TJFMat Q_l\cdots\TJFMat Q_1\TJFMat A=\TJFMat B.
+\]
+\noindent 因 \(\TJFMat A,\TJFMat Q_1,\dots,\TJFMat Q_l\) 均可逆，故 \(\TJFMat B\) 也可逆，从而 \(\TJFMat B\) 的非零行数为 \(n\)，即 \(\TJFMat B\) 有 \(n\) 个首非零元 \(1\)，但 \(\TJFMat B\) 总共只有 \(n\) 个列，故 \(\TJFMat B=\TJFMat E\)。于是
+\[
+ \TJFMat A=\TJFMat Q_1^{-1}\cdots\TJFMat Q_l^{-1}\TJFMat B
+ =\TJFMat Q_1^{-1}\cdots\TJFMat Q_l^{-1}\TJFMat E
+ =\TJFMat Q_1^{-1}\cdots\TJFMat Q_l^{-1}
+ =\TJFMat P_1\cdots\TJFMat P_l,
+\]
+\noindent 这里 \(\TJFMat P_i=\TJFMat Q_i^{-1}\) 为初等矩阵，即 \(\TJFMat A\) 是若干个初等矩阵的乘积。\LAProofEnd
+\end{LAProof}
+
+下面应用初等矩阵的知识来证明\LARef{laCh03Thm01}{定理 \ref*{laCh03Thm01}}。
+\begin{LAProof}[laCh03ProofThm01][\LARef{laCh03Thm01}{定理 \ref*{laCh03Thm01}} 的证明：]
+\begin{LAObservations}
+\item 依据 \(\TJFMat A\overset{r}{\sim}\TJFMat B\) 的定义和初等矩阵的性质，有
+\[
+ \begin{aligned}
+ \TJFMat A\overset{r}{\sim}\TJFMat B
+ &\iff \TJFMat A\text{ 经有限次初等行变换变成 }\TJFMat B\\
+ &\iff \text{存在有限个 }m\text{ 阶初等矩阵 }\TJFMat P_1,\TJFMat P_2,\dots,\TJFMat P_l,
+    \text{使 }\TJFMat P_l\cdots\TJFMat P_2\TJFMat P_1\TJFMat A=\TJFMat B\\
+ &\iff \text{存在 }m\text{ 阶可逆矩阵 }\TJFMat P,\text{使 }\TJFMat P\TJFMat A=\TJFMat B.
+ \end{aligned}
+\]
+\end{LAObservations}
+\noindent 类似可证明 (ii) 和 (iii)。\LAProofEnd
+\end{LAProof}
+
+\LARef{laCh03Thm01}{定理 \ref*{laCh03Thm01}} 把矩阵的初等变换与矩阵的乘法联系了起来，从而可以依据矩阵乘法的运算规律得到初等变换的运算规律，也可以利用矩阵的初等变换去研究矩阵的乘法。下面先给出\LARef{laCh03Thm01}{定理 \ref*{laCh03Thm01}} 的一个推论，然后介绍一种利用初等变换求逆阵的方法。
+
+\begin{LACorollary}{laCh03Cor01}
+方阵 \(\TJFMat A\) 可逆的充分必要条件是 \(\TJFMat A\overset r\sim\TJFMat E\)。
+\begin{LAProof}
+\(\begin{aligned}[t]
+ \TJFMat A\text{ 可逆}&\iff\text{存在可逆矩阵 }\TJFMat P,\text{使 }\TJFMat P\TJFMat A=\TJFMat E\\
+ &\iff \TJFMat A\overset r\sim\TJFMat E.
+\end{aligned}\)\unskip\nobreak\hfill
+\raisebox{-\dimexpr\ht\strutbox+\dp\strutbox+\jot\relax}{\mbox{证毕}}\par
+\end{LAProof}
+\end{LACorollary}
+
+\LARef{laCh03Thm01}{定理 \ref*{laCh03Thm01}} 表明，如果 \(\TJFMat A\overset r\sim\TJFMat B\)，即 \(\TJFMat A\) 经一系列初等行变换变为 \(\TJFMat B\)，则有可逆矩阵 \(\TJFMat P\)，使 \(\TJFMat P\TJFMat A=\TJFMat B\)。那么，如何去求出这个可逆矩阵 \(\TJFMat P\)？
+
+由于 \(\TJFMat P\TJFMat A=\TJFMat B\iff
+ \begin{cases}\TJFMat P\TJFMat A=\TJFMat B,\\\TJFMat P\TJFMat E=\TJFMat P\end{cases}
+ \iff \TJFMat P(\TJFMat A,\TJFMat E)=(\TJFMat B,\TJFMat P)
+ \iff(\TJFMat A,\TJFMat E)\overset r\sim(\TJFMat B,\TJFMat P)\)，因此，如果对矩阵 \((\TJFMat A,\TJFMat E)\) 作初等行变换，那么，当把 \(\TJFMat A\) 变为 \(\TJFMat B\) 时，\(\TJFMat E\) 就变为 \(\TJFMat P\)。于是就得到所求的可逆矩阵 \(\TJFMat P\)。
+
+\begin{LAExample}{laCh03Ex01}
+设 \(\TJFMat A=\begin{pmatrix}2&-1&-1\\1&1&-2\\4&-6&2\end{pmatrix}\) 的行最简形矩阵为 \(\TJFMat F\)，求 \(\TJFMat F\)，并求一个可逆矩阵 \(\TJFMat P\)，使 \(\TJFMat P\TJFMat A=\TJFMat F\)。
+\begin{LASolution}[laCh03Sol01]
+把 \(\TJFMat A\) 用初等行变换化成行最简形矩阵，即为 \(\TJFMat F\)。但需求出 \(\TJFMat P\)，故按上段所述，对 \((\TJFMat A,\TJFMat E)\) 作初等行变换把 \(\TJFMat A\) 化成行最简形矩阵，便同时得到 \(\TJFMat F\) 和 \(\TJFMat P\)。运算如下：

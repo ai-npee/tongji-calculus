@@ -1,0 +1,49 @@
+% Source page: pages-062
+\noindent \(\leftrightarrow r_j\)）。类似地，以 \(n\) 阶初等矩阵 \(\TJFMat E_n(i,j)\) 右乘矩阵 \(\TJFMat A\)，其结果相当于对矩阵 \(\TJFMat A\) 施行第一种初等列变换：把 \(\TJFMat A\) 的第 \(i\) 列与第 \(j\) 列对换（\(c_i\leftrightarrow c_j\)）。
+\item 以数 \(k\ne0\) 乘单位矩阵的第 \(i\) 行（或第 \(i\) 列），得初等矩阵
+\[
+ \TJFMat E(i(k))=
+ \TJGTaggedMatrix{
+  1\&\&\&\&\&\&\\
+  \&\ddots\&\&\&\&\&\\
+  \&\&1\&\&\&\&\\
+  \&\&\&k\&\&\&\\
+  \&\&\&\&1\&\&\\
+  \&\&\&\&\&\ddots\&\\
+  \&\&\&\&\&\&1\\
+ }{\TJGSideRow{4}{i}},
+\]
+\noindent 可以验知：以 \(\TJFMat E_m(i(k))\) 左乘矩阵 \(\TJFMat A\)，其结果相当于以数 \(k\) 乘 \(\TJFMat A\) 的第 \(i\) 行（\(r_i\times k\)）；以 \(\TJFMat E_n(i(k))\) 右乘矩阵 \(\TJFMat A\)，其结果相当于以数 \(k\) 乘 \(\TJFMat A\) 的第 \(i\) 列（\(c_i\times k\)）。
+\item 以 \(k\) 乘单位矩阵的第 \(j\) 行加到第 \(i\) 行上或以 \(k\) 乘单位矩阵的第 \(i\) 列加到第 \(j\) 列上，得初等矩阵
+\[
+ \TJFMat E(ij(k))=
+ \TJGTaggedMatrix{
+  1\&\&\&\&\&\&\\
+  \&\ddots\&\&\&\&\&\\
+  \&\&1\&\cdots\&k\&\&\\
+  \&\&\&\ddots\&\vdots\&\&\\
+  \&\&\&\&1\&\&\\
+  \&\&\&\&\&\ddots\&\\
+  \&\&\&\&\&\&1\\
+ }{\TJGSideRow{3}{i}\TJGSideRow{5}{j}\TJGLowPunctuation{.}}
+\]
+\noindent 可以验知：以 \(\TJFMat E_m(ij(k))\) 左乘矩阵 \(\TJFMat A\)，其结果相当于把 \(\TJFMat A\) 的第 \(j\) 行乘 \(k\) 加到第 \(i\) 行上（\(r_i+kr_j\)）；以 \(\TJFMat E_n(ij(k))\) 右乘矩阵 \(\TJFMat A\)，其结果相当于把 \(\TJFMat A\) 的第 \(i\) 列乘 \(k\) 加到第 \(j\) 列上（\(c_j+kc_i\)）。
+\end{LAObservations}
+
+归纳上面的讨论，可得
+\begin{LAProperty}{laCh03Prop01}
+设 \(\TJFMat A\) 是一个 \(m\times n\) 矩阵，对 \(\TJFMat A\) 施行一次初等行变换，相当于在 \(\TJFMat A\) 的左边乘相应的 \(m\) 阶初等矩阵；对 \(\TJFMat A\) 施行一次初等列变换，相当于在 \(\TJFMat A\) 的右边乘相应的 \(n\) 阶初等矩阵。
+\end{LAProperty}
+
+\begingroup\emergencystretch=2em
+显然初等矩阵都是可逆的，且其逆矩阵是同一类型的初等矩阵：
+\(\TJFMat E(i,j)^{-1}=\TJFMat E(i,j)\)，
+\(\TJFMat E(i(k))^{-1}\allowbreak=\TJFMat E\left(i\left(\dfrac1k\right)\right)\)，
+\(\TJFMat E(ij(k))^{-1}=\TJFMat E(ij(-k))\)。
+
+\begin{LAProperty}{laCh03Prop02}
+方阵 \(\TJFMat A\) 可逆的充分必要条件是存在有限个初等矩阵 \(\TJFMat P_1,\allowbreak\TJFMat P_2,\allowbreak\dots,\allowbreak\TJFMat P_l\)，使 \(\TJFMat A=\TJFMat P_1\TJFMat P_2\cdots\TJFMat P_l\)。\par
+\end{LAProperty}\endgroup
+\begin{LAProof}[laCh03ProofProp02]
+先证充分性。设 \(\TJFMat A=\TJFMat P_1\TJFMat P_2\cdots\TJFMat P_l\)，因初等矩阵可逆，有限个可逆矩阵的乘积仍可逆。故 \(\TJFMat A\)
+% The property-2 proof remains open to pages-063.

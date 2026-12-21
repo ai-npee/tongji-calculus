@@ -1,0 +1,55 @@
+% 原印143，物理155；开头续上一印页非零数乘。
+\LEBodyPage
+\[
+  \text{当 }\lambda\ne0\text{ 时，若 }\lambda\LEv\alpha=\LEv\beta,\ \text{则 }\frac{1}{\lambda}\LEv\beta=\LEv\alpha.
+\]
+
+在\LARef{ch04}{第四章}中，我们把有序数组称为向量，并对它定义了加法和数乘运算，容易验证这些运算满足上述八条规律．最后，把对于运算为封闭的有序数组的集合称为向量空间．显然，那些只是现在定义的特殊情形．比较起来，现在的定义有了很大的推广：
+\begin{enumerate}[label=\arabic*.,leftmargin=3.45em,labelwidth=.8em,labelsep=.65em,align=left,itemsep=0pt,topsep=1bp]
+\item 向量不一定是有序数组；
+\item 向量空间中的运算只要求满足上述八条运算规律，当然也就不一定是有序数组的加法及数乘运算．
+\end{enumerate}
+下面举一些例子．
+\begin{LAExample}{laCh06Ex01}
+次数不超过 \(n\) 的多项式的全体，记作 \(P[x]_n\)，即
+\[
+ P[x]_n=\{\,\LEv p=a_nx^n+a_{n-1}x^{n-1}+\cdots+a_1x+a_0\mid a_n,\cdots,a_1,a_0\in\LEreal\,\},
+\]
+对于通常的多项式加法、数乘多项式的乘法构成向量空间．这是因为：通常的多项式加法、数乘多项式的乘法两种运算显然满足线性运算规律，故只要验证 \(P[x]_n\) 对运算封闭：
+\[
+\begin{aligned}
+ &(a_nx^n+\cdots+a_1x+a_0)+(b_nx^n+\cdots+b_1x+b_0)\\
+ &\qquad=(a_n+b_n)x^n+\cdots+(a_1+b_1)x+(a_0+b_0)\in P[x]_n,\\
+ &\lambda(a_nx^n+\cdots+a_1x+a_0)=(\lambda a_n)x^n+\cdots+(\lambda a_1)x+(\lambda a_0)\in P[x]_n,
+\end{aligned}
+\]
+所以 \(P[x]_n\) 是一个向量空间．
+\end{LAExample}
+\begin{LAExample}{laCh06Ex02}
+\(n\) 次多项式的全体
+\[
+ Q[x]_n=\{\,\LEv p=a_nx^n+\cdots+a_1x+a_0\mid a_n,\cdots,a_1,a_0\in \LEreal,\ \text{且 }a_n\ne0\,\}
+\]
+对于通常的多项式加法和乘数运算不构成向量空间．这是因为
+\[
+  0\LEv p=0x^n+\cdots+0x+0\notin Q[x]_n,
+\]
+即 \(Q[x]_n\) 对运算不封闭．
+\end{LAExample}
+\begin{LAExample}{laCh06Ex03}
+正弦函数的集合
+\[
+ S[x]=\{\,\LEv s=A\sin(x+B)\mid A,B\in\LEreal\,\}
+\]
+对于通常的函数加法及数乘函数的乘法构成向量空间．这是因为：通常的函数加法及数乘运算显然满足线性运算规律，故只要验证 \(S[x]\) 对运算封闭：
+\[
+\begin{aligned}
+  \LEv s_1+\LEv s_2&=A_1\sin(x+B_1)+A_2\sin(x+B_2)\\
+   &=(a_1\cos x+b_1\sin x)+(a_2\cos x+b_2\sin x)\\
+   &=(a_1+a_2)\cos x+(b_1+b_2)\sin x=A\sin(x+B)\in S[x],\\
+  \lambda\LEv s_1&=\lambda A_1\sin(x+B_1)=(\lambda A_1)\sin(x+B_1)\in S[x],
+\end{aligned}
+\]
+所以 \(S[x]\) 是一个向量空间．
+\end{LAExample}
+检验一个集合是否构成向量空间，当然不能只检验对运算的封闭性（如上面两例）．若所定义的加法和数乘运算不是通常的实数的加、乘运算，则就应仔

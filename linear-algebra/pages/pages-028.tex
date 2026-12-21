@@ -1,0 +1,53 @@
+% Source page: pages-028
+\begin{equation}\label{laCh02EqLinearTransformation}
+\begin{cases}
+y_1=a_{11}x_1+a_{12}x_2+\cdots+a_{1n}x_n,\\
+y_2=a_{21}x_1+a_{22}x_2+\cdots+a_{2n}x_n,\\
+\cdots\cdots\cdots\\
+y_m=a_{m1}x_1+a_{m2}x_2+\cdots+a_{mn}x_n
+\end{cases}
+\end{equation}
+\noindent 表示一个从变量 \(x_1,x_2,\dots,x_n\) 到变量 \(y_1,y_2,\dots,y_m\) 的\LATerm{线性变换}，其中 \(a_{ij}\) 为常数．线性变换\eqref{laCh02EqLinearTransformation}的系数 \(a_{ij}\) 构成矩阵 \(\bm A=(a_{ij})_{m\times n}\)．
+
+给定了线性变换\eqref{laCh02EqLinearTransformation}，它的系数所构成的矩阵（称为\LATerm{系数矩阵}）也就确定．反之，如果给出一个矩阵作为线性变换的系数矩阵，则线性变换也就确定．在这个意义上，线性变换和矩阵之间存在着一一对应的关系．
+
+例如线性变换
+\[
+\begin{cases}
+y_1=\lambda_1 x_1,\\
+y_2=\lambda_2 x_2,\\
+\cdots\cdots\cdots\\
+y_n=\lambda_n x_n
+\end{cases}
+\]
+\noindent 对应 \(n\) 阶方阵
+\[
+\bm\Lambda=\begin{pmatrix}
+\lambda_1&0&\cdots&0\\
+0&\lambda_2&\cdots&0\\
+\vdots&\vdots&&\vdots\\
+0&0&\cdots&\lambda_n
+\end{pmatrix}.
+\]
+
+这个方阵的特点是：从左上角到右下角的直线（叫做\LATerm{对角线}）以外的元素都是 \(0\)．这种方阵称为\LATerm{对角矩阵}，简称\LATerm{对角阵}．对角阵也记作
+\[
+\bm\Lambda=\operatorname{diag}(\lambda_1,\lambda_2,\dots,\lambda_n);
+\]
+\noindent 特别当 \(\lambda_1=\lambda_2=\cdots=\lambda_n=1\) 时的线性变换叫做恒等变换，它对应的 \(n\) 阶方阵
+\[
+\bm E=\begin{pmatrix}
+1&0&\cdots&0\\
+0&1&\cdots&0\\
+\vdots&\vdots&&\vdots\\
+0&0&\cdots&1
+\end{pmatrix}
+\]
+\noindent 叫做 \(n\) 阶\LATerm{单位矩阵}，简称\LATerm{单位阵}．这个方阵的特点是：对角线上的元素都是 \(1\)，其他元素都是 \(0\)．即单位阵 \(\bm E\) 的 \((i,j)\) 元 \(e_{ij}\) 为
+\[
+e_{ij}=\begin{cases}
+1,&\text{当 }i=j,\\
+0,&\text{当 }i\ne j
+\end{cases}\quad(i,j=1,2,\dots,n).
+\]
+由于矩阵和线性变换之间存在着一一对应的关系，因此可以利用矩阵来研究线性变换，也可以利用线性变换来解释矩阵的含义．

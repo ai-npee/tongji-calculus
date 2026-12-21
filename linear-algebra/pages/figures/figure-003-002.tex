@@ -1,0 +1,19 @@
+% Figure belonging to pages-003: six cyclic diagonal routes, not a raster.
+\begin{tikzpicture}[x=1mm,y=1mm,line width=.42bp,rounded corners=1.9mm]
+  \draw[rounded corners=0pt] (-19.4,9.4)--(-19.4,-14.2)
+                            (19.4,9.4)--(19.4,-14.2);
+  % Three paths for the positive products.
+  \draw (-13,7.0)--(0,-1.9)--(13,-11.0);
+  \draw (0,7.0)--(13,-1.9)--(25.4,-11.4)--(6.0,-26.0)--(-13,-11.0);
+  \draw (13,7.0)--(34.0,-10.5)--(15.8,-24.1)--(0,-11.0)--(-13,-1.9);
+  % Three paths for the negative products.
+  \draw[dashed] (13,7.0)--(0,-1.9)--(-13,-11.0);
+  \draw[dashed] (0,7.0)--(-13,-1.9)--(-25.4,-11.4)--(-5.1,-26.0)--(13,-11.0);
+  \draw[dashed] (-13,7.0)--(-34.0,-8.8)--(-14.4,-22.2)--(0,-11.0)--(13,-1.9);
+  \foreach \row/\y in {1/7.0,2/-1.9,3/-11.0}{
+    \foreach \column/\x in {1/-13,2/0,3/13}{
+      \node[fill=white,inner xsep=1mm,inner ysep=.65mm] at (\x,\y)
+        {\(\scriptstyle a_{\row\column}\)};
+    }
+  }
+\end{tikzpicture}

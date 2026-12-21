@@ -1,0 +1,30 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{tongji-la-end-second}[2026/12/21 page-local leading for original leaves 150--159]
+\newcommand*\LESecondDense[2]{%
+ \LEpage{#1}{#2}\renewcommand*\arraystretch{.86}%
+ \setlength{\abovedisplayskip}{2.2bp plus .5bp minus .5bp}%
+ \setlength{\belowdisplayskip}{2.3bp plus .5bp minus .5bp}%
+ \setlength{\abovedisplayshortskip}{1.2bp plus .5bp}%
+ \setlength{\belowdisplayshortskip}{1.6bp plus .5bp}%
+ \setlength{\jot}{.95bp}%
+}
+% Original p150 has one broad wave, not repeated underline-size curls.
+% Reuse the common relation's measured annotation space and math alignment.
+\newcommand*\LESecondWaveStroke[1]{%
+  \tikz[x=#1,y=1bp,baseline=0bp]\draw[line width=.38bp,line cap=round]
+        (0,0) sin (.25,.72) cos (.5,0) sin (.75,-.72) cos (1,0);%
+}
+\newcommand*\LEUseSecondWave{\let\LA@opWavy\LESecondWaveStroke}
+\NewDocumentCommand{\LEFixedRowOp}{O{} m}{\mathmakebox[4.1em][c]{\LARowOp[#1]{#2}}}
+\newcommand*\LESecondAugmented[2]{%
+  \begingroup
+  \setlength{\arraycolsep}{3.5bp}%
+  \sbox{\LEAugLeft}{$\m@th\begin{array}{@{}rrrr@{}}#1\end{array}$}%
+  \sbox{\LEAugRight}{$\m@th\begin{array}{@{}rrrr@{}}#2\end{array}$}%
+  \LEAugSpan=\dimexpr\ht\LEAugLeft+\dp\LEAugLeft-.8bp\relax
+  \left(\usebox{\LEAugLeft}\mkern7mu\vcenter{\hbox{%
+    \tikz\draw[densely dashed,line width=.33pt] (0,0)--(0,\the\LEAugSpan);%
+  }}\mkern7mu\usebox{\LEAugRight}\right)%
+  \endgroup
+}
+\endinput

@@ -1,0 +1,55 @@
+% Source page: pages-069
+\noindent 求矩阵 \(\TJFMat A\) 及矩阵 \(\TJFMat B=(\TJFMat A,\TJFMat b)\) 的秩。
+\begin{LASolution}[laCh03Sol06]
+对 \(\TJFMat B\) 作初等行变换变为行阶梯形矩阵，设 \(\TJFMat B\) 的行阶梯形矩阵为
+\(\widetilde{\TJFMat B}=(\widetilde{\TJFMat A},\widetilde{\TJFMat b})\)，则 \(\widetilde{\TJFMat A}\) 就是 \(\TJFMat A\) 的行阶梯形矩阵，故从 \(\widetilde{\TJFMat B}=(\widetilde{\TJFMat A},\widetilde{\TJFMat b})\) 中可同时看出 \(R(\TJFMat A)\) 及 \(R(\TJFMat B)\)。
+\[
+ \begin{aligned}
+ \TJFMat B&=\begin{pmatrix}1&-2&2&-1&1\\2&-4&8&0&2\\-2&4&-2&3&3\\3&-6&0&-6&4\end{pmatrix}
+ \LARowOp[r_4-3r_1]{\substack{r_2-2r_1\\r_3+2r_1}}
+ \begin{pmatrix}1&-2&2&-1&1\\0&0&4&2&0\\0&0&2&1&5\\0&0&-6&-3&1\end{pmatrix}\\
+ &\LARowOp[r_4+3r_2]{\substack{r_2\div2\\r_3-r_2}}
+ \begin{pmatrix}1&-2&2&-1&1\\0&0&2&1&0\\0&0&0&0&5\\0&0&0&0&1\end{pmatrix}
+ \LARowOp[r_4-r_3]{r_3\div5}
+ \TJGRankStairMatrix{1\&-2\&2\&-1\&1\\0\&0\&2\&1\&0\\0\&0\&0\&0\&1\\0\&0\&0\&0\&0\\},
+ \end{aligned}
+\]
+\noindent 因此
+\[
+ R(\TJFMat A)=2,\quad R(\TJFMat B)=3.
+\]
+\end{LASolution}
+
+从矩阵 \(\TJFMat B\) 的行阶梯形矩阵可知，本例中的 \(\TJFMat A\) 与 \(\TJFMat b\) 所对应的线性方程组 \(\TJFMat A\TJFMat x=\TJFMat b\) 是无解的，这是因为行阶梯形矩阵的第 \(3\) 行表示矛盾方程 \(0=1\)。
+\end{LAExample}
+
+\begin{LAExample}{laCh03Ex07}
+设
+\[
+ \TJFMat A=\begin{pmatrix}1&2&-1&1\\3&2&\lambda&-1\\5&6&3&\mu\end{pmatrix},
+\]
+\noindent 已知 \(R(\TJFMat A)=2\)，求 \(\lambda\) 与 \(\mu\) 的值。
+\begin{LASolution}[laCh03Sol07]
+\(
+ \TJFMat A\LARowOp[r_3-5r_1]{r_2-3r_1}
+ \begin{pmatrix}1&2&-1&1\\0&-4&\lambda+3&-4\\0&-4&8&\mu-5\end{pmatrix}
+ \LARowOp{r_3-r_2}
+ \begin{pmatrix}1&2&-1&1\\0&-4&\lambda+3&-4\\0&0&5-\lambda&\mu-1\end{pmatrix},
+\)
+\par\noindent 因 \(R(\TJFMat A)=2\)，故
+\[
+ \begin{cases}5-\lambda=0,\\\mu-1=0,\end{cases}
+ \quad\text{即}\quad
+ \begin{cases}\lambda=5,\\\mu=1.\end{cases}
+\]
+\end{LASolution}
+\end{LAExample}
+
+下面讨论矩阵的秩的性质。前面我们已经提出了矩阵的秩的一些最基本的性质，归纳起来有
+\TJGStartRankFacts
+\TJGRankFact{laCh03RankFact01}{\(0\leq R(\TJFMat A_{m\times n})\leq\min\{m,n\}\)。}
+\TJGRankFact{laCh03RankFact02}{\(R(\TJFMat A^{\mathrm T})=R(\TJFMat A)\)。}
+\TJGRankFact{laCh03RankFact03}{若 \(\TJFMat A\sim\TJFMat B\)，则 \(R(\TJFMat A)=R(\TJFMat B)\)。}
+\TJGRankFact{laCh03RankFact04}{若 \(\TJFMat P,\TJFMat Q\) 可逆，则 \(R(\TJFMat P\TJFMat A\TJFMat Q)=R(\TJFMat A)\)。}
+下面再介绍几个常用的矩阵秩的性质：
+% The rank-fact counter (4) continues on pages-070; no owner is open.

@@ -1,0 +1,39 @@
+% Source page: pages-001
+\LAChapter{行列式}{laCh01}
+行列式是线性代数中常用的工具．本章主要介绍 \(n\) 阶行列式的定义、性质及其计算方法．
+
+\LASection{二阶与三阶行列式}{laSec0101}
+
+\LASubsection{二元线性方程组与二阶行列式}{laSubSec010101}
+
+用消元法解二元线性方程组
+\begin{equation}\label{laEqCh01TwoLinear}
+  \begin{cases}
+    a_{11}x_1+a_{12}x_2=b_1,\\
+    a_{21}x_1+a_{22}x_2=b_2.
+  \end{cases}
+\end{equation}
+为消去未知数 \(x_2\)，以 \(a_{22}\) 与 \(a_{12}\) 分别乘上列两方程的两端，然后两个方程相减，得
+\[
+  (a_{11}a_{22}-a_{12}a_{21})x_1=b_1a_{22}-a_{12}b_2;
+\]
+类似地，消去 \(x_1\)，得
+\[
+  (a_{11}a_{22}-a_{12}a_{21})x_2=a_{11}b_2-b_1a_{21}.
+\]
+当 \(a_{11}a_{22}-a_{12}a_{21}\ne0\) 时，求得方程组\eqref{laEqCh01TwoLinear}的解为
+\begin{equation}\label{laEqCh01EliminateTwo}
+  x_1=\frac{b_1a_{22}-a_{12}b_2}{a_{11}a_{22}-a_{12}a_{21}},
+  \qquad
+  x_2=\frac{a_{11}b_2-b_1a_{21}}{a_{11}a_{22}-a_{12}a_{21}}.
+\end{equation}
+\eqref{laEqCh01EliminateTwo}式中的分子、分母都是四个数分两对相乘再相减而得，其中分母
+\(a_{11}a_{22}-a_{12}a_{21}\) 是由方程组\eqref{laEqCh01TwoLinear}的四个系数确定的，把这四个数按它们在方程组\eqref{laEqCh01TwoLinear}中的位置，排成二行二列（横排称\LATerm{行}、竖排称\LATerm{列}）的数表
+\begin{equation}\label{laEqCh01TableTwo}
+  \begin{matrix} a_{11}&a_{12}\\a_{21}&a_{22}\mathpunct{,}\end{matrix}
+\end{equation}
+表达式 \(a_{11}a_{22}-a_{12}a_{21}\) 称为数表\eqref{laEqCh01TableTwo}所确定的\LATerm{二阶行列式}，并记作
+\begin{equation}\label{laEqCh01DetTwo}
+  \begin{vmatrix} a_{11}&a_{12}\\a_{21}&a_{22}\end{vmatrix}.
+\end{equation}
+数 \(a_{ij}\)（\(i=1,2;\ j=1,2\)）称为行列式\eqref{laEqCh01DetTwo}的\LATerm{元素}或\LATerm{元}．元素 \(a_{ij}\) 的第一个下标 \(i\) 称为\LATerm{行标}，表明该元素位于第 \(i\) 行；第二个下标 \(j\) 称为\LATerm{列标}，表明该元素位于第 \(j\)

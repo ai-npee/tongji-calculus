@@ -1,0 +1,46 @@
+%! source: pages-129
+\begin{LAExample}{ex05s04e12}
+设
+\[
+  \LAV A=\LAMat{0&-1&1\\-1&0&1\\1&1&0},
+\]
+\noindent 求一个正交矩阵 \(\LAV P\)，使 \(\LAV P^{-1}\LAV A\LAV P=\LAV\Lambda\) 为对角矩阵。
+\begin{LASolution}[sol05s04e12]
+由
+\[
+ \LACompactAlignment{\begin{aligned}
+  \lvert\LAV A-\lambda\LAV E\rvert
+  &=\begin{vmatrix}-\lambda&-1&1\\-1&-\lambda&1\\1&1&-\lambda\end{vmatrix}
+   \LAAnnotatedEquals{r_1-r_2}
+    \begin{vmatrix}1-\lambda&\lambda-1&0\\-1&-\lambda&1\\1&1&-\lambda\end{vmatrix}
+   \LAAnnotatedEquals{c_2+c_1}
+    \begin{vmatrix}1-\lambda&0&0\\-1&-1-\lambda&1\\1&2&-\lambda\end{vmatrix}\\
+  &=(1-\lambda)(\lambda^2+\lambda-2)=-(\lambda-1)^2(\lambda+2),
+ \end{aligned}}
+\]
+\noindent 求得 \(\LAV A\) 的特征值为 \(\lambda_1=-2,\lambda_2=\lambda_3=1\)。
+
+对应 \(\lambda_1=-2\)，解方程 \((\LAV A+2\LAV E)\LAV x=\LAV 0\)，由
+\[
+  \LAV A+2\LAV E=\LAMat{2&-1&1\\-1&2&1\\1&1&2}
+        \LARowOp{r}\LAMat{1&0&1\\0&1&1\\0&0&0},
+\]
+\noindent 得基础解系 \(\LAV\xi_1=\LACol{-1\\-1\\1}\)。将 \(\LAV\xi_1\) 单位化，得 \(\LAV p_1=\dfrac{1}{\sqrt3}\LACol{-1\\-1\\1}\)。
+
+对应 \(\lambda_2=\lambda_3=1\)，解方程 \((\LAV A-\LAV E)\LAV x=\LAV 0\)，由
+\[
+  \LAV A-\LAV E=\LAMat{-1&-1&1\\-1&-1&1\\1&1&-1}
+        \LARowOp{r}\LAMat{1&1&-1\\0&0&0\\0&0&0},
+\]
+\noindent 得基础解系 \(\LAV\xi_2=\LACol{-1\\1\\0},\LAV\xi_3=\LACol{1\\0\\1}\)。
+
+将 \(\LAV\xi_2,\LAV\xi_3\) 正交化：取 \(\LAV\eta_2=\LAV\xi_2\)，
+\[
+  \LAV\eta_3=\LAV\xi_3-
+  \frac{[\LAV\eta_2,\LAV\xi_3]}{\lVert\LAV\eta_2\rVert^2}\LAV\eta_2
+  =\LACol{1\\0\\1}+\frac12\LACol{-1\\1\\0}=\frac12\LACol{1\\1\\2}.
+\]
+\noindent 再将 \(\LAV\eta_2,\LAV\eta_3\) 单位化，得
+\(\LAV p_2=\dfrac{1}{\sqrt2}\LACol{-1\\1\\0},\LAV p_3=\dfrac{1}{\sqrt6}\LACol{1\\1\\2}\)。
+
+将 \(\LAV p_1,\LAV p_2,\LAV p_3\) 构成正交矩阵

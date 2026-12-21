@@ -1,0 +1,43 @@
+%! source: pages-117
+设 \(\LAV a_1,\cdots,\LAV a_r\) 是向量空间 \(V\) 的一个基，要求 \(V\) 的一个标准正交基。这也就是要找一组两两正交的单位向量 \(\LAV e_1,\cdots,\LAV e_r\)，使 \(\LAV e_1,\cdots,\LAV e_r\) 与 \(\LAV a_1,\cdots,\LAV a_r\) 等价。这样一个问题，称为把基 \LATerm{\(\LAV a_1,\cdots,\LAV a_r\) 标准正交化}。
+
+我们可以用以下办法把 \(\LAV a_1,\cdots,\LAV a_r\) 标准正交化：取
+\[
+ \begin{aligned}
+  \LAV b_1&=\LAV a_1,\\
+  \LAV b_2&=\LAV a_2-\frac{[\LAV b_1,\LAV a_2]}{[\LAV b_1,\LAV b_1]}\LAV b_1,\\
+  &\cdots\cdots\cdots\\
+  \LAV b_r&=\LAV a_r-\frac{[\LAV b_1,\LAV a_r]}{[\LAV b_1,\LAV b_1]}\LAV b_1
+   -\frac{[\LAV b_2,\LAV a_r]}{[\LAV b_2,\LAV b_2]}\LAV b_2
+   -\cdots-\frac{[\LAV b_{r-1},\LAV a_r]}{[\LAV b_{r-1},\LAV b_{r-1}]}\LAV b_{r-1},
+ \end{aligned}
+\]
+\noindent 容易验证 \(\LAV b_1,\cdots,\LAV b_r\) 两两正交，且 \(\LAV b_1,\cdots,\LAV b_r\) 与 \(\LAV a_1,\cdots,\LAV a_r\) 等价。
+
+然后把它们单位化，即取
+\[
+  \LAV e_1=\frac{1}{\lVert\LAV b_1\rVert}\LAV b_1,\quad
+  \LAV e_2=\frac{1}{\lVert\LAV b_2\rVert}\LAV b_2,\quad\cdots,\quad
+  \LAV e_r=\frac{1}{\lVert\LAV b_r\rVert}\LAV b_r,
+\]
+\noindent 就是 \(V\) 的一个标准正交基。
+
+上述从线性无关向量组 \(\LAV a_1,\cdots,\LAV a_r\) 导出正交向量组 \(\LAV b_1,\cdots,\LAV b_r\) 的过程称为\LATerm{施密特（Schmidt）正交化}。它不仅满足 \(\LAV b_1,\cdots,\LAV b_r\) 与 \(\LAV a_1,\cdots,\LAV a_r\) 等价，还满足：对任何 \(k\)（\(1\leqslant k\leqslant r\)），向量组 \(\LAV b_1,\cdots,\LAV b_k\) 与 \(\LAV a_1,\cdots,\LAV a_k\) 等价。
+
+\begin{LAExample}{ex05s01e02}
+设 \(\LAV a_1=\LACol{1\\2\\-1},\LAV a_2=\LACol{-1\\3\\1},\LAV a_3=\LACol{4\\-1\\0}\)，试用施密特正交化把这组向量标准正交化。
+\begin{LASolution}[sol05s01e02]
+取
+\[
+ \begin{aligned}
+  \LAV b_1&=\LAV a_1,\\
+  \LAV b_2&=\LAV a_2-\frac{[\LAV a_2,\LAV b_1]}{\lVert\LAV b_1\rVert^2}\LAV b_1
+  =\LACol{-1\\3\\1}-\frac46\LACol{1\\2\\-1}
+  =\frac53\LACol{-1\\1\\1},\\
+  \LAV b_3&=\LAV a_3-\frac{[\LAV a_3,\LAV b_1]}{\lVert\LAV b_1\rVert^2}\LAV b_1
+                    -\frac{[\LAV a_3,\LAV b_2]}{\lVert\LAV b_2\rVert^2}\LAV b_2\\
+  &=\LACol{4\\-1\\0}-\frac13\LACol{1\\2\\-1}
+    +\frac53\LACol{-1\\1\\1}=2\LACol{1\\0\\1}.
+ \end{aligned}
+\]
+\noindent 再把它们单位化，取

@@ -1,0 +1,67 @@
+% Source page: pages-020
+\input{pages/art/la-ch01-det-highlight.tex}
+特别有
+\[
+a_{1i}A_{1j}+a_{2i}A_{2j}+\cdots+a_{ni}A_{nj}=0\quad(i\ne j).
+\]
+这样得到了下述推论．
+
+\begin{LACorollary}{laCh01CorOtherRow}
+行列式某一行（列）的元素与另一行（列）的对应元素的代数余子式乘积之和等于零．即
+\[
+a_{i1}A_{j1}+a_{i2}A_{j2}+\cdots+a_{in}A_{jn}=0,\quad i\ne j
+\]
+\noindent 或
+\[
+a_{1i}A_{1j}+a_{2i}A_{2j}+\cdots+a_{ni}A_{nj}=0,\quad i\ne j.
+\]
+\end{LACorollary}
+
+综合\LARef{laCh01TheoremExpansion}{定理 \(2\)} 及其\LARef{laCh01CorOtherRow}{推论}，有关于代数余子式的重要性质：
+\[
+\sum_{k=1}^n a_{ki}A_{kj}=
+\begin{cases}
+D,&\text{当 }i=j,\\
+0,&\text{当 }i\ne j
+\end{cases}
+\]
+\noindent 或
+\[
+\sum_{k=1}^n a_{ik}A_{jk}=
+\begin{cases}
+D,&\text{当 }i=j,\\
+0,&\text{当 }i\ne j.
+\end{cases}
+\]
+
+\begin{LAExample}{laCh01Ex13}
+设
+\[
+D=\begin{vmatrix}
+3&-5&2&1\\ 1&1&0&-5\\ -1&3&1&3\\ 2&-4&-1&-3
+\end{vmatrix},
+\]
+\noindent \(D\) 的 \((i,j)\) 元的余子式和代数余子式依次记作 \(M_{ij}\) 和 \(A_{ij}\)，求
+\[
+A_{11}+A_{12}+A_{13}+A_{14}\text{ 及 } M_{11}+M_{21}+M_{31}+M_{41}.
+\]
+\begin{LASolution}
+按\eqref{laCh01EqReplaceRow}式可知 \(A_{11}+A_{12}+A_{13}+A_{14}\) 等于用 \(1,1,1,1\) 代替 \(D\) 的第 \(1\) 行所得的行列式，即
+\[
+\begin{aligned}
+&A_{11}+A_{12}+A_{13}+A_{14}\\
+={}&\LAChapterOneHighlightedDet{\begin{vmatrix}
+1&1&1&1\\1&1&0&-5\\ -1&3&1&3\\2&-4&-1&-3
+\end{vmatrix}}{.07}{.745}{.96}{.975}
+\LAAnnotatedEquals[r_3-r_1]{r_4+r_3}
+\begin{vmatrix}1&1&1&1\\1&1&0&-5\\-2&2&0&2\\1&-1&0&0\end{vmatrix}\\
+={}&\begin{vmatrix}1&1&-5\\-2&2&2\\1&-1&0\end{vmatrix}
+\LAAnnotatedEquals{c_2+c_1}
+\begin{vmatrix}1&2&-5\\-2&0&2\\1&0&0\end{vmatrix}
+=\begin{vmatrix}2&-5\\0&2\end{vmatrix}=4.
+\end{aligned}
+\]
+按\eqref{laCh01EqReplaceCol}式可知
+\[
+M_{11}+M_{21}+M_{31}+M_{41}=A_{11}-A_{21}+A_{31}-A_{41}
+\]

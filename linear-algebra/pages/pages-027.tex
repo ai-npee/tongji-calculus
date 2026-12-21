@@ -1,0 +1,84 @@
+% Source page: pages-027
+\noindent 有如下几个有用的矩阵：
+\[
+\bm A=(a_{ij}),\ 
+\bm x=\begin{pmatrix}x_1\\x_2\\\vdots\\x_n\end{pmatrix},\ 
+\bm b=\begin{pmatrix}b_1\\b_2\\\vdots\\b_m\end{pmatrix},\ 
+\bm B=\begin{pmatrix}
+a_{11}&a_{12}&\cdots&a_{1n}&b_1\\
+a_{21}&a_{22}&\cdots&a_{2n}&b_2\\
+\vdots&\vdots&&\vdots&\vdots\\
+a_{m1}&a_{m2}&\cdots&a_{mn}&b_m
+\end{pmatrix},
+\]
+\noindent 其中 \(\bm A\) 称为\LATerm{系数矩阵}，\(\bm x\) 称为\LATerm{未知数矩阵}，\(\bm b\) 称为\LATerm{常数项矩阵}，\(\bm B\) 称为\LATerm{增广矩阵}．
+\end{LAExample}
+
+矩阵的应用非常广泛，下面再举几例．
+
+\begin{LAExample}{laCh02Ex02}
+某厂向三个商店（编号 \(1,2,3\)）发送四种产品（编号 Ⅰ，Ⅱ，Ⅲ，Ⅳ）的数量可列成矩阵
+\newlength{\LAChTwoMarketCell}
+\begingroup
+\settowidth{\LAChTwoMarketCell}{\(a_{11}\)}
+\[
+\begin{array}{@{}r@{}c@{\quad}c@{}}
+ &\raisebox{-.42\baselineskip}{商店}&\text{产品}\\
+ &&\begin{matrix}
+ \makebox[\LAChTwoMarketCell][c]{Ⅰ}&\makebox[\LAChTwoMarketCell][c]{Ⅱ}&
+ \makebox[\LAChTwoMarketCell][c]{Ⅲ}&\makebox[\LAChTwoMarketCell][c]{Ⅳ}
+ \end{matrix}\phantom{,}\\
+ \bm A={}&\begin{array}{c}1\\2\\3\end{array}&
+ \begin{pmatrix}a_{11}&a_{12}&a_{13}&a_{14}\\a_{21}&a_{22}&a_{23}&a_{24}\\
+ a_{31}&a_{32}&a_{33}&a_{34}\end{pmatrix},
+\end{array}
+\]
+\endgroup
+\noindent 其中 \(a_{ij}\) 为工厂向第 \(i\) 家商店发送第 \(j\) 种产品的数量．
+
+这四种产品的单价及单件质量也可列成矩阵
+\begingroup
+\settowidth{\LAChTwoMarketCell}{单件质量}
+\[
+\begin{array}{@{}r@{}c@{\quad}c@{}}
+&\text{产品}&\begin{matrix}\makebox[\LAChTwoMarketCell][c]{单价}&
+\makebox[\LAChTwoMarketCell][c]{单件质量}\end{matrix}\phantom{,}\\
+\bm B={}&\begin{array}{c}\text{Ⅰ}\\\text{Ⅱ}\\\text{Ⅲ}\\\text{Ⅳ}\end{array}&
+\begin{pmatrix}
+\mathmakebox[\LAChTwoMarketCell]{b_{11}}&\mathmakebox[\LAChTwoMarketCell]{b_{12}}\\
+b_{21}&b_{22}\\b_{31}&b_{32}\\b_{41}&b_{42}
+\end{pmatrix},
+\end{array}
+\]
+\endgroup
+\noindent 其中 \(b_{i1}\) 为第 \(i\) 种产品的单价，\(b_{i2}\) 为第 \(i\) 种产品的单件质量．
+\end{LAExample}
+
+\begin{wrapfigure}[7]{r}{.245\linewidth}
+  \centering
+  \input{pages/figures/figure-027-021}
+  \captionsetup{labelsep=none}\caption{}\label{laFigCh02Routes}
+\end{wrapfigure}
+\begin{LAExample}{laCh02Ex03}
+四个城市间的单向航线如\LARef{laFigCh02Routes}{图~\ref*{laFigCh02Routes}} 所示．若令
+\[
+a_{ij}=\begin{cases}
+1,&\text{从 \(i\) 市到 \(j\) 市有 \(1\) 条单向航线，}\\
+0,&\text{从 \(i\) 市到 \(j\) 市没有单向航线，}
+\end{cases}
+\]
+\noindent 则\LARef{laFigCh02Routes}{图~\ref*{laFigCh02Routes}} 可用矩阵表示为
+\[
+\bm A=(a_{ij})=
+\begin{pmatrix}
+0&1&1&1\\
+1&0&0&0\\
+0&1&0&0\\
+1&0&1&0
+\end{pmatrix}.
+\]
+一般地，若干个点之间的单向通道都可用这样的矩阵表示．
+\end{LAExample}
+
+\begin{LAExample}{laCh02Ex04}
+\(n\) 个变量 \(x_1,x_2,\dots,x_n\) 与 \(m\) 个变量 \(y_1,y_2,\dots,y_m\) 之间的关系式

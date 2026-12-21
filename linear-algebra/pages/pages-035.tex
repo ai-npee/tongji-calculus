@@ -1,0 +1,38 @@
+%! source: pages-035
+\noindent 利用矩阵乘法可写成矩阵形式
+\begin{LAStarEquation}{laCh02EqGeneralVector}{1'}
+  \LAV A_{m\times n}\LAV x_{n\times1}=\LAV b_{m\times1},
+\end{LAStarEquation}
+\noindent 其中 \(\LAV A=(a_{ij})\) 为系数矩阵，\(\LAV x=\LACol{x_1\\x_2\\\vdots\\x_n}\) 为未知数矩阵，\(\LAV b=\LACol{b_1\\b_2\\\vdots\\b_m}\) 为常数项矩阵。特别当 \(\LAV b=\LAV 0\) 时得到 \(m\) 个方程的 \(n\) 元齐次线性方程组的矩阵形式
+\[
+  \LAV A_{m\times n}\LAV x_{n\times1}=\LAV 0_{m\times1}.
+\]
+
+又，上节\LARef{laCh02Ex04}{例4}中的线性变换
+\begin{LARepeatedEquation}{laCh02EqLinearTransformation}{3}
+ \LASystem{y_1&=a_{11}x_1+a_{12}x_2+\cdots+a_{1n}x_n,\\
+  y_2&=a_{21}x_1+a_{22}x_2+\cdots+a_{2n}x_n,\\
+  \cdots\cdots\cdots\cdots&\\
+  y_m&=a_{m1}x_1+a_{m2}x_2+\cdots+a_{mn}x_n,}
+\end{LARepeatedEquation}
+\noindent 利用矩阵的乘法，可记作
+\begin{LAStarEquation}{laCh02EqLinearVector}{3'}
+  \LAV y=\LAV A\LAV x,
+\end{LAStarEquation}
+\noindent 其中
+\[
+  \LAV A=(a_{ij}),\quad\LAV x=\LACol{x_1\\x_2\\\vdots\\x_n},
+  \quad\LAV y=\LACol{y_1\\y_2\\\vdots\\y_m}.
+\]
+\noindent 这里，列向量（列矩阵）\(\LAV x\) 表示 \(n\) 个变量 \(x_1,x_2,\cdots,x_n\)，列向量 \(\LAV y\) 表示 \(m\) 个变量 \(y_1,y_2,\cdots,y_m\)。线性变换\LARef{laCh02EqLinearVector}{（\(3'\)）}把 \(\LAV x\) 变成 \(\LAV y\)，相当于用矩阵 \(\LAV A\) 去左乘 \(\LAV x\) 得到 \(\LAV y\)。
+
+例如，由\LARef{laSec0201}{2.1节}可知，用矩阵
+ \(\LAV A=\LAMat{\cos\varphi&-\sin\varphi\\\sin\varphi&\cos\varphi}\)
+ 左乘向量 \(\overrightarrow{OP}=\LACol{x\\y}\)，相当于把向量 \(\overrightarrow{OP}\) 按逆时针方向旋转 \(\varphi\) 角（参看\LARef{laFigCh02Rotation}{图2.3}）。进一步还可推知，用
+ \(\LAV A^n=\LAMat{\cos\varphi&-\sin\varphi\\\sin\varphi&\cos\varphi}^{n}\)
+ 左乘向量 \(\overrightarrow{OP}\)，相当于把向量 \(\overrightarrow{OP}\) 按逆时针方向旋转 \(n\) 个 \(\varphi\) 角，即旋转 \(n\varphi\) 角，而旋转 \(n\varphi\) 角的变换所对应的矩阵为
+ \(\LAMat{\cos n\varphi&-\sin n\varphi\\\sin n\varphi&\cos n\varphi}\)，亦即成立
+\[
+ \LAMat{\cos\varphi&-\sin\varphi\\\sin\varphi&\cos\varphi}^{n}
+ =\LAMat{\cos n\varphi&-\sin n\varphi\\\sin n\varphi&\cos n\varphi}.
+\]

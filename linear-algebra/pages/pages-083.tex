@@ -1,0 +1,52 @@
+% Source page: pages-083
+\[
+ \TJFMat b=\lambda_1\TJFMat a_1+\lambda_2\TJFMat a_2+\cdots+\lambda_m\TJFMat a_m,
+\]
+\noindent 则向量 \(\TJFMat b\) 是向量组 \(A\) 的线性组合，这时称\LATerm{向量 \(\TJFMat b\) 能由向量组 \(A\) 线性表示}。
+\end{LADefinition}
+
+向量 \(\TJFMat b\) 能由向量组 \(A\) 线性表示，也就是方程组
+\[
+ x_1\TJFMat a_1+x_2\TJFMat a_2+\cdots+x_m\TJFMat a_m=\TJFMat b
+\]
+\noindent 有解。由上章\LARef{laCh03Thm05}{定理 5}，立即可得
+
+\begin{LATheorem}{th04s01t01}
+向量 \(\TJFMat b\) 能由向量组 \(A:\TJFMat a_1,\TJFMat a_2,\dots,\TJFMat a_m\) 线性表示的充分必要条件是矩阵
+\(\TJFMat A=(\TJFMat a_1,\TJFMat a_2,\dots,\TJFMat a_m)\) 的秩等于矩阵
+\(\TJFMat B=(\TJFMat a_1,\TJFMat a_2,\dots,\TJFMat a_m,\TJFMat b)\) 的秩。
+\end{LATheorem}
+
+\begin{LADefinition}{def04s01d03}
+设有两个向量组 \(A:\TJFMat a_1,\TJFMat a_2,\dots,\TJFMat a_m\) 及 \(B:\TJFMat b_1,\TJFMat b_2,\dots,\TJFMat b_l\)，若 \(B\) 组中的每个向量都能由向量组 \(A\) 线性表示，则称\LATerm{向量组 \(B\) 能由向量组 \(A\) 线性表示}。若向量组 \(A\) 与向量组 \(B\) 能相互线性表示，则称这两个\LATerm{向量组等价}。
+\end{LADefinition}
+
+把向量组 \(A\) 和 \(B\) 所构成的矩阵依次记作 \(\TJFMat A=(\TJFMat a_1,\TJFMat a_2,\dots,\TJFMat a_m)\) 和
+\(\TJFMat B=(\TJFMat b_1,\TJFMat b_2,\dots,\TJFMat b_l)\)，向量组 \(B\) 能由向量组 \(A\) 线性表示，即对每个向量 \(\TJFMat b_j\ (j=1,2,\dots,l)\) 存在数 \(k_{1j},k_{2j},\dots,k_{mj}\)，使
+\[
+ \TJFMat b_j=k_{1j}\TJFMat a_1+k_{2j}\TJFMat a_2+\cdots+k_{mj}\TJFMat a_m
+ =(\TJFMat a_1,\TJFMat a_2,\dots,\TJFMat a_m)\begin{pmatrix}k_{1j}\\k_{2j}\\\vdots\\k_{mj}\end{pmatrix},
+\]
+\noindent 从而
+\[
+ (\TJFMat b_1,\TJFMat b_2,\dots,\TJFMat b_l)=(\TJFMat a_1,\TJFMat a_2,\dots,\TJFMat a_m)
+ \begin{pmatrix}
+  k_{11}&k_{12}&\cdots&k_{1l}\\
+  k_{21}&k_{22}&\cdots&k_{2l}\\
+  \vdots&\vdots&&\vdots\\
+  k_{m1}&k_{m2}&\cdots&k_{ml}
+ \end{pmatrix},
+\]
+\noindent 这里，矩阵 \(\TJFMat K_{m\times l}=(k_{ij})\) 称为这一线性表示的系数矩阵。
+
+由此可知，若 \(\TJFMat C_{m\times n}=\TJFMat A_{m\times l}\TJFMat B_{l\times n}\)，则矩阵 \(\TJFMat C\) 的列向量组能由矩阵 \(\TJFMat A\) 的列向量组线性表示，\(\TJFMat B\) 为这一表示的系数矩阵：
+\[
+ (\TJFMat c_1,\TJFMat c_2,\dots,\TJFMat c_n)=(\TJFMat a_1,\TJFMat a_2,\dots,\TJFMat a_l)
+ \begin{pmatrix}
+  b_{11}&b_{12}&\cdots&b_{1n}\\
+  b_{21}&b_{22}&\cdots&b_{2n}\\
+  \vdots&\vdots&&\vdots\\
+  b_{l1}&b_{l2}&\cdots&b_{ln}
+ \end{pmatrix};
+\]
+\noindent 同时，\(\TJFMat C\) 的行向量组能由 \(\TJFMat B\) 的行向量组线性表示，\(\TJFMat A\) 为这一表示的系数矩阵：

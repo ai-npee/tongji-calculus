@@ -1,0 +1,53 @@
+%! source: pages-122
+\noindent 的特征值和特征向量。
+\begin{LASolution}[sol05s02e06]
+\(\LAV A\) 的特征多项式为
+\[
+  \lvert\LAV A-\lambda\LAV E\rvert
+  =\begin{vmatrix}-1-\lambda&1&0\\-4&3-\lambda&0\\1&0&2-\lambda\end{vmatrix}
+  =(2-\lambda)(1-\lambda)^2,
+\]
+\noindent 所以 \(\LAV A\) 的特征值为 \(\lambda_1=2,\lambda_2=\lambda_3=1\)。
+
+当 \(\lambda_1=2\) 时，解方程 \((\LAV A-2\LAV E)\LAV x=\LAV 0\)。由
+\[
+  \LAV A-2\LAV E=\LAMat{-3&1&0\\-4&1&0\\1&0&0}
+       \LARowOp{r}\LAMat{1&0&0\\0&1&0\\0&0&0},
+\]
+\noindent 得基础解系
+\[
+  \LAV p_1=\LACol{0\\0\\1},
+\]
+\noindent 所以 \(k\LAV p_1\)（\(k\ne 0\)）是对应于 \(\lambda_1=2\) 的全部特征向量。
+
+当 \(\lambda_2=\lambda_3=1\) 时，解方程 \((\LAV A-\LAV E)\LAV x=\LAV 0\)。由
+\[
+  \LAV A-\LAV E=\LAMat{-2&1&0\\-4&2&0\\1&0&1}
+       \LARowOp{r}\LAMat{1&0&1\\0&1&2\\0&0&0},
+\]
+\noindent 得基础解系
+\[
+  \LAV p_2=\LACol{-1\\-2\\1},
+\]
+\noindent 所以 \(k\LAV p_2\)（\(k\ne0\)）是对应于 \(\lambda_2=\lambda_3=1\) 的全部特征向量。
+\end{LASolution}
+\end{LAExample}
+
+\begin{LAExample}{ex05s02e07}
+设 \(\lambda\) 是方阵 \(\LAV A\) 的特征值，证明
+\begin{LAParts}
+\item \(\lambda^2\) 是 \(\LAV A^2\) 的特征值；
+\item 当 \(\LAV A\) 可逆时，\(\dfrac{1}{\lambda}\) 是 \(\LAV A^{-1}\) 的特征值。
+\end{LAParts}
+\begin{LAProof}[sol05s02e07]
+因 \(\lambda\) 是 \(\LAV A\) 的特征值，故有 \(\LAV p\ne\LAV 0\) 使 \(\LAV A\LAV p=\lambda\LAV p\)。于是
+\begin{LAParts}
+\item 因为 \(\LAV A^2\LAV p=\LAV A(\LAV A\LAV p)=\LAV A(\lambda\LAV p)=\lambda(\LAV A\LAV p)=\lambda^2\LAV p\)，所以 \(\lambda^2\) 是 \(\LAV A^2\) 的特征值。
+\item 当 \(\LAV A\) 可逆时，由 \(\LAV A\LAV p=\lambda\LAV p\)，有 \(\LAV p=\lambda\LAV A^{-1}\LAV p\)，因 \(\LAV p\ne\LAV 0\)，知 \(\lambda\ne0\)，故
+\[
+  \LAV A^{-1}\LAV p=\frac{1}{\lambda}\LAV p,
+\]
+\end{LAParts}
+\noindent 所以 \(\dfrac{1}{\lambda}\) 是 \(\LAV A^{-1}\) 的特征值。
+\end{LAProof}
+\end{LAExample}

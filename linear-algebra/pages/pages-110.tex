@@ -1,0 +1,88 @@
+%! source: pages-110
+\[
+  A:\ \LAV a_1=\LACol{0\\1\\1},\LAV a_2=\LACol{1\\1\\0}
+  \,;\quad B:\ \LAV b_1=\LACol{-1\\0\\1},\LAV b_2=\LACol{1\\2\\1},
+  \LAV b_3=\LACol{3\\2\\-1},
+\]
+\noindent 证明向量组 \(A\) 与向量组 \(B\) 等价。
+\end{LAExercise}
+
+\begin{LAExercise}{ex_ch04_q03}
+判定下列向量组是线性相关还是线性无关：
+\par\indent
+\begin{LAInlineParts}
+\LAInlinePart{\(\LACol{-1\\3\\1},\LACol{2\\1\\0},\LACol{1\\4\\1}\)；}\qquad
+\LAInlinePart{\(\LACol{2\\3\\0},\LACol{-1\\4\\0},\LACol{0\\0\\2}\)。}
+\end{LAInlineParts}
+\end{LAExercise}
+
+\begin{LAExercise}{ex_ch04_q04}
+问 \(a\) 取什么值时下列向量组线性相关？
+\[
+  \LAV a_1=\LACol{a\\1\\1},\quad
+  \LAV a_2=\LACol{1\\a\\-1},\quad
+  \LAV a_3=\LACol{1\\-1\\a}.
+\]
+\end{LAExercise}
+
+\begin{LAExercise}{ex_ch04_q05}
+设矩阵 \(\LAV A=\LAV a\LAV a^{\mathrm T}+\LAV b\LAV b^{\mathrm T}\)，这里 \(\LAV a,\LAV b\) 为 \(n\) 维列向量。证明：
+\begin{LAParts}
+\item \(R(\LAV A)\leqslant 2\)；
+\item 当 \(\LAV a,\LAV b\) 线性相关时，\(R(\LAV A)\leqslant 1\)。
+\end{LAParts}
+\end{LAExercise}
+
+\begin{LAExercise}{ex_ch04_q06}
+设 \(\LAV a_1,\LAV a_2\) 线性无关，\(\LAV a_1+\LAV b,\LAV a_2+\LAV b\) 线性相关，求向量 \(\LAV b\) 用 \(\LAV a_1,\LAV a_2\) 线性表示的表示式。
+\end{LAExercise}
+
+\begin{LAExercise}{ex_ch04_q07}
+设 \(\LAV a_1,\LAV a_2\) 线性相关，\(\LAV b_1,\LAV b_2\) 也线性相关，问 \(\LAV a_1+\LAV b_1,\LAV a_2+\LAV b_2\) 是否一定线性相关？试举例说明之。
+\end{LAExercise}
+
+\begin{LAExercise}{ex_ch04_q08}
+举例说明下列各命题是错误的：
+\begin{LAParts}
+\item 若向量组 \(\LAV a_1,\LAV a_2,\cdots,\LAV a_m\) 是线性相关的，则 \(\LAV a_1\) 可由 \(\LAV a_2,\cdots,\LAV a_m\) 线性表示；
+\item 若有不全为 \(0\) 的数 \(\lambda_1,\lambda_2,\cdots,\lambda_m\)，使
+\[
+  \lambda_1\LAV a_1+\cdots+\lambda_m\LAV a_m+
+  \lambda_1\LAV b_1+\cdots+\lambda_m\LAV b_m=\LAV 0
+\]
+\noindent 成立，则 \(\LAV a_1,\cdots,\LAV a_m\) 线性相关，\(\LAV b_1,\cdots,\LAV b_m\) 亦线性相关；
+\item 若只有当 \(\lambda_1,\cdots,\lambda_m\) 全为 \(0\) 时，等式
+\[
+  \lambda_1\LAV a_1+\cdots+\lambda_m\LAV a_m+
+  \lambda_1\LAV b_1+\cdots+\lambda_m\LAV b_m=\LAV 0
+\]
+\noindent 才能成立，则 \(\LAV a_1,\cdots,\LAV a_m\) 线性无关，\(\LAV b_1,\cdots,\LAV b_m\) 亦线性无关；
+\item 若 \(\LAV a_1,\cdots,\LAV a_m\) 线性相关，\(\LAV b_1,\cdots,\LAV b_m\) 亦线性相关，则有不全为 \(0\) 的数 \(\lambda_1,\cdots,\lambda_m\)，使
+\[
+  \lambda_1\LAV a_1+\cdots+\lambda_m\LAV a_m=\LAV 0,\ 
+  \lambda_1\LAV b_1+\cdots+\lambda_m\LAV b_m=\LAV 0
+\]
+\noindent 同时成立。
+\end{LAParts}
+\end{LAExercise}
+
+\begin{LAExercise}{ex_ch04_q09}
+设 \(\LAV b_1=\LAV a_1+\LAV a_2,\LAV b_2=\LAV a_2+\LAV a_3,
+ \LAV b_3=\LAV a_3+\LAV a_4,\LAV b_4=\LAV a_4+\LAV a_1\)，证明向量组 \(\LAV b_1,\LAV b_2,\LAV b_3,\LAV b_4\) 线性相关。
+\end{LAExercise}
+
+\begin{LAExercise}{ex_ch04_q10}
+设 \(\LAV b_1=\LAV a_1,\LAV b_2=\LAV a_1+\LAV a_2,\cdots,\LAV b_r=\LAV a_1+\LAV a_2+\cdots+\LAV a_r\)，且向量组 \(\LAV a_1,\LAV a_2,\cdots,\LAV a_r\) 线性无关，证明向量组 \(\LAV b_1,\LAV b_2,\cdots,\LAV b_r\) 线性无关。
+\end{LAExercise}
+
+\begin{LAExercise}{ex_ch04_q11}
+设向量组 \(\LAV a_1,\LAV a_2,\LAV a_3\) 线性无关，判断向量组 \(\LAV b_1,\LAV b_2,\LAV b_3\) 的线性相关性：
+\begin{LAParts}
+\item \(\LAV b_1=\LAV a_1+\LAV a_2,\LAV b_2=2\LAV a_2+3\LAV a_3,\LAV b_3=5\LAV a_1+3\LAV a_2\)；
+\item \(\LAV b_1=\LAV a_1+2\LAV a_2+3\LAV a_3,\LAV b_2=2\LAV a_1+2\LAV a_2+4\LAV a_3,\LAV b_3=3\LAV a_1+\LAV a_2+3\LAV a_3\)；
+\item \(\LAV b_1=\LAV a_1-\LAV a_2,\LAV b_2=2\LAV a_2+\LAV a_3,\LAV b_3=\LAV a_1+\LAV a_2+\LAV a_3\)。
+\end{LAParts}
+\end{LAExercise}
+
+\begin{LAExercise}{ex_ch04_q12}
+设向量组 \(B:\LAV b_1,\cdots,\LAV b_r\) 能由向量组 \(A:\LAV a_1,\cdots,\LAV a_s\) 线性表示为

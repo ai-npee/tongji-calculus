@@ -1,0 +1,40 @@
+% 原印148，物理160；首先续同构句，末真实开放定理2的证明。
+\LEBodyPage
+\noindent 可知线性空间的结构完全被它的维数所决定．
+
+同构的概念除向量一一对应外，主要是保持线性运算的对应关系．因此，\(V_n\) 中的抽象的线性运算就可转化为 \(\LEreal^n\) 中的线性运算，并且 \(\LEreal^n\) 中凡是只涉及线性运算的性质就都适用于 \(V_n\)．但 \(\LEreal^n\) 中超出线性运算的性质，在 \(V_n\) 中就不一定具备，例如 \(\LEreal^n\) 中的内积概念在 \(V_n\) 中就不一定有意义．
+
+\LASection{基变换与坐标变换}{laSec0603}
+由\LARef{laCh06Ex06}{例6}可见，同一向量在不同的基中有不同的坐标，那么，不同的基与不同的坐标之间有怎样的关系呢？
+
+设 \(\LEv\alpha_1,\cdots,\LEv\alpha_n\) 及 \(\LEv\beta_1,\cdots,\LEv\beta_n\) 是线性空间 \(V_n\) 中的两个基，
+\begin{equation}\label{laCh06Eq01}
+ \left\{\begin{aligned}
+ \LEv\beta_1&=p_{11}\LEv\alpha_1+p_{21}\LEv\alpha_2+\cdots+p_{n1}\LEv\alpha_n,\\
+ \LEv\beta_2&=p_{12}\LEv\alpha_1+p_{22}\LEv\alpha_2+\cdots+p_{n2}\LEv\alpha_n,\\
+ &\hspace{-1.05em}\cdots\cdots\\
+ \LEv\beta_n&=p_{1n}\LEv\alpha_1+p_{2n}\LEv\alpha_2+\cdots+p_{nn}\LEv\alpha_n,
+ \end{aligned}\right.
+\end{equation}
+把 \(\LEv\alpha_1,\LEv\alpha_2,\cdots,\LEv\alpha_n\) 这 \(n\) 个有序向量记作 \((\LEv\alpha_1,\LEv\alpha_2,\cdots,\LEv\alpha_n)\)，记 \(n\) 阶矩阵 \(\LEv P=(p_{ij})\)，利用向量和矩阵的形式，\eqref{laCh06Eq01}式可表示为
+\begin{equation}\label{laCh06Eq02}
+ (\LEv\beta_1,\LEv\beta_2,\cdots,\LEv\beta_n)
+  =(\LEv\alpha_1,\LEv\alpha_2,\cdots,\LEv\alpha_n)\LEv P.
+\end{equation}
+\eqref{laCh06Eq01}式或\eqref{laCh06Eq02}式称为\LATerm{基变换公式}，矩阵 \(\LEv P\) 称为由基 \(\LEv\alpha_1,\LEv\alpha_2,\cdots,\LEv\alpha_n\) 到基 \(\LEv\beta_1,\LEv\beta_2,\cdots,\LEv\beta_n\) 的\LATerm{过渡矩阵}．由于 \(\LEv\beta_1,\LEv\beta_2,\cdots,\LEv\beta_n\) 线性无关，故过渡矩阵 \(\LEv P\) 可逆．
+\begin{LATheorem}{laCh06Thm02}
+设 \(V_n\) 中的向量 \(\LEv\alpha\) 在基 \(\LEv\alpha_1,\LEv\alpha_2,\cdots,\LEv\alpha_n\) 中的坐标为 \((x_1,x_2,\cdots,x_n)^{\LEt}\)，在基 \(\LEv\beta_1,\LEv\beta_2,\cdots,\LEv\beta_n\) 中的坐标为 \((x'_1,x'_2,\cdots,x'_n)^{\LEt}\)．若两个基满足关系式\eqref{laCh06Eq02}，则有\par\noindent\LATerm{坐标变换公式}
+\begin{equation}\label{laCh06Eq03}
+ \LEcol{x_1\\x_2\\\vdots\\x_n}
+ =\LEv P\LEcol{x'_1\\x'_2\\\vdots\\x'_n},
+ \quad\text{或}\quad
+ \LEcol{x'_1\\x'_2\\\vdots\\x'_n}
+ =\LEv P^{-1}\LEcol{x_1\\x_2\\\vdots\\x_n}.
+\end{equation}
+\end{LATheorem}
+\begin{LAProof}[laCh06ProofThm02]
+因
+\[
+ (\LEv\alpha_1,\LEv\alpha_2,\cdots,\LEv\alpha_n)\LEcol{x_1\\x_2\\\vdots\\x_n}
+  =\LEv\alpha=(\LEv\beta_1,\LEv\beta_2,\cdots,\LEv\beta_n)\LEcol{x'_1\\x'_2\\\vdots\\x'_n}
+\]

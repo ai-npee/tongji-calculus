@@ -1,0 +1,46 @@
+% Source page: pages-058
+\[
+ \begin{aligned}
+  &\text{若 }(A)\xrightarrow{\TJFVarCircle{i}\leftrightarrow\TJFVarCircle{j}}(B),
+  &&\text{则 }(B)\xrightarrow{\TJFVarCircle{i}\leftrightarrow\TJFVarCircle{j}}(A);\\
+  &\text{若 }(A)\xrightarrow{\TJFVarCircle{i}\times k}(B),
+  &&\text{则 }(B)\xrightarrow{\TJFVarCircle{i}\div k}(A);\\
+  &\text{若 }(A)\xrightarrow{\TJFVarCircle{i}+k\TJFVarCircle{j}}(B),
+  &&\text{则 }(B)\xrightarrow{\TJFVarCircle{i}-k\TJFVarCircle{j}}(A).
+ \end{aligned}
+\]
+因此变换前的方程组与变换后的方程组是同解的，这三种变换都是方程组的同解变换，所以最后求得的解\eqref{laCh03Eq02}是方程组\eqref{laCh03Eq01}的全部解。
+\end{LASolution}
+\end{LAIntroExample}
+
+在上述变换过程中，实际上只对方程组的系数和常数进行运算，未知数并未参与运算。因此，如果记方程组\eqref{laCh03Eq01}的增广矩阵为
+\[
+ \TJFMat B=(\TJFMat A,\TJFMat b)
+ =\begin{pmatrix}2&-1&-1&1&2\\1&1&-2&1&4\\4&-6&2&-2&4\\3&6&-9&7&9\end{pmatrix},
+\]
+\noindent 那么上述对方程组的变换完全可以转换为对矩阵 \(\TJFMat B\) 的变换。把方程组的上述三种同解变换移植到矩阵上，就得到矩阵的三种初等变换。
+
+\begin{LADefinition}{laCh03Def01}
+下面三种变换称为矩阵的\LATerm{初等行变换}：
+\begin{LAObservations}
+\item 对换两行（对换 \(i,j\) 两行，记作 \(r_i\leftrightarrow r_j\)）；
+\item 以数 \(k\ne0\) 乘某一行中的所有元（第 \(i\) 行乘 \(k\)，记作 \(r_i\times k\)）；
+\item 把某一行所有元的 \(k\) 倍加到另一行对应的元上去（第 \(j\) 行的 \(k\) 倍加到第 \(i\) 行上，记作 \(r_i+kr_j\)）。
+\end{LAObservations}
+把定义中的“行”换成“列”，即得矩阵的\LATerm{初等列变换}的定义（所用记号是把“\(r\)”换成“\(c\)”）。
+
+矩阵的初等行变换与初等列变换，统称\LATerm{初等变换}。
+\end{LADefinition}
+
+显然，三种初等变换都是可逆的，且其逆变换是同一类型的初等变换；变换 \(r_i\leftrightarrow r_j\) 的逆变换就是其本身；变换 \(r_i\times k\) 的逆变换为 \(r_i\times\left(\dfrac1k\right)\)（或记作 \(r_i\div k\)）；变换 \(r_i+kr_j\) 的逆变换为 \(r_i+(-k)r_j\)（或记作 \(r_i-kr_j\)）。
+
+如果矩阵 \(\TJFMat A\) 经有限次初等行变换变成矩阵 \(\TJFMat B\)，就称\LATerm{矩阵 \(\TJFMat A\) 与 \(\TJFMat B\) 行等价}，记作
+\(\TJFMat A\overset{r}{\sim}\TJFMat B\)；如果矩阵 \(\TJFMat A\) 经有限次初等列变换变成矩阵 \(\TJFMat B\)，就称\LATerm{矩阵 \(\TJFMat A\) 与 \(\TJFMat B\) 列等价}，记作
+\(\TJFMat A\overset{c}{\sim}\TJFMat B\)；如果矩阵 \(\TJFMat A\) 经有限次初等变换变成矩阵 \(\TJFMat B\)，就称\LATerm{矩阵 \(\TJFMat A\) 与 \(\TJFMat B\) 等价}，记作 \(\TJFMat A\sim\TJFMat B\)。
+
+矩阵之间的等价关系具有下列性质：
+\begin{LAObservations}
+\item \textbf{反身性}\quad \(\TJFMat A\sim\TJFMat A\)；
+\item \textbf{对称性}\quad 若 \(\TJFMat A\sim\TJFMat B\)，则 \(\TJFMat B\sim\TJFMat A\)；
+\item \textbf{传递性}\quad 若 \(\TJFMat A\sim\TJFMat B,\TJFMat B\sim\TJFMat C\)，则 \(\TJFMat A\sim\TJFMat C\)。
+\end{LAObservations}

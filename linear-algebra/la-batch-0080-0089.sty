@@ -1,0 +1,10 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{la-batch-0080-0089}[2026/12/22 Tongji chapter four numbered proof alternatives]
+\RequirePackage{la-batch-0070-0079}
+\newcounter{TJIproof}
+\newcommand\TJIProofsStart{\setcounter{TJIproof}{0}}
+\NewDocumentEnvironment{TJIProofVariant}{m}{%
+ \stepcounter{TJIproof}%
+ \begin{LAProof}[#1][证\enspace\arabic{TJIproof}]%
+}{\end{LAProof}}
+\endinput

@@ -1,0 +1,73 @@
+% Source page: pages-017
+\noindent 再把第 \(j\) 列依次与第 \(j-1\) 列、第 \(j-2\) 列……第 \(1\) 列对换，这样数 \(a_{ij}\) 就换成 \((1,1)\) 元，对换的次数为 \(j-1\)．总之，经 \(i+j-2\) 次对换，把数 \(a_{ij}\) 换成 \((1,1)\) 元，所得的行列式 \(D_1=(-1)^{i+j-2}D=(-1)^{i+j}D\)，而 \(D_1\) 中 \((1,1)\) 元的余子式就是 \(D\) 中 \((i,j)\) 元的余子式 \(M_{ij}\)．
+
+由于 \(D_1\) 的 \((1,1)\) 元为 \(a_{ij}\)，第 \(1\) 行其余元素都为 \(0\)，利用前面的结果，有
+\[
+D_1=a_{ij}M_{ij},
+\]
+\noindent 于是
+\[
+D=(-1)^{i+j}D_1=(-1)^{i+j}a_{ij}M_{ij}=a_{ij}A_{ij}.
+\]
+\end{LAProof}
+
+\begin{LATheorem}{laCh01TheoremExpansion}
+行列式等于它的任一行（列）的各元素与其对应的代数余子式乘积之和，即
+\[
+D=a_{i1}A_{i1}+a_{i2}A_{i2}+\cdots+a_{in}A_{in}\qquad(i=1,2,\dots,n)
+\]
+\noindent 或
+\[
+D=a_{1j}A_{1j}+a_{2j}A_{2j}+\cdots+a_{nj}A_{nj}\qquad(j=1,2,\dots,n).
+\]
+\end{LATheorem}
+\begin{LAProof}
+\begingroup
+\setlength{\arraycolsep}{3.25pt}
+\[
+\begin{aligned}
+D&=\begin{vmatrix}
+a_{11}&a_{12}&\cdots&a_{1n}\\
+\vdots&\vdots&&\vdots\\
+a_{i1}+0+\cdots+0&0+a_{i2}+\cdots+0&\cdots&0+\cdots+0+a_{in}\\
+\vdots&\vdots&&\vdots\\
+a_{n1}&a_{n2}&\cdots&a_{nn}
+\end{vmatrix}\\
+&=\begin{vmatrix}
+a_{11}&a_{12}&\cdots&a_{1n}\\ \vdots&\vdots&&\vdots\\ a_{i1}&0&\cdots&0\\
+\vdots&\vdots&&\vdots\\a_{n1}&a_{n2}&\cdots&a_{nn}
+\end{vmatrix}
++\begin{vmatrix}
+a_{11}&a_{12}&\cdots&a_{1n}\\ \vdots&\vdots&&\vdots\\ 0&a_{i2}&\cdots&0\\
+\vdots&\vdots&&\vdots\\a_{n1}&a_{n2}&\cdots&a_{nn}
+\end{vmatrix}
++\cdots+
+\begin{vmatrix}
+a_{11}&a_{12}&\cdots&a_{1n}\\ \vdots&\vdots&&\vdots\\ 0&0&\cdots&a_{in}\\
+\vdots&\vdots&&\vdots\\a_{n1}&a_{n2}&\cdots&a_{nn}
+\end{vmatrix},
+\end{aligned}
+\]
+\endgroup
+\noindent 根据\LARef{laCh01LemmaExpansion}{引理}，即得
+\[
+D=a_{i1}A_{i1}+a_{i2}A_{i2}+\cdots+a_{in}A_{in}\qquad(i=1,2,\dots,n).
+\]
+类似地，若按列证明，可得
+\[
+D=a_{1j}A_{1j}+a_{2j}A_{2j}+\cdots+a_{nj}A_{nj}\qquad(j=1,2,\dots,n).
+\tag*{\text{证毕}}
+\]
+\end{LAProof}
+
+这个定理叫做\LATerm{行列式按行（列）展开法则}．利用这一法则并结合行列式的性质，可以简化行列式的计算．
+
+\NewDocumentEnvironment{LAFollowupExample}{m m m}{%
+  \par\addvspace{.20\baselineskip}%
+  \noindent\hspace*{\parindent}%
+  \LATarget{#2}{例#3（续）}%
+  \textbf{\LARef{#1}{例\enspace
+  \IfRefUndefinedExpandable{#1}{#3}{\ref*{#1}}（续）}}\hspace{.95em}\ignorespaces
+}{\par}
+\begin{LAFollowupExample}{laCh01Ex07}{laCh01Ex07Resume}{7}
+用行列式按行（列）展开法则计算\LARef{laCh01Ex07}{例 \(7\)} 中的行列式

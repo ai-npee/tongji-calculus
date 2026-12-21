@@ -1,0 +1,48 @@
+%! source: pages-108
+\noindent 因有 \(\LAV A\sim\LAV E\)，故 \(\LAV a_1,\LAV a_2,\LAV a_3\) 为 \(\mathbb R^3\) 的一个基，且
+\[
+  (\LAV b_1,\LAV b_2)=(\LAV a_1,\LAV a_2,\LAV a_3)
+  \LAMat{\dfrac23&\dfrac43\\\noalign{\vskip 2.7bp}-\dfrac23&1\\-1&\dfrac23},
+\]
+\noindent 即 \(\LAV b_1,\LAV b_2\) 在基 \(\LAV a_1,\LAV a_2,\LAV a_3\) 中的坐标依次为
+\[
+  \frac23,-\frac23,-1\quad\text{和}\quad\frac43,1,\frac23.
+\]
+\end{LASolution}
+\end{LAExample}
+
+\begin{LAExample}{ex04s05e25}
+在 \(\mathbb R^3\) 中取定一个基 \(\LAV a_1,\LAV a_2,\LAV a_3\)，再取一个新基 \(\LAV b_1,\LAV b_2,\LAV b_3\)，\linebreak[4]设 \(\LAV A=(\LAV a_1,\LAV a_2,\LAV a_3),\LAV B=(\LAV b_1,\LAV b_2,\LAV b_3)\)。求用 \(\LAV a_1,\LAV a_2,\LAV a_3\) 表示 \(\LAV b_1,\LAV b_2,\LAV b_3\) 的表示式（\LATerm{基变换公式}），并求向量在两个基中的坐标之间的关系式（\LATerm{坐标变换公式}）。
+\begin{LASolution}[sol04s05e25]
+因
+\[
+  (\LAV a_1,\LAV a_2,\LAV a_3)=(\LAV e_1,\LAV e_2,\LAV e_3)\LAV A,\quad
+  (\LAV e_1,\LAV e_2,\LAV e_3)=(\LAV a_1,\LAV a_2,\LAV a_3)\LAV A^{-1}.
+\]
+\noindent 故
+\[
+  (\LAV b_1,\LAV b_2,\LAV b_3)=(\LAV e_1,\LAV e_2,\LAV e_3)\LAV B
+  =(\LAV a_1,\LAV a_2,\LAV a_3)\LAV A^{-1}\LAV B,
+\]
+\noindent 即基变换公式为
+\[
+  (\LAV b_1,\LAV b_2,\LAV b_3)=(\LAV a_1,\LAV a_2,\LAV a_3)\LAV P,
+\]
+\noindent 其中表示式的系数矩阵 \(\LAV P=\LAV A^{-1}\LAV B\) 称为从旧基到新基的\LATerm{过渡矩阵}。
+
+设向量 \(\LAV x\) 在旧基和新基中的坐标分别为 \(y_1,y_2,y_3\) 和 \(z_1,z_2,z_3\)，即
+\[
+  \LAV x=(\LAV a_1,\LAV a_2,\LAV a_3)\LACol{y_1\\y_2\\y_3},\quad
+  \LAV x=(\LAV b_1,\LAV b_2,\LAV b_3)\LACol{z_1\\z_2\\z_3},
+\]
+\noindent 故 \(\LAV A\LACol{y_1\\y_2\\y_3}=\LAV B\LACol{z_1\\z_2\\z_3}\)，得
+\(\LACol{z_1\\z_2\\z_3}=\LAV B^{-1}\LAV A\LACol{y_1\\y_2\\y_3}\)，即
+\[
+  \LACol{z_1\\z_2\\z_3}=\LAV P^{-1}\LACol{y_1\\y_2\\y_3},
+\]
+\noindent 这就是从旧坐标到新坐标的坐标变换公式。
+\end{LASolution}
+\end{LAExample}
+
+\begin{LAExample}{ex04s05e26}
+设 \(\mathbb R^3\) 的两个基 I 和 II 为

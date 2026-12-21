@@ -1,0 +1,46 @@
+% Source page: pages-022
+\[
+\begin{alignedat}{2}
+\text{(1)}&\quad
+\begin{vmatrix}x+1&2&-1\\2&x+1&1\\-1&1&x+1\end{vmatrix}=0;
+&\qquad\text{(2)}&\quad
+\begin{vmatrix}1&1&1&1\\x&a&b&c\\x^2&a^2&b^2&c^2\\x^3&a^3&b^3&c^3\end{vmatrix}=0,
+\end{alignedat}
+\]
+\noindent 其中 \(a,b,c\) 互不相等．
+\end{LAExercise}
+
+\begin{LAExercise}{ex_ch01_q06}
+证明：
+\begin{LAParts}
+\item \(\begin{vmatrix}a^2&ab&b^2\\2a&a+b&2b\\1&1&1\end{vmatrix}=(a-b)^3;\)
+\item \(\begin{vmatrix}
+ax+by&ay+bz&az+bx\\
+ay+bz&az+bx&ax+by\\
+az+bx&ax+by&ay+bz
+\end{vmatrix}=(a^3+b^3)\begin{vmatrix}x&y&z\\y&z&x\\z&x&y\end{vmatrix};\)
+\item \(\begin{vmatrix}a^2&(a+1)^2&(a+2)^2&(a+3)^2\\b^2&(b+1)^2&(b+2)^2&(b+3)^2\\
+c^2&(c+1)^2&(c+2)^2&(c+3)^2\\d^2&(d+1)^2&(d+2)^2&(d+3)^2\end{vmatrix}=0;\)
+\item \(\begin{aligned}[t]
+&\begin{vmatrix}1&1&1&1\\a&b&c&d\\a^2&b^2&c^2&d^2\\a^4&b^4&c^4&d^4\end{vmatrix}\\
+&=(a-b)(a-c)(a-d)(b-c)(b-d)(c-d)(a+b+c+d);
+\end{aligned}\)
+\item \(\begin{vmatrix}x&-1&0&0\\0&x&-1&0\\0&0&x&-1\\a_0&a_1&a_2&a_3\end{vmatrix}
+=a_3x^3+a_2x^2+a_1x+a_0.\)
+\end{LAParts}
+\end{LAExercise}
+
+\begin{LAExercise}{ex_ch01_q07}
+设 \(n\) 阶行列式 \(D=\det(a_{ij})\)，把 \(D\) 上下翻转、或逆时针旋转 \(90^\circ\)、或依副对角线翻转，依次得
+\[
+D_1=\begin{vmatrix}a_{n1}&\cdots&a_{nn}\\\vdots&&\vdots\\a_{11}&\cdots&a_{1n}\end{vmatrix},\quad
+D_2=\begin{vmatrix}a_{1n}&\cdots&a_{nn}\\\vdots&&\vdots\\a_{11}&\cdots&a_{n1}\end{vmatrix},\quad
+D_3=\begin{vmatrix}a_{nn}&\cdots&a_{1n}\\\vdots&&\vdots\\a_{n1}&\cdots&a_{11}\end{vmatrix},
+\]
+\noindent 证明 \(D_1=D_2=(-1)^{\frac{n(n-1)}{2}}D,\ D_3=D\)．
+\end{LAExercise}
+
+\begin{LAExercise}{ex_ch01_q08}
+计算下列各行列式（\(D_k\) 为 \(k\) 阶行列式）：
+\begin{LAParts}
+\item \(D_n=\begin{vmatrix}a&&1\\&\ddots&\\1&&a\end{vmatrix}\)，其中对角线上元素都是 \(a\)，未写出的元素都是 \(0\)；

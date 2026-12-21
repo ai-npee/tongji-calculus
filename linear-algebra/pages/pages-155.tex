@@ -1,0 +1,40 @@
+% 原印155，物理167；首等式承上一印页，例11的解在156首开始。
+\LEBodyPage
+\[
+ \begin{aligned}
+ T\left(\sum_{i=1}^n x_i\LEv\alpha_i\right)
+   &=\sum_{i=1}^n x_iT(\LEv\alpha_i)\\
+   &=(T(\LEv\alpha_1),T(\LEv\alpha_2),\cdots,T(\LEv\alpha_n))
+       \LEcol{x_1\\x_2\\\vdots\\x_n}\\
+   &=(\LEv\alpha_1,\LEv\alpha_2,\cdots,\LEv\alpha_n)\LEv A
+       \LEcol{x_1\\x_2\\\vdots\\x_n},
+ \end{aligned}
+\]
+即
+\begin{equation}\label{laCh06Eq06}
+ T\left[(\LEv\alpha_1,\LEv\alpha_2,\cdots,\LEv\alpha_n)
+         \LEcol{x_1\\x_2\\\vdots\\x_n}\right]
+   =(\LEv\alpha_1,\LEv\alpha_2,\cdots,\LEv\alpha_n)\LEv A
+         \LEcol{x_1\\x_2\\\vdots\\x_n}.
+\end{equation}
+
+这个关系式惟一地确定一个变换 \(T\)，可以验证所确定的变换 \(T\) 是以 \(\LEv A\) 为矩阵的线性变换．总之，以 \(\LEv A\) 为矩阵的线性变换 \(T\) 由关系式\eqref{laCh06Eq06}惟一确定．
+
+\LARef{laCh06Def07}{定义7}和上面一段讨论表明，在 \(V_n\) 中取定一个基以后，由线性变换 \(T\) 可惟一地确定一个矩阵 \(\LEv A\)，由一个矩阵 \(\LEv A\) 也可惟一地确定一个线性变换 \(T\)，这样，在线性变换与矩阵之间就有一一对应的关系．
+
+由关系式\eqref{laCh06Eq06}，可见 \(\LEv\alpha\) 与 \(T(\LEv\alpha)\) 在基 \(\LEv\alpha_1,\LEv\alpha_2,\cdots,\LEv\alpha_n\) 下的坐标分别为
+\[
+ \LEv\alpha=\LEcol{x_1\\x_2\\\vdots\\x_n},\quad
+ T(\LEv\alpha)=\LEv A\LEcol{x_1\\x_2\\\vdots\\x_n},
+\]
+即按坐标表示，有
+\[
+ T(\LEv\alpha)=\LEv A\LEv\alpha.
+\]
+
+\begin{LAExample}{laCh06Ex11}
+在 \(P[x]_3\) 中，取基
+\[
+ \LEv p_1=x^3,\ \LEv p_2=x^2,\ \LEv p_3=x,\ \LEv p_4=1,
+\]
+求微分运算 \(\mathrm D\) 的矩阵．

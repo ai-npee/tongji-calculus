@@ -1,0 +1,52 @@
+%! source: pages-121
+\[
+ (\LAV A-\lambda_i\LAV E)\LAV x=\LAV 0
+\]
+\noindent 可求得非零解 \(\LAV x=\LAV p_i\)，那么 \(\LAV p_i\) 便是 \(\LAV A\) 的对应于特征值 \(\lambda_i\) 的特征向量。（若 \(\lambda_i\) 为实数，则 \(\LAV p_i\) 可取实向量；若 \(\lambda_i\) 为复数，则 \(\LAV p_i\) 为复向量。）
+
+\begin{LAExample}{ex05s02e05}
+求矩阵 \(\LAV A=\LAMat{3&-1\\-1&3}\) 的特征值和特征向量。
+\begin{LASolution}[sol05s02e05]
+\(\LAV A\) 的特征多项式为
+\[
+  \lvert\LAV A-\lambda\LAV E\rvert
+  =\begin{vmatrix}3-\lambda&-1\\-1&3-\lambda\end{vmatrix}
+  =(3-\lambda)^2-1=8-6\lambda+\lambda^2=(4-\lambda)(2-\lambda),
+\]
+\noindent 所以 \(\LAV A\) 的特征值为 \(\lambda_1=2,\lambda_2=4\)。
+
+当 \(\lambda_1=2\) 时，对应的特征向量应满足
+\[
+  \LAMat{3-2&-1\\-1&3-2}\LACol{x_1\\x_2}=\LACol{0\\0},
+\]
+\noindent 即
+\[
+  \LAMat{1&-1\\-1&1}\LACol{x_1\\x_2}=\LACol{0\\0},
+\]
+\noindent 解得 \(x_1=x_2\)，所以对应的特征向量可取为
+\[
+  \LAV p_1=\LACol{1\\1}.
+\]
+
+当 \(\lambda_2=4\) 时，由
+\[
+  \LAMat{3-4&-1\\-1&3-4}\LACol{x_1\\x_2}=\LACol{0\\0},
+\]
+\noindent 即
+\[
+  \LAMat{-1&-1\\-1&-1}\LACol{x_1\\x_2}=\LACol{0\\0},
+\]
+\noindent 解得 \(x_1=-x_2\)，所以对应的特征向量可取为
+\[
+  \LAV p_2=\LACol{-1\\1}.
+\]
+\end{LASolution}
+\end{LAExample}
+
+显然，若 \(\LAV p_i\) 是矩阵 \(\LAV A\) 的对应于特征值 \(\lambda_i\) 的特征向量，则 \(k\LAV p_i\)（\(k\ne0\)）也是对应于 \(\lambda_i\) 的特征向量。
+
+\begin{LAExample}{ex05s02e06}
+求矩阵
+\[
+  \LAV A=\LAMat{-1&1&0\\-4&3&0\\1&0&2}
+\]

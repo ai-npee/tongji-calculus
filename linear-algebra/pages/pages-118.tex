@@ -1,0 +1,60 @@
+%! source: pages-118
+\[
+ \LACompactMath{
+  \LAV e_1=\frac{\LAV b_1}{\lVert\LAV b_1\rVert}=\frac{1}{\sqrt6}\LACol{1\\2\\-1},\ 
+  \LAV e_2=\frac{\LAV b_2}{\lVert\LAV b_2\rVert}=\frac{1}{\sqrt3}\LACol{-1\\1\\1},\ 
+  \LAV e_3=\frac{\LAV b_3}{\lVert\LAV b_3\rVert}=\frac{1}{\sqrt2}\LACol{1\\0\\1},}
+\]
+\noindent \(\LAV e_1,\LAV e_2,\LAV e_3\) 即合所求。
+
+本例中各向量如\phantomsection\label{callFig05f01}\LARef{fig05f01}{图5.1}所示。用解析几何的术语解释如下：
+\LASideFigure{fig05f01}{callFig05f01}{\input{figures/figure-118-051.tex}}{%
+\LAVoidIndent \(\LAV b_2=\LAV a_2-\LAV c_2\)，而 \(\LAV c_2\) 为 \(\LAV a_2\) 在 \(\LAV b_1\) 上的投影向量，即
+\[
+  \LAV c_2=\left[\LAV a_2,\frac{\LAV b_1}{\lVert\LAV b_1\rVert}\right]
+            \frac{\LAV b_1}{\lVert\LAV b_1\rVert}
+          =\frac{[\LAV a_2,\LAV b_1]}{\lVert\LAV b_1\rVert^2}\LAV b_1.
+\]
+
+\(\LAV b_3=\LAV a_3-\LAV c_3\)，而 \(\LAV c_3\) 为 \(\LAV a_3\) 在平行于 \(\LAV b_1,\LAV b_2\) 的平面上的投影向量，由于 \(\LAV b_1\perp\LAV b_2\)，故 \(\LAV c_3\) 等于 \(\LAV a_3\) 分别在 \(\LAV b_1,\LAV b_2\) 上的投影向量 \(\LAV c_{31}\) 及 \(\LAV c_{32}\) 之和，即
+\[
+  \LAV c_3=\LAV c_{31}+\LAV c_{32}
+   =\frac{[\LAV a_3,\LAV b_1]}{\lVert\LAV b_1\rVert^2}\LAV b_1
+    +\frac{[\LAV a_3,\LAV b_2]}{\lVert\LAV b_2\rVert^2}\LAV b_2.
+\]
+}
+\end{LASolution}
+\end{LAExample}
+
+\begin{LAExample}{ex05s01e03}
+已知 \(\LAV a_1=\LACol{1\\1\\1}\)，求一组非零向量 \(\LAV a_2,\LAV a_3\)，使 \(\LAV a_1,\LAV a_2,\LAV a_3\) 两两正交。
+\begin{LASolution}[sol05s01e03]
+\(\LAV a_2,\LAV a_3\) 应满足方程 \(\LAV a_1^{\mathrm T}\LAV x=0\)，即
+\[
+  x_1+x_2+x_3=0,
+\]
+\noindent 它的基础解系为
+\[
+  \LAV\xi_1=\LACol{-1\\1\\0},\quad\LAV\xi_2=\LACol{-1\\0\\1},
+\]
+\noindent 把基础解系正交化，亦即取
+\[
+ \begin{aligned}
+  \LAV a_2&=\LAV\xi_1=\LACol{-1\\1\\0},\\
+  \LAV a_3&=\LAV\xi_2-\frac{[\LAV\xi_1,\LAV\xi_2]}{[\LAV\xi_1,\LAV\xi_1]}\LAV\xi_1
+  =\LACol{-1\\0\\1}-\frac12\LACol{-1\\1\\0}=\frac12\LACol{-1\\-1\\2},
+ \end{aligned}
+\]
+\noindent 因 \(\LAV a_2,\LAV a_3\) 是 \(\LAV\xi_1,\LAV\xi_2\) 的线性组合，故它们仍与 \(\LAV a_1\) 正交，于是 \(\LAV a_2,\LAV a_3\) 即合所求。
+\end{LASolution}
+\end{LAExample}
+
+\begin{LADefinition}{def05d04}
+如果 \(n\) 阶矩阵 \(\LAV A\) 满足
+\[
+  \LAV A^{\mathrm T}\LAV A=\LAV E\quad(\text{即 }\LAV A^{-1}=\LAV A^{\mathrm T}),
+\]
+\noindent 那么称 \(\LAV A\) 为\LATerm{正交矩阵}，简称\LATerm{正交阵}。
+\end{LADefinition}
+
+上式用 \(\LAV A\) 的列向量表示，即是

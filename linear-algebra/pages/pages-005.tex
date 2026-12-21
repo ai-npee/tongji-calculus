@@ -1,0 +1,53 @@
+% Source page: pages-005
+\[
+  t=t_1+t_2+\cdots+t_n=\sum_{i=1}^{n}t_i
+\]
+即是这个排列的逆序数．
+
+\begin{LAExample}{laCh01Ex04}
+求排列 \(32514\) 的逆序数．
+\begin{LASolution}
+在排列 \(32514\) 中：
+
+\(3\) 排在首位，逆序数 \(t_1=0\)；
+
+\(2\) 的前面比 \(2\) 大的数有一个（\(3\)），故逆序数 \(t_2=1\)；
+
+\(5\) 是最大数，逆序数 \(t_3=0\)；
+
+\(1\) 的前面比 \(1\) 大的数有三个（\(3\)、\(2\)、\(5\)），故逆序数 \(t_4=3\)；
+
+\(4\) 的前面比 \(4\) 大的数有一个（\(5\)），故逆序数 \(t_5=1\)，于是这个排列的逆序数为
+\[
+  t=\sum_{i=1}^{5}t_i=0+1+0+3+1=5.
+\]
+\end{LASolution}
+\end{LAExample}
+
+\LASubsection{对换}{laSubSec010202}
+
+在排列中，将任意两个元素对调，其余的元素不动，这种作出新排列的手续叫做\LATerm{对换}．将相邻两个元素对换，叫做\LATerm{相邻对换}．
+
+\begin{LATheorem}{laCh01Thm01}
+一个排列中的任意两个元素对换，排列改变奇偶性．
+\end{LATheorem}
+\begin{LAProof}
+仍不妨设元素为从 \(1\) 开始的自然数（从小到大为标准次序）．先证相邻对换的情形．
+
+设排列为 \(a_1\cdots\allowbreak  a_labb_1\cdots\allowbreak  b_m\)，对换 \(a\) 与 \(b\)，变为 \(a_1\cdots\allowbreak  a_lbab_1\cdots\allowbreak  b_m\)．显然，\(a_1,\ldots\allowbreak ,a_l;\ b_1,\ldots\allowbreak ,b_m\) 这些元素的逆序数经过对换并不改变，而 \(a,b\) 两元素的逆序数改变为：当 \(a<b\) 时，经对换后 \(a\) 的逆序数增加 \(1\) 而 \(b\) 的逆序数不变；当 \(a>b\) 时，经对换后 \(a\) 的逆序数不变而 \(b\) 的逆序数减少 \(1\)．所以排列 \(a_1\cdots\allowbreak  a_labb_1\cdots\allowbreak  b_m\) 与排列 \(a_1\cdots\allowbreak  a_lbab_1\cdots\allowbreak  b_m\) 的奇偶性不同．
+
+再证一般对换的情形．
+
+设排列为 \(a_1\cdots\allowbreak  a_lab_1\cdots\allowbreak  b_mbc_1\cdots\allowbreak  c_n\)，把它作 \(m\) 次相邻对换，变成 \(a_1\cdots\allowbreak  a_labb_1\cdots\allowbreak  b_mc_1\cdots\allowbreak  c_n\)，再作 \(m+1\) 次相邻对换，变成 \(a_1\cdots\allowbreak  a_lbb_1\cdots\allowbreak  b_mac_1\cdots\allowbreak  c_n\)．总之，经 \(2m+1\) 次相邻对换，排列 \(a_1\cdots\allowbreak  a_lab_1\cdots\allowbreak  b_mbc_1\cdots\allowbreak  c_n\) 变成排列 \(a_1\cdots\allowbreak  a_lbb_1\cdots\allowbreak  b_mac_1\cdots\allowbreak  c_n\)，所以这两个排列的奇偶性相反．
+\end{LAProof}
+
+\begin{LACorollary}{laCh01CorParity}
+奇排列对换成标准排列的对换次数为奇数，偶排列对换成标准排列的对换次数为偶数．
+\end{LACorollary}
+\begin{LAProof}
+由\LARef{laCh01Thm01}{定理~\ref*{laCh01Thm01}}知对换的次数就是排列奇偶性的变化次数，而标准排列是偶排列（逆序数为 \(0\)），因此知推论成立．\LAProofEnd
+\end{LAProof}
+
+\LASection{\texorpdfstring{\(n\)}{n} 阶行列式的定义}{laSec0103}
+
+为了给出 \(n\) 阶行列式的定义，先来研究三阶行列式的结构．三阶行列式定义为

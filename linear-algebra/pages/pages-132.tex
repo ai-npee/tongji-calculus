@@ -1,0 +1,47 @@
+%! source: pages-132
+\[
+ \begin{aligned}
+   &\quad x_n(a_{n1}x_1+a_{n2}x_2+\cdots+a_{nn}x_n)\\
+   &=(x_1,x_2,\cdots,x_n)
+    \LACol{a_{11}x_1+a_{12}x_2+\cdots+a_{1n}x_n\\
+        a_{21}x_1+a_{22}x_2+\cdots+a_{2n}x_n\\\vdots\\
+        a_{n1}x_1+a_{n2}x_2+\cdots+a_{nn}x_n}\\
+   &=(x_1,x_2,\cdots,x_n)
+    \LAMat{a_{11}&a_{12}&\cdots&a_{1n}\\
+        a_{21}&a_{22}&\cdots&a_{2n}\\\vdots&\vdots&&\vdots\\
+        a_{n1}&a_{n2}&\cdots&a_{nn}}\LACol{x_1\\x_2\\\vdots\\x_n},
+ \end{aligned}
+\]
+\end{LAContinuedDerivation}
+\noindent 记
+\[
+  \LAV A=\LAMat{a_{11}&a_{12}&\cdots&a_{1n}\\
+      a_{21}&a_{22}&\cdots&a_{2n}\\\vdots&\vdots&&\vdots\\
+      a_{n1}&a_{n2}&\cdots&a_{nn}},\quad
+  \LAV x=\LACol{x_1\\x_2\\\vdots\\x_n},
+\]
+\noindent 则二次型可用矩阵记作
+\begin{equation}\label{eq05e08}
+  f=\LAV x^{\mathrm T}\LAV A\LAV x,
+\end{equation}
+\noindent 其中 \(\LAV A\) 为对称矩阵。
+
+例如，二次型 \(f=x^2-3z^2-4xy+yz\) 用矩阵记号写出来，就是
+\[
+  f=(x,y,z)\LAMat{1&-2&0\\-2&0&\dfrac12\\0&\dfrac12&-3}\LACol{x\\y\\z}.
+\]
+
+任给一个二次型，就惟一地确定一个对称矩阵；反之，任给一个对称矩阵，也可惟一地确定一个二次型。这样，二次型与对称矩阵之间存在一一对应的关系。因此，我们把对称矩阵 \(\LAV A\) 叫做\LATerm{二次型 \(f\) 的矩阵}，也把 \(f\) 叫做\LATerm{对称矩阵 \(\LAV A\) 的二次型}。对称矩阵 \(\LAV A\) 的秩就叫做\LATerm{二次型 \(f\) 的秩}。
+
+记 \(\LAV C=(c_{ij})\)，把可逆变换\LARef{eq05e07}{（7）}记作
+\[
+  \LAV x=\LAV C\LAV y,
+\]
+\noindent 代入\LARef{eq05e08}{（8）}式，有 \(f=\LAV x^{\mathrm T}\LAV A\LAV x=(\LAV C\LAV y)^{\mathrm T}\LAV A\LAV C\LAV y
+ =\LAV y^{\mathrm T}(\LAV C^{\mathrm T}\LAV A\LAV C)\LAV y\)。
+
+\begin{LADefinition}{def05d09}
+设 \(\LAV A\) 和 \(\LAV B\) 是 \(n\) 阶矩阵，若有可逆矩阵 \(\LAV C\)，使 \(\LAV B=\LAV C^{\mathrm T}\LAV A\LAV C\)，则称矩阵 \(\LAV A\) 与 \(\LAV B\) \LATerm{合同}。
+\end{LADefinition}
+
+显然，若 \(\LAV A\) 为对称矩阵，则 \(\LAV B=\LAV C^{\mathrm T}\LAV A\LAV C\) 也为对称矩阵，且 \(R(\LAV B)=R(\LAV A)\)。事实上，

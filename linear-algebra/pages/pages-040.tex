@@ -1,0 +1,73 @@
+%! source: pages-040
+\begin{LATheorem}{laCh02Thm02}
+若 \(\lvert\LAV A\rvert\ne0\)，则矩阵 \(\LAV A\) 可逆，且
+\begin{equation}\label{laCh02EqInverseAdjugate}
+  \LAV A^{-1}=\frac{1}{\lvert\LAV A\rvert}\LAV A^*,
+\end{equation}
+\noindent 其中 \(\LAV A^*\) 为矩阵 \(\LAV A\) 的伴随矩阵。
+\end{LATheorem}
+\begin{LAProof}[laCh02Prf02]
+由\LARef{laCh02Ex10}{例10}知
+\[
+  \LAV A\LAV A^*=\LAV A^*\LAV A=\lvert\LAV A\rvert\LAV E,
+\]
+\noindent 因 \(\lvert\LAV A\rvert\ne0\)，故有
+\[
+  \LAV A\frac{1}{\lvert\LAV A\rvert}\LAV A^*
+   =\frac{1}{\lvert\LAV A\rvert}\LAV A^*\LAV A=\LAV E,
+\]
+\noindent 所以，按逆矩阵的定义，即知 \(\LAV A\) 可逆，且有
+\begin{equation*}
+  \LAV A^{-1}=\frac{1}{\lvert\LAV A\rvert}\LAV A^*.
+  \tag*{\text{证毕}}
+\end{equation*}
+\end{LAProof}
+
+当 \(\lvert\LAV A\rvert=0\) 时，\(\LAV A\) 称为\LATerm{奇异矩阵}，否则称\LATerm{非奇异矩阵}。由上面两定理可知：\textbf{\(\LAV A\) 是可逆矩阵的充分必要条件是 \(\lvert\LAV A\rvert\ne0\)，即可逆矩阵就是非奇异矩阵。}
+
+由\LARef{laCh02Thm02}{定理2}，可得下述推论。
+
+\begin{LACorollary}{laCh02Cor02}
+若 \(\LAV A\LAV B=\LAV E\)（或 \(\LAV B\LAV A=\LAV E\)），则 \(\LAV B=\LAV A^{-1}\)。
+\end{LACorollary}
+\begin{LAProof}[laCh02PrfCor02]
+\(\lvert\LAV A\rvert\cdot\lvert\LAV B\rvert=\lvert\LAV E\rvert=1\)，故 \(\lvert\LAV A\rvert\ne0\)，因而 \(\LAV A^{-1}\) 存在，于是
+\begin{equation*}
+  \LAV B=\LAV E\LAV B=(\LAV A^{-1}\LAV A)\LAV B
+       =\LAV A^{-1}(\LAV A\LAV B)=\LAV A^{-1}\LAV E=\LAV A^{-1}.
+  \tag*{\text{证毕}}
+\end{equation*}
+\end{LAProof}
+
+逆矩阵满足下述运算规律：
+\begin{LAObservations}
+\item 若 \(\LAV A\) 可逆，则 \(\LAV A^{-1}\) 亦可逆，且 \((\LAV A^{-1})^{-1}=\LAV A\)；
+\item 若 \(\LAV A\) 可逆，数 \(\lambda\ne0\)，则 \(\lambda\LAV A\) 可逆，且 \((\lambda\LAV A)^{-1}=\dfrac1\lambda\LAV A^{-1}\)；
+\item 若 \(\LAV A,\LAV B\) 为同阶矩阵且均可逆，则 \(\LAV A\LAV B\) 亦可逆，且
+\[
+   (\LAV A\LAV B)^{-1}=\LAV B^{-1}\LAV A^{-1}.
+\]
+\begin{LAProof}[laCh02PrfInvProduct]
+\((\LAV A\LAV B)(\LAV B^{-1}\LAV A^{-1})=\LAV A(\LAV B\LAV B^{-1})\LAV A^{-1}
+  =\LAV A\LAV E\LAV A^{-1}=\LAV A\LAV A^{-1}=\LAV E\)，由\LARef{laCh02Cor02}{推论}，即有 \((\LAV A\LAV B)^{-1}=\LAV B^{-1}\LAV A^{-1}\)。\LAProofEnd
+\end{LAProof}
+\item 若 \(\LAV A\) 可逆，则 \(\LAV A^{\mathrm T}\) 亦可逆，且 \((\LAV A^{\mathrm T})^{-1}=(\LAV A^{-1})^{\mathrm T}\)。
+\begin{LAProof}[laCh02PrfInvTranspose]
+\(\LAV A^{\mathrm T}(\LAV A^{-1})^{\mathrm T}=(\LAV A^{-1}\LAV A)^{\mathrm T}
+  =\LAV E^{\mathrm T}=\LAV E\)，
+\par\noindent 所以
+\begin{equation*}
+   (\LAV A^{\mathrm T})^{-1}=(\LAV A^{-1})^{\mathrm T}.
+   \tag*{\text{证毕}}
+\end{equation*}
+\end{LAProof}
+\end{LAObservations}
+
+当 \(\LAV A\) 可逆时，还可定义
+\[
+  \LAV A^0=\LAV E,\quad\LAV A^{-k}=(\LAV A^{-1})^k,
+\]
+\noindent 其中 \(k\) 为正整数。这样，当 \(\LAV A\) 可逆，\(\lambda,\mu\) 为整数时，有
+\[
+   \LAV A^\lambda\LAV A^\mu=\LAV A^{\lambda+\mu},\quad(\LAV A^\lambda)^\mu=\LAV A^{\lambda\mu}.
+\]

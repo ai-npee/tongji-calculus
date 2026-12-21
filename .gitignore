@@ -10,3 +10,4 @@
 *.synctex.gz
 Thumbs.db
 .DS_Store
+/编译输出/

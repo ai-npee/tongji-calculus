@@ -1,0 +1,36 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{la-batch-0090-0099}[2026/12/22 Tongji vector-group rank and homogeneous solutions]
+\RequirePackage{la-batch-0080-0089}
+
+% A prime distinguishes a separately printed reformulation from the numbered original.
+\makeatletter
+\NewDocumentEnvironment{TJKTheoremVariant}{m m m}{%
+ \par\addvspace{.20\baselineskip}%
+ \LATarget{#1}{#3'}%
+ \LA@lead{定理 \LARef{#2}{\ensuremath{#3^{\prime}}}}\bfseries
+}{\par}
+\makeatother
+
+% Echelon boundary in example 10. The math sits in an actual TikZ matrix.
+\newcommand\TJKEchelonRankThree{%
+ \begin{tikzpicture}[baseline=(TJKmx.center)]
+ \matrix(TJKmx)[matrix of math nodes,left delimiter=(,right delimiter=),
+   ampersand replacement=\&,nodes={anchor=base,inner xsep=1.4pt,inner ysep=.54pt},
+   column sep=2.25pt,row sep=1.37mm]{
+   1\&1\&-2\&1\&4\\
+   0\&1\&-1\&1\&0\\
+   0\&0\&0\&1\&-3\\
+   0\&0\&0\&0\&0\\};
+ \coordinate (TJKxA) at ([xshift=-.7pt]TJKmx-1-1.west);
+ \coordinate (TJKxB) at ($(TJKmx-2-1.east)!.48!(TJKmx-2-2.west)$);
+ \coordinate (TJKxC) at ($(TJKmx-3-3.east)!.46!(TJKmx-3-4.west)$);
+ \coordinate (TJKxD) at (TJKmx-4-5.east);
+ \coordinate (TJKyA) at ($(TJKmx-1-1.south)!.37!(TJKmx-2-1.north)$);
+ \coordinate (TJKyB) at ($(TJKmx-2-2.south)!.38!(TJKmx-3-2.north)$);
+ \coordinate (TJKyC) at ($(TJKmx-3-4.south)!.43!(TJKmx-4-4.north)$);
+ \draw[densely dashed,line width=.22pt]
+  (TJKxA|-TJKmx-1-1.base)--(TJKxA|-TJKyA)--
+  (TJKxB|-TJKyA)--(TJKxB|-TJKyB)--
+  (TJKxC|-TJKyB)--(TJKxC|-TJKyC)--(TJKxD|-TJKyC);
+ \end{tikzpicture}}
+\endinput

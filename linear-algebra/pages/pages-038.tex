@@ -1,0 +1,55 @@
+%! source: pages-038
+\begin{LAObservations}
+\item \(\lvert\LAV A^{\mathrm T}\rvert=\lvert\LAV A\rvert\)（行列式\LARef{laCh01Prop01}{性质1}）；
+\item \(\lvert\lambda\LAV A\rvert=\lambda^n\lvert\LAV A\rvert\)；
+\item\label{laCh02DetProduct} \(\lvert\LAV A\LAV B\rvert=\lvert\LAV A\rvert\lvert\LAV B\rvert\)。
+\end{LAObservations}
+\begin{LABareProof}{laCh02DetProductProof}
+我们仅证明\LARef{laCh02DetProduct}{（iii）}，且仅就 \(n=2\) 的情形写出证明，\(n\geqslant3\) 的情形类似可证。设 \(\LAV A=(a_{ij}),\LAV B=(b_{ij})\)。记四阶行列式
+\[
+ D=\begin{vmatrix}
+   a_{11}&a_{12}&0&0\\a_{21}&a_{22}&0&0\\-1&0&b_{11}&b_{12}\\0&-1&b_{21}&b_{22}
+ \end{vmatrix}
+  =\begin{vmatrix}\LAV A&\LAV O\\-\LAV E&\LAV B\end{vmatrix},
+\]
+\noindent 由\LARef{laCh01Ex10}{第1章例10}可知 \(D=\lvert\LAV A\rvert\lvert\LAV B\rvert\)。今在 \(D\) 中以 \(b_{11}\) 乘第 \(1\) 列，\(b_{21}\) 乘第 \(2\) 列都加到第 \(3\) 列上；再以 \(b_{12}\) 乘第 \(1\) 列，\(b_{22}\) 乘第 \(2\) 列都加到第 \(4\) 列上，即
+\[
+ \LACompactAlignment{%
+ \begin{aligned}
+  D&\LAAnnotatedEquals{c_3+b_{11}c_1+b_{21}c_2}
+  \begin{vmatrix}a_{11}&a_{12}&a_{11}b_{11}+a_{12}b_{21}&0\\
+   a_{21}&a_{22}&a_{21}b_{11}+a_{22}b_{21}&0\\
+   -1&0&0&b_{12}\\0&-1&0&b_{22}
+  \end{vmatrix}\\
+  &\LAAnnotatedEquals{c_4+b_{12}c_1+b_{22}c_2}
+  \begin{vmatrix}a_{11}&a_{12}&a_{11}b_{11}+a_{12}b_{21}&a_{11}b_{12}+a_{12}b_{22}\\
+   a_{21}&a_{22}&a_{21}b_{11}+a_{22}b_{21}&a_{21}b_{12}+a_{22}b_{22}\\
+   -1&0&0&0\\0&-1&0&0
+  \end{vmatrix}=\begin{vmatrix}\LAV A&\LAV X\\-\LAV E&\LAV O\end{vmatrix},
+ \end{aligned}}
+\]
+\noindent 其中二阶矩阵 \(\LAV X=(x_{ij})\)，因 \(x_{ij}=a_{i1}b_{1j}+a_{i2}b_{2j}\)，由公式\LARef{laCh02EqMatrixProduct}{（7）}知 \(\LAV X=\LAV A\LAV B\)。再对上式最后一个行列式作两次行对换：\(r_1\leftrightarrow r_3,r_2\leftrightarrow r_4\)，得
+\[
+  D=(-1)^2\begin{vmatrix}-\LAV E&\LAV O\\\LAV A&\LAV X\end{vmatrix}
+     =(-1)^2\lvert-\LAV E\rvert\lvert\LAV X\rvert
+     =(-1)^2(-1)^2\lvert\LAV X\rvert=\lvert\LAV X\rvert=\lvert\LAV A\LAV B\rvert.
+\]
+\noindent 于是
+\begin{equation*}
+  \lvert\LAV A\LAV B\rvert=\lvert\LAV A\rvert\lvert\LAV B\rvert.
+  \tag*{\text{证毕}}
+\end{equation*}
+\end{LABareProof}
+
+由\LARef{laCh02DetProduct}{（iii）}可知，对于 \(n\) 阶方阵 \(\LAV A,\LAV B\)，一般来说 \(\LAV A\LAV B\ne\LAV B\LAV A\)，但总有
+\[
+  \lvert\LAV A\LAV B\rvert=\lvert\LAV B\LAV A\rvert.
+\]
+\begin{LAExample}{laCh02Ex10}
+行列式 \(\lvert\LAV A\rvert\) 的各个元素的代数余子式 \(A_{ij}\) 所构成的如下的矩阵
+\[
+  \LAV A^*=\LAMat{A_{11}&A_{21}&\cdots&A_{n1}\\
+   A_{12}&A_{22}&\cdots&A_{n2}\\
+   \vdots&\vdots&&\vdots\\A_{1n}&A_{2n}&\cdots&A_{nn}},
+\]
+\noindent 称为矩阵 \(\LAV A\) 的\LATerm{伴随矩阵}，简称\LATerm{伴随阵}。试证

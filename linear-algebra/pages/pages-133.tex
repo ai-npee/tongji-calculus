@@ -1,0 +1,44 @@
+%! source: pages-133
+\[
+  \LAV B^{\mathrm T}=(\LAV C^{\mathrm T}\LAV A\LAV C)^{\mathrm T}
+   =\LAV C^{\mathrm T}\LAV A^{\mathrm T}\LAV C
+   =\LAV C^{\mathrm T}\LAV A\LAV C=\LAV B,
+\]
+\noindent 即 \(\LAV B\) 为对称矩阵。又因 \(\LAV B=\LAV C^{\mathrm T}\LAV A\LAV C\)，而 \(\LAV C\) 可逆，从而 \(\LAV C^{\mathrm T}\) 也可逆，由矩阵秩的性质即知 \(R(\LAV B)=R(\LAV A)\)。
+
+由此可知，经可逆变换 \(\LAV x=\LAV C\LAV y\) 后，二次型 \(f\) 的矩阵由 \(\LAV A\) 变为与 \(\LAV A\) 合同的矩阵 \(\LAV C^{\mathrm T}\LAV A\LAV C\)，且二次型的秩不变。
+
+要使二次型 \(f\) 经可逆变换 \(\LAV x=\LAV C\LAV y\) 变成标准形，这就是要使
+\[
+ \begin{aligned}
+  \LAV y^{\mathrm T}\LAV C^{\mathrm T}\LAV A\LAV C\LAV y
+   &=k_1y_1^2+k_2y_2^2+\cdots+k_ny_n^2\\
+   &=(y_1,y_2,\cdots,y_n)\LAMat{k_1&&&\\&k_2&&\\&&\ddots&\\&&&k_n}
+      \LACol{y_1\\y_2\\\vdots\\y_n},
+ \end{aligned}
+\]
+\noindent 也就是要使 \(\LAV C^{\mathrm T}\LAV A\LAV C\) 成为对角矩阵。因此，我们的主要问题就是：对于对称矩阵 \(\LAV A\)，寻求可逆矩阵 \(\LAV C\)，使 \(\LAV C^{\mathrm T}\LAV A\LAV C\) 为对角矩阵。这个问题称为把对称矩阵 \(\LAV A\) 合同对角化。
+
+由上节\LARef{th05t05}{定理5}知，任给对称矩阵 \(\LAV A\)，总有正交矩阵 \(\LAV P\)，使 \(\LAV P^{-1}\LAV A\LAV P=\LAV\Lambda\)，即 \(\LAV P^{\mathrm T}\LAV A\LAV P=\LAV\Lambda\)。把此结论应用于二次型，即有
+\begin{LATheorem}{th05t06}
+任给二次型 \(f=\displaystyle\sum_{i,j=1}^n a_{ij}x_ix_j\)（\(a_{ij}=a_{ji}\)），总有正交变换 \(\LAV x=\LAV P\LAV y\)，使 \(f\) 化为标准形
+\[
+    f=\lambda_1y_1^2+\lambda_2y_2^2+\cdots+\lambda_ny_n^2,
+\]
+\noindent 其中 \(\lambda_1,\lambda_2,\cdots,\lambda_n\) 是 \(f\) 的矩阵 \(\LAV A=(a_{ij})\) 的特征值。
+\end{LATheorem}
+
+\begin{LACorollary}{cor05t06}
+{\normalfont 任给 \(n\) 元二次型 \(f(\LAV x)=\LAV x^{\mathrm T}\LAV A\LAV x\)（\(\LAV A^{\mathrm T}=\LAV A\)），总有可逆变换 \(\LAV x=\LAV C\LAV z\)，使 \(f(\LAV C\LAV z)\) 为规范形。}
+\end{LACorollary}
+\begin{LAProof}[prf05cor06]
+按\LARef{th05t06}{定理6}，有
+\[
+  f(\LAV P\LAV y)=\LAV y^{\mathrm T}\LAV\Lambda\LAV y
+                 =\lambda_1y_1^2+\cdots+\lambda_ny_n^2,
+\]
+\noindent 设二次型 \(f\) 的秩为 \(r\)，则特征值 \(\lambda_i\) 中恰有 \(r\) 个不为 \(0\)，无妨设 \(\lambda_1,\cdots,\lambda_r\) 不等于 \(0\)，\(\lambda_{r+1}=\cdots=\lambda_n=0\)，令
+\[
+  \LAV K=\LAMat{k_1&&&\\&k_2&&\\&&\ddots&\\&&&k_n},
+\]
+\noindent 其中

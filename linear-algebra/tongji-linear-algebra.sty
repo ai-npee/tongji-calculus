@@ -1,0 +1,230 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{tongji-linear-algebra}[2026/12/21 Tongji Linear Algebra 6e volume-specific roles]
+% Loaded only by the new volume, after the unchanged shared classical.sty.
+\@ifpackageloaded{classical}{}{\PackageError{tongji-linear-algebra}{Load the shared classical package first}{}}
+\RequirePackage{accsupp,wrapfig}
+\usetikzlibrary{decorations.pathmorphing}
+% This volume has a local black-heading role; the inherited CJK sans family stays intact.
+\IfFontExistsTF{SimHei}{%
+  \newCJKfontfamily\LAHeadingCJK[AutoFakeBold=1.45]{SimHei}%
+}{\newcommand*\LAHeadingCJK{}}
+\newcommand*\LAHeadingFont{\sffamily\LAHeadingCJK\bfseries}
+
+% Page geometry belongs to the volume driver; do not prescribe scanned PDF boxes as trim sizes.
+\ctexset{
+  chapter = {name={第\, ,\,章},number=\arabic{chapter},
+             format={\centering\LAHeadingFont\Large},aftername=\quad},
+  section = {name={\S\,,},number=\arabic{section},
+             format={\centering\normalfont\Large},aftername=\quad,
+             beforeskip=2.25ex,afterskip=2ex},
+  subsection = {name={,、},number=\chinese{subsection},
+                format={\LAHeadingFont},aftername={},indent=2em,
+                beforeskip=1.45ex,afterskip=.65ex}
+}
+\renewcommand*\chaptermark[1]{\markboth{第\,\arabic{chapter}\,章\quad #1}{第\,\arabic{chapter}\,章\quad #1}}
+\renewcommand*\sectionmark[1]{\markright{\S\,\arabic{section}\quad #1}}
+\setcounter{tocdepth}{1}
+\hypersetup{linktoc=all,bookmarksdepth=2}
+
+% The source's visible numbers and the uniqueness of PDF destinations are separate.
+\newcounter{laequationscope}[chapter]
+\newcommand*\LAEquationSeries{\stepcounter{laequationscope}\setcounter{equation}{0}}
+\renewcommand*\theequation{\arabic{equation}}
+\renewcommand*\theHequation{\theHchapter.\arabic{laequationscope}.\arabic{equation}}
+\renewcommand*\thefigure{\arabic{chapter}.\arabic{figure}}
+\renewcommand*\thetable{\arabic{chapter}.\arabic{table}}
+\newcommand*\LA@bychapter[1]{%
+  \counterwithout*{#1}{section}%
+  \counterwithin*{#1}{chapter}%
+  \expandafter\renewcommand\csname theH#1\endcsname{\theHchapter.\arabic{#1}}%
+}
+\LA@bychapter{example}
+\LA@bychapter{definition}
+\LA@bychapter{theorem}
+\LA@bychapter{lemma}
+\LA@bychapter{property}
+\LA@bychapter{corollary}
+
+% Numbered and marked structure; one LaTeX owner per item, across source leaves if needed.
+\DeclareRobustCommand\LAOptionalMark{\texorpdfstring{\makebox[0pt][r]{\textsuperscript{*}\,}}{*}}
+\NewDocumentCommand{\LAChapter}{O{} m m}{%
+  \def\LA@chapteroption{#1}%
+  \ifx\LA@chapteroption\@empty
+    \chapter{#2}\label{#3}%
+  \else
+    \ifdefstring{\LA@chapteroption}{optional}{%
+      \ctexset{chapter/name={\LAOptionalMark 第\, ,\,章}}%
+      \chapter{#2}\label{#3}%
+      \ctexset{chapter/name={第\, ,\,章}}%
+    }{\PackageError{tongji-linear-algebra}{Unknown chapter option '#1'}{Use optional only for a marked chapter.}}%
+  \fi
+}
+\newcommand*\LATocLeafBreak{\par\newpage}
+\NewDocumentCommand{\LASection}{m m}{%
+  % Actual printed contents leaf II starts with chapter 5, section 4.
+  \ifnum\value{chapter}=5\relax
+    \ifnum\value{section}=3\relax\addtocontents{toc}{\protect\LATocLeafBreak}\fi
+  \fi
+  \section{#1}\label{#2}%
+}
+\NewDocumentCommand{\LASubsection}{m m}{\subsection{#1}\label{#2}}
+
+% Entries are written by the real structure, not replicated in the front matter.
+\newlength{\LATocTopSpace}
+\newlength{\LATocRowPitch}
+\setlength{\LATocTopSpace}{3ex}
+\setlength{\LATocRowPitch}{15.15bp}
+\newcommand*\bookmaketoc{%
+  \clearpage\pagenumbering{Roman}%
+  \thispagestyle{plain}\markboth{目录}{目录}%
+  \pdfbookmark[0]{目录}{laContents}%
+  \begingroup
+    \vspace*{\LATocTopSpace}%
+    \centering{\sffamily\Large 目\qquad 录\par}%
+    \vspace{2.2ex}%
+    \raggedright\normalsize
+    \setlength{\baselineskip}{\LATocRowPitch}%
+    \setlength{\parindent}{0pt}\setlength{\parskip}{0pt}%
+    \renewcommand*\@dotsep{1.0}%
+    \renewcommand*\l@chapter[2]{\@dottedtocline{0}{0em}{4.3em}{\textbf{##1}}{##2}}%
+    \renewcommand*\l@section[2]{\@dottedtocline{1}{1.12em}{2.45em}{##1}{##2}}%
+    \@starttoc{toc}%
+  \endgroup
+  \clearpage
+}
+\newcommand*\LARef[2]{\@ifundefined{r@#1}{#2}{\hyperref[#1]{#2}}}
+\newcommand*\LA@target[2]{%
+  \phantomsection\protected@edef\@currentlabel{#2}%
+  \protected@edef\@currentlabelname{#2}\label{#1}%
+}
+\NewDocumentCommand{\LATarget}{m m}{\LA@target{#1}{#2}}
+\newcommand*\LA@lead[1]{\noindent\hspace*{\parindent}\textbf{#1}\hspace{.95em}\ignorespaces}
+\newcommand*\LA@numberedlead[3]{%
+  \par\addvspace{.20\baselineskip}%
+  \refstepcounter{#1}\label{#3}\LA@lead{#2\enspace\csname the#1\endcsname}%
+}
+\newcommand*\LA@unnumberedlead[2]{%
+  \par\addvspace{.20\baselineskip}\LA@target{#2}{#1}\LA@lead{#1}%
+}
+\NewDocumentEnvironment{LAExample}{m}{\LA@numberedlead{example}{例}{#1}}{\par}
+\NewDocumentEnvironment{LAIntroExample}{m}{\LA@unnumberedlead{引例}{#1}}{\par}
+\NewDocumentEnvironment{LADefinition}{m}{\LA@numberedlead{definition}{定义}{#1}}{\par}
+\NewDocumentEnvironment{LATheorem}{m}{\LA@numberedlead{theorem}{定理}{#1}\bfseries}{\par}
+\NewDocumentEnvironment{LAProperty}{m}{\LA@numberedlead{property}{性质}{#1}\bfseries}{\par}
+\NewDocumentEnvironment{LALemma}{m}{\LA@unnumberedlead{引理}{#1}\bfseries}{\par}
+\NewDocumentEnvironment{LACorollary}{m}{\LA@unnumberedlead{推论}{#1}\bfseries}{\par}
+\NewDocumentEnvironment{LASolution}{o}{%
+  \par\addvspace{.13\baselineskip}%
+  \IfValueT{#1}{\ifstrempty{#1}{}{\LA@target{#1}{解}}}%
+  \normalfont\LA@lead{解}%
+}{\par}
+\NewDocumentEnvironment{LAProof}{o O{证}}{%
+  \par\addvspace{.13\baselineskip}%
+  \IfValueT{#1}{\ifstrempty{#1}{}{\LA@target{#1}{#2}}}%
+  \normalfont\LA@lead{#2}%
+}{\par}
+\NewDocumentEnvironment{LANote}{o}{%
+  \par\addvspace{.13\baselineskip}%
+  \IfValueT{#1}{\ifstrempty{#1}{}{\LA@target{#1}{注}}}%
+  \normalfont\LA@lead{注}%
+}{\par}
+\newcommand*\LAProofEnd{\unskip\nobreak\hfill\mbox{证毕}\par}
+
+\DeclareRobustCommand\LATerm[1]{\CJKunderwave{#1}}
+\pdfstringdefDisableCommands{\def\LATerm#1{#1}}
+\newlist{LAParts}{enumerate}{1}
+\setlist[LAParts]{label={(\arabic*)},ref={(\arabic*)},leftmargin=*,itemsep=.12\baselineskip,topsep=.18\baselineskip}
+\newlist{LAObservations}{enumerate}{1}
+\setlist[LAObservations]{label={(\roman*)},ref={(\roman*)},leftmargin=*,itemsep=.12\baselineskip,topsep=.18\baselineskip}
+\NewDocumentCommand{\LAPlaceFigure}{m +m m}{%
+  \par\begin{center}\begin{minipage}{\linewidth}\centering
+    \captionsetup{type=figure}%
+    #2\par
+    \ifstrempty{#3}{\captionsetup{labelsep=none}}{}%
+    \caption{#3}\label{#1}%
+  \end{minipage}\end{center}\par
+}
+
+% Exercises and actually printed, possibly sparse, answer numbering.
+\newcounter{laexercise}[chapter]
+\newcounter{laanswerchapter}
+\renewcommand*\thelaexercise{\arabic{laexercise}}
+\providecommand*\theHlaexercise{\theHchapter.\arabic{laexercise}}
+\ExplSyntaxOn
+\cs_new:Npn \la_two_digits:n #1
+  { \int_compare:nNnT {#1} < {10} {0} \int_eval:n {#1} }
+\cs_new_eq:NN \LATwoDigits \la_two_digits:n
+\ExplSyntaxOff
+\NewDocumentCommand{\LAExerciseHeading}{m}{%
+  \par\addvspace{1.05\baselineskip}%
+  \setcounter{laexercise}{0}%
+  \LA@target{#1}{习题\chinese{chapter}}%
+  \addcontentsline{toc}{section}{习题\chinese{chapter}}%
+  \markright{习题\chinese{chapter}}%
+  \begingroup\centering{\Large 习\quad 题\quad \chinese{chapter}\par}\endgroup
+  \nobreak\vspace{.60\baselineskip}%
+}
+\NewDocumentEnvironment{LAExercise}{m}{%
+  \par\addvspace{.13\baselineskip}%
+  \refstepcounter{laexercise}\label{#1}%
+  \edef\LA@pair{ans_ch\LATwoDigits{\value{chapter}}_q\LATwoDigits{\value{laexercise}}}%
+  \noindent\hspace*{\parindent}\makebox[1.63em][l]{\LARef{\LA@pair}{\thelaexercise.}}\ignorespaces
+}{\par}
+\NewDocumentCommand{\LAAnswersHeading}{m}{%
+  \par\addvspace{1.22\baselineskip}\thispagestyle{plain}%
+  \LA@target{#1}{部分习题答案}%
+  \addcontentsline{toc}{chapter}{部分习题答案}\markboth{部分习题答案}{部分习题答案}%
+  \noindent\begingroup
+    \setlength{\fboxsep}{5bp}%
+    \colorbox{black!19}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\centering\LAHeadingFont\Large 部分习题答案}}%
+  \endgroup\par\nobreak\vspace{1.20\baselineskip}%
+}
+\NewDocumentCommand{\LAAnswersChapter}{m m}{%
+  \par\addvspace{.35\baselineskip}\setcounter{laanswerchapter}{#1}%
+  \LA@target{#2}{习题\chinese{laanswerchapter}}%
+  \bookmark[level=1,dest={\@currentHref}]{习题\chinese{laanswerchapter}}%
+  \noindent\textbf{习题\chinese{laanswerchapter}}\par\nobreak
+}
+\NewDocumentEnvironment{LAAnswer}{m m}{%
+  \par\addvspace{.12\baselineskip}%
+  \LA@target{#2}{#1}%
+  \edef\LA@pair{ex_ch\LATwoDigits{\value{laanswerchapter}}_q\LATwoDigits{#1}}%
+  \noindent\hspace*{.75\parindent}\makebox[1.63em][l]{\LARef{\LA@pair}{#1.}}\ignorespaces
+}{\par}
+
+% Source has both wavy equivalence relations and annotated straight equality.
+\newsavebox\LA@opAbove
+\newsavebox\LA@opBelow
+\newdimen\LA@opWidth
+\newcommand*\LA@opWavy[1]{%
+  \tikz[baseline=0pt]\draw[line width=.32pt,decorate,
+    decoration={snake,amplitude=.37pt,segment length=2.25pt}]
+    (0,0)--(#1,0);%
+}
+\newcommand*\LA@opStraight[1]{%
+  \BeginAccSupp{method=escape,ActualText={=}}%
+  \vbox{\offinterlineskip\hrule width #1 height .35pt\kern .95pt\hrule width #1 height .35pt}%
+  \EndAccSupp{}%
+}
+\newcommand*\LA@opPalette[2]{\LA@opSet{#1}#2}
+\newcommand*\LA@opSet[4]{%
+  \begingroup
+    \ifx#1\scriptstyle\let\LA@opSmall\scriptscriptstyle
+    \else\ifx#1\scriptscriptstyle\let\LA@opSmall\scriptscriptstyle
+    \else\let\LA@opSmall\scriptstyle\fi\fi
+    \sbox\LA@opAbove{$\m@th\LA@opSmall#3$}%
+    \sbox\LA@opBelow{$\m@th\LA@opSmall#4$}%
+    \LA@opWidth=\wd\LA@opAbove
+    \ifdim\wd\LA@opBelow>\LA@opWidth\LA@opWidth=\wd\LA@opBelow\fi
+    \advance\LA@opWidth by .64em
+    \ifdim\LA@opWidth<1.6em \LA@opWidth=1.6em\fi
+    #1\mathop{\vcenter{\hbox{#2{\the\LA@opWidth}}}}\limits^{#3}_{#4}%
+  \endgroup
+}
+\NewDocumentCommand{\LARowOp}{O{} m}{%
+  \mathrel{\mathpalette\LA@opPalette{{\LA@opWavy}{#2}{#1}}}%
+}
+\NewDocumentCommand{\LAAnnotatedEquals}{O{} m}{%
+  \mathrel{\mathpalette\LA@opPalette{{\LA@opStraight}{#2}{#1}}}%
+}
+\endinput

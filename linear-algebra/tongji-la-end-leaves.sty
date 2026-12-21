@@ -1,0 +1,59 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{tongji-la-end-leaves}[2026/12/21 line fitting and mathematical parts for printed leaves 140--159]
+% Geometry, captions, section roles and hyperlinks are provided by the shared
+% classical.sty and the book's tongji-linear-algebra.sty, neither edited here.
+\newcommand*\LEv[1]{\bm{#1}}
+\newcommand*\LEt{\mathsf T}
+\newcommand*\LEreal{\mathbb R}
+\newcommand*\LEmat[1]{\begin{pmatrix}#1\end{pmatrix}}
+\newcommand*\LEcol[1]{\LEmat{#1}}
+\newcommand*\LEpage[2]{%
+  \linespread{1}\fontsize{#1bp}{#2bp}\selectfont\setlength{\emergencystretch}{.48em}
+  \setlength{\parindent}{2em}\setlength{\parskip}{0pt}%
+  \setlength{\abovedisplayskip}{3.3bp plus .8bp minus .8bp}%
+  \setlength{\belowdisplayskip}{3.4bp plus .8bp minus .8bp}%
+  \setlength{\abovedisplayshortskip}{1.5bp plus .7bp}%
+  \setlength{\belowdisplayshortskip}{2.4bp plus .7bp}%
+  \setlength{\jot}{1.5bp}%
+}
+\newcommand*\LEExercisePage{\LEpage{9.05}{12.25}\renewcommand*\arraystretch{.87}}
+\newcommand*\LEBodyPage{\LEpage{9.45}{14.1}\renewcommand*\arraystretch{.92}}
+\newcommand*\LEturn{\par\clearpage}
+\newcommand*\LEChapterStarMark[1]{%
+  \markboth{\LAOptionalMark 第\,\arabic{chapter}\,章\quad #1}{#1}%
+}
+\newcounter{lefact}[chapter]
+\newcommand*\LEFact[2]{%
+  \par\addvspace{.72\baselineskip}%
+  \refstepcounter{lefact}\label{#2}%
+  \noindent\hspace*{\parindent}\textbf{\thelefact.\enspace #1}\par
+  \nobreak\vspace{.18\baselineskip}%
+}
+\newcommand*\LEProofTag{\tag*{\text{证毕}}}
+\newcounter{lepart}
+\newcommand*\LEPartReset{\setcounter{lepart}{0}}
+\newcommand*\LEPart[1]{%
+  \refstepcounter{lepart}\label{#1}\textup{(\arabic{lepart})}\enspace
+}
+\newcommand*\LETwo[2]{%
+  \par\noindent\hspace*{\parindent}%
+  \begin{minipage}[c]{.46\linewidth}\raggedright #1\end{minipage}\hfill
+  \begin{minipage}[c]{.46\linewidth}\raggedright #2\end{minipage}\par
+}
+\NewDocumentEnvironment{LEObservations}{}{\begin{LAObservations}[leftmargin=4.55em,labelwidth=2.05em,labelsep=.5em,align=left,itemsep=.08\baselineskip]}{\end{LAObservations}}
+\NewDocumentEnvironment{LEParts}{}{\begin{LAParts}[leftmargin=3.70em,labelwidth=1.15em,labelsep=.55em,align=left,itemsep=.08\baselineskip]}{\end{LAParts}}
+\newsavebox\LEAugLeft
+\newsavebox\LEAugRight
+\newdimen\LEAugSpan
+\newcommand*\LEAugmented[2]{%
+  \begingroup
+  \setlength{\arraycolsep}{3.5bp}%
+  \sbox{\LEAugLeft}{$\m@th\begin{array}{@{}rrrr@{}}#1\end{array}$}%
+  \sbox{\LEAugRight}{$\m@th\begin{array}{@{}rrrr@{}}#2\end{array}$}%
+  \LEAugSpan=\dimexpr\ht\LEAugLeft+\dp\LEAugLeft-.8bp\relax
+  \left(\usebox{\LEAugLeft}\,\vcenter{\hbox{%
+    \tikz\draw[densely dashed,line width=.33pt] (0,0)--(0,\the\LEAugSpan);%
+  }}\,\usebox{\LEAugRight}\right)%
+  \endgroup
+}
+\endinput

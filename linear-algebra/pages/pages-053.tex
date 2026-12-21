@@ -1,0 +1,83 @@
+% Source page: pages-053
+\TJFPart \( (x_1,x_2,x_3)
+ \begin{pmatrix}a_{11}&a_{12}&a_{13}\\a_{12}&a_{22}&a_{23}\\a_{13}&a_{23}&a_{33}\end{pmatrix}
+ \begin{pmatrix}x_1\\x_2\\x_3\end{pmatrix}\)。
+\end{LAExercise}
+
+% The dense exercise spread has shorter inter-row leading, not a reduced glyph scale.
+\begingroup
+\renewcommand\arraystretch{.80}
+\setlength\baselineskip{.935\baselineskip}
+\setlength\abovedisplayskip{2.5pt}\setlength\belowdisplayskip{2.5pt}
+\begin{LAExercise}{ex_ch02_q02}
+设 \(\TJFMat A=\begin{pmatrix}1&1&1\\1&1&-1\\1&-1&1\end{pmatrix}\)，
+\(\TJFMat B=\begin{pmatrix}1&2&3\\-1&-2&4\\0&5&1\end{pmatrix}\)，
+\par\noindent 求 \(3\TJFMat A\TJFMat B-2\TJFMat A\) 及 \(\TJFMat A^{\mathrm T}\TJFMat B\)。
+\end{LAExercise}
+
+\begin{LAExercise}{ex_ch02_q03}
+已知两个线性变换
+\[
+ \left\{\begin{aligned}
+ x_1&=2y_1+\phantom{3y_2+{}}y_3,\\
+ x_2&=-2y_1+3y_2+2y_3,\\
+ x_3&=4y_1+y_2+5y_3,
+ \end{aligned}\right.\qquad
+ \left\{\begin{aligned}
+ y_1&=-3z_1+z_2,\\
+ y_2&=2z_1+\phantom{z_2+{}}z_3,\\
+ y_3&=\phantom{2z_1+{}}-z_2+3z_3,
+ \end{aligned}\right.
+\]
+\noindent 求从 \(z_1,z_2,z_3\) 到 \(x_1,x_2,x_3\) 的线性变换。
+\end{LAExercise}
+
+\begin{LAExercise}{ex_ch02_q04}
+设 \(\TJFMat A=\begin{pmatrix}1&2\\1&3\end{pmatrix}\)，
+\(\TJFMat B=\begin{pmatrix}1&0\\1&2\end{pmatrix}\)，问：
+\TJFPartsStart
+\TJFPart \(\TJFMat A\TJFMat B=\TJFMat B\TJFMat A\) 吗？
+\TJFPart \((\TJFMat A+\TJFMat B)^2=\TJFMat A^2+2\TJFMat A\TJFMat B+\TJFMat B^2\) 吗？
+\TJFPart \((\TJFMat A+\TJFMat B)(\TJFMat A-\TJFMat B)=\TJFMat A^2-\TJFMat B^2\) 吗？
+\end{LAExercise}
+
+\begin{LAExercise}{ex_ch02_q05}
+举反例说明下列命题是错误的：
+\TJFPartsStart
+\TJFPart 若 \(\TJFMat A^2=\TJFMat O\)，则 \(\TJFMat A=\TJFMat O\)；
+\TJFPart 若 \(\TJFMat A^2=\TJFMat A\)，则 \(\TJFMat A=\TJFMat O\) 或 \(\TJFMat A=\TJFMat E\)；
+\TJFPart 若 \(\TJFMat A\TJFMat X=\TJFMat A\TJFMat Y\)，且 \(\TJFMat A\ne\TJFMat O\)，则 \(\TJFMat X=\TJFMat Y\)。
+\end{LAExercise}
+
+\begin{LAExercise}{ex_ch02_q06}
+\TJFPartsStart
+\TJFInlinePart 设 \(\TJFMat A=\begin{pmatrix}1&0\\\lambda&1\end{pmatrix}\)，求
+\(\TJFMat A^2,\TJFMat A^3,\dots,\TJFMat A^k\)；
+\quad\TJFInlinePart 设 \(\TJFMat A=\begin{pmatrix}\lambda&1&0\\0&\lambda&1\\0&0&\lambda\end{pmatrix}\)，求 \(\TJFMat A^4\)。
+\end{LAExercise}
+
+\begin{LAExercise}{ex_ch02_q07}
+\TJFPartsStart
+\TJFInlinePart 设 \(\TJFMat A=\begin{pmatrix}3&1\\1&-3\end{pmatrix}\)，求 \(\TJFMat A^{50}\) 和 \(\TJFMat A^{51}\)；
+\TJFPart 设 \(\TJFMat a=\begin{pmatrix}2\\1\\-3\end{pmatrix}\)，
+\(\TJFMat b=\begin{pmatrix}1\\2\\4\end{pmatrix}\)，
+\(\TJFMat A=\TJFMat a\TJFMat b^{\mathrm T}\)，求 \(\TJFMat A^{100}\)。
+\end{LAExercise}
+
+\begin{LAExercise}{ex_ch02_q08}
+\TJFPartsStart
+\TJFInlinePart 设 \(\TJFMat A,\TJFMat B\) 为 \(n\) 阶矩阵，且 \(\TJFMat A\) 为对称矩阵，证明 \(\TJFMat B^{\mathrm T}\TJFMat A\TJFMat B\) 也是对称矩阵；
+\TJFPart 设 \(\TJFMat A,\TJFMat B\) 都是 \(n\) 阶对称矩阵，证明 \(\TJFMat A\TJFMat B\) 是对称矩阵的充分必要条件是 \(\TJFMat A\TJFMat B=\TJFMat B\TJFMat A\)。
+\end{LAExercise}
+
+\begin{LAExercise}{ex_ch02_q09}
+求下列矩阵的逆矩阵：
+\TJFPartsStart
+\TJFPair
+ {\(\begin{pmatrix}1&2\\2&5\end{pmatrix}\)；}
+ {\(\begin{pmatrix}\cos\theta&-\sin\theta\\\sin\theta&\cos\theta\end{pmatrix}\)；}
+\TJFPair
+ {\(\begin{pmatrix}1&2&-1\\3&4&-2\\5&-4&1\end{pmatrix}\)；}
+ {\(\begin{pmatrix}a_1&&&0\\&a_2&&\\&&\ddots&\\0&&&a_n\end{pmatrix}\quad(a_1a_2\cdots a_n\ne0)\)。}
+\end{LAExercise}
+\endgroup

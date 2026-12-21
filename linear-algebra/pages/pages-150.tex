@@ -1,0 +1,33 @@
+% 原印150，物理162；继例7解的同一增广矩阵运算，绝不重发题和解牌。
+\LEBodyPage
+\begingroup\setlength{\jot}{14bp}\renewcommand*\arraystretch{1.02}\LEUseSecondWave
+\begin{align*}
+ &\LEFixedRowOp[r_4-r_2]{r_1-2r_2}
+ \LESecondAugmented{0&-2&-4&-5\\1&1&1&3\\0&2&1&1\\0&1&1&-1}
+             {-3&3&-5&1\\2&-1&2&-1\\-1&1&1&0\\-2&2&-1&2}\\
+ &\LEFixedRowOp[r_3-2r_4]{\substack{r_1+2r_4\\r_2-r_4}}
+ \LESecondAugmented{0&0&-2&-7\\1&0&0&4\\0&0&-1&3\\0&1&1&-1}
+             {-7&7&-7&5\\4&-3&3&-3\\3&-3&3&-4\\-2&2&-1&2}\\
+ &\LEFixedRowOp[r_4+r_3]{r_1-2r_3}
+ \LESecondAugmented{0&0&0&-13\\1&0&0&4\\0&0&-1&3\\0&1&0&2}
+             {-13&13&-13&13\\4&-3&3&-3\\3&-3&3&-4\\1&-1&2&-2}\\
+ &\LEFixedRowOp[\substack{r_3-3r_1\\r_4-2r_1}]{\substack{r_1\div(-13)\\r_2-4r_1}}
+ \LESecondAugmented{0&0&0&1\\1&0&0&0\\0&0&-1&0\\0&1&0&0}
+             {1&-1&1&-1\\0&1&-1&1\\0&0&0&-1\\-1&1&0&0}\\
+ &\LEFixedRowOp[r_2\leftrightarrow r_4]{\substack{r_1\leftrightarrow r_2\\r_3\div(-1)}}
+ \LESecondAugmented{1&0&0&0\\0&1&0&0\\0&0&1&0\\0&0&0&1}
+             {0&1&-1&1\\-1&1&0&0\\0&0&0&1\\1&-1&1&-1},
+\end{align*}
+\endgroup
+\noindent 于是坐标变换公式为
+\[
+ \LEcol{x'_1\\x'_2\\x'_3\\x'_4}
+  =\LEmat{0&1&-1&1\\-1&1&0&0\\0&0&0&1\\1&-1&1&-1}
+    \LEcol{x_1\\x_2\\x_3\\x_4}.
+\]
+\end{LASolution}
+\end{LAExample}
+
+\LASection{线性变换}{laSec0604}
+\begin{LADefinition}{laCh06Def05}
+设有两个非空集合 \(A,B\)，如果对于 \(A\) 中任一元素 \(\alpha\)，按照一定的规则，总有 \(B\) 中一个确定的元素 \(\beta\) 和它对应，那么，这个对应规则称为\LATerm{从集合 \(A\) 到}

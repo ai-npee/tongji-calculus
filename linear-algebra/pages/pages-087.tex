@@ -1,0 +1,37 @@
+% Source page: pages-087
+\noindent 阶单位矩阵 \(\TJFMat E=(\TJFMat e_1,\TJFMat e_2,\dots,\TJFMat e_n)\) 的列向量叫做 \(n\) 维\LATerm{单位坐标向量}。证明：
+\(n\) 维单位坐标向量组 \(\TJFMat e_1,\TJFMat e_2,\dots,\TJFMat e_n\) 能由向量组 \(A\) 线性表示的充分必要条件是 \(R(\TJFMat A)=n\)。
+
+\begin{LAProof}[proof04e03]
+根据\LARef{th04s01t02}{定理 2}，向量组 \(\TJFMat e_1,\TJFMat e_2,\dots,\TJFMat e_n\) 能由向量组 \(A\) 线性表示的充分必要条件是 \(R(\TJFMat A)=R(\TJFMat A,\TJFMat E)\)。
+
+而 \(R(\TJFMat A,\TJFMat E)\geq R(\TJFMat E)=n\)，又矩阵 \((\TJFMat A,\TJFMat E)\) 含 \(n\) 行，知 \(R(\TJFMat A,\TJFMat E)\leq n\)，合起来有 \(R(\TJFMat A,\TJFMat E)=n\)。因此条件 \(R(\TJFMat A)=R(\TJFMat A,\TJFMat E)\) 就是 \(R(\TJFMat A)=n\)。
+\end{LAProof}
+
+本例所证结论用矩阵语言可叙述为
+
+对矩阵 \(\TJFMat A_{n\times m}\)，存在矩阵 \(\TJFMat K_{m\times n}\)，使 \(\TJFMat A\TJFMat K=\TJFMat E_n\) 的充分必要条件是 \(R(\TJFMat A)=n\)。也可叙述为
+
+矩阵方程 \(\TJFMat A_{n\times m}\TJFMat X=\TJFMat E_n\) 有解的充分必要条件是 \(R(\TJFMat A)=n\)（参见\LARef{ex_ch03_q22}{第 3 章习题三第 22 题}）。
+\end{LAExample}
+
+\LASection{向量组的线性相关性}{sec04s02}
+
+\begin{LADefinition}{def04s02d04}
+给定向量组 \(A:\TJFMat a_1,\TJFMat a_2,\dots,\TJFMat a_m\)，如果存在不全为零的数 \(k_1,k_2,\dots,k_m\)，使
+\[
+ k_1\TJFMat a_1+k_2\TJFMat a_2+\cdots+k_m\TJFMat a_m=\TJFMat 0,
+\]
+\noindent 则称向量组 \(A\) 是\LATerm{线性相关}的，否则称它\LATerm{线性无关}。
+\end{LADefinition}
+
+说向量组 \(\TJFMat a_1,\TJFMat a_2,\dots,\TJFMat a_m\) 线性相关，通常是指 \(m\geq2\) 的情形，但\LARef{def04s02d04}{定义 4}也适用于 \(m=1\) 的情形。当 \(m=1\) 时，向量组只含一个向量，对于只含一个向量 \(\TJFMat a\) 的向量组，当 \(\TJFMat a=\TJFMat0\) 时是线性相关的，当 \(\TJFMat a\ne\TJFMat0\) 时是线性无关的。对于含两个向量 \(\TJFMat a_1,\TJFMat a_2\) 的向量组，它线性相关的充分必要条件是 \(\TJFMat a_1,\TJFMat a_2\) 的分量对应成比例，其几何意义是两向量共线。三个向量线性相关的几何意义是三向量共面。
+
+向量组 \(A:\TJFMat a_1,\TJFMat a_2,\dots,\TJFMat a_m\ (m\geq2)\) 线性相关，也就是在向量组 \(A\) 中至少有一个向量能由其余 \(m-1\) 个向量线性表示。这是因为
+
+如果向量组 \(A\) 线性相关，则有不全为 \(0\) 的数 \(k_1,k_2,\dots,k_m\) 使
+\(k_1\TJFMat a_1+k_2\TJFMat a_2+\cdots+k_m\TJFMat a_m=\TJFMat0\)。因 \(k_1,k_2,\dots,k_m\) 不全为 \(0\)，不妨设 \(k_1\ne0\)，于是便有
+\[
+ \TJFMat a_1=\frac{-1}{k_1}(k_2\TJFMat a_2+\cdots+k_m\TJFMat a_m),
+\]
+\noindent 即 \(\TJFMat a_1\) 能由 \(\TJFMat a_2,\dots,\TJFMat a_m\) 线性表示。

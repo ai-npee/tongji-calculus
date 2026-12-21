@@ -1,0 +1,63 @@
+% 原印152，物理164；首式同例8(1)，末开像空间证明。
+\LESecondDense{9.20}{13.16}
+\[
+ \begin{aligned}
+ &=3(a_3+b_3)x^2+2(a_2+b_2)x+(a_1+b_1)\\
+ &=(3a_3x^2+2a_2x+a_1)+(3b_3x^2+2b_2x+b_1)\\
+ &=\mathrm D\LEv p+\mathrm D\LEv q;\\
+ \mathrm D(\lambda\LEv p)&=\mathrm D(\lambda a_3x^3+\lambda a_2x^2+\lambda a_1x+\lambda a_0)\\
+ &=\lambda(3a_3x^2+2a_2x+a_1)=\lambda\mathrm D\LEv p.
+ \end{aligned}
+\]
+\item\label{laCh06Ex08Part02} 如果 \(T(\LEv p)=a_0\)，那么 \(T\) 也是一个线性变换．这是因为
+\[
+ \begin{aligned}
+ T(\LEv p+\LEv q)&=a_0+b_0=T(\LEv p)+T(\LEv q);\\
+ T(\lambda\LEv p)&=\lambda a_0=\lambda T(\LEv p).
+ \end{aligned}
+\]
+\item\label{laCh06Ex08Part03} 如果 \(T_1(\LEv p)=1\)，那么 \(T_1\) 是个变换，但不是线性变换．这是因为 \(T_1(\LEv p+\LEv q)=1\)，而 \(T_1(\LEv p)+T_1(\LEv q)=1+1=2\)，故
+\[
+ T_1(\LEv p+\LEv q)\ne T_1(\LEv p)+T_1(\LEv q).
+\]
+\end{LEParts}
+\end{LAExample}
+\LESecondDense{9.20}{13.16}
+\begin{LAExample}{laCh06Ex09}
+由关系式
+\[
+ T\LEcol{x\\y}=\LEmat{\cos\varphi&-\sin\varphi\\\sin\varphi&\cos\varphi}\LEcol{x\\y}
+\]
+确定 \(xOy\) 平面上的一个变换 \(T\)，说明变换 \(T\) 的几何意义（参看\LARef{laFigCh02Rotation}{第2章图2.3}）．
+\begin{LASolution}[laCh06Sol09]
+记 \(\left\{\begin{aligned}x&=r\cos\theta,\\y&=r\sin\theta,\end{aligned}\right.\) 于是
+\[
+\begin{aligned}
+ T\LEcol{x\\y}&=\LEcol{x\cos\varphi-y\sin\varphi\\x\sin\varphi+y\cos\varphi}
+  =\LEcol{r\cos\theta\cos\varphi-r\sin\theta\sin\varphi\\r\cos\theta\sin\varphi+r\sin\theta\cos\varphi}\\
+ &=\LEcol{r\cos(\theta+\varphi)\\r\sin(\theta+\varphi)},
+\end{aligned}
+\]
+这表示变换 \(T\) 把任一向量按逆时针方向旋转 \(\varphi\) 角（由\LARef{laCh06Ex10}{例10}可知这个变换是一个线性变换）．
+\end{LASolution}
+\end{LAExample}
+线性变换具有下述基本性质：
+\begin{LAObservations}[series=letransform,leftmargin=4.55em,labelwidth=2.05em,labelsep=.5em,align=left,itemsep=.08\baselineskip]
+\item\label{laCh06TrPropI} \(T\LEv0=\LEv0,\ T(-\LEv\alpha)=-T\LEv\alpha\)．
+\item\label{laCh06TrPropII} \textbf{若 \(\LEv\beta=k_1\LEv\alpha_1+k_2\LEv\alpha_2+\cdots+k_m\LEv\alpha_m\)，则}
+\[
+  T\LEv\beta=k_1T\LEv\alpha_1+k_2T\LEv\alpha_2+\cdots+k_mT\LEv\alpha_m.
+\]
+\item\label{laCh06TrPropIII} \textbf{若 \(\LEv\alpha_1,\LEv\alpha_2,\cdots,\LEv\alpha_m\) 线性相关，则 \(T\LEv\alpha_1,T\LEv\alpha_2,\cdots,T\LEv\alpha_m\) 亦线性相关．}
+\end{LAObservations}
+
+这些性质请读者证明之．注意性质\LARef{laCh06TrPropIII}{(iii)}的逆命题是不成立的，即当 \(\LEv\alpha_1,\LEv\alpha_2,\cdots,\LEv\alpha_m\) 线性无关时，\(T\LEv\alpha_1,T\LEv\alpha_2,\cdots,T\LEv\alpha_m\) 不一定线性无关．
+\begin{LAObservations}[resume*=letransform]
+\item\label{laCh06TrPropIV}
+\textbf{线性变换 \(T\) 的像集 \(T(V_n)\) 是一个线性空间，称为线性变换 \(T\) 的\LATerm{像空间}．}
+\end{LAObservations}
+\begin{LAProof}[laCh06ProofImageSpace]
+设 \(\LEv\beta_1,\LEv\beta_2\in T(V_n)\)，则有 \(\LEv\alpha_1,\LEv\alpha_2\in V_n\)，使 \(T\LEv\alpha_1=\LEv\beta_1,T\LEv\alpha_2=\LEv\beta_2\)，从而
+\[
+ \LEv\beta_1+\LEv\beta_2=T\LEv\alpha_1+T\LEv\alpha_2=T(\LEv\alpha_1+\LEv\alpha_2)\in T(V_n)\ (\text{因 }\LEv\alpha_1+\LEv\alpha_2\in V_n),
+\]

@@ -1,0 +1,35 @@
+% Source page: pages-066
+\noindent 因 \(\TJFMat A\overset r\sim\TJFMat E\)，故 \(\TJFMat A\) 可逆，于是方程组有解，且解为
+\[
+ \TJFMat x=\TJFMat A^{-1}\TJFMat b=\begin{pmatrix}5\\0\\3\end{pmatrix}.
+\]
+\end{LASolution}
+\end{LAExample}
+\noindent 此方程组我们已在\LARef{laCh02Ex16}{第 2 章例 16}中分别用克拉默法则和逆矩阵求解过。比较这三种方法，显然这里介绍的方法最为方便和快捷。
+
+\LASection{矩阵的秩}{laSec0302}
+
+为了更好地理解矩阵的秩的概念，重新讨论上节\LARef{laCh03Intro}{引例}中增广矩阵 \(\TJFMat B\) 及其行阶梯形矩阵 \(\TJFMat B_4\) 和 \(\TJFMat B_5\)：
+\[
+ \begin{aligned}
+ \TJFMat B&=\begin{pmatrix}2&-1&-1&1&2\\1&1&-2&1&4\\4&-6&2&-2&4\\3&6&-9&7&9\end{pmatrix}
+ \LARowOp r
+ \TJFStairMatrix{1\&1\&-2\&1\&4\\0\&1\&-1\&1\&0\\0\&0\&0\&1\&-3\\0\&0\&0\&0\&0\\}
+ =\TJFMat B_4\\
+ &\LARowOp r
+ \TJFStairMatrix{1\&0\&-1\&0\&4\\0\&1\&-1\&0\&3\\0\&0\&0\&1\&-3\\0\&0\&0\&0\&0\\}
+ =\TJFMat B_5,
+ \end{aligned}
+\]
+\noindent 我们发现 \(\TJFMat B_4\) 和 \(\TJFMat B_5\) 都恰好有 \(3\) 个非零行。自然要问：每一个与 \(\TJFMat B\) 行等价的行阶梯形矩阵是否都恰好有 \(3\) 个非零行？回答是肯定的。为阐明这一问题先引入矩阵子式的概念。
+
+\begin{LADefinition}{laCh03Def04}
+在 \(m\times n\) 矩阵 \(\TJFMat A\) 中，任取 \(k\) 行与 \(k\) 列（\(k\leq m,k\leq n\)），位于这些行列交叉处的 \(k^2\) 个元素，不改变它们在 \(\TJFMat A\) 中所处的位置次序而得的 \(k\) 阶行列式，称为\LATerm{矩阵 \(\TJFMat A\) 的 \(k\) 阶子式}。
+\end{LADefinition}
+
+\(m\times n\) 矩阵 \(\TJFMat A\) 的 \(k\) 阶子式共有 \(\mathrm C_m^k\cdot\mathrm C_n^k\) 个。
+
+现在来观察行阶梯形矩阵 \(\TJFMat B_4\) 的子式。取 \(\TJFMat B_4\) 的第 \(1\)、第 \(2\)、第 \(3\) 行和第 \(1\)、第 \(2\)、第 \(4\) 列，得到三阶非零子式
+\(\begin{vmatrix}1&1&1\\0&1&1\\0&0&1\end{vmatrix}\)；而它的任一四阶子式都将因含有零行而成为 \(0\)。换言之，\(\TJFMat B_4\) 中非零子式的最高阶数是 \(3\)。同样 \(\TJFMat B_5\) 中非零子式的最高阶数也是 \(3\)。
+
+非零子式在矩阵的初等行变换中的意义可以表述成如下的引理。

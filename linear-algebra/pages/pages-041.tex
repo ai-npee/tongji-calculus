@@ -1,0 +1,53 @@
+%! source: pages-041
+\begin{LAExample}{laCh02Ex11}
+求二阶矩阵 \(\LAV A=\LAMat{a&b\\c&d}\) 的逆矩阵。
+\begin{LASolution}[laCh02Sol11]
+\(\lvert\LAV A\rvert=ad-bc,\quad \LAV A^*=\LAMat{d&-b\\-c&a}\)，
+\par\noindent 利用逆矩阵公式\LARef{laCh02EqInverseAdjugate}{（8）}，当 \(\lvert\LAV A\rvert\ne0\) 时，有
+\[
+   \LAV A^{-1}=\frac{1}{\lvert\LAV A\rvert}\LAV A^*
+               =\frac{1}{ad-bc}\LAMat{d&-b\\-c&a}.
+\]
+\end{LASolution}
+\end{LAExample}
+
+\begin{LAExample}{laCh02Ex12}
+求方阵
+\[
+ \LAV A=\LAMat{1&2&3\\2&2&1\\3&4&3}
+\]
+\noindent 的逆矩阵。
+\begin{LASolution}[laCh02Sol12]
+求得 \(\lvert\LAV A\rvert=2\ne0\)，知 \(\LAV A^{-1}\) 存在。再计算 \(\lvert\LAV A\rvert\) 的余子式
+\[
+ \begin{aligned}
+  M_{11}&=2,\quad &M_{12}&=3,\quad &M_{13}&=2,\\
+  M_{21}&=-6, &M_{22}&=-6, &M_{23}&=-2,\\
+  M_{31}&=-4, &M_{32}&=-5, &M_{33}&=-2,
+ \end{aligned}
+\]
+\noindent 得
+\[
+  \LAV A^*=\LAMat{M_{11}&-M_{21}&M_{31}\\-M_{12}&M_{22}&-M_{32}\\M_{13}&-M_{23}&M_{33}}
+           =\LAMat{2&6&-4\\-3&-6&5\\2&2&-2},
+\]
+\noindent 所以
+\[
+  \LAV A^{-1}=\frac{1}{\lvert\LAV A\rvert}\LAV A^*
+               =\LAMat{1&3&-2\\-\dfrac32&-3&\dfrac52\\1&1&-1}.
+\]
+\end{LASolution}
+\end{LAExample}
+
+\LASubsection{逆矩阵的初步应用}{laSub020302}
+
+可逆矩阵在线性代数中占有重要地位，它的应用是多方面的，下面举几个例子。
+
+\begin{LAExample}{laCh02Ex13}
+设
+\[
+  \LAV A=\LAMat{1&2&3\\2&2&1\\3&4&3},\quad
+  \LAV B=\LAMat{2&1\\5&3},\quad
+  \LAV C=\LAMat{1&3\\2&0\\3&1},
+\]
+\noindent 求矩阵 \(\LAV X\) 使其满足

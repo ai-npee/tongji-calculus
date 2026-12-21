@@ -1,0 +1,48 @@
+% Source page: pages-072
+\noindent 与解向量的名称亦不加区别。
+
+线性方程组\eqref{laCh03Eq03}如果有解，就称它是\LATerm{相容}的；如果无解，就称它\LATerm{不相容}。利用系数矩阵 \(\TJFMat A\) 和增广矩阵 \(\TJFMat B=(\TJFMat A,\TJFMat b)\) 的秩，可以方便地讨论线性方程组是否有解（即是否相容）以及有解时解是否惟一等问题，其结论是
+
+\begin{LATheorem}{laCh03Thm03}
+\(n\) 元线性方程组 \(\TJFMat A\TJFMat x=\TJFMat b\)
+\begin{LAObservations}
+\item 无解的充分必要条件是 \(R(\TJFMat A)<R(\TJFMat A,\TJFMat b)\)；
+\item 有惟一解的充分必要条件是 \(R(\TJFMat A)=R(\TJFMat A,\TJFMat b)=n\)；
+\item 有无限多解的充分必要条件是 \(R(\TJFMat A)=R(\TJFMat A,\TJFMat b)<n\)。
+\end{LAObservations}
+\begin{LAProof}[laCh03ProofThm03]
+只需证明条件的充分性，因为 (i)、(ii)、(iii) 中条件的必要性依次是 (ii)(iii)、(i)(iii)、(i)(ii) 中条件的充分性的逆否命题。
+
+设 \(R(\TJFMat A)=r\)。为叙述方便，无妨设 \(\TJFMat B=(\TJFMat A,\TJFMat b)\) 的行最简形矩阵为
+\[
+ \widetilde{\TJFMat B}=
+ \begin{pmatrix}
+  1&0&\cdots&0&b_{11}&\cdots&b_{1,n-r}&d_1\\
+  0&1&\cdots&0&b_{21}&\cdots&b_{2,n-r}&d_2\\
+  \vdots&\vdots&&\vdots&\vdots&&\vdots&\vdots\\
+  0&0&\cdots&1&b_{r1}&\cdots&b_{r,n-r}&d_r\\
+  0&0&\cdots&0&0&\cdots&0&d_{r+1}\\
+  0&0&\cdots&0&0&\cdots&0&0\\
+  \vdots&\vdots&&\vdots&\vdots&&\vdots&\vdots\\
+  0&0&\cdots&0&0&\cdots&0&0
+ \end{pmatrix}.
+\]
+\begin{LAObservations}
+\item 若 \(R(\TJFMat A)<R(\TJFMat B)\)，则 \(\widetilde{\TJFMat B}\) 中的 \(d_{r+1}=1\)，于是 \(\widetilde{\TJFMat B}\) 的第 \(r+1\) 行对应矛盾方程 \(0=1\)，故方程\eqref{laCh03Eq04}无解。
+\item 若 \(R(\TJFMat A)=R(\TJFMat B)\)，则进一步把 \(\TJFMat B\) 化成行最简形矩阵，而对于齐次线性方程组，则把系数矩阵 \(\TJFMat A\) 化成行最简形矩阵。
+\item 设 \(R(\TJFMat A)=R(\TJFMat B)=r\)，把行最简形中 \(r\) 个非零行的首非零元所对应的未知数取作非自由未知数，其余 \(n-r\) 个未知数取作自由未知数，并令自由未知数分别等于 \(c_1,c_2,\dots,c_{n-r}\)，由 \(\TJFMat B\)（或 \(\TJFMat A\)）是行最简形矩阵，即可写出含 \(n-r\) 个参数的通解。
+\end{LAObservations}
+\end{LAProof}
+\end{LATheorem}
+
+\begin{LAExample}{laCh03Ex10}
+求解齐次线性方程组
+\[
+ \left\{\begin{aligned}
+ x_1+2x_2+2x_3+x_4&=0,\\
+ 2x_1+x_2-2x_3-2x_4&=0,\\
+ x_1-x_2-4x_3-3x_4&=0.
+ \end{aligned}\right.
+\]
+\begin{LASolution}[laCh03Sol10]
+对系数矩阵 \(\TJFMat A\) 施行初等行变换变为行最简形矩阵

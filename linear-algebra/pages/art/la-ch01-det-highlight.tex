@@ -1,0 +1,19 @@
+% Editable gray tint behind the specific determinant row or column in Chapter 1.
+\makeatletter
+\@ifundefined{pgf@layerbox@ladetshade}{\pgfdeclarelayer{ladetshade}}{}
+\makeatother
+\ifdefined\LAChapterOneHighlightedDet\else
+\global\long\def\LAChapterOneHighlightedDet#1#2#3#4#5{%
+  \begingroup
+  \pgfsetlayers{ladetshade,main}%
+  \begin{tikzpicture}[baseline=(det.base)]
+    \node[inner sep=0pt,outer sep=0pt] (det) {$\displaystyle #1$};
+    \begin{pgfonlayer}{ladetshade}
+      \path[fill=black!17] let \p1=(det.south west), \p2=(det.north east) in
+        ({\x1+#2*(\x2-\x1)},{\y1+#3*(\y2-\y1)}) rectangle
+        ({\x1+#4*(\x2-\x1)},{\y1+#5*(\y2-\y1)});
+    \end{pgfonlayer}
+  \end{tikzpicture}%
+  \endgroup
+}
+\fi

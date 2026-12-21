@@ -1,0 +1,53 @@
+%! source: pages-039
+\[
+  \LAV A\LAV A^*=\LAV A^*\LAV A=\lvert\LAV A\rvert\LAV E.
+\]
+\begin{LAProof}[laCh02Sol10]
+设 \(\LAV A=(a_{ij})\)，记 \(\LAV A\LAV A^*=(b_{ij})\)，则
+\[
+  b_{ij}=a_{i1}A_{j1}+a_{i2}A_{j2}+\cdots+a_{in}A_{jn}
+  =\begin{cases}\lvert\LAV A\rvert,&i=j,\\0,&i\ne j,\end{cases}
+\]
+\noindent 故
+\[
+  \LAV A\LAV A^*=\LAMat{\lvert\LAV A\rvert&&&\\&\lvert\LAV A\rvert&&\\&&\ddots&\\&&&\lvert\LAV A\rvert}
+       =\lvert\LAV A\rvert\LAV E.
+\]
+
+类似有
+\[
+  \LAV A^*\LAV A=\lvert\LAV A\rvert\LAV E.
+\]
+\end{LAProof}
+\end{LAExample}
+
+\LASection{逆矩阵}{laSec0203}
+
+\LASubsection{逆矩阵的定义、性质和求法}{laSub020301}
+
+在数的乘法中，对不等于零的数 \(a\) 总存在惟一的数 \(b\)，使 \(ab=ba=1\)，此数 \(b\) 即是 \(a\) 的倒数，即 \(b=\dfrac1a=a^{-1}\)。利用倒数，数的除法可转化为乘积的形式：\(x\div a=x\cdot\dfrac1a=x\cdot a^{-1}\)，这里 \(a\ne0\)。把这一思想应用到矩阵的运算中，并注意到单位矩阵 \(\LAV E\) 在矩阵的乘法中的作用与数 \(1\) 类似，由此我们引入逆矩阵的定义。
+
+\begin{LADefinition}{laCh02Def07}
+对于 \(n\) 阶矩阵 \(\LAV A\)，如果有一个 \(n\) 阶矩阵 \(\LAV B\)，使
+\[
+   \LAV A\LAV B=\LAV B\LAV A=\LAV E,
+\]
+\noindent 则说矩阵 \(\LAV A\) 是\LATerm{可逆}的，并把矩阵 \(\LAV B\) 称为 \(\LAV A\) 的\LATerm{逆矩阵}，简称\LATerm{逆阵}。
+\end{LADefinition}
+
+如果矩阵 \(\LAV A\) 是可逆的，那么 \(\LAV A\) 的逆矩阵是惟一的。这是因为：若 \(\LAV B,\LAV C\) 都是 \(\LAV A\) 的逆矩阵，则有
+\[
+  \LAV B=\LAV B\LAV E=\LAV B(\LAV A\LAV C)
+   =(\LAV B\LAV A)\LAV C=\LAV E\LAV C=\LAV C,
+\]
+\noindent 所以 \(\LAV A\) 的逆矩阵是惟一的。
+
+\(\LAV A\) 的逆矩阵记作 \(\LAV A^{-1}\)。即若 \(\LAV A\LAV B=\LAV B\LAV A=\LAV E\)，则 \(\LAV B=\LAV A^{-1}\)。
+
+\begin{LATheorem}{laCh02Thm01}
+若矩阵 \(\LAV A\) 可逆，则 \(\lvert\LAV A\rvert\ne0\)。
+\end{LATheorem}
+\begin{LAProof}[laCh02Prf01]
+\(\LAV A\) 可逆，即有 \(\LAV A^{-1}\)，使 \(\LAV A\LAV A^{-1}=\LAV E\)。故
+ \(\lvert\LAV A\rvert\cdot\lvert\LAV A^{-1}\rvert=\lvert\LAV E\rvert=1\)，所以 \(\lvert\LAV A\rvert\ne0\)。\LAProofEnd
+\end{LAProof}

@@ -1,0 +1,56 @@
+% Source page: pages-073
+\[
+ \begin{aligned}
+ \TJFMat A&=\begin{pmatrix}1&2&2&1\\2&1&-2&-2\\1&-1&-4&-3\end{pmatrix}
+ \LARowOp[r_3-r_1]{r_2-2r_1}
+ \begin{pmatrix}1&2&2&1\\0&-3&-6&-4\\0&-3&-6&-4\end{pmatrix}\\
+ &\LARowOp[r_2\div(-3)]{r_3-r_2}
+ \begin{pmatrix}1&2&2&1\\0&1&2&\dfrac43\\0&0&0&0\end{pmatrix}
+ \LARowOp{r_1-2r_2}
+ \begin{pmatrix}1&0&-2&-\dfrac53\\0&1&2&\dfrac43\\0&0&0&0\end{pmatrix},
+ \end{aligned}
+\]
+\noindent 即得与原方程组同解的方程组
+\[
+ \left\{\begin{aligned}
+  x_1-2x_3-\frac53 x_4&=0,\\
+  x_2+2x_3+\frac43 x_4&=0,
+ \end{aligned}\right.
+\]
+\noindent 由此即得
+\[
+ \left\{\begin{aligned}
+ x_1&=\phantom{-}2x_3+\frac53 x_4,\\
+ x_2&=-2x_3-\frac43 x_4
+ \end{aligned}\right.
+ \quad (x_3,x_4\text{ 可任意取值}).
+\]
+令 \(x_3=c_1,x_4=c_2\)，把它写成通常的参数形式
+\[
+ \left\{\begin{aligned}
+ x_1&=\phantom{-}2c_1+\frac53c_2,\\
+ x_2&=-2c_1-\frac43c_2,\\
+ x_3&=\phantom{-2{}}c_1,\\
+ x_4&=\phantom{-2c_1+{}}c_2,
+ \end{aligned}\right.
+\]
+\noindent 其中 \(c_1,c_2\) 为任意实数，或写成向量形式
+\[
+ \begin{pmatrix}x_1\\x_2\\x_3\\x_4\end{pmatrix}
+ =\begin{pmatrix}2c_1+\dfrac53c_2\\-2c_1-\dfrac43c_2\\c_1\\c_2\end{pmatrix}
+ =c_1\begin{pmatrix}2\\-2\\1\\0\end{pmatrix}
+  +c_2\begin{pmatrix}\dfrac53\\-\dfrac43\\0\\1\end{pmatrix}.
+\]
+\end{LASolution}
+\end{LAExample}
+
+\begin{LAExample}{laCh03Ex11}
+求解非齐次线性方程组
+\[
+ \left\{\begin{aligned}
+ x_1-2x_2+3x_3-x_4&=1,\\
+ 3x_1-x_2+5x_3-3x_4&=2,\\
+ 2x_1+x_2+2x_3-2x_4&=3.
+ \end{aligned}\right.
+\]
+% Example-11 solution starts on pages-074.

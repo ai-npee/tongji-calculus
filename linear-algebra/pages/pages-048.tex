@@ -1,0 +1,46 @@
+%! source: pages-048
+\[
+  \lambda\LAV A=\LAMat{\lambda\LAV A_{11}&\cdots&\lambda\LAV A_{1r}\\
+    \vdots&&\vdots\\\lambda\LAV A_{s1}&\cdots&\lambda\LAV A_{sr}}.
+\]
+\item 设 \(\LAV A\) 为 \(m\times l\) 矩阵，\(\LAV B\) 为 \(l\times n\) 矩阵，分块成
+\[
+  \LAV A=\LAMat{\LAV A_{11}&\cdots&\LAV A_{1t}\\
+    \vdots&&\vdots\\\LAV A_{s1}&\cdots&\LAV A_{st}},\quad
+  \LAV B=\LAMat{\LAV B_{11}&\cdots&\LAV B_{1r}\\
+    \vdots&&\vdots\\\LAV B_{t1}&\cdots&\LAV B_{tr}},
+\]
+\noindent 其中 \(\LAV A_{i1},\LAV A_{i2},\cdots,\LAV A_{it}\) 的列数分别等于 \(\LAV B_{1j},\LAV B_{2j},\cdots,\LAV B_{tj}\) 的行数，那么
+\[
+  \LAV A\LAV B=\LAMat{\LAV C_{11}&\cdots&\LAV C_{1r}\\
+    \vdots&&\vdots\\\LAV C_{s1}&\cdots&\LAV C_{sr}},
+\]
+\noindent 其中
+\[
+  \LAV C_{ij}=\sum_{k=1}^{t}\LAV A_{ik}\LAV B_{kj}\quad(i=1,\cdots,s;\ j=1,\cdots,r).
+\]
+
+\begin{LAExample}{laCh02Ex17}
+设
+\[
+  \LAV A=\LAMat{1&0&0&0\\0&1&0&0\\-1&2&1&0\\1&1&0&1},\quad
+  \LAV B=\LAMat{1&0&1&0\\-1&2&0&1\\1&0&4&1\\-1&-1&2&0},
+\]
+\noindent 求 \(\LAV A\LAV B\)。
+\begin{LASolution}[laCh02Sol17]
+把 \(\LAV A,\LAV B\) 分块成
+\[
+ \begin{aligned}
+   \LAV A&=\TLAChapterTwoBlockGrid{cccc}{5}{5}{3}{3}{1&0&0&0\\0&1&0&0\\-1&2&1&0\\1&1&0&1}
+     =\LAMat{\LAV E&\LAV O\\\LAV A_1&\LAV E},\\
+   \LAV B&=\TLAChapterTwoBlockGrid{cccc}{5}{5}{3}{3}{1&0&1&0\\-1&2&0&1\\1&0&4&1\\-1&-1&2&0}
+     =\LAMat{\LAV B_{11}&\LAV E\\\LAV B_{21}&\LAV B_{22}},
+ \end{aligned}
+\]
+\noindent 则
+\[
+  \LAV A\LAV B=\LAMat{\LAV E&\LAV O\\\LAV A_1&\LAV E}
+           \LAMat{\LAV B_{11}&\LAV E\\\LAV B_{21}&\LAV B_{22}}
+           =\LAMat{\LAV B_{11}&\LAV E\\\LAV A_1\LAV B_{11}+\LAV B_{21}&\LAV A_1+\LAV B_{22}},
+\]
+\noindent 而

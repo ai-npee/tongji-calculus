@@ -1,0 +1,73 @@
+%! source: pages-034
+\LAExampleResume{laCh02Ex02Resume}{laCh02Ex02}{2}
+前已得到两个矩阵：
+\[
+ \LAV A=\overset{\text{产品}}{%
+   \begin{pNiceMatrix}[first-row,first-col]
+    \text{商店}&\mathrm I&\mathrm{II}&\mathrm{III}&\mathrm{IV}\\
+    1&a_{11}&a_{12}&a_{13}&a_{14}\\
+    2&a_{21}&a_{22}&a_{23}&a_{24}\\
+    3&a_{31}&a_{32}&a_{33}&a_{34}
+   \end{pNiceMatrix}}
+ \quad\text{和}\quad
+ \LAV B=\begin{pNiceMatrix}[first-row,first-col]
+    \text{产品}&\text{单价}&\text{单件质量}\\
+    \mathrm I&b_{11}&b_{12}\\
+    \mathrm{II}&b_{21}&b_{22}\\
+    \mathrm{III}&b_{31}&b_{32}\\
+    \mathrm{IV}&b_{41}&b_{42}
+   \end{pNiceMatrix},
+\]
+
+记 \(\LAV C=\LAV A\LAV B\)，那么
+\[
+ c_{i1}=a_{i1}b_{11}+a_{i2}b_{21}+a_{i3}b_{31}+a_{i4}b_{41}
+\]
+\noindent 是该厂向第 \(i\) 家商店所发产品的总价（\(i=1,2,3\)）；
+\[
+ c_{i2}=a_{i1}b_{12}+a_{i2}b_{22}+a_{i3}b_{32}+a_{i4}b_{42}
+\]
+\noindent 是该厂向第 \(i\) 家商店所发产品的总质量（\(i=1,2,3\)），因此可形象地写为
+\[
+ \begin{aligned}
+  \LAV C=\LAV A\LAV B&=
+   \begin{pNiceMatrix}[first-row,first-col]
+    & \mathrm I &\mathrm{II}&\mathrm{III}&\mathrm{IV}\\
+    1&a_{11}&a_{12}&a_{13}&a_{14}\\
+    2&a_{21}&a_{22}&a_{23}&a_{24}\\
+    3&a_{31}&a_{32}&a_{33}&a_{34}
+   \end{pNiceMatrix}_{3\times4}
+   \,
+   \begin{pNiceMatrix}[first-row,first-col]
+    &\text{单价}&\text{单件质量}\\
+    \mathrm I&b_{11}&b_{12}\\
+    \mathrm{II}&b_{21}&b_{22}\\
+    \mathrm{III}&b_{31}&b_{32}\\
+    \mathrm{IV}&b_{41}&b_{42}
+   \end{pNiceMatrix}_{4\times2}\\
+  &=
+   \begin{pNiceMatrix}[first-row,first-col]
+    &\text{总价}&\text{总质量}\\
+    1&c_{11}&c_{12}\\
+    2&c_{21}&c_{22}\\
+    3&c_{31}&c_{32}
+   \end{pNiceMatrix}_{3\times2}.
+ \end{aligned}
+\]
+
+进一步，如果 \(\LAV D=\LAMat{1&1&1\\0&-1&1}\)，且
+\[
+  \LAV H=\LAV D(\LAV A\LAV B)=\LAV D\LAV C
+   =\LAMat{1&1&1\\0&-1&1}\LAMat{c_{11}&c_{12}\\c_{21}&c_{22}\\c_{31}&c_{32}}
+   =\LAMat{h_{11}&h_{12}\\h_{21}&h_{22}},
+\]
+\noindent 那么 \(h_{11}\) 和 \(h_{12}\) 分别是该厂向三个商店发出产品的总价和总质量，\(h_{21}\) 和 \(h_{22}\) 分别是第 \(3\) 家商店超出第 \(2\) 家商店的价款和质量。
+
+\begin{LAExample}{laCh02Ex07}
+上节\LARef{laCh02Ex01}{例1}中 \(n\) 元线性方程组\LARef{laCh02EqGeneralSystem}{（1）}
+\begin{LARepeatedEquation}{laCh02EqGeneralSystem}{1}
+ \LASystem{a_{11}x_1+a_{12}x_2+\cdots+a_{1n}x_n&=b_1,\\
+  a_{21}x_1+a_{22}x_2+\cdots+a_{2n}x_n&=b_2,\\
+  \cdots\cdots\cdots\cdots&\\
+  a_{m1}x_1+a_{m2}x_2+\cdots+a_{mn}x_n&=b_m,}
+\end{LARepeatedEquation}

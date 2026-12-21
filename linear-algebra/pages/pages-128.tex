@@ -1,0 +1,60 @@
+%! source: pages-128
+\noindent 两式相减，得
+\[
+  (\lambda-\overline\lambda)\overline{\LAV x}^{\mathrm T}\LAV x=0,
+\]
+\noindent 但因 \(\LAV x\ne\LAV 0\)，所以
+\[
+  \overline{\LAV x}^{\mathrm T}\LAV x
+  =\sum_{i=1}^{n}\overline{x}_i x_i
+  =\sum_{i=1}^{n}\lvert x_i\rvert^2\ne0,
+\]
+\noindent 故 \(\lambda-\overline\lambda=0\)，即 \(\lambda=\overline\lambda\)，这就说明 \(\lambda\) 是实数。\LAProofEnd
+\end{LAProof}
+\end{LAProperty}
+
+显然，当特征值 \(\lambda_i\) 为实数时，齐次线性方程组
+\[
+  (\LAV A-\lambda_i\LAV E)\LAV x=\LAV 0
+\]
+\noindent 是实系数方程组，由 \(\lvert\LAV A-\lambda_i\LAV E\rvert=0\) 知必有实的基础解系，所以对应的特征向量可以取实向量。
+
+\begin{LAProperty}{prop05s04p02}
+\textbf{设 \(\lambda_1,\lambda_2\) 是对称矩阵 \(\LAV A\) 的两个特征值，\(\LAV p_1,\LAV p_2\) 是对应的特征向量。若 \(\lambda_1\ne\lambda_2\)，则 \(\LAV p_1\) 与 \(\LAV p_2\) 正交。}
+\begin{LAProof}[prf05s04p02]
+\(\lambda_1\LAV p_1=\LAV A\LAV p_1,\lambda_2\LAV p_2=\LAV A\LAV p_2,\lambda_1\ne\lambda_2\)。
+
+因 \(\LAV A\) 对称，故 \(\lambda_1\LAV p_1^{\mathrm T}=(\lambda_1\LAV p_1)^{\mathrm T}=(\LAV A\LAV p_1)^{\mathrm T}=\LAV p_1^{\mathrm T}\LAV A^{\mathrm T}=\LAV p_1^{\mathrm T}\LAV A\)，于是
+\[
+  \lambda_1\LAV p_1^{\mathrm T}\LAV p_2
+   =\LAV p_1^{\mathrm T}\LAV A\LAV p_2
+   =\LAV p_1^{\mathrm T}(\lambda_2\LAV p_2)
+   =\lambda_2\LAV p_1^{\mathrm T}\LAV p_2,
+\]
+\noindent 即
+\[
+  (\lambda_1-\lambda_2)\LAV p_1^{\mathrm T}\LAV p_2=0.
+\]
+\noindent 但 \(\lambda_1\ne\lambda_2\)，故 \(\LAV p_1^{\mathrm T}\LAV p_2=0\)，即 \(\LAV p_1\) 与 \(\LAV p_2\) 正交。\LAProofEnd
+\end{LAProof}
+\end{LAProperty}
+
+\begin{LATheorem}{th05t05}
+设 \(\LAV A\) 为 \(n\) 阶对称矩阵，则必有正交矩阵 \(\LAV P\)，使 \(\LAV P^{-1}\LAV A\LAV P=\LAV P^{\mathrm T}\LAV A\LAV P=\LAV\Lambda\)，其中 \(\LAV\Lambda\) 是以 \(\LAV A\) 的 \(n\) 个特征值为对角元的对角矩阵。
+\end{LATheorem}
+
+此定理不予证明。
+
+\begin{LACorollary}{cor05t05}
+设 \(\LAV A\) 为 \(n\) 阶对称矩阵，\(\lambda\) 是 \(\LAV A\) 的特征方程的 \(k\) 重根，则矩阵 \(\LAV A-\lambda\LAV E\) 的秩 \(R(\LAV A-\lambda\LAV E)=n-k\)，从而对应特征值 \(\lambda\) 恰有 \(k\) 个线性无关的特征向量。
+\end{LACorollary}
+\begin{LAProof}[prf05cor05]
+按\LARef{th05t05}{定理5}知对称矩阵 \(\LAV A\) 与对角矩阵 \(\LAV\Lambda=\operatorname{diag}(\lambda_1,\cdots,\lambda_n)\) 相似，从而 \(\LAV A-\lambda\LAV E\) 与 \(\LAV\Lambda-\lambda\LAV E=\operatorname{diag}(\lambda_1-\lambda,\cdots,\lambda_n-\lambda)\) 相似。当 \(\lambda\) 是 \(\LAV A\) 的 \(k\) 重特征根时，\(\lambda_1,\cdots,\lambda_n\) 这 \(n\) 个特征值中有 \(k\) 个等于 \(\lambda\)，有 \(n-k\) 个不等于 \(\lambda\)，从而对角矩阵 \(\LAV\Lambda-\lambda\LAV E\) 的对角元恰有 \(k\) 个等于 \(0\)，于是 \(R(\LAV\Lambda-\lambda\LAV E)=n-k\)。而 \(R(\LAV A-\lambda\LAV E)=R(\LAV\Lambda-\lambda\LAV E)\)，所以 \(R(\LAV A-\lambda\LAV E)=n-k\)。\LAProofEnd
+\end{LAProof}
+
+依据\LARef{th05t05}{定理5}及其\LARef{cor05t05}{推论}，我们有下述把对称矩阵 \(\LAV A\) 对角化的步骤：
+\begin{LAObservations}
+\item 求出 \(\LAV A\) 的全部互不相等的特征值 \(\lambda_1,\cdots,\lambda_s\)，它们的重数依次为 \(k_1,\cdots,k_s\)（\(k_1+\cdots+k_s=n\)）。
+\item 对每个 \(k_i\) 重特征值 \(\lambda_i\)，求方程 \((\LAV A-\lambda_i\LAV E)\LAV x=\LAV 0\) 的基础解系，得 \(k_i\) 个线性无关的特征向量。再把它们正交化、单位化，得 \(k_i\) 个两两正交的单位特征向量。因 \(k_1+\cdots+k_s=n\)，故总共可得 \(n\) 个两两正交的单位特征向量。
+\item 把这 \(n\) 个两两正交的单位特征向量构成正交矩阵 \(\LAV P\)，便有 \linebreak[4]\(\LAV P^{-1}\LAV A\LAV P=\)\allowbreak\(\LAV P^{\mathrm T}\LAV A\LAV P=\LAV\Lambda\)。注意 \(\LAV\Lambda\) 中对角元的排列次序应与 \(\LAV P\) 中列向量的排列次序相对应。
+\end{LAObservations}

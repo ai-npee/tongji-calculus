@@ -1,0 +1,59 @@
+%! source: pages-045
+\noindent 其中 \(\LAV A_j\)（\(j=1,2,\cdots,n\)）是把系数矩阵 \(\LAV A\) 中第 \(j\) 列的元素用方程组右端的常数项代替后所得到的 \(n\) 阶矩阵，即
+\[
+ \LAV A_j=\LAMat{a_{11}&\cdots&a_{1,j-1}&b_1&a_{1,j+1}&\cdots&a_{1n}\\
+      \vdots&&\vdots&\vdots&\vdots&&\vdots\\
+      a_{n1}&\cdots&a_{n,j-1}&b_n&a_{n,j+1}&\cdots&a_{nn}}.
+\]
+\end{LANamedRule}
+\begin{LAProof}[laCh02CramerProof]
+把方程组\LARef{laCh02EqCramerSystem}{（9）}写成矩阵方程
+\[
+  \LAV A\LAV x=\LAV b,
+\]
+\noindent 这里 \(\LAV A=(a_{ij})_{n\times n}\) 为 \(n\) 阶方阵，因 \(\lvert\LAV A\rvert\ne0\)，故 \(\LAV A^{-1}\) 存在。
+
+令 \(\LAV x=\LAV A^{-1}\LAV b\)，有
+\[
+  \LAV A\LAV x=\LAV A\LAV A^{-1}\LAV b=\LAV b,
+\]
+\noindent 表明 \(\LAV x=\LAV A^{-1}\LAV b\) 是方程组\LARef{laCh02EqCramerSystem}{（9）}的解向量。
+
+由 \(\LAV A\LAV x=\LAV b\)，有 \(\LAV A^{-1}\LAV A\LAV x=\LAV A^{-1}\LAV b\)，即 \(\LAV x=\LAV A^{-1}\LAV b\)，根据逆矩阵的惟一性，知 \(\LAV x=\LAV A^{-1}\LAV b\) 是方程组\LARef{laCh02EqCramerSystem}{（9）}的惟一的解向量。
+
+由逆矩阵公式 \(\LAV A^{-1}=\dfrac1{\lvert\LAV A\rvert}\LAV A^*\)，有
+ \(\LAV x=\LAV A^{-1}\LAV b=\dfrac1{\lvert\LAV A\rvert}\LAV A^*\LAV b\)，即
+\[
+ \LAFitDisplay{\LACompactAlignment[.78]{\LACompactMath{
+  \LACol{x_1\\x_2\\\vdots\\x_n}
+   =\frac{1}{\lvert\LAV A\rvert}
+      \LAMat{A_{11}&A_{21}&\cdots&A_{n1}\\A_{12}&A_{22}&\cdots&A_{n2}\\
+        \vdots&\vdots&&\vdots\\A_{1n}&A_{2n}&\cdots&A_{nn}}\LACol{b_1\\b_2\\\vdots\\b_n}
+   =\frac{1}{\lvert\LAV A\rvert}
+      \LACol{b_1 A_{11}+b_2 A_{21}+\cdots+b_n A_{n1}\\
+             b_1 A_{12}+b_2 A_{22}+\cdots+b_n A_{n2}\\\vdots\\
+             b_1 A_{1n}+b_2 A_{2n}+\cdots+b_n A_{nn}},}}}
+\]
+\noindent 亦即
+\begin{equation*}
+  x_j=\frac{1}{\lvert\LAV A\rvert}
+  (b_1 A_{1j}+b_2 A_{2j}+\cdots+b_n A_{nj})
+  =\frac{1}{\lvert\LAV A\rvert}\lvert\LAV A_j\rvert\quad(j=1,2,\cdots,n).
+  \tag*{\text{证毕}}
+\end{equation*}
+\end{LAProof}
+
+克拉默法则可视为行列式的一个应用，而所给出的证明又可看作逆矩阵的一个应用。它解决的是方程个数与未知数个数相等并且系数行列式不等于零的线性方程组。所以它既是\LARef{laCh01Ex01}{第1章例1}中用二阶行列式求解方程组的推广，又是\LARef{laSec0303}{下一章中求解一般线性方程组}的一个特殊的情形。
+
+\begin{LAExample}{laCh02Ex16}
+分别用克拉默法则和逆矩阵方法求解线性方程组
+\[
+  \LASystem{x_1-x_2-x_3&=2,\\2x_1-x_2-3x_3&=1,\\3x_1+2x_2-5x_3&=0.}
+\]
+\begin{LASolution}[laCh02Sol16]
+\begin{LAChTwoInlineParts}
+\LAChTwoPartLabel 用克拉默法则
+
+因方程组的系数矩阵的行列式
+ \(\lvert\LAV A\rvert=\begin{vmatrix}1&-1&-1\\2&-1&-3\\3&2&-5\end{vmatrix}=3\ne0\)，
+由克拉默法则，

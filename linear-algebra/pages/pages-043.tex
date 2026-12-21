@@ -1,0 +1,48 @@
+%! source: pages-043
+因为矩阵 \(\LAV A^k,\LAV A^l\) 和 \(\LAV E\) 都是可交换的，所以矩阵 \(\LAV A\) 的两个多项式 \(\varphi(\LAV A)\) 和 \(f(\LAV A)\) 也是可交换的，即总有
+\[
+  \varphi(\LAV A)f(\LAV A)=f(\LAV A)\varphi(\LAV A),
+\]
+\noindent 从而 \(\LAV A\) 的几个多项式可以像数 \(x\) 的多项式一样相乘或分解因式。例如
+\[
+ \begin{gathered}
+  (\LAV E+\LAV A)(2\LAV E-\LAV A)=2\LAV E+\LAV A-\LAV A^2,\\
+  (\LAV E-\LAV A)^3=\LAV E-3\LAV A+3\LAV A^2-\LAV A^3.
+ \end{gathered}
+\]
+
+我们常用\LARef{laCh02Ex14}{例14}中计算 \(\LAV A^k\) 的方法来计算 \(\LAV A\) 的多项式 \(\varphi(\LAV A)\)，这就是：
+\begin{LAObservations}
+\item\label{laCh02PolynomialSimilarity} 如果 \(\LAV A=\LAV P\LAV\Lambda\LAV P^{-1}\)，则 \(\LAV A^k=\LAV P\LAV\Lambda^k\LAV P^{-1}\)，从而
+\[
+ \begin{aligned}
+  \varphi(\LAV A)&=a_0\LAV E+a_1\LAV A+\cdots+a_m\LAV A^m\\
+   &=\LAV P a_0\LAV E\LAV P^{-1}+\LAV P a_1\LAV\Lambda\LAV P^{-1}
+     +\cdots+\LAV P a_m\LAV\Lambda^m\LAV P^{-1}
+     =\LAV P\varphi(\LAV\Lambda)\LAV P^{-1}.
+ \end{aligned}
+\]
+\item 如果 \(\LAV\Lambda=\operatorname{diag}(\lambda_1,\lambda_2,\cdots,\lambda_n)\) 为对角矩阵，则
+ \(\LAV\Lambda^k=\operatorname{diag}(\lambda_1^k,\lambda_2^k,\cdots,\lambda_n^k)\)，
+\par\noindent 从而
+\[
+ \LAFitDisplay{\LACompactAlignment{%
+ \begin{aligned}
+  \varphi(\LAV\Lambda)&=a_0\LAV E+a_1\LAV\Lambda+\cdots+a_m\LAV\Lambda^m\\
+    &=a_0\LAMat{1&&&\\&1&&\\&&\ddots&\\&&&1}
+      +a_1\LAMat{\lambda_1&&&\\&\lambda_2&&\\&&\ddots&\\&&&\lambda_n}
+      +\cdots+a_m\LAMat{\lambda_1^m&&&\\&\lambda_2^m&&\\&&\ddots&\\&&&\lambda_n^m}\\
+    &=\LAMat{\varphi(\lambda_1)&&&\\&\varphi(\lambda_2)&&\\&&\ddots&\\&&&\varphi(\lambda_n)}.
+ \end{aligned}}}
+\]
+\end{LAObservations}
+
+上式表明当 \(\LAV\Lambda=\operatorname{diag}(\lambda_1,\lambda_2,\cdots,\lambda_n)\) 为 \(n\) 阶对角矩阵时，\(\varphi(\LAV\Lambda)\) 也是 \(n\) 阶对角矩阵，且它的第 \(i\) 个对角元为 \(\varphi(\lambda_i)\)，归结为数的多项式计算（\(i=1,2,\cdots,n\)），这给计算 \(\varphi(\LAV\Lambda)\) 以及经由\LARef{laCh02PolynomialSimilarity}{（i）}来计算 \(\varphi(\LAV A)\) 带来很大的方便。请看下例，在\LARef{chap05}{第5章}中将进一步讨论这个问题。
+
+\begin{LAExample}{laCh02Ex15}
+设 \(\LAV P=\LAMat{-1&1&1\\1&0&2\\1&1&-1},\LAV\Lambda=\LAMat{1&&\\&2&\\&&-3},\LAV A\LAV P=\LAV P\LAV\Lambda\)，
+\par\noindent 求 \(\varphi(\LAV A)=\LAV A^3+2\LAV A^2-3\LAV A\)。
+\begin{LASolution}[laCh02Sol15]
+\(\lvert\LAV P\rvert=\begin{vmatrix}-1&1&1\\1&0&2\\1&1&-1\end{vmatrix}
+   \LAAnnotatedEquals{r_1+r_3}\begin{vmatrix}0&2&0\\1&0&2\\1&1&-1\end{vmatrix}=6\)，
+\par\noindent 故 \(\LAV P\) 可逆，从而

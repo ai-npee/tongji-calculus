@@ -1,0 +1,45 @@
+% Source page: pages-082
+\noindent 系的点空间。在讨论向量的运算时，我们把向量看作有向线段；在讨论向量集时，则把向量 \(\TJFMat r\) 看作以 \(\TJFMat r\) 为向径的点 \(P\)，从而把点 \(P\) 的轨迹作为向量集的图形。例如点集
+\[
+ \Pi=\{P(x,y,z)\mid ax+by+cz=d\}
+\]
+\noindent 是一个平面（\(a,b,c\) 不全为 \(0\)），于是向量集
+\[
+ \{\TJFMat r=(x,y,z)^{\mathrm T}\mid ax+by+cz=d\}
+\]
+\noindent 也叫做向量空间 \(\mathbb R^3\) 中的平面，并把 \(\Pi\) 作为它的图形。
+
+类似地，\(n\) 维向量的全体所组成的集合
+\[
+ \mathbb R^n=\{\TJFMat x=(x_1,x_2,\dots,x_n)^{\mathrm T}\mid x_1,x_2,\dots,x_n\in\mathbb R\}
+\]
+\noindent 叫做 \(n\) 维向量空间。\(n\) 维向量的集合
+\[
+ \{\TJFMat x=(x_1,x_2,\dots,x_n)^{\mathrm T}\mid a_1x_1+a_2x_2+\cdots+a_nx_n=b\}
+\]
+\noindent 叫做 \(n\) 维向量空间 \(\mathbb R^n\) 中的 \(n-1\) 维超平面。
+
+若干个同维数的列向量（或同维数的行向量）所组成的集合叫做\LATerm{向量组}。例如一个 \(m\times n\) 矩阵的全体列向量是一个含 \(n\) 个 \(m\) 维列向量的向量组，它的全体行向量是一个含 \(m\) 个 \(n\) 维行向量的向量组。又如线性方程 \(\TJFMat A_{m\times n}\TJFMat x=\TJFMat0\) 的全体解当 \(R(\TJFMat A)<n\) 时是一个含无限多个 \(n\) 维列向量的向量组。
+
+下面我们先讨论只含有限个向量的向量组，以后再把讨论的结果推广到含无限多个向量的向量组。
+
+矩阵的列向量组和行向量组都是只含有限个向量的向量组；反之，一个含有限个向量的向量组总可以构成一个矩阵。例如
+
+\(m\) 个 \(n\) 维列向量所组成的向量组 \(A:\TJFMat a_1,\TJFMat a_2,\dots,\TJFMat a_m\) 构成一个 \(n\times m\) 矩阵
+\[
+ \TJFMat A=(\TJFMat a_1,\TJFMat a_2,\dots,\TJFMat a_m);
+\]
+\(m\) 个 \(n\) 维行向量所组成的向量组 \(B:\TJFMat\beta_1^{\mathrm T},\TJFMat\beta_2^{\mathrm T},\dots,\TJFMat\beta_m^{\mathrm T}\)，构成一个 \(m\times n\) 矩阵
+\[
+ \TJFMat B=\begin{pmatrix}\TJFMat\beta_1^{\mathrm T}\\\TJFMat\beta_2^{\mathrm T}\\\vdots\\\TJFMat\beta_m^{\mathrm T}\end{pmatrix}.
+\]
+总之，含有有限个向量的有序向量组可以与矩阵一一对应。
+
+\begin{LADefinition}{def04s01d02}
+给定向量组 \(A:\TJFMat a_1,\TJFMat a_2,\dots,\TJFMat a_m\)，对于任何一组实数 \(k_1,k_2,\dots,k_m\)，表达式
+\[
+ k_1\TJFMat a_1+k_2\TJFMat a_2+\cdots+k_m\TJFMat a_m
+\]
+\noindent 称为向量组 \(A\) 的一个\LATerm{线性组合}，\(k_1,k_2,\dots,k_m\) 称为这个线性组合的系数。
+
+给定向量组 \(A:\TJFMat a_1,\TJFMat a_2,\dots,\TJFMat a_m\) 和向量 \(\TJFMat b\)，如果存在一组数 \(\lambda_1,\lambda_2,\dots,\lambda_m\)，使

@@ -1,0 +1,58 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{tongji-linear-folios}[2026/12/21 Linear Algebra original folio rhythm]
+\@ifpackageloaded{tongji-linear-algebra}{}{%
+  \PackageError{tongji-linear-folios}{Load tongji-linear-algebra first}{}}
+% This optional volume-only layer controls paper rhythm, not mathematical semantics.
+\newcommand*\LAFolioPace[6]{%
+  \linespread{1}\fontsize{#1bp}{#2bp}\selectfont
+  \setlength{\abovedisplayskip}{#3pt plus 1pt minus .5pt}%
+  \setlength{\belowdisplayskip}{#4pt plus 1pt minus .5pt}%
+  \setlength{\abovedisplayshortskip}{#5pt plus .5pt}%
+  \setlength{\belowdisplayshortskip}{#6pt plus .5pt}%
+}
+\newcommand*\LAFolioDefault{%
+  \setlength{\emergencystretch}{1.1em}%
+  \setlength{\textfloatsep}{5pt}%
+  \setlength{\arraycolsep}{5pt}%
+  \setlength{\jot}{3pt}%
+  \renewcommand\arraystretch{1}%
+  \LAFolioPace{9.70}{13.85}{4.5}{4.0}{2.4}{2.4}%
+}
+\newcommand*\LA@activePrint{0}
+\newcommand*\LADeclareFolioProfile[2]{%
+  \expandafter\gdef\csname LA@print@#1\endcsname{#2}%
+}
+\newcommand*\LAApplyFolioProfile{%
+  \LAFolioDefault
+  \@ifundefined{LA@print@\LA@activePrint}{}{\csname LA@print@\LA@activePrint\endcsname}%
+}
+\newcommand*\LAStartPrintedFolio[1]{%
+  \par\clearpage
+  \ifnum\value{page}=\numexpr#1\relax
+  \else\PackageError{tongji-linear-folios}{Expected printed folio #1, got \thepage}
+    {Adjust only the necessary per-folio rhythm; do not reset the page counter.}%
+  \fi
+  \xdef\LA@activePrint{\number\numexpr#1\relax}%
+  \typeout{TLA-SOURCE-FOLIO \LA@activePrint: \thepage}%
+  \LAApplyFolioProfile
+}
+% Preserve an actual example/proof across a printed break. Reapply the physical profile
+% once LaTeX exits a semantic owner whose entry was on a previous printed folio.
+\newcommand*\LA@restoreCarry[1]{%
+  \AddToHook{env/#1/begin}{\edef\LA@semanticStartPrint{\LA@activePrint}}%
+  \AddToHook{env/#1/end}{%
+    \ifx\LA@semanticStartPrint\LA@activePrint\else\aftergroup\LAApplyFolioProfile\fi}%
+}
+\forcsvlist{\LA@restoreCarry}{LAExample,LAFollowupExample,LASolution,LAProof,LAIntroExample,LAProperty,LADefinition,LATheorem,LALemma,LACorollary,LAExercise,LAParts,LAObservations}
+% LaTeX's default ULEM wavy glyph is a literal colon in some selectable PDF readers.
+% A scaled, reusable vector tile occupies the same 4.981bp without marking text.
+\newsavebox{\LAFolioWave}
+\sbox{\LAFolioWave}{\begin{tikzpicture}[x=1bp,y=1bp,baseline=0bp]
+  \path[use as bounding box] (0,0) rectangle (4.981,0);
+  \begin{pgfinterruptboundingbox}
+    \draw[line width=.34bp,line cap=round] (0,.22) sin (1.245,.93) cos (2.49,.22) sin (3.736,-.49) cos (4.981,.22);
+  \end{pgfinterruptboundingbox}
+\end{tikzpicture}}
+\DeclareRobustCommand\LAFolioTerm[1]{\CJKunderwave[symbol={\usebox{\LAFolioWave}}]{#1}}
+\let\LATerm\LAFolioTerm
+\endinput

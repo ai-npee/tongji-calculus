@@ -1,0 +1,56 @@
+%! source: pages-030
+% 定义2由上页真开，先写完矩阵式，才闭合。
+\noindent 作 \(\LAV A+\LAV B\)，规定为
+\[
+ \LAV A+\LAV B=\LAMat{a_{11}+b_{11}&a_{12}+b_{12}&\cdots&a_{1n}+b_{1n}\\
+  a_{21}+b_{21}&a_{22}+b_{22}&\cdots&a_{2n}+b_{2n}\\
+  \vdots&\vdots&&\vdots\\
+  a_{m1}+b_{m1}&a_{m2}+b_{m2}&\cdots&a_{mn}+b_{mn}}.
+\]
+\end{LADefinition}
+
+应该注意，只有当两个矩阵是同型矩阵时，这两个矩阵才能进行加法运算。
+
+矩阵加法满足下列运算规律（设 \(\LAV A,\LAV B,\LAV C\) 都是 \(m\times n\) 矩阵）：
+\begin{LAObservations}
+\item \(\LAV A+\LAV B=\LAV B+\LAV A\)；
+\item \((\LAV A+\LAV B)+\LAV C=\LAV A+(\LAV B+\LAV C)\)。
+\end{LAObservations}
+
+设矩阵 \(\LAV A=(a_{ij})\)，记
+\[
+  -\LAV A=(-a_{ij}),
+\]
+\noindent \(-\LAV A\) 称为矩阵 \(\LAV A\) 的\LATerm{负矩阵}，显然有
+\[
+  \LAV A+(-\LAV A)=\LAV O,
+\]
+\noindent 由此规定矩阵的减法为
+\[
+  \LAV A-\LAV B=\LAV A+(-\LAV B).
+\]
+
+\LASubsection{数与矩阵相乘}{laSub020202}
+
+\begin{LADefinition}{laCh02Def03}
+\LATerm{数 \(\lambda\) 与矩阵 \(\LAV A\) 的乘积}记作 \(\lambda\LAV A\) 或 \(\LAV A\lambda\)，规定为
+\[
+  \lambda\LAV A=\LAV A\lambda=
+  \LAMat{\lambda a_{11}&\lambda a_{12}&\cdots&\lambda a_{1n}\\
+         \lambda a_{21}&\lambda a_{22}&\cdots&\lambda a_{2n}\\
+         \vdots&\vdots&&\vdots\\
+         \lambda a_{m1}&\lambda a_{m2}&\cdots&\lambda a_{mn}}.
+\]
+\end{LADefinition}
+
+数乘矩阵满足下列运算规律（设 \(\LAV A,\LAV B\) 为 \(m\times n\) 矩阵，\(\lambda,\mu\) 为数）：
+\begin{LAObservations}
+\item \((\lambda\mu)\LAV A=\lambda(\mu\LAV A)\)；
+\item \((\lambda+\mu)\LAV A=\lambda\LAV A+\mu\LAV A\)；
+\item \(\lambda(\LAV A+\LAV B)=\lambda\LAV A+\lambda\LAV B\)。
+\end{LAObservations}
+\noindent 矩阵加法与数乘矩阵统称为矩阵的线性运算。
+
+\LASubsection{矩阵与矩阵相乘}{laSub020203}
+
+设有两个线性变换

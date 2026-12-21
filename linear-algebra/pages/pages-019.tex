@@ -1,0 +1,61 @@
+% Source page: pages-019
+\input{pages/art/la-ch01-det-highlight.tex}
+\noindent 按第 \(1\) 列展开，并把每列的公因子 \((x_i-x_1)\) 提出，就有
+\[
+D_n=(x_2-x_1)(x_3-x_1)\cdots(x_n-x_1)
+\begin{vmatrix}
+1&1&\cdots&1\\
+x_2&x_3&\cdots&x_n\\
+\vdots&\vdots&&\vdots\\
+x_2^{n-2}&x_3^{n-2}&\cdots&x_n^{n-2}
+\end{vmatrix},
+\]
+\noindent 上式右端的行列式是 \(n-1\) 阶范德蒙德行列式，按归纳法假设，它等于所有 \((x_i-x_j)\) 因子的乘积，其中 \(n\ge i>j\ge2\)．故
+\[
+\begin{aligned}[b]
+D_n&=(x_2-x_1)(x_3-x_1)\cdots(x_n-x_1)\prod_{n\ge i>j\ge2}(x_i-x_j)\\
+&=\prod_{n\ge i>j\ge1}(x_i-x_j).
+\end{aligned}
+\tag*{\text{证毕}}
+\]
+\end{LAProof}
+\end{LAExample}
+\LARef{laCh01Ex11}{例 \(11\)} 和\LARef{laCh01Ex12}{例 \(12\)} 都是计算 \(n\) 阶行列式．计算 \(n\) 阶行列式，常要使用数学归纳法，不过在比较简单的情形（如\LARef{laCh01Ex11}{例 \(11\)}），可省略归纳法的叙述格式，但归纳法的主要步骤是不可能省略的．这主要步骤是：导出递推公式（\LARef{laCh01Ex11}{例 \(11\)} 中导出 \(D_{2n}=(ad-bc)D_{2(n-1)}\)）及检验 \(n=1\) 时结论成立（\LARef{laCh01Ex11}{例 \(11\)} 中最后用到 \(D_2=ad-bc\)）．
+
+下面来推导行列式的另一重要性质，并将它作为\LARef{laCh01TheoremExpansion}{定理 \(2\)} 的推论．
+
+设有 \(n\) 阶行列式 \(D=\det(a_{ij})\)，我们已得到它的按第 \(j\) 行展开式
+\[
+D=a_{j1}A_{j1}+a_{j2}A_{j2}+\cdots+a_{jn}A_{jn}.
+\]
+\noindent 因诸 \(A_{jk}\)（\(k=1,2,\dots,n\)）都是先划去了 \(D\) 中第 \(j\) 行再经计算而得，所以当第 \(j\) 行元素依次取为 \(b_1,b_2,\dots,b_n\) 时就有
+\begin{equation}\label{laCh01EqReplaceRow}
+D_j=\LAChapterOneHighlightedDet{\begin{vmatrix}
+a_{11}&\cdots&a_{1n}\\
+\vdots&&\vdots\\
+a_{j-1,1}&\cdots&a_{j-1,n}\\
+b_1&\cdots&b_n\\
+a_{j+1,1}&\cdots&a_{j+1,n}\\
+\vdots&&\vdots\\
+a_{n1}&\cdots&a_{nn}
+\end{vmatrix}}{.08}{.42}{.94}{.58}
+=b_1A_{j1}+b_2A_{j2}+\cdots+b_nA_{jn}.
+\end{equation}
+\noindent 这里 \(D_j\) 表示除第 \(j\) 行外其余各行均与 \(D\) 相同的行列式．
+
+特别，当 \(b_1,b_2,\dots,b_n\) 依次取为 \(D=\det(a_{ij})\) 的第 \(i\) 行（\(i\ne j\)）各元素时，上式仍成立．但此时因 \(D_j\) 中第 \(j\) 行与第 \(i\) 行两行相同，故 \(D_j=0\)，从而有
+\[
+a_{i1}A_{j1}+a_{i2}A_{j2}+\cdots+a_{in}A_{jn}=0\quad(i\ne j).
+\]
+对列作相仿的讨论可知
+\begingroup
+\setlength{\arraycolsep}{3.25pt}
+\begin{equation}\label{laCh01EqReplaceCol}
+\LAChapterOneHighlightedDet{\begin{vmatrix}
+a_{11}&\cdots&a_{1,j-1}&b_1&a_{1,j+1}&\cdots&a_{1n}\\
+\vdots&&\vdots&\vdots&\vdots&&\vdots\\
+a_{n1}&\cdots&a_{n,j-1}&b_n&a_{n,j+1}&\cdots&a_{nn}
+\end{vmatrix}}{.445}{.01}{.555}{.98}
+=b_1A_{1j}+b_2A_{2j}+\cdots+b_nA_{nj}.
+\end{equation}
+\endgroup

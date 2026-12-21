@@ -1,0 +1,59 @@
+% Source page: pages-012
+\[
+ D=\begin{vmatrix}
+ 3&1&-1&2\\-5&1&3&-4\\2&0&1&-1\\1&-5&3&-3
+ \end{vmatrix}.
+\]
+\begin{LASolution}
+\[
+ \begin{aligned}
+ D
+ &\LAAnnotatedEquals{c_1\leftrightarrow c_2}
+ -\begin{vmatrix}
+ 1&3&-1&2\\1&-5&3&-4\\0&2&1&-1\\-5&1&3&-3
+ \end{vmatrix}
+ \LAAnnotatedEquals[r_4+5r_1]{r_2-r_1}
+ -\begin{vmatrix}
+ 1&3&-1&2\\0&-8&4&-6\\0&2&1&-1\\0&16&-2&7
+ \end{vmatrix}\\
+ &\LAAnnotatedEquals{r_2\leftrightarrow r_3}
+ \begin{vmatrix}
+ 1&3&-1&2\\0&2&1&-1\\0&-8&4&-6\\0&16&-2&7
+ \end{vmatrix}
+ \LAAnnotatedEquals[r_4-8r_2]{r_3+4r_2}
+ \begin{vmatrix}
+ 1&3&-1&2\\0&2&1&-1\\0&0&8&-10\\0&0&-10&15
+ \end{vmatrix}\\
+ &\LAAnnotatedEquals[r_4\div5]{r_3\div2}10
+ \begin{vmatrix}
+ 1&3&-1&2\\0&2&1&-1\\0&0&4&-5\\0&0&-2&3
+ \end{vmatrix}
+ \LAAnnotatedEquals{r_4+\frac12r_3}10
+ \begin{vmatrix}
+ 1&3&-1&2\\0&2&1&-1\\0&0&4&-5\\0&0&0&\frac12
+ \end{vmatrix}=10\times4=40.
+ \end{aligned}
+\]
+在上述解法中，先用了运算 \(c_1\leftrightarrow c_2\)，其目的是把 \(a_{11}\) 换成 \(1\)，从而利用运算 \(r_i-a_{i1}r_1\)，即可把 \(a_{i1}\)（\(i=2,3,4\)）变为 \(0\)．如果不先作 \(c_1\leftrightarrow c_2\)，则由于原式中 \(a_{11}=3\)，需用运算 \(r_i-\dfrac{a_{i1}}{3}r_1\) 把 \(a_{i1}\) 变为 \(0\)，这样计算时就比较麻烦．第二步把 \(r_2-r_1\) 和 \(r_4+5r_1\) 写在一起，这是两次运算，并把第一次运算结果的书写省略了．
+\end{LASolution}
+\end{LAExample}
+
+\begin{LAExample}{laCh01Ex08}
+计算
+\[
+ D=\begin{vmatrix}
+ 3&1&1&1\\1&3&1&1\\1&1&3&1\\1&1&1&3
+ \end{vmatrix}.
+\]
+\begin{LASolution}
+这个行列式的特点是各列 \(4\) 个数之和都是 \(6\)．今把第 \(2,3,4\) 行同时加到第 \(1\) 行，提出公因子 \(6\)，然后各行减去第一行：
+\[
+ D\LAAnnotatedEquals{r_1+r_2+r_3+r_4}
+ \begin{vmatrix}
+ 6&6&6&6\\1&3&1&1\\1&1&3&1\\1&1&1&3
+ \end{vmatrix}
+ \LAAnnotatedEquals{r_1\div6}6
+ \begin{vmatrix}
+ 1&1&1&1\\1&3&1&1\\1&1&3&1\\1&1&1&3
+ \end{vmatrix}
+\]

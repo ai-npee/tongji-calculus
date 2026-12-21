@@ -1,0 +1,42 @@
+% Source page: pages-099
+依据以上的讨论，还可推得
+\begin{LATheorem}{th04s04t07}
+设 \(m\times n\) 矩阵 \(\TJFMat A\) 的秩 \(R(\TJFMat A)=r\)，则 \(n\) 元齐次线性方程组 \(\TJFMat A\TJFMat x=\TJFMat0\) 的解集 \(S\) 的秩 \(R_S=n-r\)。
+\end{LATheorem}
+
+当 \(R(\TJFMat A)=n\) 时，方程\LARef{eq04s04eq01}{(1)} 只有零解，没有基础解系（此时解集 \(S\) 只含一个零向量）；当 \(R(\TJFMat A)=r<n\) 时，由\LARef{th04s04t07}{定理 7}可知方程组\LARef{eq04s04eq01}{(1)} 的基础解系含 \(n-r\) 个向量。因此，由最大无关组的性质可知，方程组\LARef{eq04s04eq01}{(1)} 的任何 \(n-r\) 个线性无关的解都可构成它的基础解系。并由此可知齐次线性方程组的基础解系并不是唯一的，它的通解的形式也不是唯一的。
+
+\begin{LAExample}{ex04s04e12}
+求齐次线性方程组
+\[
+ \TJFSystem{x_1+x_2-x_3-x_4&=0,\\
+ 2x_1-5x_2+3x_3+2x_4&=0,\\
+ 7x_1-7x_2+3x_3+x_4&=0}
+\]
+\noindent 的基础解系与通解。
+\begin{LASolution}[sol04s04e12]
+对系数矩阵 \(\TJFMat A\) 作初等行变换变为行最简形矩阵，有
+\[
+ \begin{aligned}
+ \TJFMat A={}&\begin{pmatrix}1&1&-1&-1\\2&-5&3&2\\7&-7&3&1\end{pmatrix}
+ \LARowOp[r_3-7r_1]{r_2-2r_1}
+ \begin{pmatrix}1&1&-1&-1\\0&-7&5&4\\0&-14&10&8\end{pmatrix}\\[1mm]
+ &\LARowOp{r_3-2r_2}
+ \begin{pmatrix}1&1&-1&-1\\0&-7&5&4\\0&0&0&0\end{pmatrix}
+ \LARowOp[r_1-r_2]{r_2\div(-7)}
+ \begin{pmatrix}1&0&-\dfrac27&-\dfrac37\\[8.3bp]0&1&-\dfrac57&-\dfrac47\\0&0&0&0\end{pmatrix},
+ \end{aligned}
+\]
+\noindent 便得
+\begin{equation*}
+ \left\{\begin{aligned}
+ x_1&=\frac27x_3+\frac37x_4,\\[.45ex]
+ x_2&=\frac57x_3+\frac47x_4,
+ \end{aligned}\right.
+ \tag{*}\label{eq04s04ex12star}
+\end{equation*}
+\noindent 令 \(\begin{pmatrix}x_3\\x_4\end{pmatrix}=\begin{pmatrix}1\\0\end{pmatrix}\)
+及 \(\begin{pmatrix}0\\1\end{pmatrix}\)，则对应有
+\(\begin{pmatrix}x_1\\x_2\end{pmatrix}=\begin{pmatrix}\dfrac27\\[8.3bp]\dfrac57\end{pmatrix}\)
+及 \(\begin{pmatrix}\dfrac37\\[8.3bp]\dfrac47\end{pmatrix}\)，即得基础解系
+% Both original owners remain active; the actual basis starts on page 100.

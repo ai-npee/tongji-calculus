@@ -1,0 +1,51 @@
+%! source: pages-106
+试证 \(L_1=L_2\)。
+\begin{LAProof}[sol04s05e23]
+设 \(\LAV x\in L_1\)，则 \(\LAV x\) 可由 \(\LAV a_1,\cdots,\LAV a_m\) 线性表示。因 \(\LAV a_1,\cdots,\LAV a_m\) 可由 \(\LAV b_1,\cdots,\LAV b_s\) 线性表示，故 \(\LAV x\) 可由 \(\LAV b_1,\cdots,\LAV b_s\) 线性表示，所以 \(\LAV x\in L_2\)。这就是说，若 \(\LAV x\in L_1\)，则 \(\LAV x\in L_2\)，因此 \(L_1\subseteq L_2\)。
+
+类似地可证：若 \(\LAV x\in L_2\)，则 \(\LAV x\in L_1\)，因此 \(L_2\subseteq L_1\)。
+
+因为 \(L_1\subseteq L_2,L_2\subseteq L_1\)，所以 \(L_1=L_2\)。
+\end{LAProof}
+\end{LAExample}
+
+\begin{LADefinition}{def04d07}
+设有向量空间 \(V_1\) 及 \(V_2\)，若 \(V_1\subseteq V_2\)，就称 \(V_1\) 是 \(V_2\) 的\LATerm{子空间}。
+\end{LADefinition}
+
+例如任何由 \(n\) 维向量所组成的向量空间 \(V\)，总有 \(V\subseteq\mathbb R^n\)，这样的向量空间总是 \(\mathbb R^n\) 的子空间。据此可知，\LARef{ex04s05e18}{例18}、\LARef{ex04s05e20}{例20}、\LARef{ex04s05e22}{例22}中的向量空间均是 \(\mathbb R^n\) 的子空间。
+
+\begin{LADefinition}{def04d08}
+设 \(V\) 为向量空间，如果 \(r\) 个向量 \(\LAV a_1,\LAV a_2,\cdots,\LAV a_r\in V\)，且满足
+\begin{LAObservations}
+\item \(\LAV a_1,\LAV a_2,\cdots,\LAV a_r\) 线性无关；
+\item \(V\) 中任一向量都可由 \(\LAV a_1,\LAV a_2,\cdots,\LAV a_r\) 线性表示，
+\end{LAObservations}
+\noindent 那么，向量组 \(\LAV a_1,\LAV a_2,\cdots,\LAV a_r\) 就称为向量空间 \(V\) 的\LATerm{一个基}，\(r\) 称为向量空间 \(V\) 的\LATerm{维数}，并称 \(V\) 为 \LATerm{\(r\) 维向量空间}。
+\end{LADefinition}
+
+如果向量空间 \(V\) 没有基，那么 \(V\) 的维数为 \(0\)。\(0\) 维向量空间只含一个零向量 \(\LAV0\)。
+
+若把向量空间 \(V\) 看作向量组，则由最大无关组的等价定义可知，\(V\) 的基就是向量组的最大无关组，\(V\) 的维数就是向量组的秩。
+
+例如，由\LARef{ex04e08}{例8}知，任何 \(n\) 个线性无关的 \(n\) 维向量都可以是向量空间 \(\mathbb R^n\) 的一个基，且由此可知 \(\mathbb R^n\) 的维数为 \(n\)，所以我们把 \(\mathbb R^n\) 称为 \(n\) 维向量空间。
+
+又如，向量空间
+\[
+  V=\{\LAV x=(0,x_2,\cdots,x_n)^{\mathrm T}\mid x_2,\cdots,x_n\in\mathbb R\}
+\]
+\noindent 的一个基可取为 \(\LAV e_2=(0,1,0,\cdots,0)^{\mathrm T},\cdots,\LAV e_n=(0,\cdots,0,1)^{\mathrm T}\)。并由此可知它是 \(n-1\) 维向量空间。
+
+设由向量组 \(\LAV a_1,\LAV a_2,\cdots,\LAV a_m\) 所生成的向量空间
+\[
+  L=\{\LAV x=\lambda_1\LAV a_1+\lambda_2\LAV a_2+\cdots+\lambda_m\LAV a_m
+      \mid \lambda_1,\lambda_2,\cdots,\lambda_m\in\mathbb R\},
+\]
+\noindent 显然向量空间 \(L\) 与向量组 \(\LAV a_1,\LAV a_2,\cdots,\LAV a_m\) 等价，所以向量组 \(\LAV a_1,\LAV a_2,\cdots,\LAV a_m\) 的最大无关组就是 \(L\) 的一个基，向量组 \(\LAV a_1,\LAV a_2,\cdots,\LAV a_m\) 的秩就是 \(L\) 的维数。
+
+若向量组 \(\LAV a_1,\LAV a_2,\cdots,\LAV a_r\) 是向量空间 \(V\) 的一个基，则 \(V\) 可表示为
+\[
+  V=\{\LAV x=\lambda_1\LAV a_1+\cdots+\lambda_r\LAV a_r\mid
+      \lambda_1,\cdots,\lambda_r\in\mathbb R\},
+\]
+\noindent 即 \(V\) 是基所生成的向量空间，这就较清楚地显示出向量空间 \(V\) 的构造。

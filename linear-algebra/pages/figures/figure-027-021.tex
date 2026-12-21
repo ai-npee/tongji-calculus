@@ -1,0 +1,14 @@
+% Directed air routes, original Figure 2.1. 1–2 and 1–4 are both bidirectional.
+\begin{tikzpicture}[x=9.0mm,y=9.0mm, thick,
+  c/.style={circle,draw,inner sep=0pt,minimum size=4.55mm,font=\small},
+  a/.style={-{Latex[length=1.45mm,width=1.02mm]}}]
+\node[c] (a) at (0,2) {1};
+\node[c] (b) at (0,0) {2};
+\node[c] (c) at (2,0) {3};
+\node[c] (d) at (2,2) {4};
+\draw[{Latex[length=1.45mm,width=1.02mm]}-{Latex[length=1.45mm,width=1.02mm]}] (a)--(b);
+\draw[{Latex[length=1.45mm,width=1.02mm]}-{Latex[length=1.45mm,width=1.02mm]}] (a)--(d);
+\draw[a] (a)--(c);
+\draw[a] (d)--(c);
+\draw[a] (c)--(b);
+\end{tikzpicture}

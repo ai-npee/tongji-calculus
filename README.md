@@ -27,6 +27,11 @@ dist/    两份普通合订 PDF、两份做题本 PDF
 
 [GitHub Releases](https://github.com/ai-npee/tongji-calculus/releases) 提供上下册正书及做题本，共四份 PDF。仓库不跟踪 `dist/`；`PDF-SHA256.txt` 列有发行文件的 SHA-256。
 
+
+## 开源信息与交流
+
+普通版和做题本的书末各有一页「开源信息与交流」，列出本仓库源码、QQ 群号与入群入口。二维码是随附的离线矢量资源；正常一键编译自动排入，不需要原版 PDF、Python 或联网生成二维码。本页不纳入正文页码和原目录。书内原有的开源声明保留。
+
 ## 许可与来源
 
 本项目自行编写且有权授权的构建脚本、排版样式及工具，按 [MIT License](LICENSE) 许可。

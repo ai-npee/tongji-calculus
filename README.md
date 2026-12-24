@@ -1,5 +1,7 @@
 # 同济大学数学教材 · 三册 LaTeX
 
+> **最新修正版 [v1.0.4](https://github.com/ai-npee/tongji-calculus/releases/tag/v1.0.4)**：已更正信息页 QQ 群邀请链接及二维码，其他内容保持原样。旧 Release 保留。
+
 收录同济大学数学系《高等数学》（第7版）上下册及《工程数学·线性代数》（第6版）。每册提供普通版和只含题目的做题本，共六份 PDF。成品在 [Releases](https://github.com/ai-npee/tongji-calculus/releases)，不放入 Git 历史；下载中文文件名合集可保留原文件名。根目录 PDF-SHA256.txt 对应合集内的六份 PDF；Release 的 SHA256SUMS.txt 对应直下附件及合集。
 
 ## 一键编译
